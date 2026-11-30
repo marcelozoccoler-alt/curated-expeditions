@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Livro v25 (PDF) e leitor do site, p59 (bar em Viena): cabelo original do Marcelo restaurado. Site só muda ao publicar.
+
 - [x] Filme v33: foto do bar em Viena (325,6–333,1s) com o cabelo original do Marcelo restaurado; primeira foto de grupo no Pera (673,6–679,5s) com silhueta do Marcelo afinada discretamente. Áudio idêntico, 768,24s. Sem publicação.
 
 - [x] 27/11 19:53: conferir os ajustes da auditoria antes da publicação autorizada — H1 de /auth presente, Incoming em inglês e páginas de grupos conferidas no celular, sem largura excedente; 288 testes aprovados. Verificação básica de segurança sem problemas; análise profunda não executada. Correção já salva nos commits anteriores, sem novas falhas acionáveis na auditoria armazenada.
