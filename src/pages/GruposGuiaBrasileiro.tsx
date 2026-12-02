@@ -7,6 +7,8 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SEO } from "@/components/SEO";
 import { FAQSection } from "@/components/FAQSection";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { CapitaisFilm } from "@/components/viagem/CapitaisFilm";
+import { capitaisFilmJsonLd } from "@/lib/capitaisFilm";
 import { CONTACT } from "@/lib/types";
 import { DEPARTURES } from "@/pages/EmbarqueComACreate";
 import { catalogCountries } from "@/lib/groupsCatalog";
@@ -45,6 +47,7 @@ const GruposGuiaBrasileiro = () => {
   }, [year]);
 
   const jsonLd = [
+    capitaisFilmJsonLd,
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -153,6 +156,8 @@ const GruposGuiaBrasileiro = () => {
           </div>
         </div>
       </section>
+
+      <CapitaisFilm />
 
       {/* Diferenciais */}
       <section className="section-padding bg-background">

@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Filme das Capitais Imperiais integrado nas páginas de grupos e do livro: miniatura CDN, YouTube carregado somente sob clique e sem reprodução automática, links aos próximos grupos e dados VideoObject compartilhados. Conferido no computador/celular, sem erros ou largura excedente; 15 testes aprovados. Aguarda publicação autorizada.
+
 - [x] Livro v25 (PDF) e leitor do site, p59 (bar em Viena): cabelo original do Marcelo restaurado. Site só muda ao publicar.
 
 - [x] Filme v33: foto do bar em Viena (325,6–333,1s) com o cabelo original do Marcelo restaurado; primeira foto de grupo no Pera (673,6–679,5s) com silhueta do Marcelo afinada discretamente. Áudio idêntico, 768,24s. Sem publicação.
