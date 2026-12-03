@@ -169,7 +169,7 @@ export const CONTACT = {
 
 // WhatsApp link generator
 export interface WhatsAppParams {
-  type: "Destino" | "Hospedagem" | "Geral" | "Roteiro";
+  type: "Destino" | "Hospedagem" | "Geral" | "Roteiro" | "Grupo";
   name?: string;
   tags?: string[];
   period?: string;
@@ -180,9 +180,12 @@ export interface WhatsAppParams {
 export const buildWhatsAppMessage = (params: WhatsAppParams): string => {
   const { type, name = "", tags = [], period = "", duration = "", budget = "" } = params;
 
-  let message = `Olá, Create Travel! Quero criar um roteiro sob medida.`;
+  let message =
+    type === "Grupo"
+      ? `Olá, Create Travel! Quero embarcar em uma viagem em grupo com guia brasileiro. Pode me enviar as próximas saídas?`
+      : `Olá, Create Travel! Quero criar um roteiro sob medida.`;
 
-  if (type !== "Geral") {
+  if (type !== "Geral" && type !== "Grupo") {
     message += ` Interesse: ${type}`;
     if (name) message += ` — ${name}`;
     message += ".";

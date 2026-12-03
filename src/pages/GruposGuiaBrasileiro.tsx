@@ -152,7 +152,7 @@ const GruposGuiaBrasileiro = () => {
             <a href="#saidas" className="btn-primary bg-gold text-navy hover:bg-gold/90 text-lg px-8 py-4 font-semibold">
               Ver todas as saídas <ArrowRight size={18} />
             </a>
-            <WhatsAppButton variant="cta" label="Quero embarcar" className="text-lg px-8 py-4" />
+            <WhatsAppButton variant="cta" params={{ type: "Grupo" }} label="Quero embarcar" className="text-lg px-8 py-4" />
           </div>
         </div>
       </section>
