@@ -114,10 +114,10 @@ const GruposGuiaBrasileiro = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Viagem em Grupo com Guia Brasileiro — Saídas 2026/2027"
-        description={`${DEPARTURES.length} saídas internacionais 2026/2027 com coordenador brasileiro embarcando de São Paulo. África do Sul, Jordânia, Grécia, Portugal e mais. Parte terrestre: entrada 25% + 9x sem juros.`}
+        title="Viagem em Grupo com Guia Brasileiro Saindo do Brasil 2026/2027"
+        description={`${DEPARTURES.length} viagens em grupo com guia brasileiro saindo do Brasil (Guarulhos), acompanhadas do embarque ao retorno. Europa, África do Sul, Jordânia e mais, 2026/2027. Parte terrestre: entrada 25% + 9x sem juros.`}
         canonicalPath="/grupos-guia-brasileiro"
-        keywords="viagem em grupo com guia brasileiro, grupo de viagem saindo do Brasil, saídas em grupo 2026, saídas em grupo 2027, viagem em grupo para casais 40+,  operadora de viagens em grupo com curadoria"
+        keywords="viagem em grupo com guia brasileiro, viagem em grupo acompanhada saindo do Brasil, excursão para Europa com guia brasileiro, excursão internacional com guia brasileiro, grupo de viagem saindo de São Paulo, grupo de viagem saindo do Brasil, saídas em grupo 2026, saídas em grupo 2027, viagem em grupo para casais 40+,  operadora de viagens em grupo com curadoria"
         jsonLd={jsonLd}
       />
 
@@ -143,7 +143,7 @@ const GruposGuiaBrasileiro = () => {
             Grupos com <span className="text-gold italic">Guia Brasileiro</span>
           </h1>
           <p className="text-xl md:text-2xl text-white/90 mb-4 font-light">
-            Viaje com quem conhece o destino e fala a sua língua.
+            Viagens em grupo acompanhadas por guia brasileiro, saindo do Brasil — do embarque em Guarulhos ao retorno.
           </p>
           <p className="text-base text-white/70 mb-8 font-light">
             Saídas internacionais 2026 e 2027 · Coordenador embarcando de Guarulhos · Parte terrestre em 25% + 9x sem juros
