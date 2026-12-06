@@ -133,7 +133,7 @@ export const GrupoGuiaPage = ({ g }: { g: GrupoLote }) => {
           <div className="text-center mb-12 max-w-2xl mx-auto">
             <p className="text-caption text-gold mb-4">Hotéis previstos</p>
             <h2 className="heading-section text-foreground">Hospedagens selecionadas</h2>
-            <p className="text-muted-foreground mt-4">Todos com café da manhã incluído. Hotéis previstos ou similares da mesma categoria.</p>
+            <p className="text-muted-foreground mt-4">{g.hotelBreakfast === false ? "Regime de hospedagem conforme indicado nesta saída. Hotéis previstos ou similares da mesma categoria." : "Todos com café da manhã incluído. Hotéis previstos ou similares da mesma categoria."}</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {g.hotels.map((hotel) => (

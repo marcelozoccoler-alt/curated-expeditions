@@ -241,6 +241,20 @@ export const GRUPOS_DEZEMBRO_2027: GrupoLote[] = [
     faq: [{ q: "Como são os deslocamentos entre as ilhas?", a: "Os ferries entre Kusadasi, Samos, Mykonos e Santorini estão incluídos em classe econômica, com os traslados previstos entre portos e hotéis." }],
   },
   {
+    slug: "patagonia-chilena-junho-2027", img: patagoniaImg, alt: "Montanhas e geleiras da Patagônia chilena no outono",
+    title: "Patagônia Chilena · geleiras e Torres del Paine", subtitle: "Santiago · Punta Arenas · Puerto Natales · Balmaceda · Serrano · Torres del Paine",
+    h1: "Patagônia Chilena: geleiras e Torres del Paine", lead: "7 dias entre Santiago, Punta Arenas, Puerto Natales, os glaciares Balmaceda e Serrano e Torres del Paine — com guia desde o Brasil.",
+    seoTitle: "Patagônia Chilena Junho 2027 com Guia Brasileiro | Create Travel",
+    desc: "Navegação aos glaciares Balmaceda e Serrano, Caverna do Milodón e Torres del Paine. Voos LATAM e guia desde o Brasil.",
+    dates: "16 a 22 de junho de 2027", short: "16/06 a 22/06/2027", tag: "16 a 22/06/2027 · 7 dias", air: "LATAM",
+    cur: "USD", sym: "US$", prices: [["3.568", "101"], ["3.598", "102"], ["4.200", "121"]], tax: "USD 189", countries: ["Chile"],
+    kw: "Patagônia chilena junho 2027, Torres del Paine em grupo, Puerto Natales com guia brasileiro, glaciares Balmaceda e Serrano",
+    flights: [["São Paulo → Santiago", "16/06 · LATAM 755 às 16h30, chegada às 19h40"], ["Santiago → Punta Arenas", "18/06 · LATAM 83 às 08h50, chegada às 13h18"], ["Punta Arenas → Santiago → São Paulo", "22/06 · LATAM 1096 às 13h30 e conexão às 18h30, chegada às 23h30"]],
+    itin: patagoniaItin(["16/06 (qua)", "17/06 (qui)", "18/06 (sex)", "19/06 (sáb)", "20/06 (dom)", "21/06 (seg)", "22/06 (ter)"], "Voo LATAM 755 às 16h30, chegada a Santiago às 19h40", "LATAM 1096 às 13h30 até Santiago e conexão às 18h30 até São Paulo"),
+    hotels: [{ city: "Santiago", hotel: "Almacruz" }, { city: "Punta Arenas", hotel: "Cabo de Hornos" }, { city: "Puerto Natales", hotel: "Costa Australis" }], inc: patagoniaInc, not: notIncluded("USD 189", ["Despesas de maleteiros"]),
+    faq: [],
+  },
+  {
     slug: "mendoza-junho-2027", img: mendozaImg, alt: "Cordilheira dos Andes vista de Mendoza",
     title: "Mendoza · vinhos e Alta Montanha", subtitle: "Mendoza · Santa Julia · Cerro Aconcágua · Vale do Uco",
     h1: "Mendoza: vinhos, Andes e Alta Montanha", lead: "6 dias com aula de empanadas, vinícola Santa Julia, Alta Montanha até o Aconcágua e três vinícolas no Vale do Uco — com guia desde o Brasil.",
@@ -379,7 +393,7 @@ export const GRUPOS_DEZEMBRO_2027: GrupoLote[] = [
   {
     slug: "croacia-bosnia-montenegro-setembro-2027", img: croaciaImg, alt: "Muralhas históricas junto ao Mar Adriático",
     title: "Croácia, Bósnia & Montenegro · setembro", subtitle: "Zagreb · Plitvice · Zadar · Split · Hvar · Medjugorje · Mostar · Dubrovnik · Kotor",
-    h1: "Croácia, Bósnia e Montenegro em setembro", lead我继续12 dias entre Zagreb, Plitvice, Split, Hvar, Mostar, Dubrovnik e Kotor — com guia desde o Brasil.",
+    h1: "Croácia, Bósnia e Montenegro em setembro", lead: "12 dias entre Zagreb, Plitvice, Split, Hvar, Mostar, Dubrovnik e Kotor — com guia desde o Brasil.",
     seoTitle: "Croácia, Bósnia e Montenegro Setembro 2027 | Create Travel",
     desc: "Setembro no Adriático com Plitvice, Hvar, Mostar, Dubrovnik e Kotor. Voos Turkish Airlines e guia desde o Brasil.",
     dates: "10 a 21 de setembro de 2027", short: "10/09 a 21/09/2027", tag: "10 a 21/09/2027 · 12 dias", air: "Turkish Airlines",
@@ -400,7 +414,7 @@ export const GRUPOS_DEZEMBRO_2027: GrupoLote[] = [
     dates: "11 a 24 de setembro de 2027", short: "11/09 a 24/09/2027", tag: "11 a 24/09/2027 · 14 dias", air: "Turkish Airlines",
     cur: "EUR", sym: "€", prices: [["3.969", "94"], ["3.998", "95"], ["4.978", "126"]], tax: "EUR 711", countries: ["Turquia"],
     kw: "Turquia setembro 2027 em grupo, Turquia com guia brasileiro, Capadócia Pamukkale e Éfeso, Istambul e Bósforo",
-    flights: [["São Paulo → Istambul", "11/09 · TK 216 às 16h25, chegada em 12/09 às 11h15"], ["Istambul → São Paulo", "23/09 · TK 215 às凶狠20h25, chegada em 24/09 às 03h30"]],
+    flights: [["São Paulo → Istambul", "11/09 · TK 216 às 16h25, chegada em 12/09 às 11h15"], ["Istambul → São Paulo", "23/09 · TK 215 às 20h25, chegada em 24/09 às 03h30"]],
     itin: withDates(["11/09 (sáb)", "12/09 (dom)", "13/09 (seg)", "14/09 (ter)", "15/09 (qua)", "16/09 (qui)", "17/09 (sex)", "18/09 (sáb)", "19/09 (dom)", "20/09 (seg)", "21/09 (ter)", "22/09 (qua)", "23/09 (qui)", "24/09 (sex)"], [
       ["São Paulo → Istambul", ["Voo TK 216 às 16h25 · pernoite a bordo"]],
       ["Istambul", ["Chegada às 11h15 e traslado ao hotel"]],

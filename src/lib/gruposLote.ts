@@ -10,6 +10,7 @@ import greciaImg from "@/assets/grupo-grecia-2026.jpg";
 import egitoImg from "@/assets/grupo-egito-abril-2027.jpg";
 import escandImg from "@/assets/grupo-escandinavia-2027.jpg";
 import { GRUPOS_OUTUBRO_2026 } from "./gruposOutubro2026";
+import { GRUPOS_DEZEMBRO_2027 } from "./gruposDezembro2027";
 
 export interface GrupoLote {
   slug: string;
@@ -38,6 +39,7 @@ export interface GrupoLote {
   inc: string[];
   not: string[];
   faq: { q: string; a: string }[];
+  hotelBreakfast?: boolean;
 }
 
 const baseNot = (tax: string, extra: string[] = []) => [
@@ -172,6 +174,7 @@ const suicaKw = "Suíça 2027, Glacier Express em grupo, Suíça e Itália com g
 
 export const GRUPOS_LOTE: GrupoLote[] = [
   ...GRUPOS_OUTUBRO_2026,
+  ...GRUPOS_DEZEMBRO_2027,
   {
     slug: "turquia-abril-2027", img: turquia2026Img, alt: "Mesquitas de Istambul vistas do Bósforo",
     title: "Turquia na primavera · Festival das Tulipas", subtitle: "Istambul · Ancara · Capadócia · Pamukkale · Éfeso · Kusadasi · Bursa",

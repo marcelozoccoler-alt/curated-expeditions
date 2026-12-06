@@ -105,6 +105,23 @@ export const BRAZILIAN_GROUP_COUNTRIES: Record<string, string[]> = {
   "/grupos/turquia-junho-2027": ["Turquia"],
   "/grupos/portugal-maio-2027": ["Portugal"],
   "/grupos/africa-do-sul-carnaval-2027": ["África do Sul"],
+  "/grupos/patagonia-chilena-abril-2027": ["Chile"],
+  "/grupos/salta-trem-das-nuvens-abril-2027": ["Argentina"],
+  "/grupos/sul-italia-24-maio-2027": ["Itália"],
+  "/grupos/canada-maio-2027": ["Canadá"],
+  "/grupos/turquia-grecia-junho-2027": ["Turquia", "Grécia"],
+  "/grupos/patagonia-chilena-junho-2027": ["Chile"],
+  "/grupos/mendoza-junho-2027": ["Argentina"],
+  "/grupos/croacia-bosnia-montenegro-18-junho-2027": ["Croácia", "Bósnia e Herzegovina", "Montenegro"],
+  "/grupos/bulgaria-romenia-junho-2027": ["Bulgária", "Romênia"],
+  "/grupos/mendoza-julho-2027": ["Argentina"],
+  "/grupos/japao-julho-2027": ["Japão"],
+  "/grupos/nova-york-agosto-2027": ["Estados Unidos"],
+  "/grupos/lagos-chilenos-setembro-2027": ["Chile"],
+  "/grupos/croacia-bosnia-montenegro-setembro-2027": ["Croácia", "Bósnia e Herzegovina", "Montenegro"],
+  "/grupos/turquia-setembro-2027": ["Turquia"],
+  "/grupos/japao-setembro-2027": ["Japão"],
+  "/grupos/china-outubro-2027": ["China"],
 };
 
 export type GroupKind = "brasileiro" | "local";

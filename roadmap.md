@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Preparar relatório completo dos contatos recebidos por formulário de cotação e por cadastro de WhatsApp, com dados para retorno, origem, interesse e data; separar cliques sem contato identificado e entregar arquivo ao Marcelo.
+
 - [ ] Inserir em Grupos com guia brasileiro as 17 saídas de 2027 recebidas em 03–04/12: 7 novas (Canadá, Turquia, Mendoza, Turquia & Grécia, Nova York, Croácia e Patagônia) e as 10 anteriores pendentes (China, Salta com Trem, 2 Japão, Croácia, Bulgária & Romênia, Lagos Chilenos, Sul da Itália, Patagônia e Mendoza). Manter dados tipados no lote, preços/categorias do PDF, catálogo por destino, testes e conferência no site; não publicar sem autorização.
 
 - [x] Filme das Capitais Imperiais integrado nas páginas de grupos e do livro: miniatura CDN, YouTube carregado somente sob clique e sem reprodução automática, links aos próximos grupos e dados VideoObject compartilhados. Conferido no computador/celular, sem erros ou largura excedente; 15 testes aprovados. Aguarda publicação autorizada.
