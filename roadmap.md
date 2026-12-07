@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Preparar relatório completo dos contatos recebidos por formulário de cotação e por cadastro de WhatsApp, com dados para retorno, origem, interesse e data; separar cliques sem contato identificado e entregar arquivo ao Marcelo.
+- [x] Relatório de contatos concluído em 07/12: 74 pedidos de orçamento (17/08–05/12/2026), todos com status “novo” no site; 68 e-mails distintos e 13 cadastros sinalizados por possível duplicidade, sem excluir registros. Inclui telefone, atalhos de WhatsApp/e-mail, interesse, data, origem e observações, além de 1 cadastro de WhatsApp em aba separada. Planilha e CSV conferidos; cliques sem contato identificado e conversas do aplicativo não integram o relatório.
 
 - [ ] Inserir em Grupos com guia brasileiro as 17 saídas de 2027 recebidas em 03–04/12: 7 novas (Canadá, Turquia, Mendoza, Turquia & Grécia, Nova York, Croácia e Patagônia) e as 10 anteriores pendentes (China, Salta com Trem, 2 Japão, Croácia, Bulgária & Romênia, Lagos Chilenos, Sul da Itália, Patagônia e Mendoza). Manter dados tipados no lote, preços/categorias do PDF, catálogo por destino, testes e conferência no site; não publicar sem autorização.
 
