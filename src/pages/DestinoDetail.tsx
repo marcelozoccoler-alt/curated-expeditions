@@ -10,8 +10,10 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQSection } from "@/components/FAQSection";
 import { StayCard } from "@/components/StayCard";
 import { ItinerariesSection } from "@/components/ItinerariesSection";
+import { DestinationItinerary } from "@/components/DestinationItinerary";
 import { SEO } from "@/components/SEO";
 import { getDestinationBySlug, destinations } from "@/lib/destinations";
+import { getDestinationItinerary } from "@/lib/destinationItineraries";
 import { stays as allStays } from "@/lib/stays";
 import { getTagsByIds, getHighlightParts, getBeyondUsualParts, CONTACT } from "@/lib/types";
 import { getRelatedDiaryForDestination } from "@/lib/relatedDiary";
@@ -76,6 +78,7 @@ const DestinoDetail = () => {
     .filter((d) => d.continent === destination.continent && d.id !== destination.id)
     .slice(0, 3);
   const relatedDiary = getRelatedDiaryForDestination(destination, 3);
+  const curatedItinerary = getDestinationItinerary(destination.slug);
 
   // Absolute URL for og:image and JSON-LD (crawlers/AI need absolute URLs)
   const domain = CONTACT.domain.replace(/\/$/, "");
@@ -110,7 +113,10 @@ const DestinoDetail = () => {
 
   // FAQ expandido: autoral + intents universais + intents GEO (sem preço)
   const allFaqs = mergeFAQs(
-    mergeFAQs(destination.faq, buildDestinationIntentFAQs(destination)),
+    mergeFAQs(
+      mergeFAQs(destination.faq, curatedItinerary?.faqs ?? []),
+      buildDestinationIntentFAQs(destination)
+    ),
     buildExpandedIntentFAQs(destination)
   );
 
@@ -192,22 +198,45 @@ const DestinoDetail = () => {
   const tripSchema = {
     "@context": "https://schema.org",
     "@type": "Trip",
-    name: `Roteiro sob medida: ${destination.name}`,
-    description: `Roteiro com curadoria Create Travel em ${destination.name}, ${destination.country}.`,
-    url: pageUrl,
-    image: absoluteImage,
+    name: curatedItinerary?.title ?? `Roteiro sob medida: ${destination.name}`,
+    description: curatedItinerary?.summary ?? `Roteiro com curadoria Create Travel em ${destination.name}, ${destination.country}.`,
+    url: curatedItinerary ? `${pageUrl}#${curatedItinerary.id}` : pageUrl,
+    image: curatedItinerary ? `${domain}${curatedItinerary.hero.src}` : absoluteImage,
     itinerary: {
       "@type": "ItemList",
-      itemListElement: destination.highlights.slice(0, 6).map((h, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "TouristAttraction",
-          "@id": `${pageUrl}#highlight-${i + 1}`,
-          name: getHighlightParts(h).title,
-        },
-      })),
+      itemListElement: curatedItinerary
+        ? curatedItinerary.days.map((day, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            item: {
+              "@type": "TouristAttraction",
+              "@id": `${pageUrl}#${curatedItinerary.id}-dias`,
+              name: `${day.day}: ${day.location}`,
+              description: day.description,
+            },
+          }))
+        : destination.highlights.slice(0, 6).map((h, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            item: {
+              "@type": "TouristAttraction",
+              "@id": `${pageUrl}#highlight-${i + 1}`,
+              name: getHighlightParts(h).title,
+            },
+          })),
     },
+    ...(curatedItinerary
+      ? {
+          offers: {
+            "@type": "AggregateOffer",
+            priceCurrency: curatedItinerary.currency,
+            lowPrice: curatedItinerary.startingPrice,
+            highPrice: curatedItinerary.highestPrice,
+            offerCount: curatedItinerary.priceCategories.reduce((total, category) => total + category.rows.length, 0),
+            url: `${pageUrl}#${curatedItinerary.id}-valores`,
+          },
+        }
+      : {}),
     provider: { "@id": "https://createtravel.tur.br/#organization" },
   };
 
@@ -283,6 +312,8 @@ const DestinoDetail = () => {
           ]}
         />
       </div>
+
+      {curatedItinerary && <DestinationItinerary itinerary={curatedItinerary} />}
 
       {/* Intro & tags */}
       <section className="section-padding pt-12">

@@ -113,7 +113,7 @@ export function DestinationItinerary({ itinerary }: { itinerary: DestinationItin
               </p>
             </section>
 
-            <Photo photo={itinerary.widePhoto} className="aspect-[3/1] min-h-[220px]" />
+            <Photo photo={itinerary.widePhoto} className="h-[220px] sm:h-auto sm:aspect-[3/1]" />
 
             <section aria-labelledby={`${itinerary.id}-propriedade`} className="space-y-5">
               <SectionTitle id={`${itinerary.id}-propriedade`}>{itinerary.propertyTitle}</SectionTitle>
