@@ -13,4 +13,4 @@ Keep testimonials and their photo albums in the shared testimonials registry; op
 - Create Signature trips carry an optional `guide` ("Guia brasileiro" | "Guia local"); local-guide Signature groups live in localGuideExtra and are highlighted via signatureLocalGuideTrips so home, Signature page and group pages stay in sync.
 - Keep the Capitais film metadata shared by groups and book pages; load the privacy-enhanced YouTube player only after a visitor clicks, without autoplay, to preserve page performance.
 
-- Keep Portuguese domestic destination data free of priced itineraries; retain informational destinations and separate foreign-language Incoming packages to honor publication scope.
+- Keep Portuguese domestic destination data free of priced itineraries except for individually authorized destination pilots; retain informational destinations and separate foreign-language Incoming packages to honor publication scope.

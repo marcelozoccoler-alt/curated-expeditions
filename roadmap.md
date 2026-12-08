@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Testar o roteiro completo de Anavilhanas dentro da página do destino, sem tratá-lo como vídeo: adaptar a criação compartilhada no Muse para apresentação editorial nativa, com dia a dia, hospedagem, fotos e CTA sob medida. Exibir tabelas e pagamento somente neste teste, conforme autorização específica de 08/12; demais roteiros nacionais continuam retirados. Conferir computador/celular e não publicar sem autorização.
+
 - [x] Retirados 16 roteiros nacionais com preço em português (15 individuais + Jalapão tarifado). Destinos, Jalapão sob consulta e Incoming preservados; 3 testes aprovados, Bonito/Lençóis/Jalapão e Incoming espanhol conferidos no navegador, build OK. Aguarda publicação autorizada.
 
 - [x] Relatório de contatos concluído em 07/12: 74 pedidos de orçamento (17/08–05/12/2026), todos com status “novo” no site; 68 e-mails distintos e 13 cadastros sinalizados por possível duplicidade, sem excluir registros. Inclui telefone, atalhos de WhatsApp/e-mail, interesse, data, origem e observações, além de 1 cadastro de WhatsApp em aba separada. Planilha e CSV conferidos; cliques sem contato identificado e conversas do aplicativo não integram o relatório.
