@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] 08/12 22:18: aguardando o portfólio Brasil completo reenviado pelo Marcelo; ao chegar, comparar com a versão atual de /roteiros-brasil (393 roteiros) e completar o que faltou — introduções e resumos de propriedade ausentes, fotos de cada lugar e roteiros sem valores.
+
 - [x] Teste do roteiro completo de Anavilhanas integrado à página do destino como conteúdo editorial nativo, sem a moldura externa do Muse: dia a dia, quatro fotos hospedadas no site, hospedagem, inclusões, adicional, FAQs, tabelas e pagamento. Valores somente nesta exceção autorizada em 08/12; demais roteiros nacionais continuam retirados. Computador e celular conferidos sem erros ou largura excedente, fotos carregadas, CTA com briefing aberto, dados estruturados com 18 períodos e 316 testes aprovados. Aguarda autorização para publicar.
 
 - [x] Retirados 16 roteiros nacionais com preço em português (15 individuais + Jalapão tarifado). Destinos, Jalapão sob consulta e Incoming preservados; 3 testes aprovados, Bonito/Lençóis/Jalapão e Incoming espanhol conferidos no navegador, build OK. Aguarda publicação autorizada.
