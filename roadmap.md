@@ -148,3 +148,5 @@
 - [x] Confirmação da Divanir (09/11 22:58 UTC): a foto do trio na fonte da Michaelerplatz é mesmo o filho (que mora na Itália) e a nora — especial "Um encontro de amor" (p.46) validado, texto já assertivo. Prova v15 (168 páginas): removida a repetição da foto do trio na página da Hofburg (p.45), substituída pela foto inédita do grupo de 6 na mesma fonte (IMG-20261007-WA0100_1, bloco 26, dedupe dist 34) — combina com o texto "o grupo encontrou o tom da manhã imperial". Overlay na área exata (x=236, y=265, 180×320) sem refazer a página; p.45 conferida visualmente. Diretório duplicado "26-viena-centro-ruas-pracas" (criado por engano) removido e foto da Amanda movida para o bloco 26 real; referência na coleção corrigida. Coleção parte 3 atualizada (+3, -1). Nada publicado.
 
 - Filme v31: Divanir suavizada no jantar medieval (8:14-8:18) e sorriso de Marcelo na Basílica (0:28-0:34); aguardando conferência do Marcelo, sem publicar.
+
+- [x] Portfólio Brasil (393 roteiros) em /roteiros-brasil — aguarda autorização para publicar

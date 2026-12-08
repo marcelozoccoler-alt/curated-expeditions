@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -103,6 +104,7 @@ import GrupoIlhaPascoa2027 from "./pages/GrupoIlhaPascoa2027";
 import GrupoSingapuraTailandia2027 from "./pages/GrupoSingapuraTailandia2027";
 import GrupoEgitoAbril2027 from "./pages/GrupoEgitoAbril2027";
 import BrasilEstados from "./pages/BrasilEstados";
+const RoteirosBrasil = lazy(() => import("./pages/RoteirosBrasil"));
 import BrasilEstado from "./pages/BrasilEstado";
 import Incoming from "./pages/Incoming";
 // Legacy /:lang/incoming/:slug pages redirect to the Brazil guides, which
@@ -291,6 +293,7 @@ const App = () => (
           <Route path="/guias/:slug" element={<Guia />} />
 
           
+          <Route path="/roteiros-brasil" element={<Suspense fallback={<div className="min-h-screen" />}><RoteirosBrasil /></Suspense>} />
           <Route path="/brasil" element={<BrasilEstados />} />
           <Route path="/brasil/:estadoSlug" element={<BrasilEstado />} />
           {/* Multilingual incoming landing pages */}
