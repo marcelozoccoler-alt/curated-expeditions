@@ -37,3 +37,16 @@ describe("Portfólio Brasil na home", () => {
     expect(Math.min(...prices)).toBe(from);
   });
 });
+
+import { HOME_PORTFOLIO, HOME_PORTFOLIO_HIGHLIGHTS } from "@/lib/brasilPortfolioHome";
+
+describe("resumo leve do portfólio usado na home", () => {
+  it("bate com a coleção completa", () => {
+    expect(HOME_PORTFOLIO).toEqual({ trips: tripCount, places: PORTFOLIO_PLACES.length, states: stateCount });
+    for (const h of HOME_PORTFOLIO_HIGHLIGHTS) {
+      const p = PORTFOLIO_PLACES.find((x) => x.slug === h.slug)!;
+      const prices = p.s.trips.map((t) => t.from).filter((n): n is number => !!n);
+      expect(h).toEqual({ slug: p.slug, name: p.s.name, region: p.r.name, trips: p.s.trips.length, from: Math.min(...prices), photo: portfolioPhotoUrl(p.s.photo), alt: `${p.s.name} — ${p.d.name}` });
+    }
+  });
+});

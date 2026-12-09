@@ -5,151 +5,152 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate, useParams } from "react-router-dom";
 import Index from "./pages/Index";
-import Destinos from "./pages/Destinos";
-import DestinoDetail from "./pages/DestinoDetail";
-import Hospedagens from "./pages/Hospedagens";
-import HospedagemDetail from "./pages/HospedagemDetail";
-import Experiencias from "./pages/Experiencias";
-import ExperienciaTag from "./pages/ExperienciaTag";
-import Sobre from "./pages/Sobre";
-import Contato from "./pages/Contato";
-import PerguntasFrequentes from "./pages/PerguntasFrequentes";
-import FaqTema from "./pages/FaqTema";
-import QuantoCusta from "./pages/QuantoCusta";
-import ViagemHub from "./pages/ViagemHub";
-import LivroAutoral from "./pages/LivroAutoral";
-import ViagemCidade from "./pages/ViagemCidade";
-import ViagemParis from "./pages/ViagemParis";
-import CreateSignature from "./pages/CreateSignature";
-import GrupoLaponiaCirculoPolar2027 from "./pages/GrupoLaponiaCirculoPolar2027";
-import GrupoLaponiaNatalReveillon2027 from "./pages/GrupoLaponiaNatalReveillon2027";
+const Destinos = lazy(() => import("./pages/Destinos"));
+const DestinoDetail = lazy(() => import("./pages/DestinoDetail"));
+const Hospedagens = lazy(() => import("./pages/Hospedagens"));
+const HospedagemDetail = lazy(() => import("./pages/HospedagemDetail"));
+const Experiencias = lazy(() => import("./pages/Experiencias"));
+const ExperienciaTag = lazy(() => import("./pages/ExperienciaTag"));
+const Sobre = lazy(() => import("./pages/Sobre"));
+const Contato = lazy(() => import("./pages/Contato"));
+const PerguntasFrequentes = lazy(() => import("./pages/PerguntasFrequentes"));
+const FaqTema = lazy(() => import("./pages/FaqTema"));
+const QuantoCusta = lazy(() => import("./pages/QuantoCusta"));
+const ViagemHub = lazy(() => import("./pages/ViagemHub"));
+const LivroAutoral = lazy(() => import("./pages/LivroAutoral"));
+const ViagemCidade = lazy(() => import("./pages/ViagemCidade"));
+const ViagemParis = lazy(() => import("./pages/ViagemParis"));
+const CreateSignature = lazy(() => import("./pages/CreateSignature"));
+const GrupoLaponiaCirculoPolar2027 = lazy(() => import("./pages/GrupoLaponiaCirculoPolar2027"));
+const GrupoLaponiaNatalReveillon2027 = lazy(() => import("./pages/GrupoLaponiaNatalReveillon2027"));
 
-import QuantoCustaDestino from "./pages/QuantoCustaDestino";
-import Depoimentos from "./pages/Depoimentos";
-import Regiao from "./pages/Regiao";
-import GrupoMarrocos2026 from "./pages/GrupoMarrocos2026";
-import GrupoMarrocosMaio2027 from "./pages/GrupoMarrocosMaio2027";
-import GrupoGrecia2026 from "./pages/GrupoGrecia2026";
-import GrupoPatagoniaChilena2026 from "./pages/GrupoPatagoniaChilena2026";
-import GrupoEquadorGalapagos2026 from "./pages/GrupoEquadorGalapagos2026";
-import GrupoTailandia2026 from "./pages/GrupoTailandia2026";
-import GrupoCroaciaBalcas2026 from "./pages/GrupoCroaciaBalcas2026";
-import GrupoAfricaDoSul2026 from "./pages/GrupoAfricaDoSul2026";
-import GrupoEgito2026 from "./pages/GrupoEgito2026";
-import GrupoIslandia2026 from "./pages/GrupoIslandia2026";
-import GrupoCoreiaJapao2026 from "./pages/GrupoCoreiaJapao2026";
-import GrupoSulItalia2026 from "./pages/GrupoSulItalia2026";
-import GrupoJordania2026 from "./pages/GrupoJordania2026";
-import GrupoNepalButao2027 from "./pages/GrupoNepalButao2027";
-import GrupoVietnaLaosCamboja2027 from "./pages/GrupoVietnaLaosCamboja2027";
-import GrupoMexico2026 from "./pages/GrupoMexico2026";
-import GrupoAfricaDoSulReveillon2027 from "./pages/GrupoAfricaDoSulReveillon2027";
-import GrupoAfricaDoSulReveillonCapeTown2027 from "./pages/GrupoAfricaDoSulReveillonCapeTown2027";
-import GrupoTurquiaReveillon2027 from "./pages/GrupoTurquiaReveillon2027";
-import GrupoAfricaDoSulPrimavera2026 from "./pages/GrupoAfricaDoSulPrimavera2026";
-import GrupoTurquia2026 from "./pages/GrupoTurquia2026";
-import GrupoColombia2026 from "./pages/GrupoColombia2026";
-import GrupoBenelux2026 from "./pages/GrupoBenelux2026";
-import GrupoBalcasAutenticos2026 from "./pages/GrupoBalcasAutenticos2026";
-import GrupoAfricaDoSulOutubro2026 from "./pages/GrupoAfricaDoSulOutubro2026";
-import GrupoPortugalAldeias2026 from "./pages/GrupoPortugalAldeias2026";
-import GrupoSulItaliaOutubro2026 from "./pages/GrupoSulItaliaOutubro2026";
-import GrupoChina2026 from "./pages/GrupoChina2026";
-import GrupoSuicaNorteItalia2026 from "./pages/GrupoSuicaNorteItalia2026";
-import GrupoPortugalNorteSul2026 from "./pages/GrupoPortugalNorteSul2026";
-import GrupoChileCarreteraAustral2026 from "./pages/GrupoChileCarreteraAustral2026";
-import GrupoEuropaLesteTurquia2026 from "./pages/GrupoEuropaLesteTurquia2026";
-import GrupoEquadorGalapagosCarnaval2027 from "./pages/GrupoEquadorGalapagosCarnaval2027";
-import GrupoIndiaSriLankaHoli2027 from "./pages/GrupoIndiaSriLankaHoli2027";
-import GrupoCoreiaJapaoCerejeiras2027 from "./pages/GrupoCoreiaJapaoCerejeiras2027";
-import GrupoChinaPrimavera2027 from "./pages/GrupoChinaPrimavera2027";
-import GrupoLagosChilenos2027 from "./pages/GrupoLagosChilenos2027";
-import GrupoTunisia2027 from "./pages/GrupoTunisia2027";
-import GrupoTunisiaJunho2027 from "./pages/GrupoTunisiaJunho2027";
-import GrupoCarreteraAustralAbril2027 from "./pages/GrupoCarreteraAustralAbril2027";
-import GrupoCaucaso07Junho2027 from "./pages/GrupoCaucaso07Junho2027";
-import GrupoCaucaso21Junho2027 from "./pages/GrupoCaucaso21Junho2027";
-import GrupoSulItaliaJunho2027 from "./pages/GrupoSulItaliaJunho2027";
-import GrupoLagosChilenosJulho2027 from "./pages/GrupoLagosChilenosJulho2027";
-import GrupoSulItaliaMaio2027 from "./pages/GrupoSulItaliaMaio2027";
-import GrupoSulItalia31Maio2027 from "./pages/GrupoSulItalia31Maio2027";
-import GrupoSulItalia07Junho2027 from "./pages/GrupoSulItalia07Junho2027";
-import GrupoSulItalia14Junho2027 from "./pages/GrupoSulItalia14Junho2027";
-import GrupoLagosChilenosMaio2027 from "./pages/GrupoLagosChilenosMaio2027";
-import GrupoLagosChilenosJunho2027 from "./pages/GrupoLagosChilenosJunho2027";
-import GrupoCroaciaBosniaMontenegro2027 from "./pages/GrupoCroaciaBosniaMontenegro2027";
-import GrupoSiciliaMalta2027 from "./pages/GrupoSiciliaMalta2027";
-import GrupoBaltico2027 from "./pages/GrupoBaltico2027";
-import GrupoEscandinaviaMaio2027 from "./pages/GrupoEscandinaviaMaio2027";
-import GrupoPoloniaTchequia2027 from "./pages/GrupoPoloniaTchequia2027";
-import GrupoSuicaCarnaval2027 from "./pages/GrupoSuicaCarnaval2027";
-import GrupoMendozaReveillon29Dezembro from "./pages/GrupoMendozaReveillon29Dezembro";
-import GrupoMendozaReveillon30Dezembro from "./pages/GrupoMendozaReveillon30Dezembro";
-import GrupoTurquiaJunho2027 from "./pages/GrupoTurquiaJunho2027";
-import GrupoPortugalMaio2027 from "./pages/GrupoPortugalMaio2027";
-import GrupoAfricaDoSulCarnaval2027 from "./pages/GrupoAfricaDoSulCarnaval2027";
-import GrupoMendozaCarnaval2027 from "./pages/GrupoMendozaCarnaval2027";
-import GrupoSulItaliaAbril2027 from "./pages/GrupoSulItaliaAbril2027";
-import GrupoLagosChilenosAbril2027 from "./pages/GrupoLagosChilenosAbril2027";
-import GrupoEscandinaviaAbril2027 from "./pages/GrupoEscandinaviaAbril2027";
-import GrupoSiciliaMaltaMaio2027 from "./pages/GrupoSiciliaMaltaMaio2027";
-import GrupoTurquiaMaio2027 from "./pages/GrupoTurquiaMaio2027";
-import GrupoCaucasoMaio2027 from "./pages/GrupoCaucasoMaio2027";
-import GrupoAfricaDoSulMaio2027 from "./pages/GrupoAfricaDoSulMaio2027";
-import GrupoChinaCoreia2027 from "./pages/GrupoChinaCoreia2027";
-import GrupoGuiaPage from "./components/GrupoGuiaPage";
+const QuantoCustaDestino = lazy(() => import("./pages/QuantoCustaDestino"));
+const Depoimentos = lazy(() => import("./pages/Depoimentos"));
+const Regiao = lazy(() => import("./pages/Regiao"));
+const GrupoMarrocos2026 = lazy(() => import("./pages/GrupoMarrocos2026"));
+const GrupoMarrocosMaio2027 = lazy(() => import("./pages/GrupoMarrocosMaio2027"));
+const GrupoGrecia2026 = lazy(() => import("./pages/GrupoGrecia2026"));
+const GrupoPatagoniaChilena2026 = lazy(() => import("./pages/GrupoPatagoniaChilena2026"));
+const GrupoEquadorGalapagos2026 = lazy(() => import("./pages/GrupoEquadorGalapagos2026"));
+const GrupoTailandia2026 = lazy(() => import("./pages/GrupoTailandia2026"));
+const GrupoCroaciaBalcas2026 = lazy(() => import("./pages/GrupoCroaciaBalcas2026"));
+const GrupoAfricaDoSul2026 = lazy(() => import("./pages/GrupoAfricaDoSul2026"));
+const GrupoEgito2026 = lazy(() => import("./pages/GrupoEgito2026"));
+const GrupoIslandia2026 = lazy(() => import("./pages/GrupoIslandia2026"));
+const GrupoCoreiaJapao2026 = lazy(() => import("./pages/GrupoCoreiaJapao2026"));
+const GrupoSulItalia2026 = lazy(() => import("./pages/GrupoSulItalia2026"));
+const GrupoJordania2026 = lazy(() => import("./pages/GrupoJordania2026"));
+const GrupoNepalButao2027 = lazy(() => import("./pages/GrupoNepalButao2027"));
+const GrupoVietnaLaosCamboja2027 = lazy(() => import("./pages/GrupoVietnaLaosCamboja2027"));
+const GrupoMexico2026 = lazy(() => import("./pages/GrupoMexico2026"));
+const GrupoAfricaDoSulReveillon2027 = lazy(() => import("./pages/GrupoAfricaDoSulReveillon2027"));
+const GrupoAfricaDoSulReveillonCapeTown2027 = lazy(() => import("./pages/GrupoAfricaDoSulReveillonCapeTown2027"));
+const GrupoTurquiaReveillon2027 = lazy(() => import("./pages/GrupoTurquiaReveillon2027"));
+const GrupoAfricaDoSulPrimavera2026 = lazy(() => import("./pages/GrupoAfricaDoSulPrimavera2026"));
+const GrupoTurquia2026 = lazy(() => import("./pages/GrupoTurquia2026"));
+const GrupoColombia2026 = lazy(() => import("./pages/GrupoColombia2026"));
+const GrupoBenelux2026 = lazy(() => import("./pages/GrupoBenelux2026"));
+const GrupoBalcasAutenticos2026 = lazy(() => import("./pages/GrupoBalcasAutenticos2026"));
+const GrupoAfricaDoSulOutubro2026 = lazy(() => import("./pages/GrupoAfricaDoSulOutubro2026"));
+const GrupoPortugalAldeias2026 = lazy(() => import("./pages/GrupoPortugalAldeias2026"));
+const GrupoSulItaliaOutubro2026 = lazy(() => import("./pages/GrupoSulItaliaOutubro2026"));
+const GrupoChina2026 = lazy(() => import("./pages/GrupoChina2026"));
+const GrupoSuicaNorteItalia2026 = lazy(() => import("./pages/GrupoSuicaNorteItalia2026"));
+const GrupoPortugalNorteSul2026 = lazy(() => import("./pages/GrupoPortugalNorteSul2026"));
+const GrupoChileCarreteraAustral2026 = lazy(() => import("./pages/GrupoChileCarreteraAustral2026"));
+const GrupoEuropaLesteTurquia2026 = lazy(() => import("./pages/GrupoEuropaLesteTurquia2026"));
+const GrupoEquadorGalapagosCarnaval2027 = lazy(() => import("./pages/GrupoEquadorGalapagosCarnaval2027"));
+const GrupoIndiaSriLankaHoli2027 = lazy(() => import("./pages/GrupoIndiaSriLankaHoli2027"));
+const GrupoCoreiaJapaoCerejeiras2027 = lazy(() => import("./pages/GrupoCoreiaJapaoCerejeiras2027"));
+const GrupoChinaPrimavera2027 = lazy(() => import("./pages/GrupoChinaPrimavera2027"));
+const GrupoLagosChilenos2027 = lazy(() => import("./pages/GrupoLagosChilenos2027"));
+const GrupoTunisia2027 = lazy(() => import("./pages/GrupoTunisia2027"));
+const GrupoTunisiaJunho2027 = lazy(() => import("./pages/GrupoTunisiaJunho2027"));
+const GrupoCarreteraAustralAbril2027 = lazy(() => import("./pages/GrupoCarreteraAustralAbril2027"));
+const GrupoCaucaso07Junho2027 = lazy(() => import("./pages/GrupoCaucaso07Junho2027"));
+const GrupoCaucaso21Junho2027 = lazy(() => import("./pages/GrupoCaucaso21Junho2027"));
+const GrupoSulItaliaJunho2027 = lazy(() => import("./pages/GrupoSulItaliaJunho2027"));
+const GrupoLagosChilenosJulho2027 = lazy(() => import("./pages/GrupoLagosChilenosJulho2027"));
+const GrupoSulItaliaMaio2027 = lazy(() => import("./pages/GrupoSulItaliaMaio2027"));
+const GrupoSulItalia31Maio2027 = lazy(() => import("./pages/GrupoSulItalia31Maio2027"));
+const GrupoSulItalia07Junho2027 = lazy(() => import("./pages/GrupoSulItalia07Junho2027"));
+const GrupoSulItalia14Junho2027 = lazy(() => import("./pages/GrupoSulItalia14Junho2027"));
+const GrupoLagosChilenosMaio2027 = lazy(() => import("./pages/GrupoLagosChilenosMaio2027"));
+const GrupoLagosChilenosJunho2027 = lazy(() => import("./pages/GrupoLagosChilenosJunho2027"));
+const GrupoCroaciaBosniaMontenegro2027 = lazy(() => import("./pages/GrupoCroaciaBosniaMontenegro2027"));
+const GrupoSiciliaMalta2027 = lazy(() => import("./pages/GrupoSiciliaMalta2027"));
+const GrupoBaltico2027 = lazy(() => import("./pages/GrupoBaltico2027"));
+const GrupoEscandinaviaMaio2027 = lazy(() => import("./pages/GrupoEscandinaviaMaio2027"));
+const GrupoPoloniaTchequia2027 = lazy(() => import("./pages/GrupoPoloniaTchequia2027"));
+const GrupoSuicaCarnaval2027 = lazy(() => import("./pages/GrupoSuicaCarnaval2027"));
+const GrupoMendozaReveillon29Dezembro = lazy(() => import("./pages/GrupoMendozaReveillon29Dezembro"));
+const GrupoMendozaReveillon30Dezembro = lazy(() => import("./pages/GrupoMendozaReveillon30Dezembro"));
+const GrupoTurquiaJunho2027 = lazy(() => import("./pages/GrupoTurquiaJunho2027"));
+const GrupoPortugalMaio2027 = lazy(() => import("./pages/GrupoPortugalMaio2027"));
+const GrupoAfricaDoSulCarnaval2027 = lazy(() => import("./pages/GrupoAfricaDoSulCarnaval2027"));
+const GrupoMendozaCarnaval2027 = lazy(() => import("./pages/GrupoMendozaCarnaval2027"));
+const GrupoSulItaliaAbril2027 = lazy(() => import("./pages/GrupoSulItaliaAbril2027"));
+const GrupoLagosChilenosAbril2027 = lazy(() => import("./pages/GrupoLagosChilenosAbril2027"));
+const GrupoEscandinaviaAbril2027 = lazy(() => import("./pages/GrupoEscandinaviaAbril2027"));
+const GrupoSiciliaMaltaMaio2027 = lazy(() => import("./pages/GrupoSiciliaMaltaMaio2027"));
+const GrupoTurquiaMaio2027 = lazy(() => import("./pages/GrupoTurquiaMaio2027"));
+const GrupoCaucasoMaio2027 = lazy(() => import("./pages/GrupoCaucasoMaio2027"));
+const GrupoAfricaDoSulMaio2027 = lazy(() => import("./pages/GrupoAfricaDoSulMaio2027"));
+const GrupoChinaCoreia2027 = lazy(() => import("./pages/GrupoChinaCoreia2027"));
+const GrupoGuiaPage = lazy(() => import("./components/GrupoGuiaPage"));
 import { GRUPOS_LOTE } from "./lib/gruposLote";
-import GrupoEscandinavia2027 from "./pages/GrupoEscandinavia2027";
-import GrupoIlhaPascoa2027 from "./pages/GrupoIlhaPascoa2027";
-import GrupoSingapuraTailandia2027 from "./pages/GrupoSingapuraTailandia2027";
-import GrupoEgitoAbril2027 from "./pages/GrupoEgitoAbril2027";
-import BrasilEstados from "./pages/BrasilEstados";
+const GrupoEscandinavia2027 = lazy(() => import("./pages/GrupoEscandinavia2027"));
+const GrupoIlhaPascoa2027 = lazy(() => import("./pages/GrupoIlhaPascoa2027"));
+const GrupoSingapuraTailandia2027 = lazy(() => import("./pages/GrupoSingapuraTailandia2027"));
+const GrupoEgitoAbril2027 = lazy(() => import("./pages/GrupoEgitoAbril2027"));
+const BrasilEstados = lazy(() => import("./pages/BrasilEstados"));
 const RoteirosBrasil = lazy(() => import("./pages/RoteirosBrasil"));
 const RoteirosBrasilLugar = lazy(() => import("./pages/RoteirosBrasilLugar"));
-import BrasilEstado from "./pages/BrasilEstado";
-import Incoming from "./pages/Incoming";
+const BrasilEstado = lazy(() => import("./pages/BrasilEstado"));
+const Incoming = lazy(() => import("./pages/Incoming"));
 // Legacy /:lang/incoming/:slug pages redirect to the Brazil guides, which
 // use the preferred layout and are translated in all four languages.
 const IncomingDestinoRedirect = () => {
   const { lang, slug } = useParams<{ lang: string; slug: string }>();
   return <Navigate to={`/${lang}/brazil-guides/${slug}`} replace />;
 };
-import BrasilVivo from "./pages/BrasilVivo";
-import BrasilAventura from "./pages/BrasilAventura";
-import CrieSeuGrupo from "./pages/CrieSeuGrupo";
-import EmbarqueComACreate from "./pages/EmbarqueComACreate";
-import Diario from "./pages/Diario";
-import DiarioPost from "./pages/DiarioPost";
-import DiarioCategoria from "./pages/DiarioCategoria";
-import GuiasBrasil from "./pages/GuiasBrasil";
-import GuiaBrasil from "./pages/GuiaBrasil";
+const BrasilVivo = lazy(() => import("./pages/BrasilVivo"));
+const BrasilAventura = lazy(() => import("./pages/BrasilAventura"));
+const CrieSeuGrupo = lazy(() => import("./pages/CrieSeuGrupo"));
+const EmbarqueComACreate = lazy(() => import("./pages/EmbarqueComACreate"));
+const Diario = lazy(() => import("./pages/Diario"));
+const DiarioPost = lazy(() => import("./pages/DiarioPost"));
+const DiarioCategoria = lazy(() => import("./pages/DiarioCategoria"));
+const GuiasBrasil = lazy(() => import("./pages/GuiasBrasil"));
+const GuiaBrasil = lazy(() => import("./pages/GuiaBrasil"));
 
-import Pacote from "./pages/Pacote";
-import BrazilPackage from "./pages/BrazilPackage";
-import Auth from "./pages/Auth";
-import AdminSeo from "./pages/AdminSeo";
-import AdminPrecos from "./pages/AdminPrecos";
+const Pacote = lazy(() => import("./pages/Pacote"));
+const BrazilPackage = lazy(() => import("./pages/BrazilPackage"));
+const Auth = lazy(() => import("./pages/Auth"));
+const AdminSeo = lazy(() => import("./pages/AdminSeo"));
+const AdminPrecos = lazy(() => import("./pages/AdminPrecos"));
 
-import AdminWhatsApp from "./pages/AdminWhatsApp";
-import AdminLeads from "./pages/AdminLeads";
+const AdminWhatsApp = lazy(() => import("./pages/AdminWhatsApp"));
+const AdminLeads = lazy(() => import("./pages/AdminLeads"));
 import { WhatsAppLeadGate } from "./components/WhatsAppLeadGate";
-import Guia, { GuiasIndex } from "./pages/Guia";
-import RoteiroSobMedida from "./pages/RoteiroSobMedida";
-import CrieSuaViagem from "./pages/CrieSuaViagem";
-import BrasilLanding from "./pages/BrasilLanding";
-import GruposGuiaBrasileiro from "./pages/GruposGuiaBrasileiro";
-import GruposGuiaLocal from "./pages/GruposGuiaLocal";
-import GrupoGuiaLocal from "./pages/GrupoGuiaLocal";
+const Guia = lazy(() => import("./pages/Guia"));
+const GuiasIndex = lazy(() => import("./pages/Guia").then((m) => ({ default: m.GuiasIndex })));
+const RoteiroSobMedida = lazy(() => import("./pages/RoteiroSobMedida"));
+const CrieSuaViagem = lazy(() => import("./pages/CrieSuaViagem"));
+const BrasilLanding = lazy(() => import("./pages/BrasilLanding"));
+const GruposGuiaBrasileiro = lazy(() => import("./pages/GruposGuiaBrasileiro"));
+const GruposGuiaLocal = lazy(() => import("./pages/GruposGuiaLocal"));
+const GrupoGuiaLocal = lazy(() => import("./pages/GrupoGuiaLocal"));
 
-import LuaDeMelPersonalizada from "./pages/LuaDeMelPersonalizada";
-import CruzeirosFluviais from "./pages/CruzeirosFluviais";
-import CruzeiroFluvial from "./pages/CruzeiroFluvial";
+const LuaDeMelPersonalizada = lazy(() => import("./pages/LuaDeMelPersonalizada"));
+const CruzeirosFluviais = lazy(() => import("./pages/CruzeirosFluviais"));
+const CruzeiroFluvial = lazy(() => import("./pages/CruzeiroFluvial"));
 
 
 import ScrollToTop from "./components/ScrollToTop";
 import ShareTripFloating from "./components/ShareTripFloating";
 import GrupoPdfButton from "./components/GrupoPdfButton";
-import NotFound from "./pages/NotFound";
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
 
@@ -163,7 +164,7 @@ const App = () => (
         <ScrollToTop />
         <ShareTripFloating />
         <GrupoPdfButton />
-        <Routes>
+        <Suspense fallback={<div className="min-h-screen" />}><Routes>
           <Route path="/" element={<Index />} />
         <Route path="/destinos" element={<Destinos />} />
         <Route path="/destinos/*" element={<DestinoDetail />} />
@@ -328,7 +329,7 @@ const App = () => (
           <Route path="/:regionSlug" element={<Regiao />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
-        </Routes>
+        </Routes></Suspense>
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

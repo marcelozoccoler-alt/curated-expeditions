@@ -30,45 +30,16 @@ import { diaryPosts } from "@/lib/diaryPosts";
 import { getDiaryCover } from "@/lib/diaryImages";
 
 import { DEPARTURES } from "@/pages/EmbarqueComACreate";
-import {
-  BRASIL_PORTFOLIO,
-  PORTFOLIO_PLACES,
-  placePath,
-  portfolioPhotoUrl,
-  formatBRL,
-} from "@/lib/brasilPortfolio";
+import { HOME_PORTFOLIO, HOME_PORTFOLIO_HIGHLIGHTS as PORTFOLIO_HIGHLIGHTS, homePlacePath as placePath, homeFormatBRL as formatBRL } from "@/lib/brasilPortfolioHome";
 import heroAmazon from "@/assets/hero-amazon.jpg";
 import heroAmazonWebp from "@/assets/hero-amazon.webp";
 import grupoEgitoAbrilImg from "@/assets/grupo-egito-abril-2027.jpg";
 
 const MONTHS_SHORT_PT = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 
-/* Portfólio Brasil — números lidos direto da coleção, para a home nunca divergir dela */
-const PORTFOLIO_TRIP_COUNT = BRASIL_PORTFOLIO.reduce(
-  (n, r) => n + r.destinos.reduce((m, d) => m + d.subs.reduce((k, s) => k + s.trips.length, 0), 0),
-  0,
-);
-const PORTFOLIO_PLACE_COUNT = PORTFOLIO_PLACES.length;
-const PORTFOLIO_STATE_COUNT = BRASIL_PORTFOLIO.reduce((n, r) => n + r.destinos.length, 0);
-
-const portfolioHighlight = (slug: string) => {
-  const p = PORTFOLIO_PLACES.find((x) => x.slug === slug);
-  if (!p) return null;
-  const prices = p.s.trips.map((t) => t.from).filter((n): n is number => !!n);
-  return {
-    slug: p.slug,
-    name: p.s.name,
-    region: p.r.name,
-    trips: p.s.trips.length,
-    from: prices.length ? Math.min(...prices) : null,
-    photo: portfolioPhotoUrl(p.s.photo) ?? undefined,
-    alt: `${p.s.name} — ${p.d.name}`,
-  };
-};
-
-const PORTFOLIO_HIGHLIGHTS = ["anavilhanas", "chapada-diamantina", "bonito"]
-  .map(portfolioHighlight)
-  .filter((x): x is NonNullable<typeof x> => !!x);
+const PORTFOLIO_TRIP_COUNT = HOME_PORTFOLIO.trips;
+const PORTFOLIO_PLACE_COUNT = HOME_PORTFOLIO.places;
+const PORTFOLIO_STATE_COUNT = HOME_PORTFOLIO.states;
 
 
 const Index = () => {
