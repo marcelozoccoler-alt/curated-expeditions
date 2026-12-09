@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 09/12: títulos e descrições dos 66 destinos do Portfólio Brasil incluem “pacotes” e “roteiros”, mantendo links e endereços canônicos. Todas as 66 páginas conferidas na prévia; Chapada Diamantina também no celular. 10 testes aprovados. Aguarda autorização para publicar.
+
 - [x] 09/12: Portfólio Brasil ganhou acesso visível no site — seção na página inicial (311 roteiros, 66 lugares, 26 estados, destaques Anavilhanas/Chapada Diamantina/Bonito), item "Roteiros pelo Brasil" no menu Brasil e no rodapé. Conferido no computador e no celular sem largura excedente, 10 testes aprovados, build OK. Aguarda autorização para publicar.
 
 - [x] 09/12: portfólio Brasil atualizado pela versão nova do Muse (311 roteiros, 63 fotos de lugares) — aguarda autorização para publicar

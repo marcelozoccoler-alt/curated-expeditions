@@ -21,7 +21,7 @@ const RoteirosBrasilLugar = () => {
   const url = `${CONTACT.domain}${placePath(place.slug)}`;
   const related = PORTFOLIO_PLACES.filter((p) => p.d === d && p !== place).slice(0, 6);
   const lead = s.lugar[0] ?? r.intro;
-  const description = `${s.trips.length} ${s.trips.length === 1 ? "roteiro" : "roteiros"} em ${s.name} (${d.name}) com dia a dia, hospedagem${from ? ` e valores a partir de ${formatBRL(from)} por pessoa` : ""}. A Create Travel personaliza sua viagem.`;
+  const description = `Conheça pacotes e roteiros em ${s.name} (${d.name}), com dia a dia, hospedagem${from ? ` e valores a partir de ${formatBRL(from)} por pessoa` : ""}. Personalize sua viagem com a Create Travel.`;
 
   const jsonLd = [
     {
@@ -33,7 +33,7 @@ const RoteirosBrasilLugar = () => {
       ],
     },
     {
-      "@context": "https://schema.org", "@type": "ItemList", name: `Roteiros em ${s.name} — Create Travel`,
+      "@context": "https://schema.org", "@type": "ItemList", name: `Pacotes e roteiros em ${s.name} — Create Travel`,
       numberOfItems: s.trips.length,
       itemListElement: s.trips.map((t, i) => ({
         "@type": "ListItem", position: i + 1,
@@ -53,7 +53,7 @@ const RoteirosBrasilLugar = () => {
   return (
     <>
       <SEO
-        title={`${s.name} (${d.name}): roteiros e viagens | Create Travel`}
+        title={`${s.name}: pacotes e roteiros | Create Travel`}
         description={description}
         canonicalPath={placePath(place.slug)}
         ogImage={photo ?? undefined}
@@ -68,7 +68,7 @@ const RoteirosBrasilLugar = () => {
           <div className="container-editorial relative z-10 pb-12 text-white">
             <Breadcrumbs items={[{ label: "Roteiros pelo Brasil", href: "/roteiros-brasil" }, { label: s.name }]} />
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold">{r.name} · {d.name}</p>
-            <h1 className="mt-2 font-serif text-4xl md:text-6xl">{s.name}</h1>
+            <h1 className="mt-2 font-serif text-4xl md:text-6xl">{s.name}: pacotes e roteiros personalizados</h1>
             <p className="mt-3 text-lg text-white/90">
               {s.trips.length} {s.trips.length === 1 ? "roteiro" : "roteiros"}{from ? ` · a partir de ${formatBRL(from)} por pessoa` : ""}
             </p>
@@ -84,7 +84,7 @@ const RoteirosBrasilLugar = () => {
         </section>
 
         <section className="container-editorial pb-12">
-          <h2 className="font-serif text-3xl text-navy">Roteiros em {s.name}</h2>
+          <h2 className="font-serif text-3xl text-navy">Pacotes e roteiros em {s.name}</h2>
           <div className="mt-6 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {s.trips.map((t, i) => <PortfolioTripCard key={t.title + i} trip={t} />)}
           </div>
