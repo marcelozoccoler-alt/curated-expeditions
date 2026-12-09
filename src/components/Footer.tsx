@@ -80,6 +80,7 @@ export const Footer = () => {
               <li><Link to="/brasil" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Brasil por estado</Link></li>
               <li><Link to="/brasil-vivo" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Brasil Vivo</Link></li>
               <li><Link to="/brasil-aventura" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Brasil Aventura</Link></li>
+              <li><Link to="/roteiros-brasil" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Roteiros pelo Brasil</Link></li>
               <li><Link to="/crie-seu-grupo" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Crie seu grupo</Link></li>
               <li>
                 <Link to="/embarque-com-a-create" className="text-sm text-gold hover:text-gold-light transition-colors font-medium">

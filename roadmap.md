@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 09/12: Portfólio Brasil ganhou acesso visível no site — seção na página inicial (311 roteiros, 66 lugares, 26 estados, destaques Anavilhanas/Chapada Diamantina/Bonito), item "Roteiros pelo Brasil" no menu Brasil e no rodapé. Conferido no computador e no celular sem largura excedente, 10 testes aprovados, build OK. Aguarda autorização para publicar.
+
 - [x] 09/12: portfólio Brasil atualizado pela versão nova do Muse (311 roteiros, 63 fotos de lugares) — aguarda autorização para publicar
 
 - [x] Teste do roteiro completo de Anavilhanas integrado à página do destino como conteúdo editorial nativo, sem a moldura externa do Muse: dia a dia, quatro fotos hospedadas no site, hospedagem, inclusões, adicional, FAQs, tabelas e pagamento. Valores somente nesta exceção autorizada em 08/12; demais roteiros nacionais continuam retirados. Computador e celular conferidos sem erros ou largura excedente, fotos carregadas, CTA com briefing aberto, dados estruturados com 18 períodos e 316 testes aprovados. Aguarda autorização para publicar.

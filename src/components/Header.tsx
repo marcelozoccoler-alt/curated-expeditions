@@ -49,6 +49,7 @@ export const Header = () => {
           { label: "Brasil Vivo", href: "/brasil-vivo" },
           { label: "Brasil Aventura", href: "/brasil-aventura" },
           { label: "Guias do Brasil", href: "/guias-brasil" },
+          { label: "Roteiros pelo Brasil", href: "/roteiros-brasil" },
         ]
       : [
           { label: "Brasil Vivo", href: `/${lang}/brasil-vivo` },
