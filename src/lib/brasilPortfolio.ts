@@ -13,7 +13,15 @@ export interface PortfolioTrip {
   from: number | null;
   secs: PortfolioSection[];
 }
-export interface PortfolioSub { name: string; lugar: string[]; trips: PortfolioTrip[] }
+export interface PortfolioSub { name: string; lugar: string[]; photo?: string; photoAlt?: string; trips: PortfolioTrip[] }
+
+const PHOTO_ASSETS = import.meta.glob<{ url: string }>("@/assets/portfolio-brasil/*.asset.json", { eager: true, import: "default" });
+/** CDN URL of a sub-destination photo, keyed by its file name in the portfolio data. */
+export const portfolioPhotoUrl = (file?: string): string | null => {
+  if (!file) return null;
+  const hit = Object.entries(PHOTO_ASSETS).find(([k]) => k.endsWith(`/${file}.asset.json`));
+  return hit?.[1].url ?? null;
+};
 export interface PortfolioDestino { name: string; subs: PortfolioSub[] }
 export interface PortfolioRegion { name: string; intro: string; destinos: PortfolioDestino[] }
 

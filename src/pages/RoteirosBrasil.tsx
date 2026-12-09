@@ -8,6 +8,7 @@ import { SEO } from "@/components/SEO";
 import { PortfolioTripCard } from "@/components/PortfolioTripCard";
 import heroAsset from "@/assets/itineraries/anavilhanas/anavilhanas-hero.jpg.asset.json";
 import {
+  portfolioPhotoUrl,
   BRASIL_PORTFOLIO, DURATION_BUCKETS, allTrips, normalize, tripSearchText,
   type PortfolioDestino, type PortfolioSub,
 } from "@/lib/brasilPortfolio";
@@ -18,6 +19,10 @@ const TOTAL = allTrips().length;
 const SubSection = ({ sub, trips }: { sub: PortfolioSub; trips: PortfolioSub["trips"] }) => (
   <div className="mt-10 first:mt-4">
     <h3 className="font-serif text-2xl text-navy">{sub.name}</h3>
+    {portfolioPhotoUrl(sub.photo) && (
+      <img src={portfolioPhotoUrl(sub.photo)!} alt={sub.photoAlt || sub.name} loading="lazy" decoding="async"
+        className="mt-4 h-52 w-full max-w-5xl rounded-lg object-cover sm:h-72" />
+    )}
     {sub.lugar.length > 0 && (
       <div className="mt-3 max-w-3xl rounded-lg bg-muted/60 p-5">
         <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">O lugar</h4>

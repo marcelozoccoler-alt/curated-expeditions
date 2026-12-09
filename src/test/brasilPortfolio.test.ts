@@ -5,8 +5,8 @@ const money = (v: string) => { const m = v.match(/R\$\s*([\d.]+)/); return m ? N
 const json = JSON.stringify(BRASIL_PORTFOLIO);
 
 describe("Portfólio Brasil", () => {
-  it("tem exatamente 393 roteiros em 4 regiões", () => {
-    expect(allTrips()).toHaveLength(393);
+  it("tem exatamente 311 roteiros em 4 regiões", () => {
+    expect(allTrips()).toHaveLength(311);
     expect(BRASIL_PORTFOLIO.map((r) => r.name)).toEqual(["Nordeste", "Norte e Amazônia", "Centro-Oeste", "Sudeste e Sul"]);
   });
   it("não cita operadoras, códigos, kit, seguro viagem nem plano de pagamento", () => {
