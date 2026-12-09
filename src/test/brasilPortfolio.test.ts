@@ -61,3 +61,25 @@ describe("Páginas por lugar", () => {
     }
   });
 });
+
+describe("Correções 2 do portfólio", () => {
+  const trips = () => allTrips().map(({ t }) => t);
+  it("os dois Jalapão Volta Completa têm Dia 1 a Dia 6 sem pular", () => {
+    for (const title of ["Jalapão — Volta Completa", "Jalapão Volta Completa"]) {
+      const t = trips().find((x) => x.title === title)!;
+      const dias = JSON.stringify(t.secs).match(/Dia \d/g)!;
+      expect([...new Set(dias)]).toEqual(["Dia 1", "Dia 2", "Dia 3", "Dia 4", "Dia 5", "Dia 6"]);
+    }
+  });
+  it("cruzeiro não lista Bebidas como não incluído", () => {
+    const t = trips().find((x) => x.title === "Cruzeiro no Pantanal — Porto Jofre x Corumbá")!;
+    const sec = JSON.stringify(t.secs.find((s) => s.h === "O que não inclui"));
+    expect(sec).not.toContain('"t":"Bebidas"');
+    expect(sec).toMatch(/contraditórias; consulte nossa equipe/);
+  });
+  it("roteiros sem preço não citam a linha 'Preço a partir de'", () => {
+    for (const t of trips().filter((x) => x.from == null)) {
+      expect(JSON.stringify(t.secs)).not.toContain("Preço a partir de");
+    }
+  });
+});

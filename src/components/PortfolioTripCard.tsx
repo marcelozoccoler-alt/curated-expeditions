@@ -25,7 +25,7 @@ const Block = ({ b }: { b: PortfolioBlock }) => {
     return (
       <ul className="my-2 list-disc space-y-1.5 pl-5">
         {b.li.map((l, i) => (
-          <li key={i}>{l.k && <strong className="text-foreground">{l.k}: </strong>}{l.t}</li>
+          <li key={i}>{l.k && <strong className="text-foreground">{l.k}{l.t ? ": " : ""}</strong>}{l.t}</li>
         ))}
       </ul>
     );
