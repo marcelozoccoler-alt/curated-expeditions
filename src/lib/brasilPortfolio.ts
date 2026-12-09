@@ -51,3 +51,52 @@ export const allTrips = () =>
   );
 
 export const formatBRL = (n: number) => `R$ ${n.toLocaleString("pt-BR")}`;
+
+const slugify = (s: string) => normalize(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+export interface PortfolioPlace { slug: string; r: PortfolioRegion; d: PortfolioDestino; s: PortfolioSub }
+
+/** One page per sub-destination; names shared across states get the state appended so URLs stay unique. */
+export const PORTFOLIO_PLACES: PortfolioPlace[] = (() => {
+  const all = BRASIL_PORTFOLIO.flatMap((r) => r.destinos.flatMap((d) => d.subs.map((s) => ({ r, d, s }))));
+  const count = new Map<string, number>();
+  all.forEach(({ s }) => count.set(slugify(s.name), (count.get(slugify(s.name)) ?? 0) + 1));
+  return all.map((p) => {
+    const base = slugify(p.s.name);
+    return { ...p, slug: (count.get(base) ?? 0) > 1 ? `${base}-${slugify(p.d.name)}` : base };
+  });
+})();
+
+export const placePath = (slug: string) => `/roteiros-brasil/${slug}`;
+export const findPlace = (slug?: string) => PORTFOLIO_PLACES.find((p) => p.slug === slug);
+export const placeOf = (s: PortfolioSub) => PORTFOLIO_PLACES.find((p) => p.s === s);
+
+/** FAQs built only from the portfolio's own data — nothing invented. */
+export const placeFaqs = ({ s, d }: PortfolioPlace) => {
+  const days = s.trips.map((t) => t.days).filter((n) => n > 0);
+  const prices = s.trips.map((t) => t.from).filter((n): n is number => !!n);
+  const faqs: { q: string; a: string }[] = [
+    {
+      q: `Quantos roteiros a Create Travel tem para ${s.name}?`,
+      a: `São ${s.trips.length} ${s.trips.length === 1 ? "roteiro" : "roteiros"} em ${s.name} (${d.name}): ${s.trips.map((t) => t.title).join("; ")}.`,
+    },
+  ];
+  if (days.length)
+    faqs.push({
+      q: `Quantos dias são necessários para conhecer ${s.name}?`,
+      a: Math.min(...days) === Math.max(...days)
+        ? `Os roteiros desta coleção têm ${days[0]} dias, e a Create Travel ajusta datas e ritmo ao seu perfil.`
+        : `Os roteiros desta coleção vão de ${Math.min(...days)} a ${Math.max(...days)} dias, e a Create Travel ajusta datas e ritmo ao seu perfil.`,
+    });
+  faqs.push({
+    q: `Quanto custa uma viagem para ${s.name}?`,
+    a: prices.length
+      ? `Os roteiros partem de ${formatBRL(Math.min(...prices))} por pessoa em apartamento duplo, conforme período e hospedagem. Para o valor exato da sua data, consulte nossa equipe.`
+      : `Os valores dependem de período e hospedagem — consulte nossa equipe para um orçamento personalizado.`,
+  });
+  faqs.push({
+    q: `A Create Travel personaliza a viagem para ${s.name}?`,
+    a: `Sim. A Create Travel é especialista em personalizar viagens: cada roteiro pode ser ajustado em datas, ritmo, hospedagem e experiências, e combinado com outros destinos do Brasil.`,
+  });
+  return faqs;
+};

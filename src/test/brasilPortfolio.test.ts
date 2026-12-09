@@ -34,3 +34,20 @@ describe("Portfólio Brasil", () => {
     expect(trips.every(({ t }) => JSON.stringify(t.secs).toLowerCase().includes("propriedade"))).toBe(true);
   });
 });
+
+import { PORTFOLIO_PLACES, placeFaqs } from "@/lib/brasilPortfolio";
+describe("Páginas por lugar", () => {
+  it("cada lugar tem endereço único e todos os roteiros aparecem em alguma página", () => {
+    const slugs = PORTFOLIO_PLACES.map((p) => p.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    expect(PORTFOLIO_PLACES.reduce((n, p) => n + p.s.trips.length, 0)).toBe(311);
+  });
+  it("preço da pergunta frequente é o menor 'a partir de' do lugar", () => {
+    for (const p of PORTFOLIO_PLACES) {
+      const prices = p.s.trips.map((t) => t.from).filter((n): n is number => !!n);
+      const a = placeFaqs(p).find((f) => f.q.startsWith("Quanto custa"))!.a;
+      if (prices.length) expect(a).toContain(`R$ ${Math.min(...prices).toLocaleString("pt-BR")}`);
+      else expect(a).toMatch(/consulte nossa equipe/);
+    }
+  });
+});

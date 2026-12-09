@@ -152,3 +152,4 @@
 - Filme v31: Divanir suavizada no jantar medieval (8:14-8:18) e sorriso de Marcelo na Basílica (0:28-0:34); aguardando conferência do Marcelo, sem publicar.
 
 - [x] Portfólio Brasil (agora 311 roteiros) em /roteiros-brasil — aguarda autorização para publicar
+- [x] 09/12: página própria para cada lugar do portfólio Brasil (66 páginas) no sitemap e no resumo para IAs — aguarda autorização para publicar
