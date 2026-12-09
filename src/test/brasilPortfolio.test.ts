@@ -23,6 +23,16 @@ describe("Portfólio Brasil", () => {
       if (duplos.length && t.from) expect(t.from, t.title).toBe(Math.min(...duplos));
     }
   });
+  it("Pantanal Sul e Serra do Amolar não usa a taxa de R$ 150 como preço do pacote", () => {
+    const trips = allTrips().filter(({ t }) => t.title === "Pantanal Sul e Serra do Amolar" || t.title === "Feriados — Pantanal Sul e Serra do Amolar");
+    expect(trips).toHaveLength(2);
+    for (const { t } of trips) expect(t.from, t.title).toBeNull();
+  });
+  it("o título público do cruzeiro no Pantanal não contém anotação interna", () => {
+    const cruise = allTrips().find(({ t }) => t.title.startsWith("Cruzeiro no Pantanal — Porto Jofre x Corumbá"));
+    expect(cruise?.t.title).toBe("Cruzeiro no Pantanal — Porto Jofre x Corumbá");
+    expect(allTrips().every(({ t }) => !t.title.includes("(slug:"))).toBe(true);
+  });
   it("regras específicas", () => {
     const trips = allTrips();
     expect(trips.some(({ t }) => t.from === 3601)).toBe(true);
