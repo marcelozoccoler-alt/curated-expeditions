@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] 10/12: verificação dos ajustes mais recentes do Portfólio Brasil concluída — dias 1 a 6 nos dois roteiros Jalapão Volta Completa; “Bebidas” fora da lista de exclusões do cruzeiro e somente no aviso de informações contraditórias; Pousada Pequi e demais roteiros sem preço sem a linha “Preço a partir de”. 19 testes aprovados; páginas conferidas na prévia no computador e celular, sem erros ou largura excedente. Não publicado.
+
+- [ ] 10/12: preparar a primeira campanha de busca do Google em espanhol, inicialmente para Río, Pantanal y Lençóis Maranhenses, usando a pesquisa de concorrentes e a página em espanhol. Textos e palavras-chave precisam de aprovação; conta Google Ads ainda não criada, medição e criação pausada pendentes. Nenhum gasto sem autorização.
+
 - [x] 09/12: Portfólio Brasil corrigido conforme arquivo enviado — os dois roteiros Pantanal Sul e Serra do Amolar agora mostram “Valores: consulte nossa equipe”, sem “a partir de R$ 150”; o Cruzeiro no Pantanal não traz mais a anotação “(slug: ...)”. Resumo para IAs atualiza o início do Pantanal MS para R$ 4.350. Três cartões conferidos na prévia, sem erros; 13 testes aprovados e build OK. Publicação autorizada no arquivo enviado.
 
 - [x] 09/12: títulos e descrições dos 66 destinos do Portfólio Brasil incluem “pacotes” e “roteiros”, mantendo links e endereços canônicos. Todas as 66 páginas conferidas na prévia; Chapada Diamantina também no celular. 10 testes aprovados. Aguarda autorização para publicar.
