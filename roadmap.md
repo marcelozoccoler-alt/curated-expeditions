@@ -2,7 +2,9 @@
 
 - [x] 10/12: verificação dos ajustes mais recentes do Portfólio Brasil concluída — dias 1 a 6 nos dois roteiros Jalapão Volta Completa; “Bebidas” fora da lista de exclusões do cruzeiro e somente no aviso de informações contraditórias; Pousada Pequi e demais roteiros sem preço sem a linha “Preço a partir de”. 19 testes aprovados; páginas conferidas na prévia no computador e celular, sem erros ou largura excedente. Não publicado.
 
-- [ ] 10/12: preparar a primeira campanha de busca do Google em espanhol, inicialmente para Río, Pantanal y Lençóis Maranhenses, usando a pesquisa de concorrentes e a página em espanhol. Textos e palavras-chave precisam de aprovação; conta Google Ads ainda não criada, medição e criação pausada pendentes. Nenhum gasto sem autorização.
+- [x] 10/12: arquivo “Recado_2_-_correções_para_o_Lovable.txt” lido; repete os três ajustes do Portfólio Brasil já conferidos nesta retomada (Jalapão, bebidas do cruzeiro e frase de preço nos roteiros sob consulta). Nenhuma correção adicional necessária; 19 testes e prévia verificados, sem publicação.
+
+- [ ] 10/12: campanha de busca do Google PAUSADA A PEDIDO DE MARCELO em 10/12, antes da apresentação/aprovação dos textos e palavras-chave. Não retomar sem pedido explícito. Conta Google Ads não criada; nenhuma campanha criada e nenhum gasto.
 
 - [x] 09/12: Portfólio Brasil corrigido conforme arquivo enviado — os dois roteiros Pantanal Sul e Serra do Amolar agora mostram “Valores: consulte nossa equipe”, sem “a partir de R$ 150”; o Cruzeiro no Pantanal não traz mais a anotação “(slug: ...)”. Resumo para IAs atualiza o início do Pantanal MS para R$ 4.350. Três cartões conferidos na prévia, sem erros; 13 testes aprovados e build OK. Publicação autorizada no arquivo enviado.
 
