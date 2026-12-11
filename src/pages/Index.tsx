@@ -63,7 +63,7 @@ const Index = () => {
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <picture>
-            <source srcSet={heroAmazonWebp} type="image/webp" />
+            <source srcSet="/hero-amazon-800.webp 800w, /hero-amazon-1600.webp 1600w" sizes="100vw" type="image/webp" />
             <img
               src={heroAmazon}
               alt="Paisagem amazônica ao amanhecer"
@@ -72,7 +72,6 @@ const Index = () => {
               className="w-full h-full object-cover"
               loading="eager"
               fetchPriority="high"
-              decoding="async"
             />
           </picture>
           <div className="absolute inset-0 hero-overlay" />
