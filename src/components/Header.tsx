@@ -34,6 +34,7 @@ export const Header = () => {
       ? [
           { label: t("nav.sobre"), href: "/sobre" },
           { label: t("nav.destinos"), href: "/destinos" },
+          { label: "Roteiros pelo Brasil", href: "/roteiros-brasil", highlight: true },
           { label: t("nav.experiencias"), href: "/experiencias" },
         ]
       : [
@@ -49,7 +50,6 @@ export const Header = () => {
           { label: "Brasil Vivo", href: "/brasil-vivo" },
           { label: "Brasil Aventura", href: "/brasil-aventura" },
           { label: "Guias do Brasil", href: "/guias-brasil" },
-          { label: "Roteiros pelo Brasil", href: "/roteiros-brasil" },
         ]
       : [
           { label: "Brasil Vivo", href: `/${lang}/brasil-vivo` },
@@ -125,6 +125,8 @@ export const Header = () => {
                 key={item.href}
                 to={item.href}
                 className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
+                  "highlight" in item && item.highlight ? "rounded-full border border-gold px-3 py-1 font-semibold" : ""
+                } ${
                   isScrolled ? "text-foreground" : "text-primary-foreground"
                 } ${
                   location.pathname.startsWith(item.href) ? "text-gold" : ""
@@ -341,7 +343,7 @@ export const Header = () => {
           >
             <nav className="container-editorial py-6 flex flex-col gap-4">
               {allNavItems.map((item) => {
-                const isDepoimentos = item.href === "/depoimentos";
+                const isDepoimentos = item.href === "/depoimentos" || item.href === "/roteiros-brasil";
                 return (
                   <Link
                     key={item.href}
