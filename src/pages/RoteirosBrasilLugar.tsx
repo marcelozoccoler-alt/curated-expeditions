@@ -85,7 +85,7 @@ const RoteirosBrasilLugar = () => {
 
         <section className="container-editorial pb-12">
           <h2 className="font-serif text-3xl text-navy">Pacotes e roteiros em {s.name}</h2>
-          <div className="mt-6 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-6 grid gap-2">
             {s.trips.map((t, i) => <PortfolioTripCard key={t.title + i} trip={t} />)}
           </div>
         </section>

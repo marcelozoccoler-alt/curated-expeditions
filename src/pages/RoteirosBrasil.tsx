@@ -36,7 +36,7 @@ const SubSection = ({ sub, trips }: { sub: PortfolioSub; trips: PortfolioSub["tr
         )}
       </div>
     )}
-    <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+    <div className="mt-5 grid gap-2">
       {trips.map((t, i) => <PortfolioTripCard key={t.title + i} trip={t} />)}
     </div>
   </div>
