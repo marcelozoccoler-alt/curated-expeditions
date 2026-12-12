@@ -116,7 +116,13 @@ const Index = () => {
             <div className="w-1 h-2 bg-white/80 rounded-full" />
           </div>
         </motion.div>
+
       </section>
+      <Link to="/carnaval-2027" className="block bg-gold text-navy hover:bg-gold/90 transition-colors">
+        <div className="container-editorial py-4 text-center font-medium">
+          Carnaval 2027 nos Andes: Mendoza (06–11/02) ou Salta (07–15/02), com guia desde o Brasil · <span className="underline underline-offset-4">Ver os dois roteiros</span>
+        </div>
+      </Link>
 
       {/* Faixa de aniversário — exibida em setembro */}
       <AnniversaryBanner />

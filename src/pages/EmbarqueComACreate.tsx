@@ -1171,6 +1171,13 @@ const EmbarqueComACreate = () => {
         keywords="viagem em grupo com guia do Brasil, grupos acompanhados, viagem em grupo internacional, saídas em grupo 2026, viagem em grupo em português, Create Travel grupos"
       />
       <Header />
+      <div className="pt-24">
+        <Link to="/carnaval-2027" className="block bg-gold text-navy hover:bg-gold/90 transition-colors">
+          <div className="container-editorial py-4 text-center font-medium">
+            Carnaval 2027 nos Andes: Mendoza (06–11/02) ou Salta (07–15/02), com guia desde o Brasil · <span className="underline underline-offset-4">Ver os dois roteiros</span>
+          </div>
+        </Link>
+      </div>
       <WhatsAppButton variant="float" params={{ type: "Roteiro", name: "Embarque com a Create — Grupos com guia desde o Brasil" }} />
 
       {/* Hero */}
