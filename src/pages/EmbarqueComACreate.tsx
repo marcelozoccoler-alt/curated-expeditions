@@ -103,6 +103,16 @@ const RAW_DEPARTURES = [
     status: "Saída confirmada",
   },
   {
+    href: "/grupos/mendoza-carnaval-06-fevereiro-2027",
+    img: grupoMendozaCarnavalImg,
+    tag: "06 a 11/02/2027 · 6 dias · Carnaval",
+    title: "Carnaval em Mendoza no tempo da vindima",
+    subtitle: "Mendoza · Alta Montanha · Vale do Uco · Maipú",
+    desc: "Bodega Santa Julia com aula de empanadas, Alta Montanha até o Aconcágua e três vinícolas no Vale do Uco. Voos LATAM, hotel NH Mendoza e guia desde o Brasil.",
+    fromPrice: "A partir de US$ 2.348 por pessoa (apto duplo)",
+    status: "Saída confirmada",
+  },
+  {
     href: "/grupos/sul-italia-19-abril-2027",
     img: grupoSulItaliaAbrilImg,
     tag: "19/04 a 30/04/2027 · 12 dias",

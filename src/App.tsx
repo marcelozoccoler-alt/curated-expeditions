@@ -89,6 +89,7 @@ const GrupoTurquiaJunho2027 = lazy(() => import("./pages/GrupoTurquiaJunho2027")
 const GrupoPortugalMaio2027 = lazy(() => import("./pages/GrupoPortugalMaio2027"));
 const GrupoAfricaDoSulCarnaval2027 = lazy(() => import("./pages/GrupoAfricaDoSulCarnaval2027"));
 const GrupoMendozaCarnaval2027 = lazy(() => import("./pages/GrupoMendozaCarnaval2027"));
+const GrupoMendozaCarnaval06Fev2027 = lazy(() => import("./pages/GrupoMendozaCarnaval06Fev2027"));
 const GrupoSulItaliaAbril2027 = lazy(() => import("./pages/GrupoSulItaliaAbril2027"));
 const GrupoLagosChilenosAbril2027 = lazy(() => import("./pages/GrupoLagosChilenosAbril2027"));
 const GrupoEscandinaviaAbril2027 = lazy(() => import("./pages/GrupoEscandinaviaAbril2027"));
@@ -212,6 +213,7 @@ const App = () => (
         <Route path="/grupos/portugal-maio-2027" element={<GrupoPortugalMaio2027 />} />
         <Route path="/grupos/africa-do-sul-carnaval-2027" element={<GrupoAfricaDoSulCarnaval2027 />} />
             <Route path="/grupos/mendoza-carnaval-2027" element={<GrupoMendozaCarnaval2027 />} />
+            <Route path="/grupos/mendoza-carnaval-06-fevereiro-2027" element={<GrupoMendozaCarnaval06Fev2027 />} />
             <Route path="/grupos/sul-italia-19-abril-2027" element={<GrupoSulItaliaAbril2027 />} />
             <Route path="/grupos/lagos-chilenos-abril-2027" element={<GrupoLagosChilenosAbril2027 />} />
             <Route path="/grupos/escandinavia-abril-2027" element={<GrupoEscandinaviaAbril2027 />} />

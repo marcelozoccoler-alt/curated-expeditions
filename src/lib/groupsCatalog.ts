@@ -71,6 +71,7 @@ export const BRAZILIAN_GROUP_COUNTRIES: Record<string, string[]> = {
   "/grupos/ilha-de-pascoa-2027": ["Chile"],
   "/grupos/singapura-tailandia-2027": ["Singapura", "Tailândia"],
   "/grupos/mendoza-carnaval-2027": ["Argentina"],
+  "/grupos/mendoza-carnaval-06-fevereiro-2027": ["Argentina"],
   "/grupos/sul-italia-19-abril-2027": ["Itália"],
   "/grupos/lagos-chilenos-abril-2027": ["Chile"],
   "/grupos/escandinavia-abril-2027": ["Dinamarca","Noruega","Suécia"],

@@ -126,6 +126,7 @@ const GRUPOS = [
   "equador-galapagos-abril-2027",
   "irlanda-escocia-inglaterra-junho-2027",
   "mendoza-carnaval-2027",
+  "mendoza-carnaval-06-fevereiro-2027",
   "sul-italia-19-abril-2027",
   "lagos-chilenos-abril-2027",
   "escandinavia-abril-2027",

@@ -170,3 +170,5 @@
 
 - [x] Portfólio Brasil (agora 311 roteiros) em /roteiros-brasil — aguarda autorização para publicar
 - [x] 09/12: página própria para cada lugar do portfólio Brasil (66 páginas) no sitemap e no resumo para IAs — aguarda autorização para publicar
+
+- [x] 12/12: nova saída Carnaval em Mendoza 06–11/02/2027 (LATAM, NH Mendoza, US$ 2.298/2.348/2.717) em /grupos/mendoza-carnaval-06-fevereiro-2027, calendário, busca por país e sitemap; saída de 04/02 mantida. Não publicado.
