@@ -217,6 +217,7 @@ const GRUPOS = [
   "africa-do-sul-carnaval-2027",
 ];
 push("/embarque-com-a-create", 0.9, "weekly");
+push("/carnaval-2027", 0.9, "weekly");
 
 // High-intent commercial landing pages
 push("/roteiro-sob-medida", 0.95, "weekly");

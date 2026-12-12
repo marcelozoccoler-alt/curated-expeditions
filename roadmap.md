@@ -172,3 +172,5 @@
 - [x] 09/12: página própria para cada lugar do portfólio Brasil (66 páginas) no sitemap e no resumo para IAs — aguarda autorização para publicar
 
 - [x] 12/12: nova saída Carnaval em Mendoza 06–11/02/2027 (LATAM, NH Mendoza, US$ 2.298/2.348/2.717) em /grupos/mendoza-carnaval-06-fevereiro-2027, calendário, busca por país e sitemap; saída de 04/02 mantida. Não publicado.
+- [x] 12/12: página /carnaval-2027 (Mendoza 06/02 + Salta 07/02) criada. Não publicada.
+- [ ] 12/12: anúncio Facebook/Instagram para /carnaval-2027 RETOMADO a pedido de Marcelo; aguarda ligar conta Meta e aprovação de verba. Nada gasto.
