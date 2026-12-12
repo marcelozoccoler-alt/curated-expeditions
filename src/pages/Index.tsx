@@ -31,8 +31,6 @@ import { getDiaryCover } from "@/lib/diaryImages";
 
 import { DEPARTURES } from "@/pages/EmbarqueComACreate";
 import { HOME_PORTFOLIO, HOME_PORTFOLIO_HIGHLIGHTS as PORTFOLIO_HIGHLIGHTS, homePlacePath as placePath, homeFormatBRL as formatBRL } from "@/lib/brasilPortfolioHome";
-import heroAmazon from "@/assets/hero-amazon.jpg";
-import heroAmazonWebp from "@/assets/hero-amazon.webp";
 import grupoEgitoAbrilImg from "@/assets/grupo-egito-abril-2027.jpg";
 
 const MONTHS_SHORT_PT = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
@@ -65,23 +63,20 @@ const Index = () => {
           <picture>
             <source srcSet="/hero-amazon-800.webp 800w, /hero-amazon-1600.webp 1600w" sizes="100vw" type="image/webp" />
             <img
-              src={heroAmazon}
+              src="/hero-amazon-1600.webp"
               alt="Paisagem amazônica ao amanhecer"
               width={1920}
               height={1088}
               className="w-full h-full object-cover"
               loading="eager"
-              fetchPriority="high"
+              {...{ fetchpriority: "high" }}
             />
           </picture>
           <div className="absolute inset-0 hero-overlay" />
         </div>
 
         <div className="container-editorial relative z-10 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
+          <div
             className="max-w-4xl mx-auto"
           >
             <div className="gold-line mx-auto mb-8" />
@@ -108,7 +103,7 @@ const Index = () => {
                 <ArrowRight size={20} />
               </Link>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Scroll indicator */}

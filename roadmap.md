@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 12/12: LCP da inicial ajustado — título aparece sem animação de entrada; foto leve alinhada ao preload e prioridade sem aviso do React. Na checagem local, LCP passou de 1,20 s para 0,76 s no computador e de 1,16 s para 0,56 s no celular (uma carga por condição, não medida de produção). Aparência conferida, sem erros; cinco testes aprovados e build OK. Referência de produção: p75 4,56 s em 74 medições; melhora real aguarda publicação e novas visitas. Não publicado.
+
 - [x] 12/12: fotos do Portfólio Brasil substituídas pelo pacote aprovado; capa, 66 cabeçalhos e três destaques da home conferidos, incluindo novas fotos de Fortaleza, Natal e Paraty. Textos, preços e disposição preservados; 16 testes aprovados, sem erros no site. O site atual não tem os banners regionais citados no mapa; fotos sem posição correspondente ficaram guardadas. Não publicado.
 - [ ] 12/12: criar páginas de Roncador e Vale Europeu depois, conforme escolha de Marcelo; fotos guardadas, criação aguarda o envio dos roteiros.
 
