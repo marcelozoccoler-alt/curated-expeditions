@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SEO } from "@/components/SEO";
 import { PortfolioTripCard } from "@/components/PortfolioTripCard";
-import heroAsset from "@/assets/itineraries/anavilhanas/anavilhanas-hero.jpg.asset.json";
+import heroAsset from "@/assets/portfolio-brasil-ia/anavilhanas-hero.webp.asset.json";
 import {
   portfolioPhotoUrl, placeOf, placePath,
   BRASIL_PORTFOLIO, DURATION_BUCKETS, allTrips, normalize, tripSearchText,

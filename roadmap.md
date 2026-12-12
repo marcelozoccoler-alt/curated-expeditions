@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] 12/12: fotos do Portfólio Brasil substituídas pelo pacote aprovado; capa, 66 cabeçalhos e três destaques da home conferidos, incluindo novas fotos de Fortaleza, Natal e Paraty. Textos, preços e disposição preservados; 16 testes aprovados, sem erros no site. O site atual não tem os banners regionais citados no mapa; fotos sem posição correspondente ficaram guardadas. Não publicado.
+- [ ] 12/12: criar páginas de Roncador e Vale Europeu depois, conforme escolha de Marcelo; fotos guardadas, criação aguarda o envio dos roteiros.
+
 - [x] 10/12: verificação dos ajustes mais recentes do Portfólio Brasil concluída — dias 1 a 6 nos dois roteiros Jalapão Volta Completa; “Bebidas” fora da lista de exclusões do cruzeiro e somente no aviso de informações contraditórias; Pousada Pequi e demais roteiros sem preço sem a linha “Preço a partir de”. 19 testes aprovados; páginas conferidas na prévia no computador e celular, sem erros ou largura excedente. Não publicado.
 
 - [x] 10/12: arquivo “Recado_2_-_correções_para_o_Lovable.txt” lido; repete os três ajustes do Portfólio Brasil já conferidos nesta retomada (Jalapão, bebidas do cruzeiro e frase de preço nos roteiros sob consulta). Nenhuma correção adicional necessária; 19 testes e prévia verificados, sem publicação.

@@ -3,9 +3,9 @@
  * load the full portfolio data (≈1.4 MB) before painting. brasilPortfolioHome.test.ts
  * checks every number here against the full collection.
  */
-import anavilhanas from "@/assets/portfolio-brasil/anavilhanas-hero.webp.asset.json";
-import chapada from "@/assets/portfolio-brasil/chapada.webp.asset.json";
-import bonito from "@/assets/portfolio-brasil/bonito.webp.asset.json";
+import anavilhanas from "@/assets/portfolio-brasil-ia/anavilhanas-hero.webp.asset.json";
+import chapada from "@/assets/portfolio-brasil-ia/chapada.webp.asset.json";
+import bonito from "@/assets/portfolio-brasil-ia/bonito.webp.asset.json";
 
 export const HOME_PORTFOLIO = { trips: 311, places: 66, states: 26 };
 
