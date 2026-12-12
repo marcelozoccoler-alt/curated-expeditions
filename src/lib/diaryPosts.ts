@@ -9,6 +9,7 @@ import { diaryPostsUsa } from "./diaryPostsUsa";
 import { diaryPostsAsiaCentral } from "./diaryPostsAsiaCentral";
 import { diaryPostsCombos } from "./diaryPostsCombos";
 import { diaryPostsArtico } from "./diaryPostsArtico";
+import { diaryPostsBrasil } from "./diaryPostsBrasil";
 
 export interface DiarySection {
   heading: string;
@@ -3674,6 +3675,7 @@ const corePosts: DiaryPost[] = [
 
 
 export const diaryPosts: DiaryPost[] = [
+  ...diaryPostsBrasil,
   ...diaryPostsArtico,
   ...corePosts,
   ...diaryPostsDestinos,
