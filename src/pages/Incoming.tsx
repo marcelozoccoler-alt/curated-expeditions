@@ -151,12 +151,12 @@ const Incoming = () => {
       {/* Hero */}
       <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden min-h-[80vh] flex items-center">
         <div
-          className="absolute inset-0 -z-10 bg-cover bg-center"
+          className="absolute inset-0 z-0 bg-cover bg-center"
           style={{
             backgroundImage: `linear-gradient(to right, hsl(var(--primary) / 0.85) 0%, hsl(var(--primary) / 0.7) 45%, hsl(var(--primary) / 0.45) 100%), linear-gradient(to bottom, hsl(var(--primary) / 0.4) 0%, transparent 40%, hsl(var(--primary) / 0.85) 100%), url(${biomesHero})`,
           }}
         />
-        <div className="container-editorial relative text-primary-foreground">
+        <div className="container-editorial relative z-10 text-primary-foreground">
           <motion.p
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}

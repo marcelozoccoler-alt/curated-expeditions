@@ -111,7 +111,7 @@ const GrupoAfricaDoSulMaio2027 = () => {
 
       <section className="relative h-[92vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroImg} alt="Leões ao amanhecer na savana sul-africana" className="w-full h-full object-cover" width={1600} height={900} fetchPriority="high" />
+          <img src={heroImg} alt="Cidade do Cabo e Montanha da Mesa vistas da costa ao entardecer" className="w-full h-full object-cover" width={1568} height={880} fetchPriority="high" />
           <div className="absolute inset-0 hero-overlay" />
         </div>
         <div className="container-editorial relative z-10">

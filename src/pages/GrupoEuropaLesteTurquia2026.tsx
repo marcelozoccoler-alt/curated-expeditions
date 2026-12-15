@@ -280,10 +280,10 @@ const GrupoEuropaLesteTurquia2026 = () => {
         <div className="absolute inset-0">
           <img
             src={heroImg}
-            alt="Parlamento de Budapeste às margens do Danúbio ao entardecer com silhuetas de Praga e Istambul ao fundo"
+            alt="Parlamento de Budapeste e Ponte das Correntes às margens do Danúbio ao entardecer"
             className="w-full h-full object-cover"
-            width={1600}
-            height={900}
+            width={1280}
+            height={720}
             fetchPriority="high"
           />
           <div className="absolute inset-0 hero-overlay" />

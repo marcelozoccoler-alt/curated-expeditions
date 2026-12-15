@@ -107,7 +107,7 @@ const GrupoSingapuraTailandia2027 = () => {
       <WhatsAppButton variant="float" params={whatsappParams} />
 
       <section className="relative h-[92vh] flex items-center overflow-hidden">
-        <div className="absolute inset-0"><img src={heroImg} alt="Skyline de Singapura ao anoitecer e falésias tailandesas sobre o mar de Andamão" className="w-full h-full object-cover" width={1600} height={900} fetchPriority="high" /><div className="absolute inset-0 hero-overlay" /></div>
+        <div className="absolute inset-0"><img src={heroImg} alt="Marina Bay e os jardins verticais de Singapura ao entardecer" className="w-full h-full object-cover" width={1280} height={720} fetchPriority="high" /><div className="absolute inset-0 hero-overlay" /></div>
         <div className="container-editorial relative z-10"><motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="max-w-3xl">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/90 text-navy text-xs font-semibold uppercase tracking-wider mb-6"><Sparkles size={14} /> Abril 2027 · Lugares limitados</div>
           <p className="text-caption text-gold mb-4">Grupo com guia desde o Brasil · 25 de abril a 8 de maio de 2027</p>
