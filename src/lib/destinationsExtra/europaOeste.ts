@@ -363,7 +363,7 @@ export const europaOesteExtraDestinations: Destination[] = [
       "Abr–Jun e Set–Out (clima ameno, museus em ritmo pleno). Evite julho e agosto, quando o calor ultrapassa facilmente os 35°C.",
     tags: ["cultura", "gastronomia", "cavalgadas"],
     imageAiPrompt:
-      "Ultra realistic editorial photo of Madrid's Retiro Park at golden hour with the Crystal Palace reflecting on a pond, cinematic natural light, no identifiable faces.",
+      "Ultra realistic editorial photograph of Madrid's Gran Via at dusk, the Metropolis building and ornate early-twentieth-century facades, dense city rooftops with no lake, cinematic natural light, no identifiable faces.",
     imageOverrideUrl: "",
     intro:
       "Madri combina o peso institucional de capital europeia com a vida noturna mais tardia do continente. A curadoria Create Travel percorre o Triângulo das Artes com acesso privilegiado, os mercados gastronômicos renovados e os arredores reais de El Escorial e Toledo, sem perder o ritmo castiço das tabernas centenárias.",

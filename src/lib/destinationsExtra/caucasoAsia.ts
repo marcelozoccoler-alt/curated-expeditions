@@ -150,7 +150,7 @@ export const caucasoAsiaExtraDestinations: Destination[] = [
       "Mai–Set, com destaque para as Noites Brancas de São Petersburgo (junho e início de julho). O inverno oferece a Rússia clássica sob neve, com ballet e museus.",
     tags: ["cultura", "roadtrip", "fotografia", "gastronomia", "expedicao"],
     imageAiPrompt:
-      "Ultra realistic editorial photograph of Saint Petersburg canals with baroque facades reflected in still water during white nights, soft pastel midnight light, documentary style, no identifiable faces.",
+      "Ultra realistic editorial photograph of a Trans-Siberian passenger train following the rocky shore of Lake Baikal, autumn taiga and low mountains, cool morning light, documentary style, no identifiable faces.",
     imageOverrideUrl: "",
     intro:
       "A Rússia é escala: o Hermitage tem três milhões de peças, o metrô de Moscou tem estações que são palácios subterrâneos e o Transiberiano cruza sete fusos horários entre a Europa e o Pacífico. São Petersburgo é a cidade mais europeia do país, construída sobre pântanos por decreto imperial, com canais que refletem fachadas barrocas durante as Noites Brancas. Um destino de curadoria delicada, que desenhamos sob consulta e com avaliação criteriosa de contexto, documentação e logística no momento da solicitação.",

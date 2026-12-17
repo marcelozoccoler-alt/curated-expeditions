@@ -115,7 +115,7 @@ const GrupoCaucasoMaio2027 = () => {
 
       <section className="relative h-[92vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroImg} alt="Mosteiro de pedra em desfiladeiro montanhoso no Cáucaso" className="w-full h-full object-cover" width={1600} height={900} fetchPriority="high" />
+          <img src={heroImg} alt="Igreja de Gergeti sob o monte Kazbek, na Geórgia" className="w-full h-full object-cover" width={1600} height={900} {...{ fetchpriority: "high" }} />
           <div className="absolute inset-0 hero-overlay" />
         </div>
         <div className="container-editorial relative z-10">

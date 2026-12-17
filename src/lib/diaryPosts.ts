@@ -2625,7 +2625,7 @@ const corePosts: DiaryPost[] = [
       { label: "Pacote China Autoral — Yunnan e Guizhou", href: "/pacote/china-yunnan-guizhou" },
     ],
     imageAiPrompt:
-      "Ultra realistic editorial photo of Lijiang old town in Yunnan China at dusk, cobblestone streets with red lanterns glowing, wooden Naxi architecture, Jade Dragon Snow Mountain in distance, cinematic warm light, no people, magazine travel cover.",
+      "Ultra realistic editorial photograph of a traditional Dong village in Guizhou, dark wooden houses, drum tower and wind-and-rain bridge among green rice terraces and rounded forested hills, morning mist, documentary style, no identifiable faces.",
     imageOverrideUrl: "/src/assets/diary/china-alternativa.jpg",
     publishedAt: "2026-07-10",
     readingMinutes: 11,

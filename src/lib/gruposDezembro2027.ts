@@ -10,6 +10,7 @@ import chinaImg from "@/assets/grupo-china-primavera-2027.jpg";
 import saltaImg from "@/assets/grupo-salta-carnaval-2027.jpg";
 import japaoImg from "@/assets/grupo-japao-maio-2027.jpg";
 import balcasImg from "@/assets/grupo-balcas-autenticos-2026.jpg";
+import bulgariaRomeniaImg from "@/assets/grupo-bulgaria-romenia-2027.jpg";
 import lagosImg from "@/assets/grupo-lagos-chilenos-julho-2027.jpg";
 import sulItaliaImg from "@/assets/grupo-sul-italia-primavera-2027.jpg";
 
@@ -283,7 +284,7 @@ export const GRUPOS_DEZEMBRO_2027: GrupoLote[] = [
     faq: [{ q: "Brasileiros precisam de visto?", a: "O documento informa que não é necessário visto para brasileiros. É preciso passaporte válido por 6 meses a partir da data de volta." }],
   },
   {
-    slug: "bulgaria-romenia-junho-2027", img: balcasImg, alt: "Arquitetura histórica dos Bálcãs",
+    slug: "bulgaria-romenia-junho-2027", img: bulgariaRomeniaImg, alt: "Mosteiro de Rila entre as montanhas da Bulgária",
     title: "Bulgária & Romênia · mosteiros e Transilvânia", subtitle: "Sófia · Rila · Plovdiv · Veliko Tarnovo · Bucareste · Sibiu · Sighișoara · Bucovina · Brașov · Bran · Sinaia",
     h1: "Bulgária e Romênia: mosteiros, castelos e Transilvânia", lead: "14 dias por Sófia, Rila, Plovdiv, Veliko Tarnovo, Bucareste, Sibiu, Sighișoara, Bucovina, Brașov, Bran e Sinaia — com guia desde o Brasil.",
     seoTitle: "Bulgária e Romênia Junho 2027 com Guia Brasileiro | Create Travel",

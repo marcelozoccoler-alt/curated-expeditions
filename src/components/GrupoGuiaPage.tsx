@@ -51,7 +51,7 @@ export const GrupoGuiaPage = ({ g }: { g: GrupoLote }) => {
 
       <section className="relative h-[92vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
-          <img src={g.img} alt={g.alt} className="w-full h-full object-cover" width={1600} height={900} fetchPriority="high" />
+          <img src={g.img} alt={g.alt} className="w-full h-full object-cover" width={1600} height={900} {...{ fetchpriority: "high" }} />
           <div className="absolute inset-0 hero-overlay" />
         </div>
         <div className="container-editorial relative z-10">

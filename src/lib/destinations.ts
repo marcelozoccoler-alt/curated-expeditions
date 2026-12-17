@@ -2459,7 +2459,7 @@ const baseDestinations: Destination[] = [
     name: "Emirados Árabes (Dubai & Abu Dhabi)",
     bestTime: "Nov–Mar (clima ameno, 20–28°C, ideal para deserto e praia). Evite Jun–Set (45°C+, umidade sufocante). Ramadã altera horários.",
     tags: ["cidade", "praia", "gastronomia", "familia", "lua-de-mel", "luxo"],
-    imageAiPrompt: "Ultra realistic editorial photo of Dubai skyline at golden hour with Burj Khalifa and Sheikh Zayed Grand Mosque domes in foreground, desert dunes fading into modern city, cinematic warm light, no people, magazine travel cover.",
+    imageAiPrompt: "Ultra realistic editorial photograph of Sheikh Zayed Grand Mosque in Abu Dhabi at blue hour, white marble domes and minarets reflected in the courtyard pool, no city skyline, cinematic natural light, no identifiable faces.",
     imageOverrideUrl: emiradosImg,
     intro: "Do Burj Khalifa (o edifício mais alto do mundo, 828m) às dunas ondulantes do deserto vermelho, dos mercados de especiarias do velho Dubai à Mesquita Sheikh Zayed toda em mármore branco e ouro — os Emirados são a escala e a hospitalidade árabe elevadas ao superlativo. Perfeito como stopover em voos para Ásia/África, como destino em si (7–10 dias) ou como conjugado com Maldivas.",
     highlights: [

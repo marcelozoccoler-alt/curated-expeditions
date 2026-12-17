@@ -434,7 +434,7 @@ export const africaExtraDestinations: Destination[] = [
       "Ago–Out (estação seca, concentração máxima de animais nos poços d'água). Fev–Mai para as Cataratas Vitória em seu volume mais espetacular.",
     tags: ["safari", "fotografia", "conservacao", "expedicao", "navegacao", "birdwatching"],
     imageAiPrompt:
-      "Ultra realistic editorial photo of a large herd of elephants approaching a waterhole at golden hour in Hwange National Park, dust rising in the light, cinematic natural light, no identifiable faces.",
+      "Ultra realistic editorial photograph of three elephants walking naturally among winter-thorn trees on the Zambezi floodplain in Mana Pools, soft late-afternoon light, documentary style, no repeated animals or identifiable faces.",
     imageOverrideUrl: "",
     intro:
       "Zimbábue guarda duas das cenas mais imponentes da África: os mais de 45 mil elefantes de Hwange, o maior parque nacional do país, e as Cataratas Vitória, onde o rio Zambeze despenca em uma cortina de água visível a quilômetros de distância. A curadoria Create Travel constrói um roteiro que equilibra safári denso e o espetáculo natural que os locais chamam de 'a fumaça que troveja'.",
