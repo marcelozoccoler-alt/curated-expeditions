@@ -161,6 +161,8 @@ const GRUPOS = [
   "colombia-2026",
   "coreia-japao-2026",
   "coreia-japao-cerejeiras-2027",
+  "japao-sakura-03-abril-2027",
+  "japao-sakura-07-abril-2027",
   "croacia-balcas-2026",
   "egito-2026",
   "equador-galapagos-2026",
@@ -218,6 +220,7 @@ const GRUPOS = [
 ];
 push("/embarque-com-a-create", 0.9, "weekly");
 push("/carnaval-2027", 0.9, "weekly");
+push("/japao-cerejeiras-2027", 0.9, "weekly");
 
 // High-intent commercial landing pages
 push("/roteiro-sob-medida", 0.95, "weekly");

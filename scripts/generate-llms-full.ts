@@ -20,6 +20,7 @@ import { localGuideGroups } from "../src/lib/localGuideGroups";
 import { brazilStates } from "../src/lib/brazilStates";
 import { signatureTrips } from "../src/lib/signatureTrips";
 import { GRUPOS_OUTUBRO_2026 } from "../src/lib/gruposOutubro2026";
+import { GRUPOS_JAPAO_SAKURA_2027 } from "../src/lib/gruposJapaoSakura2027";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DOMAIN = CONTACT.domain.replace(/\/$/, "");
@@ -106,6 +107,24 @@ for (const g of GRUPOS_OUTUBRO_2026) {
   line(`- Datas: ${g.dates} · ${g.itin.length} dias · Países: ${g.countries.join(", ")}`);
   line(`- Rota: ${g.subtitle}`);
   if (price) line(`- Apartamento duplo: ${g.sym} ${price[0]} por pessoa + IOF ${g.sym} ${price[1]} + ${g.tax} em taxas aéreas.`);
+  line(`- Incluído: ${g.inc.join("; ")}`);
+  line(`- Não incluído: ${g.not.join("; ")}`);
+  line();
+}
+
+// ---------- Japão na temporada das cerejeiras ----------
+line("## Grupos Japão Cerejeiras 2027 (parte terrestre)");
+line(`Página comparativa: ${DOMAIN}/japao-cerejeiras-2027`);
+line();
+for (const g of GRUPOS_JAPAO_SAKURA_2027) {
+  const doubleIndex = g.priceLabels ? g.priceLabels.indexOf("Apto duplo") : 0;
+  const price = g.prices[doubleIndex];
+  line(`### ${g.title}`);
+  line(`- URL: ${DOMAIN}/grupos/${g.slug}`);
+  line(`- Datas: ${g.dates} · ${g.itin.length} dias · País: Japão`);
+  line(`- Rota: ${g.subtitle}`);
+  if (price) line(`- Parte terrestre em apartamento duplo: ${g.sym} ${price[0]} por pessoa + IOF. Aéreo internacional não incluído.`);
+  line(`- Acompanhamento: ${g.guideLabel}. Guias locais em espanhol.`);
   line(`- Incluído: ${g.inc.join("; ")}`);
   line(`- Não incluído: ${g.not.join("; ")}`);
   line();

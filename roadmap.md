@@ -1,5 +1,6 @@
 # Roadmap
 
+- [x] 17/12: área Grupos Japão Cerejeiras criada com landing /japao-cerejeiras-2027 e roteiros Sakura I (03–14/04, US$ 7.753,12 duplo) e Sakura III (07–17/04, US$ 6.584,99 duplo). Dia a dia, hotéis, refeições e inclusões fiéis aos PDFs; parte terrestre, aéreo não incluído e acompanhamento no Japão sem promessa de guia desde o Brasil. Menu, busca por Japão, sitemap e catálogo para IAs atualizados; páginas e menu conferidos no computador/celular sem erros, 335 testes aprovados. Não publicado.
 - [x] 17/12: segunda etapa da revisão de paisagens aplicada — Cáucaso, Ilha de Páscoa, Zimbábue, Transiberiano, Emirados, Madri, China rural, Urubici, Berat e capa própria de Bulgária & Romênia. Dez imagens novas em doze páginas conferidas na prévia, sem erros; 332 testes aprovados. Não publicado.
 - [ ] 17/12: continuar a revisão das paisagens de fidelidade média do Portfólio Brasil, destinos, regiões, estados, Crie sua viagem e Cruzeiros fluviais. Aguarda créditos: saldo restante 1,32 e custo observado de cerca de 1,84 por imagem com referência.
 

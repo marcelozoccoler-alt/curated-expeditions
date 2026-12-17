@@ -91,7 +91,7 @@ import grupoAfricaDoSulMaioImg from "@/assets/grupo-africa-do-sul-carnaval-2027.
 import grupoChinaCoreiaImg from "@/assets/grupo-china-primavera-2027.jpg";
 
 const RAW_DEPARTURES = [
-  ...GRUPOS_LOTE.map((g) => ({ href: `/grupos/${g.slug}`, img: g.img, tag: g.tag, title: g.title, subtitle: g.subtitle, desc: g.desc, fromPrice: `A partir de ${g.sym} ${g.prices[g.priceLabels ? g.priceLabels.indexOf("Apto duplo") : 1]?.[0] ?? "a ser informado"} por pessoa (apto duplo)`, status: "Saída confirmada" })),
+  ...GRUPOS_LOTE.filter((g) => !g.landOnly).map((g) => ({ href: `/grupos/${g.slug}`, img: g.img, tag: g.tag, title: g.title, subtitle: g.subtitle, desc: g.desc, fromPrice: `A partir de ${g.sym} ${g.prices[g.priceLabels ? g.priceLabels.indexOf("Apto duplo") : 1]?.[0] ?? "a ser informado"} por pessoa (apto duplo)`, status: g.statusLabel ?? "Saída confirmada" })),
   {
     href: "/grupos/mendoza-carnaval-2027",
     img: grupoMendozaCarnavalImg,
@@ -1175,6 +1175,11 @@ const EmbarqueComACreate = () => {
         <Link to="/carnaval-2027" className="block bg-gold text-navy hover:bg-gold/90 transition-colors">
           <div className="container-editorial py-4 text-center font-medium">
             Carnaval 2027 nos Andes: Mendoza (06–11/02) ou Salta (07–15/02), com guia desde o Brasil · <span className="underline underline-offset-4">Ver os dois roteiros</span>
+          </div>
+        </Link>
+        <Link to="/japao-cerejeiras-2027" className="block bg-navy text-white hover:bg-navy/90 transition-colors border-t border-white/10">
+          <div className="container-editorial py-3 text-center text-sm font-medium">
+            Japão na temporada das cerejeiras: duas saídas em abril de 2027 · <span className="text-gold underline underline-offset-4">Comparar roteiros</span>
           </div>
         </Link>
       </div>

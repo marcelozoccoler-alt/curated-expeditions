@@ -91,6 +91,7 @@ const GrupoAfricaDoSulCarnaval2027 = lazy(() => import("./pages/GrupoAfricaDoSul
 const GrupoMendozaCarnaval2027 = lazy(() => import("./pages/GrupoMendozaCarnaval2027"));
 const GrupoMendozaCarnaval06Fev2027 = lazy(() => import("./pages/GrupoMendozaCarnaval06Fev2027"));
 const CarnavalAndes2027 = lazy(() => import("./pages/CarnavalAndes2027"));
+const JapaoCerejeiras2027 = lazy(() => import("./pages/JapaoCerejeiras2027"));
 const GrupoSulItaliaAbril2027 = lazy(() => import("./pages/GrupoSulItaliaAbril2027"));
 const GrupoLagosChilenosAbril2027 = lazy(() => import("./pages/GrupoLagosChilenosAbril2027"));
 const GrupoEscandinaviaAbril2027 = lazy(() => import("./pages/GrupoEscandinaviaAbril2027"));
@@ -322,6 +323,7 @@ const App = () => (
           <Route path="/crie-sua-viagem" element={<CrieSuaViagem />} />
           <Route path="/crie-sua-viagem/brasil/:slug" element={<BrasilLanding />} />
           <Route path="/:lang/plan-your-trip/:slug" element={<BrasilLanding multilingual />} />
+          <Route path="/japao-cerejeiras-2027" element={<JapaoCerejeiras2027 />} />
           <Route path="/grupos-guia-brasileiro" element={<GruposGuiaBrasileiro />} />
           <Route path="/grupos-guia-local" element={<GruposGuiaLocal />} />
           <Route path="/grupos-guia-local/:slug" element={<GrupoGuiaLocal />} />

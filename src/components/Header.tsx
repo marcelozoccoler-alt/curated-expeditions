@@ -63,6 +63,7 @@ export const Header = () => {
       ? [
           { label: "Create Signature — Grupos de Luxo", href: "/create-signature" },
           { label: "Grupos com guia desde o Brasil", href: "/embarque-com-a-create" },
+          { label: "Japão · Cerejeiras 2027", href: "/japao-cerejeiras-2027", highlight: true },
           { label: "Grupos com guia local", href: "/grupos-guia-local" },
           { label: "Crie seu grupo", href: "/crie-seu-grupo" },
         ]
@@ -220,7 +221,7 @@ export const Header = () => {
                           key={item.href}
                           to={item.href}
                           className={`block py-1.5 text-sm font-medium transition-colors hover:text-gold ${
-                            location.pathname.startsWith(item.href)
+                            location.pathname.startsWith(item.href) || ("highlight" in item && item.highlight)
                               ? "text-gold"
                               : "text-foreground"
                           }`}
@@ -343,7 +344,7 @@ export const Header = () => {
           >
             <nav className="container-editorial py-6 flex flex-col gap-4">
               {allNavItems.map((item) => {
-                const isDepoimentos = item.href === "/depoimentos" || item.href === "/roteiros-brasil";
+                const isDepoimentos = item.href === "/depoimentos" || item.href === "/roteiros-brasil" || ("highlight" in item && item.highlight);
                 return (
                   <Link
                     key={item.href}

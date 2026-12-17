@@ -4,6 +4,7 @@
 
 import { DEPARTURES } from "@/pages/EmbarqueComACreate";
 import { localGuideGroups, localGuidePriceLabel } from "@/lib/localGuideGroups";
+import { GRUPOS_JAPAO_SAKURA_2027 } from "@/lib/gruposJapaoSakura2027";
 
 /** Países cobertos por cada saída com guia brasileiro (chave = href da página). */
 export const BRAZILIAN_GROUP_COUNTRIES: Record<string, string[]> = {
@@ -29,6 +30,8 @@ export const BRAZILIAN_GROUP_COUNTRIES: Record<string, string[]> = {
   "/grupos/colombia-2026": ["Colômbia"],
   "/grupos/coreia-japao-2026": ["Coreia do Sul", "Japão"],
   "/grupos/coreia-japao-cerejeiras-2027": ["Coreia do Sul", "Japão"],
+  "/grupos/japao-sakura-03-abril-2027": ["Japão"],
+  "/grupos/japao-sakura-07-abril-2027": ["Japão"],
   "/grupos/croacia-balcas-2026": ["Croácia", "Eslovênia", "Bósnia e Herzegovina", "Montenegro"],
   "/grupos/egito-2026": ["Egito"],
   "/grupos/egito-abril-2027": ["Egito"],
@@ -155,6 +158,17 @@ export const catalogGroups: CatalogGroup[] = [
     countries: BRAZILIAN_GROUP_COUNTRIES[d.href] ?? [],
     priceLabel: d.fromPrice,
     img: d.img,
+  })),
+  ...GRUPOS_JAPAO_SAKURA_2027.map((g) => ({
+    kind: "brasileiro" as const,
+    href: `/grupos/${g.slug}`,
+    title: g.title,
+    subtitle: g.subtitle,
+    dateLabel: "abr/27",
+    departures: g.departureISO ? [g.departureISO] : [],
+    countries: g.countries,
+    priceLabel: `A partir de ${g.sym} ${g.prices[g.priceLabels?.indexOf("Apto duplo") ?? 0]?.[0]} por pessoa (parte terrestre, apto duplo)`,
+    img: g.img,
   })),
   ...localGuideGroups.map((g) => ({
     kind: "local" as const,
