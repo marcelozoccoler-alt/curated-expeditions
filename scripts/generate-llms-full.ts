@@ -19,6 +19,7 @@ import { riverCruises } from "../src/lib/riverCruises";
 import { localGuideGroups } from "../src/lib/localGuideGroups";
 import { brazilStates } from "../src/lib/brazilStates";
 import { signatureTrips } from "../src/lib/signatureTrips";
+import { LUXURY_HOTELS as hotels, HOTEL_QUOTE_LINE, HOTEL_TYPES } from "../src/lib/hoteisLuxoContent";
 import { GRUPOS_OUTUBRO_2026 } from "../src/lib/gruposOutubro2026";
 import { GRUPOS_JAPAO_SAKURA_2027 } from "../src/lib/gruposJapaoSakura2027";
 
@@ -161,6 +162,22 @@ for (const c of riverCruises) {
   );
   if (c.highlights?.length) line(`- Destaques: ${c.highlights.slice(0, 5).join("; ")}`);
   line(`- Resumo: ${clean(c.intro, 260)}`);
+  line();
+}
+
+// ---------- Create Signature — Hotéis de Luxo ----------
+line("## Create Signature - Hotéis de Luxo");
+line();
+line(`Coleção: ${DOMAIN}/hoteis-de-luxo · ${hotels.length} propriedades.`);
+line(HOTEL_QUOTE_LINE);
+line();
+for (const hotel of hotels) {
+  line(`### ${hotel.name}`);
+  line(`- URL: ${DOMAIN}/hoteis-de-luxo/${hotel.slug}`);
+  line(`- Localização: ${hotel.city}, ${hotel.country} · ${hotel.region}`);
+  line(`- Perfil: ${hotel.types.map(type => HOTEL_TYPES[type] ?? type).join(", ")} · ${hotel.subtitle}`);
+  line(`- Contexto: ${clean(hotel.intro, 400)}`);
+  if (hotel.notice) line(`- Informação importante: ${hotel.notice}`);
   line();
 }
 

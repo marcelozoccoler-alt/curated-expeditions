@@ -7,12 +7,12 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 50 propriedades na distribuição pedida por região", () => {
-    expect(hotels).toHaveLength(50);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(50);
+  it("tem 200 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(200);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(200);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 12, "Europa": 12, "América do Sul": 6, "Ásia": 6, "África e Ilhas": 5,
-      "América do Norte e Central": 4, "Caribe": 2, "Norte da África e Oriente Médio": 2, "Oceania": 1,
+      "Brasil": 19, "Europa": 52, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 8,
+      "América do Norte e Central": 34, "Caribe": 12, "Norte da África e Oriente Médio": 22, "Oceania": 1,
     });
   });
   it("nunca mostra preço, plano de pagamento, benefícios, operadora, diretório de origem nem links", () => {
@@ -32,11 +32,19 @@ describe("Portfólio de hotéis de luxo", () => {
     }
   });
   it("filtra por região, país, cidade e tipo", () => {
-    expect(filterHotels(hotels, { regiao: "Brasil" })).toHaveLength(12);
+    expect(filterHotels(hotels, { regiao: "Brasil" })).toHaveLength(19);
     expect(filterHotels(hotels, { regiao: "Oceania", pais: "Austrália", cidade: "Sydney" })).toHaveLength(1);
     for (const h of filterHotels(hotels, { tipo: "praia" })) expect(h.types).toContain("praia");
   });
   it("usa a frase fixa de orçamento no lugar do preço", () => {
     expect(HOTEL_QUOTE_LINE).toBe("Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.");
+  });
+  it("reúne as novas propriedades nas localizações corretas sem dividir os filtros", () => {
+    const slugs = (filters: Parameters<typeof filterHotels>[1]) => filterHotels(hotels, filters).map(h => h.slug);
+    expect(slugs({ pais: "Anguilla" })).toEqual(expect.arrayContaining(["cap-juluca", "four-seasons-anguilla"]));
+    expect(slugs({ pais: "Seychelles" })).toContain("four-seasons-resort-seychelles");
+    expect(slugs({ pais: "Japão", cidade: "Quioto" })).toEqual(expect.arrayContaining(["aman-kyoto", "park-hyatt-kyoto", "four-seasons-hotel-kyoto"]));
+    expect(slugs({ pais: "África do Sul", cidade: "Joanesburgo" })).toEqual(expect.arrayContaining(["saxon-hotel-villas-and-spa", "four-seasons-hotel-the-westcliff-johannesburg"]));
+    expect(hotels.some(h => ["África", "Caribe"].includes(h.country))).toBe(false);
   });
 });
