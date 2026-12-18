@@ -76,7 +76,7 @@ export const Footer = () => {
               <li><Link to="/destinos" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Destinos</Link></li>
               <li><Link to="/experiencias" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Experiências</Link></li>
               <li><Link to="/hospedagens" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Hospedagens</Link></li>
-              <li><Link to="/hoteis-de-luxo" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Hotéis de luxo</Link></li>
+              <li><Link to="/hoteis-de-luxo" className="text-sm font-semibold text-gold hover:text-gold-light transition-colors">Create Signature - Hotéis de Luxo</Link></li>
               <li><Link to="/guias" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Guias autorais</Link></li>
               <li><Link to="/brasil" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Brasil por estado</Link></li>
               <li><Link to="/brasil-vivo" className="text-sm text-primary-foreground/70 hover:text-gold transition-colors">Brasil Vivo</Link></li>

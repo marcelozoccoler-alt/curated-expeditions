@@ -26,7 +26,7 @@ const HotelLuxo = () => {
       "@context": "https://schema.org", "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${CONTACT.domain}/` },
-        { "@type": "ListItem", position: 2, name: "Hotéis de luxo", item: `${CONTACT.domain}/hoteis-de-luxo` },
+        { "@type": "ListItem", position: 2, name: "Create Signature - Hotéis de Luxo", item: `${CONTACT.domain}/hoteis-de-luxo` },
         { "@type": "ListItem", position: 3, name: h.name, item: url },
       ],
     },
@@ -53,7 +53,7 @@ const HotelLuxo = () => {
           {cover && <img src={cover.url!} alt={cover.alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" />}
           <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/40 to-transparent" />
           <div className="container-editorial relative z-10 pb-12 text-white">
-            <Breadcrumbs items={[{ label: "Hotéis de luxo", href: "/hoteis-de-luxo" }, { label: h.name }]} />
+            <Breadcrumbs items={[{ label: "Create Signature - Hotéis de Luxo", href: "/hoteis-de-luxo" }, { label: h.name }]} />
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold">{h.region} · {h.country} · {h.city}</p>
             <h1 className="mt-2 font-serif text-4xl md:text-6xl">{h.name}</h1>
             <p className="mt-3 max-w-3xl font-serif text-xl italic text-white/90 md:text-2xl">{h.subtitle}</p>
@@ -113,7 +113,7 @@ const HotelLuxo = () => {
               {related.map((x) => (
                 <li key={x.slug}><Link to={hotelPath(x.slug)} className="inline-block rounded-full border border-border px-4 py-2 text-sm hover:border-emerald hover:text-emerald">{x.name} · {x.city}</Link></li>
               ))}
-              <li><Link to="/hoteis-de-luxo" className="inline-block rounded-full border border-border px-4 py-2 text-sm font-semibold text-emerald">Todos os hotéis de luxo</Link></li>
+              <li><Link to="/hoteis-de-luxo" className="inline-block rounded-full border border-border px-4 py-2 text-sm font-semibold text-emerald">Create Signature - Hotéis de Luxo</Link></li>
             </ul>
           </section>
         )}

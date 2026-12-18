@@ -52,11 +52,11 @@ const HoteisLuxo = () => {
       "@context": "https://schema.org", "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${CONTACT.domain}/` },
-        { "@type": "ListItem", position: 2, name: "Hotéis de luxo", item: `${CONTACT.domain}/hoteis-de-luxo` },
+        { "@type": "ListItem", position: 2, name: "Create Signature - Hotéis de Luxo", item: `${CONTACT.domain}/hoteis-de-luxo` },
       ],
     },
     {
-      "@context": "https://schema.org", "@type": "ItemList", name: "Portfólio de hotéis de luxo — Create Travel",
+      "@context": "https://schema.org", "@type": "ItemList", name: "Create Signature - Hotéis de Luxo",
       numberOfItems: TOTAL,
       itemListElement: LUXURY_HOTELS.map((h, i) => ({
         "@type": "ListItem", position: i + 1, name: h.name, url: `${CONTACT.domain}${hotelPath(h.slug)}`,
@@ -69,8 +69,8 @@ const HoteisLuxo = () => {
   return (
     <>
       <SEO
-        title={`Hotéis de luxo pelo mundo: ${TOTAL} propriedades selecionadas | Create Travel`}
-        description="Portfólio de hotéis de luxo da Create Travel: palácios urbanos, refúgios de praia, lodges de safári e ilhas privativas no Brasil e no mundo, com orçamento personalizado pela nossa equipe."
+        title="Create Signature - Hotéis de Luxo | Create Travel"
+        description="Create Signature - Hotéis de Luxo: o portfólio da Create Travel reúne palácios urbanos, refúgios de praia, lodges de safári e ilhas privativas no Brasil e no mundo, com orçamento personalizado pela nossa equipe."
         canonicalPath="/hoteis-de-luxo"
         ogImage={cover ?? undefined}
         keywords="hotéis de luxo, melhores hotéis do mundo, hotel de luxo Brasil, hotel de luxo Europa, resort de luxo, lodge de safári, viagem de luxo personalizada"
@@ -82,9 +82,9 @@ const HoteisLuxo = () => {
           {cover && <img src={cover} alt={LUXURY_HOTELS.find((h) => h.photos.length)!.photos[0].alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" />}
           <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/40 to-transparent" />
           <div className="container-editorial relative z-10 pb-12 text-white">
-            <Breadcrumbs items={[{ label: "Hotéis de luxo" }]} />
+            <Breadcrumbs items={[{ label: "Create Signature - Hotéis de Luxo" }]} />
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold">Create Travel · Portfólio</p>
-            <h1 className="mt-2 font-serif text-4xl md:text-6xl">Hotéis de luxo: {TOTAL} endereços que valem a viagem</h1>
+            <h1 className="mt-2 font-serif text-4xl md:text-6xl">Create Signature - Hotéis de Luxo</h1>
           </div>
         </section>
 
@@ -144,7 +144,7 @@ const HoteisLuxo = () => {
 
         <section className="container-editorial max-w-4xl pb-20 text-center">
           <p className="font-serif text-2xl text-navy">{HOTEL_QUOTE_LINE}</p>
-          <div className="mt-6 flex justify-center"><WhatsAppButton params={{ type: "Hospedagem", name: "Portfólio de hotéis de luxo" }} label="Consultar nossa equipe" /></div>
+          <div className="mt-6 flex justify-center"><WhatsAppButton params={{ type: "Hospedagem", name: "Create Signature - Hotéis de Luxo" }} label="Consultar nossa equipe" /></div>
         </section>
       </main>
       <Footer />

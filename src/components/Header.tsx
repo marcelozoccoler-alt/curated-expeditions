@@ -76,7 +76,7 @@ export const Header = () => {
           ...brasilSubItems,
           ...gruposSubItems,
           { label: "Cruzeiros fluviais", href: "/cruzeiros-fluviais" },
-          { label: "Hotéis de luxo", href: "/hoteis-de-luxo" },
+          { label: "Create Signature - Hotéis de Luxo", href: "/hoteis-de-luxo", highlight: true },
           { label: "Livro Autoral", href: "/livro-autoral" },
           { label: "Blog", href: "/diario" },
           { label: "Nós viajamos!", href: "/depoimentos" },
@@ -255,11 +255,10 @@ export const Header = () => {
             {lang === "pt" && (
               <Link
                 to="/hoteis-de-luxo"
-                className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                  location.pathname.startsWith("/hoteis-de-luxo") ? "text-gold" : isScrolled ? "text-foreground" : "text-primary-foreground"
-                }`}
+                className="flex shrink-0 flex-col rounded-lg border border-gold/50 bg-gold/10 px-3 py-2 text-sm font-semibold leading-tight text-gold transition-colors hover:bg-gold/20"
               >
-                Hotéis de luxo
+                <span>Create Signature -</span>
+                <span>Hotéis de Luxo</span>
               </Link>
             )}
 
