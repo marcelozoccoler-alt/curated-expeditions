@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 200 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 212 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -2560,6 +2560,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Tijolos, telas e o imaginário belga junto à Grand-Place
 - Contexto: No Hotel Amigo, A Rocco Forte Hotel, Bruxelas se revela tanto pelas janelas quanto pela arte que acompanha a estadia. A fachada de tijolos vermelhos guarda interiores de Olga Polizzi, onde a tradição flamenga encontra uma linguagem contemporânea. Entre referências a Magritte, ao universo de Hergé e à moda belga, o endereço aproxima patrimônio e vida urbana sem transformar a história em cenário…
 
+### 7Pines Resort Ibiza
+- URL: https://createtravel.tur.br/hoteis-de-luxo/7pines-resort-ibiza
+- Localização: Ibiza, Espanha · Europa
+- Perfil: Ilha, Praia · Entre pinheiros e falésias, o horizonte de Es Vedrà
+- Contexto: Sobre as falésias da costa oeste de Ibiza, o 7Pines Resort Ibiza reúne casas brancas, jardins e vistas abertas para o Mediterrâneo. A arquitetura de inspiração ibicenca dá ao conjunto a escala acolhedora de uma vila, onde elegância e descontração convivem. Entre suítes com terraços, mesas voltadas para o mar e o spa Pure Seven, o ritmo encontra seu compasso na paisagem e na luz do pôr do sol.
+
 ### Mandarin Oriental Ritz, Madrid
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-ritz-madrid
 - Localização: Madri, Espanha · Europa
@@ -2605,6 +2611,19 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: No Cheval Blanc Courchevel, o inverno ganha uma expressão que vai além das pistas: materiais de montanha encontram bronze e latão, a arte contemporânea atravessa os interiores e a gastronomia ocupa lugar central. Concebido como um chalé de luxo, o hotel combina a intimidade dessa linguagem alpina com a distinção de palácio, recebida em 2011.
 - Informação importante: O hotel funciona sazonalmente, de dezembro a abril.
 
+### Les Airelles Courchevel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-courchevel
+- Localização: Courchevel, França · Europa
+- Perfil: Montanha e campo · Entre torres e pinheiros, a elegância de uma casa alpina
+- Contexto: Em Les Airelles Courchevel, a paisagem de inverno encontra interiores que evocam uma grande residência alpina. Primeira propriedade da coleção Airelles, a casa combina inspiração austro-húngara e um acolhimento de espírito familiar. O acesso direto às pistas aproxima a aventura do conforto, enquanto a gastronomia, o spa e os espaços para diferentes gerações dão ao retorno da montanha um ritmo…
+
+### Airelles Gordes, La Bastide
+- URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-gordes
+- Localização: Gordes, França · Europa
+- Perfil: Histórico, Montanha e campo · Entre jardins suspensos e a luz do Luberon
+- Contexto: Em Gordes, o Airelles Gordes, La Bastide aproxima a intimidade de uma residência provençal da elegância de um palácio. O edifício do século XVI acolhe interiores de inspiração setecentista, enquanto terraços e jardins suspensos se abrem para o Luberon. Entre antiguidades, sabores mediterrâneos e rituais de bem-estar, a paisagem acompanha o ritmo da estadia.
+- Informação importante: Reabertura em 22 de abril de 2027.
+
 ### Baumanière les Baux-de-Provence
 - URL: https://createtravel.tur.br/hoteis-de-luxo/baumaniere-les-baux-de-provence
 - Localização: Les Baux-de-Provence, França · Europa
@@ -2641,6 +2660,19 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Saint-Jean-Cap-Ferrat, França · Europa
 - Perfil: Praia, Histórico · Entre pinheiros e o azul, um século de elegância sobre o Mediterrâneo
 - Contexto: No Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel, a Riviera Francesa se revela entre a fachada branca, a luz que atravessa os quartos e o Mediterrâneo ao fundo. Há mais de um século, o endereço cultiva uma relação íntima com essa paisagem. Jardins, terraços e uma piscina de água do mar dão ao cotidiano uma cadência voltada à contemplação.
+
+### Airelles Saint-Tropez, Château de la Messardière
+- URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-saint-tropez-chateau-de-la-messardiere
+- Localização: Saint-Tropez, França · Europa
+- Perfil: Histórico, Praia · Um castelo entre os pinheiros e a luz de Pampelonne
+- Contexto: No alto das colinas de Saint-Tropez, o Château de La Messardière aproxima a memória aristocrática da Riviera de uma hospitalidade contemporânea e serena. O palácio do século 19 se abre para jardins extensos e para o azul distante de Pampelonne. Entre terraços, mesas de diferentes sotaques e espaços dedicados ao bem-estar, a paisagem conduz o ritmo da estadia.
+- Informação importante: Reabertura em 28 de abril de 2027.
+
+### Arev St. Tropez
+- URL: https://createtravel.tur.br/hoteis-de-luxo/arev-st-tropez
+- Localização: Saint-Tropez, França · Europa
+- Perfil: Cidade · Entre jardins e encontros, o compasso elegante da Riviera
+- Contexto: O Arev St. Tropez combina a intimidade de uma residência com o gosto de Saint-Tropez pela celebração. Jardins floridos, terraços ao sol e interiores desenhados por Luis Bustamante compõem um cenário de elegância descontraída. Entre a pausa no spa e os encontros à mesa, a proposta aproxima o glamour de outros tempos de uma hospitalidade calorosa, feita para reunir pessoas.
 
 ### Airelles Château de Versailles, Le Grand Contrôle
 - URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-chateau-de-versailles
@@ -2693,12 +2725,24 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: No Four Seasons Hotel Firenze, a arte não termina quando se deixam os museus: ela acompanha o descanso em tetos pintados, afrescos e interiores históricos. Entre palácios e o maior jardim particular da cidade, a experiência alterna a densidade cultural de Florença com o tempo mais lento das fontes, das árvores antigas e da mesa italiana.
 - Informação importante: O restaurante Onde consta como temporariamente fechado pelo hotel. A piscina privativa da Suíte Garden tem funcionamento sazonal.
 
+### Bvlgari Hotel Milano
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bulgari-milano
+- Localização: Milão, Itália · Europa
+- Perfil: Cidade, Histórico · Um jardim reservado no compasso criativo de Milão
+- Contexto: No Bvlgari Hotel Milano, a vida urbana encontra uma pausa entre arquitetura histórica e jardins. Primeiro endereço da coleção Bvlgari Hotels & Resorts, o hotel ocupa um palácio restaurado do século XVIII no centro de Milão. A cozinha italiana, o desenho dos interiores e os espaços de bem-estar traduzem uma hospitalidade que aproxima o refinamento da intimidade.
+
 ### Passalacqua
 - URL: https://createtravel.tur.br/hoteis-de-luxo/passalacqua
 - Localização: Moltrasio, Itália · Europa
 - Perfil: Histórico · Entre afrescos e jardins, o tempo encontra as águas de Como
 - Contexto: Em Moltrasio, o Passalacqua conserva a escala íntima de uma residência aristocrática do século XVIII, mesmo quando seus salões assumem proporções palacianas. São 24 acomodações em três edifícios restaurados, cercados por jardins que descem até o Lago de Como. Entre a mesa italiana, a água e a arquitetura histórica, a experiência se organiza em torno do prazer de habitar, não apenas visitar.
 - Informação importante: O Passalacqua fecha sazonalmente por cerca de dois meses, do início de janeiro ao início de março.
+
+### Borgo dei Conti
+- URL: https://createtravel.tur.br/hoteis-de-luxo/borgo-dei-conti
+- Localização: Perugia, Itália · Europa
+- Perfil: Montanha e campo, Histórico · Entre afrescos e oliveiras, a Úmbria em seu próprio tempo
+- Contexto: Nas colinas da Úmbria, o Borgo dei Conti aproxima a memória de uma residência nobre do conforto contemporâneo. Suas origens medievais e o vínculo com a família Rossi Scotti dão espessura à arquitetura, preservada em uma restauração cuidadosa. Entre afrescos, jardins e oliveiras, a estadia encontra seu ritmo na cultura regional, à mesa e nos espaços dedicados ao bem-estar.
 
 ### Il San Pietro di Positano
 - URL: https://createtravel.tur.br/hoteis-de-luxo/il-san-pietro-di-positano
@@ -2786,6 +2830,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Uma quinta do século 19 entre vinhedos em socalcos, com o Douro correndo aos pés
 - Contexto: No alto de uma colina, sobre os socalcos de vinha que descem até o rio, a Quinta de Vale Abraão é uma casa senhorial do século 19 restaurada com cuidado. Os interiores contemporâneos dialogam com a herança da região, e a propriedade se estende por hortas orgânicas, jardins históricos e uma floresta em recuperação, no coração da mais antiga região vinícola demarcada do mundo.
 
+### Bairro Alto Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bairro-alto-hotel
+- Localização: Lisboa, Portugal · Europa
+- Perfil: Cidade · Entre a memória do Chiado e a luz do Tejo
+- Contexto: Entre o Chiado e o Bairro Alto, o Bairro Alto Hotel aproxima a elegância clássica da veia boêmia de Lisboa. Cores, texturas e materiais levam a cidade para dentro dos quartos, em uma interpretação contemporânea da identidade portuguesa. No terraço, o olhar encontra o Tejo; no térreo, a pastelaria mantém a Praça Luís de Camões no horizonte.
+
 ### Four Seasons Hotel Ritz Lisbon
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-ritz-lisboa
 - Localização: Lisboa, Portugal · Europa
@@ -2797,6 +2847,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Porto, Portugal · Europa
 - Perfil: Cidade · Entre as caves de Gaia, o Douro encontra repouso e mesa
 - Contexto: No The Yeatman, o vinho é mais que assunto de adega: conduz a identidade do hotel, atravessa a decoração e chega aos rituais de bem-estar. Nas colinas de Vila Nova de Gaia, com o Porto e o Douro compondo o horizonte, a propriedade reúne a sobriedade do conforto britânico e a hospitalidade portuguesa. A mesa de Ricardo Costa prolonga essa conversa com o território.
+
+### 45 Park Lane
+- URL: https://createtravel.tur.br/hoteis-de-luxo/45-park-lane
+- Localização: Londres, Reino Unido · Europa
+- Perfil: Cidade · Arte e intimidade diante do verde de Hyde Park
+- Contexto: No 45 Park Lane, a escala de um hotel de 45 acomodações encontra o caráter de uma residência londrina. O desenho de Thierry Despont aproxima linhas Art Déco, espaços generosos e uma presença marcante da arte contemporânea. Diante de Hyde Park, a vida de Mayfair ganha um contraponto tranquilo, entre a gastronomia de personalidade e o recolhimento do spa.
+
+### Bvlgari Hotel London
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bulgari-london
+- Localização: Londres, Reino Unido · Europa
+- Perfil: Cidade · Prata italiana, verde londrino e o ritmo de Knightsbridge
+- Contexto: Em Knightsbridge, junto ao Hyde Park, o Bvlgari Hotel London aproxima a identidade italiana da marca ao cenário londrino. Espaços amplos e detalhes prateados evocam suas origens na ourivesaria, em uma leitura contemporânea do luxo. Entre o convívio do lounge, o cinema privativo e o recolhimento do spa, a estada encontra diferentes ritmos sem perder a ligação com a cidade.
 
 ### Claridge's
 - URL: https://createtravel.tur.br/hoteis-de-luxo/claridges
@@ -2827,6 +2889,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Interlaken, Suíça · Europa
 - Perfil: Montanha e campo, Histórico · Entre o brilho da Belle Époque e os contornos da Jungfrau
 - Contexto: No Victoria-Jungfrau Grand Hotel & Spa, os Alpes encontram um contraponto em espelhos dourados, estuques e cristais. Com mais de 150 anos de história, o hotel no centro de Interlaken preserva a memória da Belle Époque sem se prender a ela. Interiores contemporâneos, uma cozinha de raízes regionais e um amplo spa dão ritmo atual a essa convivência entre montanha e salão.
+
+### Beau-Rivage Palace
+- URL: https://createtravel.tur.br/hoteis-de-luxo/beau-rivage-palace
+- Localização: Lausanne, Suíça · Europa
+- Perfil: Cidade, Histórico · Entre a memória do palácio e a luz do Léman
+- Contexto: Às margens do Lago de Genebra, o Beau-Rivage Palace faz da paisagem uma companhia constante. Inaugurado em 1861, o hotel combina a herança de seus salões históricos com quartos luminosos e suítes de decoração singular. A gastronomia de Anne-Sophie Pic e o Guerlain Spa acrescentam novas camadas a esse endereço de Lausanne, onde o olhar encontra repouso entre a água e as montanhas.
 
 ### Badrutt's Palace Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/badrutt-s-palace-hotel
@@ -2925,6 +2993,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Abu Dhabi, Emirados Árabes Unidos · Norte da África e Oriente Médio
 - Perfil: Praia, Cidade · Um palácio entre mosaicos, jardins e o azul do Golfo Pérsico
 - Contexto: À beira do Golfo Pérsico, o Emirates Palace Mandarin Oriental, Abu Dhabi aproxima a escala de um palácio da intimidade de uma estadia junto ao mar. Mosaicos de prata, ouro e vidro compõem seu vocabulário árabe, enquanto jardins e uma praia privativa oferecem outro ritmo à experiência. Entre a mesa cantonesa, o hammam e as vistas costeiras, a propriedade alterna grandiosidade e recolhimento.
+
+### Address Downtown
+- URL: https://createtravel.tur.br/hoteis-de-luxo/address-downtown
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Entre o desenho das águas e a verticalidade de Dubai
+- Contexto: No Address Downtown, a paisagem urbana participa da estadia: o Burj Khalifa e a Dubai Fountain compõem vistas de quartos, terraços e restaurantes. A arquitetura de presença marcante encontra interiores voltados ao conforto e serviço personalizado. Entre a conexão direta com o Dubai Mall e os espaços dedicados ao bem-estar, o hotel reúne movimento e pausa no coração de Dubai.
 
 ### Armani Hotel Dubai
 - URL: https://createtravel.tur.br/hoteis-de-luxo/armani-hotel-dubai

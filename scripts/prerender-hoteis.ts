@@ -7,7 +7,7 @@ import {
 } from "../src/lib/hoteisLuxoContent";
 
 const SITE = "https://createtravel.tur.br";
-const MAX_HOTEL_PAGES = 250;
+const MAX_HOTEL_PAGES = 350;
 const esc = (s: string) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const p = (s: string) => `<p>${esc(s)}</p>`;
 const link = (path: string, name: string) => `<a href="${esc(path)}">${esc(name)}</a>`;
