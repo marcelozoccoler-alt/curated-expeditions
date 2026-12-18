@@ -34,6 +34,7 @@ export const Header = () => {
       ? [
           { label: t("nav.sobre"), href: "/sobre" },
           { label: t("nav.destinos"), href: "/destinos" },
+          { label: "Create Signature - Hotéis de Luxo", href: "/hoteis-de-luxo", highlight: true },
           { label: "Roteiros pelo Brasil", href: "/roteiros-brasil", highlight: true },
           { label: t("nav.experiencias"), href: "/experiencias" },
         ]
@@ -76,7 +77,6 @@ export const Header = () => {
           ...brasilSubItems,
           ...gruposSubItems,
           { label: "Cruzeiros fluviais", href: "/cruzeiros-fluviais" },
-          { label: "Create Signature - Hotéis de Luxo", href: "/hoteis-de-luxo", highlight: true },
           { label: "Livro Autoral", href: "/livro-autoral" },
           { label: "Blog", href: "/diario" },
           { label: "Nós viajamos!", href: "/depoimentos" },
@@ -126,15 +126,15 @@ export const Header = () => {
               <Link
                 key={item.href}
                 to={item.href}
-                className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
+                className={`text-sm font-medium transition-colors whitespace-nowrap ${item.href === "/hoteis-de-luxo" ? "shrink-0 hover:bg-gold/10" : "hover:text-gold"} ${
                   "highlight" in item && item.highlight ? "rounded-full border border-gold px-3 py-1 font-semibold" : ""
                 } ${
                   isScrolled ? "text-foreground" : "text-primary-foreground"
                 } ${
-                  location.pathname.startsWith(item.href) ? "text-gold" : ""
+                  item.href !== "/hoteis-de-luxo" && location.pathname.startsWith(item.href) ? "text-gold" : ""
                 }`}
               >
-                {item.label}
+                {item.href === "/hoteis-de-luxo" ? <span className="flex flex-col leading-tight"><span>Create Signature -</span><span>Hotéis de Luxo</span></span> : item.label}
               </Link>
             ))}
 
@@ -252,16 +252,6 @@ export const Header = () => {
               </Link>
             )}
 
-            {lang === "pt" && (
-              <Link
-                to="/hoteis-de-luxo"
-                className="flex shrink-0 flex-col rounded-lg border border-gold/50 bg-gold/10 px-3 py-2 text-sm font-semibold leading-tight text-gold transition-colors hover:bg-gold/20"
-              >
-                <span>Create Signature -</span>
-                <span>Hotéis de Luxo</span>
-              </Link>
-            )}
-
             {/* Blog & Contato — same style as other primary links */}
             {lang === "pt" && (
               <>
@@ -360,8 +350,10 @@ export const Header = () => {
                   <Link
                     key={item.href}
                     to={item.href}
-                    className={`text-base font-medium py-2 transition-colors hover:text-gold ${
-                      isDepoimentos
+                    className={`text-base font-medium py-2 transition-colors ${item.href === "/hoteis-de-luxo" ? "hover:bg-gold/10" : "hover:text-gold"} ${
+                      item.href === "/hoteis-de-luxo"
+                        ? "inline-flex items-center rounded-full border border-gold px-4 text-foreground"
+                        : isDepoimentos
                         ? "inline-flex items-center gap-2 rounded-lg border border-gold/50 bg-gold/10 px-4 text-gold"
                         : location.pathname.startsWith(item.href)
                           ? "text-gold"
