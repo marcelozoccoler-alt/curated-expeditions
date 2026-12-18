@@ -7,12 +7,12 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 212 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(212);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(212);
+  it("tem 312 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(312);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(312);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 63, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 8,
-      "América do Norte e Central": 34, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 8,
+      "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
   it("nunca mostra preço, plano de pagamento, benefícios, operadora, diretório de origem nem links", () => {
@@ -38,6 +38,18 @@ describe("Portfólio de hotéis de luxo", () => {
   });
   it("usa a frase fixa de orçamento no lugar do preço", () => {
     expect(HOTEL_QUOTE_LINE).toBe("Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.");
+  });
+  it("preserva a localização oficial e informa a mudança de nome do Il Sereno", () => {
+    const address = hotels.find(h => h.slug === "address-downtown")!;
+    expect([address.city, address.country, address.region]).toEqual(["Dubai", "Emirados Árabes Unidos", "Norte da África e Oriente Médio"]);
+    const sereno = hotels.find(h => h.slug === "il-sereno")!;
+    expect(sereno.notice).toContain("Jumeirah Lake Como");
+    expect(sereno.notice).toContain("2027");
+  });
+  it("não inventa fotos nas quatro propriedades sem imagem aprovada deste lote", () => {
+    for (const slug of ["il-sereno", "mandarin-oriental-barcelona", "park-hyatt-milano", "thompson-madrid-by-hyatt"]) {
+      expect(hotels.find(h => h.slug === slug)?.photos, slug).toEqual([]);
+    }
   });
   it("reúne as novas propriedades nas localizações corretas sem dividir os filtros", () => {
     const slugs = (filters: Parameters<typeof filterHotels>[1]) => filterHotels(hotels, filters).map(h => h.slug);
