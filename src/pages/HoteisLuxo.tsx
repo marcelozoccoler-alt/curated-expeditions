@@ -6,7 +6,7 @@ import { SEO } from "@/components/SEO";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CONTACT } from "@/lib/types";
 import {
-  filterHotels, hotelPath, hotelPhotoUrl, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, LUXURY_HOTELS, type LuxuryHotel,
+  HOTEL_INTRO, HOTEL_PORTFOLIO_DESCRIPTION, filterHotels, hotelPath, hotelPhotoUrl, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, LUXURY_HOTELS, type LuxuryHotel,
 } from "@/lib/hoteisLuxo";
 
 const TOTAL = LUXURY_HOTELS.length;
@@ -70,7 +70,7 @@ const HoteisLuxo = () => {
     <>
       <SEO
         title="Create Signature - Hotéis de Luxo | Create Travel"
-        description="Create Signature - Hotéis de Luxo: o portfólio da Create Travel reúne palácios urbanos, refúgios de praia, lodges de safári e ilhas privativas no Brasil e no mundo, com orçamento personalizado pela nossa equipe."
+        description={HOTEL_PORTFOLIO_DESCRIPTION}
         canonicalPath="/hoteis-de-luxo"
         ogImage={cover ?? undefined}
         keywords="hotéis de luxo, melhores hotéis do mundo, hotel de luxo Brasil, hotel de luxo Europa, resort de luxo, lodge de safári, viagem de luxo personalizada"
@@ -82,15 +82,17 @@ const HoteisLuxo = () => {
           {cover && <img src={cover} alt={LUXURY_HOTELS.find((h) => h.photos.length)!.photos[0].alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" />}
           <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/40 to-transparent" />
           <div className="container-editorial relative z-10 pb-12 text-white">
+            <div className="[&_.breadcrumb]:flex-wrap [&_.breadcrumb]:text-white/80 [&_.breadcrumb_span]:text-white/80 [&_.breadcrumb_a]:text-white/80">
             <Breadcrumbs items={[{ label: "Create Signature - Hotéis de Luxo" }]} />
+            </div>
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold">Create Travel · Portfólio</p>
             <h1 className="mt-2 font-serif text-4xl md:text-6xl">Create Signature - Hotéis de Luxo</h1>
+            <p className="mt-4 text-lg text-white/90">{TOTAL} propriedades selecionadas no Brasil e no mundo</p>
           </div>
         </section>
 
         <section className="container-editorial max-w-4xl py-12 text-lg leading-relaxed text-foreground/85">
-          <p>Há hotéis em que se dorme e hotéis que se tornam o motivo da viagem. Um palácio diante de um canal, uma villa entre vinhedos, uma tenda aberta para a savana, uma casa sobre a areia onde o dia começa com o barulho do mar: este portfólio reúne propriedades em que a arquitetura, a mesa e o serviço contam a história do lugar onde estão.</p>
-          <p className="mt-4">A coleção está organizada como se viaja: primeiro a região do mundo, depois o país e a cidade. Em cada página, o lugar e a propriedade são apresentados com contexto verificado — a história da casa, os quartos, a gastronomia, o bem-estar e as experiências que só existem ali.</p>
+          {HOTEL_INTRO.map((text, i) => <p key={text} className={i ? "mt-4" : undefined}>{text}</p>)}
           <p className="mt-4 font-serif text-xl text-navy">A Create Travel é especialista em personalizar viagens: cada hotel desta coleção entra em um roteiro desenhado para o seu ritmo. {HOTEL_QUOTE_LINE}</p>
         </section>
 

@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import NotFound from "@/pages/NotFound";
 import { CONTACT } from "@/lib/types";
 import {
-  findHotel, hotelPath, hotelPhotoUrl, HOTEL_CLOSING, HOTEL_QUOTE_LINE, HOTEL_TYPES, LUXURY_HOTELS,
+  relatedHotels, hotelDescription, findHotel, hotelPath, hotelPhotoUrl, HOTEL_CLOSING, HOTEL_QUOTE_LINE, HOTEL_TYPES, LUXURY_HOTELS,
 } from "@/lib/hoteisLuxo";
 
 const HotelLuxo = () => {
@@ -17,9 +17,8 @@ const HotelLuxo = () => {
   const photos = h.photos.map((p) => ({ ...p, url: hotelPhotoUrl(p.file) })).filter((p) => p.url);
   const [cover, ...gallery] = photos;
   const url = `${CONTACT.domain}${hotelPath(h.slug)}`;
-  const related = LUXURY_HOTELS.filter((x) => x !== h && (x.country === h.country || x.region === h.region))
-    .sort((a, b) => Number(b.country === h.country) - Number(a.country === h.country)).slice(0, 6);
-  const description = `${h.name}, em ${h.city}, ${h.country}: ${h.subtitle}. O lugar, a propriedade e orçamento personalizado com a Create Travel.`;
+  const related = relatedHotels(h);
+  const description = hotelDescription(h);
 
   const jsonLd = [
     {
@@ -50,10 +49,12 @@ const HotelLuxo = () => {
       <Header />
       <main>
         <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy">
-          {cover && <img src={cover.url!} alt={cover.alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" />}
+          {cover && <img src={cover.url!} alt={cover.alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" {...{ fetchpriority: "high" }} />}
           <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/40 to-transparent" />
           <div className="container-editorial relative z-10 pb-12 text-white">
+            <div className="[&_.breadcrumb]:flex-wrap [&_.breadcrumb]:text-white/80 [&_.breadcrumb_span]:text-white/80 [&_.breadcrumb_a]:text-white/80">
             <Breadcrumbs items={[{ label: "Create Signature - Hotéis de Luxo", href: "/hoteis-de-luxo" }, { label: h.name }]} />
+            </div>
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold">{h.region} · {h.country} · {h.city}</p>
             <h1 className="mt-2 font-serif text-4xl md:text-6xl">{h.name}</h1>
             <p className="mt-3 max-w-3xl font-serif text-xl italic text-white/90 md:text-2xl">{h.subtitle}</p>
@@ -62,6 +63,7 @@ const HotelLuxo = () => {
         </section>
 
         <section className="container-editorial max-w-4xl pt-12">
+          {h.notice && <p role="note" className="mb-6 rounded-lg border border-gold/40 bg-gold/10 p-5 text-lg text-foreground">{h.notice}</p>}
           <ul className="flex flex-wrap gap-2">
             {h.types.map((t) => (
               <li key={t}><Link to={`/hoteis-de-luxo?tipo=${t}`} className="inline-block rounded-full border border-border px-3 py-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground hover:border-emerald hover:text-emerald">{HOTEL_TYPES[t] ?? t}</Link></li>
