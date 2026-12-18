@@ -17,6 +17,7 @@ import { destinations } from "../src/lib/destinations";
 import { CONTINENTS, TAGS, CONTACT } from "../src/lib/types";
 import { regions } from "../src/lib/regions";
 import { stays } from "../src/lib/stays";
+import hoteisLuxo from "../src/data/hoteisLuxo.json";
 import { niches } from "../src/lib/niches";
 import { brazilStates } from "../src/lib/brazilStates";
 import { diaryPosts } from "../src/lib/diaryPosts";
@@ -94,6 +95,8 @@ for (const t of TAGS) {
 // Hospedagens
 push("/hospedagens", 0.8, "weekly");
 for (const s of stays) push(`/hospedagens/${s.slug}`, 0.7, "monthly");
+push("/hoteis-de-luxo", 0.8, "weekly");
+for (const h of hoteisLuxo as { slug: string }[]) push(`/hoteis-de-luxo/${h.slug}`, 0.7, "monthly");
 
 // Guias autorais
 push("/guias", 0.8, "weekly");

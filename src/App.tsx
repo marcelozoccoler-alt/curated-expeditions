@@ -109,6 +109,8 @@ const GrupoEgitoAbril2027 = lazy(() => import("./pages/GrupoEgitoAbril2027"));
 const BrasilEstados = lazy(() => import("./pages/BrasilEstados"));
 const RoteirosBrasil = lazy(() => import("./pages/RoteirosBrasil"));
 const RoteirosBrasilLugar = lazy(() => import("./pages/RoteirosBrasilLugar"));
+const HoteisLuxo = lazy(() => import("./pages/HoteisLuxo"));
+const HotelLuxo = lazy(() => import("./pages/HotelLuxo"));
 const BrasilEstado = lazy(() => import("./pages/BrasilEstado"));
 const Incoming = lazy(() => import("./pages/Incoming"));
 // Legacy /:lang/incoming/:slug pages redirect to the Brazil guides, which
@@ -302,6 +304,8 @@ const App = () => (
           
           <Route path="/roteiros-brasil" element={<Suspense fallback={<div className="min-h-screen" />}><RoteirosBrasil /></Suspense>} />
           <Route path="/roteiros-brasil/:slug" element={<Suspense fallback={<div className="min-h-screen" />}><RoteirosBrasilLugar /></Suspense>} />
+          <Route path="/hoteis-de-luxo" element={<Suspense fallback={<div className="min-h-screen" />}><HoteisLuxo /></Suspense>} />
+          <Route path="/hoteis-de-luxo/:slug" element={<Suspense fallback={<div className="min-h-screen" />}><HotelLuxo /></Suspense>} />
           <Route path="/brasil" element={<BrasilEstados />} />
           <Route path="/brasil/:estadoSlug" element={<BrasilEstado />} />
           {/* Multilingual incoming landing pages */}

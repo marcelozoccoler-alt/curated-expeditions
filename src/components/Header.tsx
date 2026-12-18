@@ -76,6 +76,7 @@ export const Header = () => {
           ...brasilSubItems,
           ...gruposSubItems,
           { label: "Cruzeiros fluviais", href: "/cruzeiros-fluviais" },
+          { label: "Hotéis de luxo", href: "/hoteis-de-luxo" },
           { label: "Livro Autoral", href: "/livro-autoral" },
           { label: "Blog", href: "/diario" },
           { label: "Nós viajamos!", href: "/depoimentos" },
@@ -248,6 +249,17 @@ export const Header = () => {
                 }`}
               >
                 Cruzeiros fluviais
+              </Link>
+            )}
+
+            {lang === "pt" && (
+              <Link
+                to="/hoteis-de-luxo"
+                className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
+                  location.pathname.startsWith("/hoteis-de-luxo") ? "text-gold" : isScrolled ? "text-foreground" : "text-primary-foreground"
+                }`}
+              >
+                Hotéis de luxo
               </Link>
             )}
 
