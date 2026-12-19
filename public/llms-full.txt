@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 316 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 319 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3559,6 +3559,24 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Joanesburgo, África do Sul · África e Ilhas
 - Perfil: Cidade · Um refúgio de jardins nativos e arte africana no coração da Cidade do Ouro
 - Contexto: Atrás dos portões de Sandhurst, o bairro residencial mais cobiçado de Joanesburgo, o ruído da metrópole se dissolve em jardins nativos, espelhos d'água e lareiras acesas. O Saxon é um esconderijo de poucas e amplas suítes, onde a arte africana conversa com influências asiáticas e o serviço tem a discrição das grandes casas. Aqui a suíte que leva o nome de Nelson Mandela é lenda, e a alta…
+
+### Singita Lebombo Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-lebombo
+- Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Suítes de vidro suspensas entre o rio e o céu, numa concessão privada do Kruger
+- Contexto: Lebombo ocupa o alto de uma encosta e olha a savana de cima. Vidro, madeira e aço compõem volumes leves, pensados para que a paisagem atravesse os ambientes em vez de ficar do lado de fora. É uma leitura contemporânea do safári, em que a arquitetura assume protagonismo sem competir com o horizonte que a cerca.
+
+### Singita Sweni Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-sweni
+- Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Sete suítes sob a copa das árvores, à beira do rio Sweni
+- Contexto: Sweni se esconde na mata ciliar e vive do que acontece à beira d’água. A luz filtrada pelas folhas desenha os ambientes, e uma paleta viva, inspirada em besouros, camaleões e asas de pássaros, dá ao lodge um humor próprio. É uma casa de escala contida, em que o som dos hipopótamos e das aves faz parte da estada.
+
+### Singita Boulders Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-boulders
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Pedra, palha e madeira às margens do rio Sand
+- Contexto: Boulders deve o nome às rochas sobre as quais o rio Sand corre diante do lodge. Palha, madeira e pedra antiga acomodam a casa ao terreno, e os espaços abertos trazem a savana para perto. À noite, lareiras fundas e sofás amplos reúnem os hóspedes, num luxo silencioso feito de tons de terra e de matéria.
 
 ### &Beyond Sossusvlei Desert Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-sossusvlei-desert-lodge

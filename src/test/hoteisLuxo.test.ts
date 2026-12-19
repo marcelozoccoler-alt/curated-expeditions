@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 316 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(316);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(316);
+  it("tem 319 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(319);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(319);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 12,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 15,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -53,6 +53,13 @@ describe("Portfólio de hotéis de luxo", () => {
     }
     expect(grumeti.find(h => h.slug === "singita-faru-faru")!.photos.map(p => p.file))
       .toEqual(["singita-faru-faru-2.webp", "singita-faru-faru-3.webp"]);
+  });
+  it("situa os lodges sul-africanos da Singita na reserva certa", () => {
+    for (const [slug, city] of [["singita-lebombo", "Parque Nacional Kruger"], ["singita-sweni", "Parque Nacional Kruger"], ["singita-boulders", "Sabi Sand"]]) {
+      const hotel = hotels.find(h => h.slug === slug)!;
+      expect([hotel.region, hotel.country, hotel.city]).toEqual(["África e Ilhas", "África do Sul", city]);
+      expect(hotel.photos).toHaveLength(3);
+    }
   });
   it("preserva a localização oficial e informa a mudança de nome do Il Sereno", () => {
     const address = hotels.find(h => h.slug === "address-downtown")!;
