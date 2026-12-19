@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 312 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(312);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(312);
+  it("tem 316 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(316);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(316);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 8,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 12,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -38,6 +38,21 @@ describe("Portfólio de hotéis de luxo", () => {
   });
   it("usa a frase fixa de orçamento no lugar do preço", () => {
     expect(HOTEL_QUOTE_LINE).toBe("Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.");
+  });
+  it("inclui os lodges africanos por propriedade sem tratar Grumeti como um hotel", () => {
+    const grumeti = filterHotels(hotels, { regiao: "África e Ilhas", pais: "Tanzânia", cidade: "Grumeti" });
+    expect(grumeti.map(h => h.slug).sort()).toEqual(["singita-faru-faru", "singita-sasakwa"]);
+    expect(hotels.some(h => h.slug === "singita-grumeti")).toBe(false);
+    for (const [slug, country, city] of [
+      ["andbeyond-bateleur-camp", "Quênia", "Masai Mara"],
+      ["andbeyond-sossusvlei-desert-lodge", "Namíbia", "Sossusvlei"],
+    ]) {
+      const hotel = hotels.find(h => h.slug === slug)!;
+      expect([hotel.region, hotel.country, hotel.city]).toEqual(["África e Ilhas", country, city]);
+      expect(hotel.photos).toHaveLength(3);
+    }
+    expect(grumeti.find(h => h.slug === "singita-faru-faru")!.photos.map(p => p.file))
+      .toEqual(["singita-faru-faru-2.webp", "singita-faru-faru-3.webp"]);
   });
   it("preserva a localização oficial e informa a mudança de nome do Il Sereno", () => {
     const address = hotels.find(h => h.slug === "address-downtown")!;

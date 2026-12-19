@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 312 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 316 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3560,6 +3560,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Um refúgio de jardins nativos e arte africana no coração da Cidade do Ouro
 - Contexto: Atrás dos portões de Sandhurst, o bairro residencial mais cobiçado de Joanesburgo, o ruído da metrópole se dissolve em jardins nativos, espelhos d'água e lareiras acesas. O Saxon é um esconderijo de poucas e amplas suítes, onde a arte africana conversa com influências asiáticas e o serviço tem a discrição das grandes casas. Aqui a suíte que leva o nome de Nelson Mandela é lenda, e a alta…
 
+### &Beyond Sossusvlei Desert Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-sossusvlei-desert-lodge
+- Localização: Sossusvlei, Namíbia · África e Ilhas
+- Perfil: Natureza e safári · Pedra, vidro e estrelas na imensidão do deserto do Namibe
+- Contexto: O Sossusvlei Desert Lodge se desenha com as mesmas linhas da paisagem que o cerca. Pedra, vidro e aço aproximam os ambientes das montanhas e das planícies do Namibe, enquanto a luz atravessa os quartos e muda a cor do horizonte. À noite, o olhar deixa as dunas e encontra o céu: a arquitetura também foi pensada para esse encontro silencioso.
+
+### &Beyond Bateleur Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-bateleur-camp
+- Localização: Masai Mara, Quênia · África e Ilhas
+- Perfil: Natureza e safári · O horizonte do Mara, entre tendas clássicas e a sombra da floresta
+- Contexto: Na borda ocidental do Masai Mara, o Bateleur Camp aproxima o safári de uma casa cheia de histórias. Antiguidades, madeira e objetos produzidos por artesãos Maasai compõem ambientes que se abrem para as planícies. A paisagem acompanha o café, o descanso na varanda e as conversas junto ao fogo: uma maneira de viver o Mara sem separar a natureza da elegância.
+
 ### Six Senses Zil Pasyon
 - URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-zil-pasyon
 - Localização: Ilha Félicité, Seychelles · África e Ilhas
@@ -3572,6 +3584,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Ilha · Entre o granito e o Índico, vilas voltadas para Petite Anse
 - Contexto: Na encosta tropical que acompanha Petite Anse, o Four Seasons Resort Seychelles distribui suas vilas entre vegetação, granito e vistas do Oceano Índico. A paisagem orienta a experiência: piscinas privativas prolongam o tempo ao ar livre, o spa ocupa o alto da colina e a praia convida a alternar mergulhos com refeições sobre a areia.
 - Informação importante: A Royal Suite de três quartos foi recentemente renovada, conforme informado pelo hotel.
+
+### Singita Faru Faru Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-faru-faru
+- Localização: Grumeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Luz natural e encontros com a vida selvagem junto ao rio Grumeti
+- Contexto: Faru Faru aproxima a estada do rio Grumeti e da vegetação que acompanha suas margens. Tons terrosos, madeira e espaços abertos dão ao lodge uma expressão contemporânea, mais informal que a de uma casa clássica de safári. A luz entra sem cerimônia, e os animais que circulam pelo entorno lembram que o horizonte não é um cenário imóvel.
+
+### Singita Sasakwa Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-sasakwa
+- Localização: Grumeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Uma casa de horizonte aberto sobre as planícies do Serengeti
+- Contexto: Em Sasakwa, a vastidão do Serengeti encontra a intimidade de uma casa de campo. Gramados, portas altas e varandas acompanham a paisagem, enquanto livros, fotografias e objetos ocupam salões de inspiração clássica. Os cottages criam espaços de recolhimento entre os safáris, sem perder de vista o motivo da viagem: a vida que se move pelas planícies de Grumeti.
 
 ### Four Seasons Safari Lodge Serengeti
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-safari-lodge-serengeti
