@@ -20,7 +20,6 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import { supabase } from "@/integrations/supabase/client";
 import { CONTACT } from "@/lib/types";
 import { toast } from "sonner";
 import { RTL_LANGS } from "@/i18n/config";
@@ -157,20 +156,25 @@ export const WhatsAppLeadGate = () => {
 
     const d = parsed.data;
 
-    const { error } = await supabase.from("travel_leads").insert({
-      name: d.name,
-      email: d.email,
-      phone: d.phone,
-      interest: d.interest,
-      travel_when: d.travelWhen,
-      travelers: d.travelers,
-      budget: d.budget,
-      notes: d.notes || null,
-      source_page: window.location.pathname,
-      context_type: `[${lang}] ${document.title}`.slice(0, 120),
-    });
+    try {
+      const { supabase } = await import("@/integrations/supabase/client");
+      const { error } = await supabase.from("travel_leads").insert({
+        name: d.name,
+        email: d.email,
+        phone: d.phone,
+        interest: d.interest,
+        travel_when: d.travelWhen,
+        travelers: d.travelers,
+        budget: d.budget,
+        notes: d.notes || null,
+        source_page: window.location.pathname,
+        context_type: `[${lang}] ${document.title}`.slice(0, 120),
+      });
 
-    if (error) {
+      if (error) {
+        toast.error(copy.toastError);
+      }
+    } catch {
       toast.error(copy.toastError);
     }
 

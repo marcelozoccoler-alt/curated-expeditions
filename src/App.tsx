@@ -100,8 +100,7 @@ const GrupoTurquiaMaio2027 = lazy(() => import("./pages/GrupoTurquiaMaio2027"));
 const GrupoCaucasoMaio2027 = lazy(() => import("./pages/GrupoCaucasoMaio2027"));
 const GrupoAfricaDoSulMaio2027 = lazy(() => import("./pages/GrupoAfricaDoSulMaio2027"));
 const GrupoChinaCoreia2027 = lazy(() => import("./pages/GrupoChinaCoreia2027"));
-const GrupoGuiaPage = lazy(() => import("./components/GrupoGuiaPage"));
-import { GRUPOS_LOTE } from "./lib/gruposLote";
+const GrupoLotePage = lazy(() => import("./components/GrupoLotePage"));
 const GrupoEscandinavia2027 = lazy(() => import("./pages/GrupoEscandinavia2027"));
 const GrupoIlhaPascoa2027 = lazy(() => import("./pages/GrupoIlhaPascoa2027"));
 const GrupoSingapuraTailandia2027 = lazy(() => import("./pages/GrupoSingapuraTailandia2027"));
@@ -226,7 +225,7 @@ const App = () => (
             <Route path="/grupos/caucaso-maio-2027" element={<GrupoCaucasoMaio2027 />} />
             <Route path="/grupos/africa-do-sul-maio-2027" element={<GrupoAfricaDoSulMaio2027 />} />
             <Route path="/grupos/china-coreia-junho-2027" element={<GrupoChinaCoreia2027 />} />
-            {GRUPOS_LOTE.map((g) => <Route key={g.slug} path={`/grupos/${g.slug}`} element={<GrupoGuiaPage g={g} />} />)}
+            <Route path="/grupos/*" element={<GrupoLotePage />} />
         <Route path="/grupos/mexico-2026" element={<GrupoMexico2026 />} />
         <Route path="/grupos/africa-do-sul-reveillon-2027" element={<GrupoAfricaDoSulReveillon2027 />} />
         <Route path="/grupos/africa-do-sul-reveillon-cape-town-2027" element={<GrupoAfricaDoSulReveillonCapeTown2027 />} />
