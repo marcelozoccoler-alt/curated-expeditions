@@ -20472,5 +20472,60 @@
     "credit": "Adriaan Louw"
    }
   ]
+ },
+ {
+  "slug": "singita-ebony",
+  "name": "Singita Ebony Lodge",
+  "country": "África do Sul",
+  "city": "Sabi Sand",
+  "region": "África e Ilhas",
+  "types": [
+   "natureza-safari"
+  ],
+  "subtitle": "Decks suspensos e suítes abertas para a mata às margens do rio Sand",
+  "intro": "Ebony se acomoda à vegetação ribeirinha como uma casa que aprendeu a escutar a paisagem. Madeira, lona e vidro aproximam os ambientes da mata, enquanto passarelas e decks acompanham o movimento do rio. A atmosfera combina a memória do safári clássico com uma leitura contemporânea, feita de luz natural, arte africana e espaços generosos de convivência.",
+  "lugar": [
+   "O lodge fica em Sabi Sand, na África do Sul, junto ao rio Sand. A mata ciliar e as margens abertas desenham vistas distintas ao longo do dia. A reserva é conhecida pela presença de grandes mamíferos e por encontros com leopardos, mas nenhum avistamento pode ser garantido: os animais seguem seu próprio ritmo.",
+   "A chegada pode ser organizada por voo até a pista de Singita Sabi Sand. O site oficial informa cerca de uma hora de voo desde Joanesburgo e trinta minutos desde Nelspruit; por estrada, o percurso desde Joanesburgo é de aproximadamente 500 quilômetros e seis horas e meia. A Create Travel coordena as conexões e a logística conforme o restante da viagem."
+  ],
+  "propriedade": [
+   {
+    "h": "Arquitetura e convivência",
+    "t": [
+     "A arquitetura original de volumes arredondados, inspirada em referências do oeste e do norte da África, convive com estruturas leves de madeira e lona. As áreas principais se abrem para o rio e a vegetação. Antiguidades, objetos da coleção da família Bailes e arte africana contemporânea acrescentam camadas à decoração, sem transformar a casa em um espaço formal."
+    ]
+   },
+   {
+    "h": "Suítes e configurações",
+    "t": [
+     "São doze suítes, cada uma com piscina privativa: seis voltadas para o rio, duas Bush Suites, duas Lewis Suites e duas Family Suites. Vidro e lona dão aos interiores uma linguagem próxima à de tendas de safári, com varandas amplas para refeições e descanso. As Family Suites reúnem quarto principal e quarto de duas camas, ambos com banheiro, além de área de estar externa.",
+     "A Ebony Villa combina as duas Family Suites com uma sala privativa adicional, piscina e deck de conexão. Não é uma propriedade independente nem duas suítes extras: trata-se de uma configuração para famílias e amigos que desejam compartilhar os espaços com maior privacidade."
+    ]
+   },
+   {
+    "h": "Mesa e bem-estar",
+    "t": [
+     "Experiências com vinhos, piscina na área principal, instalações de bem-estar e academia oferecem pausas entre as saídas. A biblioteca, a butique e a galeria complementam os ambientes da casa. Os decks privativos também permitem refeições e momentos de descanso diante da paisagem ribeirinha."
+    ]
+   },
+   {
+    "h": "Experiências e perfil da viagem",
+    "t": [
+     "Safáris em veículo, caminhadas guiadas, observação de aves e do céu noturno aproximam os hóspedes do território. A visita à unidade canina de combate à caça ilegal apresenta uma dimensão do trabalho de conservação. Crianças de todas as idades são recebidas; a participação nas atividades de campo depende da avaliação dos guias. Ebony combina com casais e famílias que procuram atmosfera de casa, contato próximo com o rio e diferentes configurações de acomodação."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "singita-ebony-1.webp",
+    "alt": "Sala de estar do Singita Ebony Lodge com lareira e teto de palha",
+    "credit": "Ross Couper"
+   },
+   {
+    "file": "singita-ebony-2.webp",
+    "alt": "Deck do Singita Ebony Lodge com vista para o rio Sand e a vegetação",
+    "credit": "Ross Couper"
+   }
+  ]
  }
 ]

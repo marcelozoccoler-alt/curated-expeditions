@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 319 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 320 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3577,6 +3577,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Sabi Sand, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Pedra, palha e madeira às margens do rio Sand
 - Contexto: Boulders deve o nome às rochas sobre as quais o rio Sand corre diante do lodge. Palha, madeira e pedra antiga acomodam a casa ao terreno, e os espaços abertos trazem a savana para perto. À noite, lareiras fundas e sofás amplos reúnem os hóspedes, num luxo silencioso feito de tons de terra e de matéria.
+
+### Singita Ebony Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-ebony
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Decks suspensos e suítes abertas para a mata às margens do rio Sand
+- Contexto: Ebony se acomoda à vegetação ribeirinha como uma casa que aprendeu a escutar a paisagem. Madeira, lona e vidro aproximam os ambientes da mata, enquanto passarelas e decks acompanham o movimento do rio. A atmosfera combina a memória do safári clássico com uma leitura contemporânea, feita de luz natural, arte africana e espaços generosos de convivência.
 
 ### &Beyond Sossusvlei Desert Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-sossusvlei-desert-lodge

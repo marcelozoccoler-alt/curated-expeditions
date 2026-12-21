@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
+export { openWhatsAppUrl, openWhatsAppMessage } from "@/lib/whatsappRuntime";
 
 const WhatsAppLeadDialog = lazy(() =>
   import("@/components/WhatsAppLeadDialog").then((module) => ({

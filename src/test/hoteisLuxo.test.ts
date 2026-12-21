@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 319 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(319);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(319);
+  it("tem 320 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(320);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(320);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 15,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 16,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -60,6 +60,12 @@ describe("Portfólio de hotéis de luxo", () => {
       expect([hotel.region, hotel.country, hotel.city]).toEqual(["África e Ilhas", "África do Sul", city]);
       expect(hotel.photos).toHaveLength(3);
     }
+  });
+  it("inclui Ebony em Sabi Sand sem contar a villa como hotel separado", () => {
+    const ebony = hotels.find(h => h.slug === "singita-ebony")!;
+    expect([ebony.country, ebony.city, ebony.region]).toEqual(["África do Sul", "Sabi Sand", "África e Ilhas"]);
+    expect(ebony.photos).toHaveLength(2);
+    expect(hotels.some(h => h.slug === "singita-ebony-villa")).toBe(false);
   });
   it("preserva a localização oficial e informa a mudança de nome do Il Sereno", () => {
     const address = hotels.find(h => h.slug === "address-downtown")!;
