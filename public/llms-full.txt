@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 320 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 322 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3596,6 +3596,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · O horizonte do Mara, entre tendas clássicas e a sombra da floresta
 - Contexto: Na borda ocidental do Masai Mara, o Bateleur Camp aproxima o safári de uma casa cheia de histórias. Antiguidades, madeira e objetos produzidos por artesãos Maasai compõem ambientes que se abrem para as planícies. A paisagem acompanha o café, o descanso na varanda e as conversas junto ao fogo: uma maneira de viver o Mara sem separar a natureza da elegância.
 
+### Singita Kwitonda Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-kwitonda
+- Localização: Parque Nacional dos Vulcões, Ruanda · África e Ilhas
+- Perfil: Natureza e safári · Pedra vulcânica, jardins e silêncio junto às florestas de Ruanda
+- Contexto: Em Kwitonda, o verde não é apenas uma vista: aproxima-se das paredes de pedra, percorre os caminhos e envolve as varandas. A arquitetura de materiais locais foi pensada para se integrar ao crescimento da vegetação. Lareiras e piscinas aquecidas oferecem uma pausa acolhedora antes e depois das caminhadas nas florestas dos vulcões, em uma viagem marcada pela natureza e pela conservação.
+
 ### Six Senses Zil Pasyon
 - URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-zil-pasyon
 - Localização: Ilha Félicité, Seychelles · África e Ilhas
@@ -3626,6 +3632,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Serengeti Central, Tanzânia · África e Ilhas
 - Perfil: Natureza e safári · Onde os elefantes vêm beber à beira da piscina e a savana não tem fim
 - Contexto: No coração do Serengeti, a terra que os maasai chamam de planícies sem fim, o lodge da Four Seasons se debruça sobre um bebedouro natural onde elefantes surgem ao longo do dia. Aqui o safári não termina quando o jipe estaciona: continua na borda infinita da piscina, no terraço do quarto, no jantar à luz de tochas. É a savana vista de perto, com a serenidade de quem tem o tempo inteiro do mundo.
+
+### Singita Pamushana Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-pamushana
+- Localização: Malilangwe, Zimbábue · África e Ilhas
+- Perfil: Natureza e safári · Decks sobre o lago e arquitetura de pedra no sudeste do Zimbábue
+- Contexto: O espelho d’água de Malilangwe acompanha a vida do Pamushana: muda de cor ao entardecer, recebe o movimento dos animais e prolonga a paisagem para além dos decks. Entre árvores que atravessam a arquitetura, pedra e palha compõem um refúgio de interiores expressivos. A viagem encontra aqui um ritmo próprio, alternando o horizonte aberto da reserva com a intimidade das suítes.
 
 ### Rosewood Doha
 - URL: https://createtravel.tur.br/hoteis-de-luxo/rosewood-doha
