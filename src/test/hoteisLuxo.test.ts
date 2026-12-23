@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 322 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(322);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(322);
+  it("tem 323 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(323);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(323);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 18,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 19,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -79,6 +79,13 @@ describe("Portfólio de hotéis de luxo", () => {
     }
     expect(hotels.some(h => h.slug === "singita-kwitonda-lounge")).toBe(false);
     expect(hotels.some(h => h.slug === "singita-kataza-house" || h.slug === "singita-malilangwe-house")).toBe(false);
+  });
+  it("conta Castleton uma única vez em Sabi Sand, sem dividir os seis chalés", () => {
+    const matches = hotels.filter(h => h.slug === "singita-castleton");
+    expect(matches).toHaveLength(1);
+    expect([matches[0].region, matches[0].country, matches[0].city]).toEqual(["África e Ilhas", "África do Sul", "Sabi Sand"]);
+    expect(matches[0].photos.map(p => p.file)).toEqual(["singita-castleton-2.webp", "singita-castleton-3.webp"]);
+    expect(hotels.filter(h => h.slug.startsWith("singita-castleton"))).toHaveLength(1);
   });
   it("preserva a localização oficial e informa a mudança de nome do Il Sereno", () => {
     const address = hotels.find(h => h.slug === "address-downtown")!;

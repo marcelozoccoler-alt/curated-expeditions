@@ -20644,5 +20644,66 @@
    "credit": "Ross Couper"
   }
  ]
-}
+},
+  {
+    "slug": "singita-castleton",
+    "name": "Singita Castleton",
+    "country": "África do Sul",
+    "city": "Sabi Sand",
+    "region": "África e Ilhas",
+    "types": [
+      "natureza-safari"
+    ],
+    "subtitle": "Uma casa de uso exclusivo entre árvores antigas e a vida selvagem de Sabi Sand",
+    "intro": "Em Castleton, o safári encontra o ritmo de uma casa de campo: a lareira reúne conversas, a mesa se estende sob a sombra das árvores e o gramado acompanha a paisagem até um ponto de água frequentado pela fauna. A casa principal de pedra e seis chalés formam um refúgio de uso exclusivo, pensado para famílias e amigos que desejam compartilhar a viagem sem abrir mão dos seus espaços de descanso.",
+    "lugar": [
+      "O Singita Castleton fica na reserva de Sabi Sand, na África do Sul, junto ao Parque Nacional Kruger. A propriedade integra uma área privada de aproximadamente 18 mil hectares, onde os safáris percorrem um território conhecido pela presença de grandes felinos. A observação depende dos movimentos naturais dos animais e nunca é garantida.",
+      "A pista da Singita fica a aproximadamente dez minutos do lodge. O site oficial informa cerca de uma hora de voo desde Joanesburgo ou trinta minutos desde Nelspruit; por estrada, o percurso desde Joanesburgo leva aproximadamente seis horas e meia, em cerca de 500 quilômetros. A Create Travel combina o acesso com as outras etapas da viagem e confirma operação, bagagem e traslados antes da reserva."
+    ],
+    "propriedade": [
+      {
+        "h": "Uma casa reservada para o seu grupo",
+        "t": [
+          "A casa principal reúne os ambientes de convivência, enquanto seis chalés independentes, com banheiro privativo, acomodam até doze hóspedes. Varandas, móveis de madeira, lareira e tecidos de atmosfera campestre mantêm o caráter acolhedor do conjunto. Castleton é apresentado como uma única propriedade de uso exclusivo: os chalés não são hotéis separados."
+        ]
+      },
+      {
+        "h": "Mesa, adega e serviço dedicado",
+        "t": [
+          "A cozinha de estilo campestre, a adega e os espaços para refeições aproximam a experiência de uma casa com serviço dedicado. A equipe inclui chef, responsável pela casa, guia e rastreador. O boma, espaço de refeições ao ar livre junto ao fogo, tem vista para o ponto de água e a paisagem da reserva. Preferências alimentares e organização das refeições são tratadas no planejamento da estadia."
+        ]
+      },
+      {
+        "h": "Bem-estar e dias ao ar livre",
+        "t": [
+          "A piscina ocupa o gramado diante da casa. Quadra de tênis, cancha de bocha, centro de exercícios e pavilhão de yoga permitem alternar os safáris com atividades na propriedade. Há espaços para massagens e possibilidade de tratamentos nos quartos; disponibilidade e condições dos serviços são confirmadas para cada viagem."
+        ]
+      },
+      {
+        "h": "Safáris, conservação e famílias",
+        "t": [
+          "Saídas em veículo aberto com guia e rastreador, caminhadas guiadas, observação de aves e do céu noturno compõem a programação possível. Experiências relacionadas à conservação e à unidade canina de combate à caça ilegal ampliam o contato com o trabalho realizado na reserva, conforme disponibilidade e organização local.",
+          "Castleton recebe crianças de todas as idades e oferece atividades adaptadas às famílias. A participação nos safáris depende da avaliação de segurança do guia; a página oficial informa idade mínima de dezesseis anos para as caminhadas na mata. A propriedade combina especialmente com famílias de várias gerações e grupos de amigos que procuram privacidade e um programa ajustado ao seu ritmo."
+        ]
+      },
+      {
+        "h": "Quando viajar e como se preparar",
+        "t": [
+          "O lodge funciona ao longo do ano. Segundo a orientação oficial, os meses secos de inverno favorecem a observação da fauna, com vegetação menos densa e animais próximos às fontes de água. As manhãs e noites podem ser frias; no verão, o calor e as chuvas mudam o cenário. A melhor escolha depende do roteiro e das prioridades dos viajantes. Antes da viagem, é importante consultar um profissional de saúde sobre os cuidados para áreas com risco de malária."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "singita-castleton-2.webp",
+        "alt": "Mesa de refeições sob uma pérgola de madeira no Singita Castleton",
+        "credit": "Ross Couper"
+      },
+      {
+        "file": "singita-castleton-3.webp",
+        "alt": "Sala do Singita Castleton com lareira de pedra, sofás e teto de madeira",
+        "credit": "Dook"
+      }
+    ]
+  }
 ]

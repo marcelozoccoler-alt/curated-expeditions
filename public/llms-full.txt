@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 322 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 323 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3577,6 +3577,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Sabi Sand, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Pedra, palha e madeira às margens do rio Sand
 - Contexto: Boulders deve o nome às rochas sobre as quais o rio Sand corre diante do lodge. Palha, madeira e pedra antiga acomodam a casa ao terreno, e os espaços abertos trazem a savana para perto. À noite, lareiras fundas e sofás amplos reúnem os hóspedes, num luxo silencioso feito de tons de terra e de matéria.
+
+### Singita Castleton
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-castleton
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Uma casa de uso exclusivo entre árvores antigas e a vida selvagem de Sabi Sand
+- Contexto: Em Castleton, o safári encontra o ritmo de uma casa de campo: a lareira reúne conversas, a mesa se estende sob a sombra das árvores e o gramado acompanha a paisagem até um ponto de água frequentado pela fauna. A casa principal de pedra e seis chalés formam um refúgio de uso exclusivo, pensado para famílias e amigos que desejam compartilhar a viagem sem abrir mão dos seus espaços de descanso.
 
 ### Singita Ebony Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-ebony
