@@ -6,7 +6,7 @@ import { LUXURY_HOTELS, hotelPath, relatedHotels } from "../lib/hoteisLuxoConten
 describe("Descoberta do portfólio de hotéis", () => {
   it("publica uma página por hotel com o contexto verificado e links internos no HTML sem JavaScript", () => {
     const pages = hotelStaticPages();
-    expect(pages).toHaveLength(324);
+    expect(pages).toHaveLength(325);
     const index = pages.find(p => p.path === "/hoteis-de-luxo")!;
     for (const hotel of LUXURY_HOTELS) {
       expect(index.body).toContain(`href="${hotelPath(hotel.slug)}"`);

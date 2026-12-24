@@ -20705,5 +20705,72 @@
         "credit": "Dook"
       }
     ]
+  },
+{
+ "slug": "singita-sabora",
+ "name": "Singita Sabora Tented Camp",
+ "country": "Tanzânia",
+ "city": "Grumeti",
+ "region": "África e Ilhas",
+ "types": [
+  "natureza-safari"
+ ],
+ "subtitle": "A vida sob a lona, com conforto contemporâneo e as planícies de Grumeti ao redor",
+ "intro": "Em Sabora, a paisagem não fica apenas do outro lado da janela: ela acompanha a varanda, o caminho entre as tendas e as conversas ao redor do fogo. Tons neutros, linhas leves e o trabalho de artesãos africanos dão forma a um acampamento contemporâneo, onde o descanso se alterna com a descoberta da vida selvagem de Grumeti.",
+ "lugar": [
+  "O Singita Sabora Tented Camp fica em Grumeti, na Tanzânia, em uma área protegida de aproximadamente 142 mil hectares ligada ao ecossistema do Serengeti. As planícies e os pontos de água próximos ao acampamento favorecem o contato com a paisagem e a observação da fauna. A Grande Migração faz parte desse ecossistema, mas seus movimentos variam: nenhum avistamento é garantido.",
+  "O acesso aéreo utiliza a pista de Singita Sasakwa, de onde os hóspedes seguem por terra até o acampamento. O site oficial informa aproximadamente uma hora em voo direto desde Arusha ou uma hora e quinze minutos desde Kilimanjaro. Horários, operação, bagagem e traslados precisam ser confirmados para cada viagem; a Create Travel organiza as conexões de acordo com o roteiro."
+ ],
+ "propriedade": [
+  {
+   "h": "Arquitetura e atmosfera",
+   "t": [
+    "A proposta combina a tradição do safári sob a lona com interiores de linhas contemporâneas e cores neutras. Peças de artesãos locais e ambientes abertos para as planícies aproximam o conforto da paisagem, sem transformar a experiência em um hotel urbano. O fogo e os espaços compartilhados são pontos de encontro entre as saídas de safári."
+   ]
+  },
+  {
+   "h": "Quartos e suítes",
+   "t": [
+    "São nove suítes em tendas, com despensa privativa, área de refeições e espaço para exercícios. Cada unidade tem deck de meditação e uma sala externa com espreguiçadeiras, voltada para a paisagem. As suítes são acomodações de uma única propriedade, não hotéis independentes."
+   ]
+  },
+  {
+   "h": "Gastronomia",
+   "t": [
+    "A Guest Deli permite escolher preparações para levar à suíte ou desfrutar em pontos de piquenique do acampamento. A despensa e a área de refeições de cada tenda ampliam a liberdade para alternar o convívio com momentos reservados. Preferências alimentares e organização das experiências devem ser informadas à equipe durante o planejamento."
+   ]
+  },
+  {
+   "h": "Bem-estar e áreas comuns",
+   "t": [
+    "O acampamento dispõe de piscina na área principal, instalações de bem-estar e exercícios e uma boutique e galeria. Os decks privativos permitem pausas para meditação e yoga ao ar livre. Tratamentos e atividades dependem de disponibilidade e condições locais. A conexão de internet pode ser lenta ou intermitente devido à localização remota."
+   ]
+  },
+  {
+   "h": "Safáris e perfil de viajante",
+   "t": [
+    "Os safáris em veículos abertos aproximam os viajantes do ecossistema de Grumeti. A observação também pode começar junto ao acampamento, próximo a dois pontos de água, sempre respeitando as orientações da equipe e os movimentos naturais da fauna.",
+    "Sabora recebe crianças com dez anos ou mais. A participação nas atividades é avaliada pelo guia conforme a segurança; caminhadas na mata têm idade mínima de dezesseis anos. A experiência combina com casais e famílias que valorizam a atmosfera de um acampamento, com espaços privativos e conforto entre as saídas."
+   ]
+  },
+  {
+   "h": "Quando viajar e cuidados",
+   "t": [
+    "O acampamento funciona ao longo do ano. A orientação oficial descreve chuvas mais prolongadas em abril e maio e manhãs e noites frias entre maio e setembro, quando roupas quentes são importantes. A escolha da época depende dos interesses da viagem e das outras etapas na Tanzânia. Grumeti está em área de risco de malária: consulte um profissional de saúde antes de viajar e confirme as exigências de entrada e vacinação atualizadas."
+   ]
   }
+ ],
+ "photos": [
+  {
+   "file": "singita-sabora-1.webp",
+   "alt": "Tenda do Singita Sabora entre árvores e flores nas planícies de Grumeti",
+   "credit": "Adriaan Louw"
+  },
+  {
+   "file": "singita-sabora-2.webp",
+   "alt": "Zebras diante de uma tenda do Singita Sabora Tented Camp",
+   "credit": "Ross Couper"
+  }
+ ]
+}
 ]

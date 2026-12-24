@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 323 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(323);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(323);
+  it("tem 324 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(324);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(324);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 19,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 20,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -36,12 +36,18 @@ describe("Portfólio de hotéis de luxo", () => {
     expect(filterHotels(hotels, { regiao: "Oceania", pais: "Austrália", cidade: "Sydney" })).toHaveLength(1);
     for (const h of filterHotels(hotels, { tipo: "praia" })) expect(h.types).toContain("praia");
   });
+  it("inclui Sabora como propriedade única em Grumeti com duas fotos oficiais", () => {
+    const sabora = hotels.filter(h => h.slug === "singita-sabora");
+    expect(sabora).toHaveLength(1);
+    expect([sabora[0].region, sabora[0].country, sabora[0].city]).toEqual(["África e Ilhas", "Tanzânia", "Grumeti"]);
+    expect(sabora[0].photos).toHaveLength(2);
+  });
   it("usa a frase fixa de orçamento no lugar do preço", () => {
     expect(HOTEL_QUOTE_LINE).toBe("Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.");
   });
   it("inclui os lodges africanos por propriedade sem tratar Grumeti como um hotel", () => {
     const grumeti = filterHotels(hotels, { regiao: "África e Ilhas", pais: "Tanzânia", cidade: "Grumeti" });
-    expect(grumeti.map(h => h.slug).sort()).toEqual(["singita-faru-faru", "singita-sasakwa"]);
+    expect(grumeti.map(h => h.slug).sort()).toEqual(["singita-faru-faru", "singita-sabora", "singita-sasakwa"]);
     expect(hotels.some(h => h.slug === "singita-grumeti")).toBe(false);
     for (const [slug, country, city] of [
       ["andbeyond-bateleur-camp", "Quênia", "Masai Mara"],

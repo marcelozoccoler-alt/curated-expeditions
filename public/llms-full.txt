@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 323 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 324 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3626,6 +3626,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Grumeti, Tanzânia · África e Ilhas
 - Perfil: Natureza e safári · Luz natural e encontros com a vida selvagem junto ao rio Grumeti
 - Contexto: Faru Faru aproxima a estada do rio Grumeti e da vegetação que acompanha suas margens. Tons terrosos, madeira e espaços abertos dão ao lodge uma expressão contemporânea, mais informal que a de uma casa clássica de safári. A luz entra sem cerimônia, e os animais que circulam pelo entorno lembram que o horizonte não é um cenário imóvel.
+
+### Singita Sabora Tented Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/singita-sabora
+- Localização: Grumeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · A vida sob a lona, com conforto contemporâneo e as planícies de Grumeti ao redor
+- Contexto: Em Sabora, a paisagem não fica apenas do outro lado da janela: ela acompanha a varanda, o caminho entre as tendas e as conversas ao redor do fogo. Tons neutros, linhas leves e o trabalho de artesãos africanos dão forma a um acampamento contemporâneo, onde o descanso se alterna com a descoberta da vida selvagem de Grumeti.
 
 ### Singita Sasakwa Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-sasakwa
