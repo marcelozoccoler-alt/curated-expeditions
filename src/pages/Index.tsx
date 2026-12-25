@@ -1,6 +1,5 @@
 import { lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 import { Header } from "@/components/Header";
@@ -65,15 +64,13 @@ const Index = () => {
         </div>
 
         {/* Scroll indicator */}
-        <motion.div
+        <div
           className="absolute bottom-8 left-1/2 -translate-x-1/2"
-          animate={{ y: [0, 10, 0] }}
-          transition={{ repeat: Infinity, duration: 2 }}
         >
-          <div className="w-6 h-10 rounded-full border-2 border-white/50 flex items-start justify-center p-2">
+          <div className="motion-safe:animate-bounce w-6 h-10 rounded-full border-2 border-white/50 flex items-start justify-center p-2">
             <div className="w-1 h-2 bg-white/80 rounded-full" />
           </div>
-        </motion.div>
+        </div>
 
       </section>
       <Suspense fallback={null}>

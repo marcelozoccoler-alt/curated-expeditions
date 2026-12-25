@@ -2,7 +2,6 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Menu, X, MessageCircle, Info, Mail, BookOpen, ChevronDown } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
 import { generateWhatsAppLink } from "@/lib/types";
 import { generateIncomingWhatsAppLink } from "@/lib/whatsappI18n";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
@@ -159,14 +158,10 @@ export const Header = () => {
                   <span>Brasil</span>
                   <ChevronDown size={14} />
                 </button>
-                <AnimatePresence>
+
                   {brasilOpen && (
-                    <motion.div
-                      initial={{ opacity: 0, y: -4 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -4 }}
-                      transition={{ duration: 0.15 }}
-                      className="absolute top-full left-0 mt-2 py-2 px-3 rounded-lg bg-background/95 backdrop-blur-md shadow-lg border border-border min-w-[10rem]"
+                    <div
+                      className="animate-in fade-in slide-in-from-top-1 duration-150 absolute top-full left-0 mt-2 py-2 px-3 rounded-lg bg-background/95 backdrop-blur-md shadow-lg border border-border min-w-[10rem]"
                     >
                       {brasilSubItems.map((item) => (
                         <Link
@@ -181,9 +176,9 @@ export const Header = () => {
                           {item.label}
                         </Link>
                       ))}
-                    </motion.div>
+                    </div>
                   )}
-                </AnimatePresence>
+
               </div>
             )}
 
@@ -208,14 +203,10 @@ export const Header = () => {
                   <span>Grupos</span>
                   <ChevronDown size={14} />
                 </button>
-                <AnimatePresence>
+
                   {gruposOpen && (
-                    <motion.div
-                      initial={{ opacity: 0, y: -4 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -4 }}
-                      transition={{ duration: 0.15 }}
-                      className="absolute top-full left-0 mt-2 py-2 px-3 rounded-lg bg-background/95 backdrop-blur-md shadow-lg border border-border min-w-[10rem]"
+                    <div
+                      className="animate-in fade-in slide-in-from-top-1 duration-150 absolute top-full left-0 mt-2 py-2 px-3 rounded-lg bg-background/95 backdrop-blur-md shadow-lg border border-border min-w-[10rem]"
                     >
                       {gruposSubItems.map((item) => (
                         <Link
@@ -230,9 +221,9 @@ export const Header = () => {
                           {item.label}
                         </Link>
                       ))}
-                    </motion.div>
+                    </div>
                   )}
-                </AnimatePresence>
+
               </div>
             )}
 
@@ -335,13 +326,10 @@ export const Header = () => {
       </div>
 
       {/* Mobile Menu */}
-      <AnimatePresence>
+
         {isOpen && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-background border-t border-border max-h-[calc(100vh-6rem)] overflow-y-auto"
+          <div
+            className="animate-in fade-in slide-in-from-top-2 duration-200 lg:hidden bg-background border-t border-border max-h-[calc(100vh-6rem)] overflow-y-auto"
           >
             <nav className="container-editorial py-6 flex flex-col gap-4">
               {allNavItems.map((item) => {
@@ -374,9 +362,9 @@ export const Header = () => {
                 <span>{ctaLabel}</span>
               </a>
             </nav>
-          </motion.div>
+          </div>
         )}
-      </AnimatePresence>
+
     </header>
   );
 };
