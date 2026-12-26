@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 26/12: etapa 9 África — Sabi Sabi Little Bush Camp; seis suítes como uma propriedade, sem duplicata, duas fotos oficiais aprovadas. Total 326→327, África e Ilhas 22→23. Ficha, duas fotos, filtros e link conferidos no computador/celular; 353 testes e build OK. Sitemap 1279 URLs e llms-full atualizados. Fontes em africa-etapa-9-fontes-conferencia.json. Sem publicação nem compra de créditos.
+
 - [x] 26/12: etapa 8 África — Sabi Sabi Selati Camp, sem duplicata, sete suítes como uma propriedade; duas fotos oficiais aprovadas. Total 325→326; África e Ilhas 21→22. Ficha e duas fotos conferidas no computador/celular; filtros África/país/cidade e link aprovados. 353 testes e build OK; sitemap 1278 URLs e llms-full atualizados. Fontes e totais em africa-etapa-8-fontes-conferencia.json. Sem publicação nem compra de créditos.
 
 - [x] 25/12: LCP home — removida dependência de animação pesada na abertura e menus, mantendo CSS animado. Entrada 585,89→457,00 KB (gzip 187,85→145,49 KB). Três cargas por versão, celular 1,6 Mbps/CPU 4x: mediana LCP H1 3,276→2,456 s. Menu mobile, WhatsApp e menus desktop conferidos; 353 testes e build OK. Sem publicação; dados reais dependem de publicar e novas visitas.

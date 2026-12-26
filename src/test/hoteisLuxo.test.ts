@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 326 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(326);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(326);
+  it("tem 327 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(327);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(327);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 22,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 23,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });

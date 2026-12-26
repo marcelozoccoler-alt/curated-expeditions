@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 326 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 327 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3571,6 +3571,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Sete suítes sob a copa das árvores, à beira do rio Sweni
 - Contexto: Sweni se esconde na mata ciliar e vive do que acontece à beira d’água. A luz filtrada pelas folhas desenha os ambientes, e uma paleta viva, inspirada em besouros, camaleões e asas de pássaros, dá ao lodge um humor próprio. É uma casa de escala contida, em que o som dos hipopótamos e das aves faz parte da estada.
+
+### Sabi Sabi Little Bush Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sabi-sabi-little-bush-camp
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Privacidade entre árvores ribeirinhas e o ritmo da natureza
+- Contexto: Entre as árvores que acompanham o leito do Msuthlu, o Little Bush Camp oferece uma relação acolhedora com a paisagem. Madeira, tecidos suaves e espaços abertos aproximam o conforto da vida ao ar livre. É um endereço para celebrar a companhia de quem viaja com você e encontrar silêncio nos intervalos do safári.
 
 ### Sabi Sabi Selati Camp
 - URL: https://createtravel.tur.br/hoteis-de-luxo/sabi-sabi-selati-camp
