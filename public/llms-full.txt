@@ -2039,7 +2039,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 325 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 326 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3571,6 +3571,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Sete suítes sob a copa das árvores, à beira do rio Sweni
 - Contexto: Sweni se esconde na mata ciliar e vive do que acontece à beira d’água. A luz filtrada pelas folhas desenha os ambientes, e uma paleta viva, inspirada em besouros, camaleões e asas de pássaros, dá ao lodge um humor próprio. É uma casa de escala contida, em que o som dos hipopótamos e das aves faz parte da estada.
+
+### Sabi Sabi Selati Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sabi-sabi-selati-camp
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Memórias ferroviárias e noites à luz de lanternas na natureza sul-africana
+- Contexto: Sob os telhados de palha do Selati, objetos antigos e lanternas contam uma história de trilhos, encontros e viagens. Do lado de fora, o leito do Msuthlu e o ponto de água devolvem o olhar à natureza. O camp combina a atmosfera dos safáris clássicos com o conforto contemporâneo, em um refúgio especialmente acolhedor para casais.
 
 ### Singita Boulders Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-boulders
