@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 327 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(327);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(327);
+  it("tem 329 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(329);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(329);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 23,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 25,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -71,6 +71,14 @@ describe("Portfólio de hotéis de luxo", () => {
       const hotel = hotels.find(h => h.slug === slug)!;
       expect([hotel.region, hotel.country, hotel.city]).toEqual(["África e Ilhas", "África do Sul", city]);
       expect(hotel.photos).toHaveLength(3);
+    }
+  });
+  it("inclui Bush Lodge e River Lodge uma única vez em Sabi Sand", () => {
+    for (const slug of ["sabi-sabi-bush-lodge", "lion-sands-river-lodge"]) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches).toHaveLength(1);
+      expect([matches[0].region, matches[0].country, matches[0].city]).toEqual(["África e Ilhas", "África do Sul", "Sabi Sand"]);
+      expect(matches[0].photos).toHaveLength(2);
     }
   });
   it("inclui Ebony em Sabi Sand sem contar a villa como hotel separado", () => {

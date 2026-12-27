@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 27/12: etapa 10 África — Sabi Sabi Bush Lodge e Lion Sands River Lodge, ambos em Sabi Sand, sem duplicatas e com duas fotos oficiais por propriedade. Total 327→329; África e Ilhas 23→25; África do Sul 12→14; Sabi Sand 5→7. Quatro fotos aprovadas e carregadas na prévia; fichas conferidas no computador, filtros e navegação conferidos no celular. 354 testes e build OK; sitemap 1281 URLs e llms-full atualizados. Fontes e totais em africa-etapa-10-fontes-conferencia.json. Sem publicação nem compra de créditos.
+
 - [x] 26/12: etapa 9 África — Sabi Sabi Little Bush Camp; seis suítes como uma propriedade, sem duplicata, duas fotos oficiais aprovadas. Total 326→327, África e Ilhas 22→23. Ficha, duas fotos, filtros e link conferidos no computador/celular; 353 testes e build OK. Sitemap 1279 URLs e llms-full atualizados. Fontes em africa-etapa-9-fontes-conferencia.json. Sem publicação nem compra de créditos.
 
 - [x] 26/12: etapa 8 África — Sabi Sabi Selati Camp, sem duplicata, sete suítes como uma propriedade; duas fotos oficiais aprovadas. Total 325→326; África e Ilhas 21→22. Ficha e duas fotos conferidas no computador/celular; filtros África/país/cidade e link aprovados. 353 testes e build OK; sitemap 1278 URLs e llms-full atualizados. Fontes e totais em africa-etapa-8-fontes-conferencia.json. Sem publicação nem compra de créditos.
