@@ -15,6 +15,7 @@ import {
   Compass,
 } from "lucide-react";
 import { Header } from "@/components/Header";
+import { isPublishedGroupDeparture } from "@/lib/groupPublication";
 import { GRUPOS_LOTE } from "@/lib/gruposLote";
 import { Footer } from "@/components/Footer";
 import { BrasilPortfolioSpotlight } from "@/components/BrasilPortfolioSpotlight";
@@ -25,35 +26,8 @@ import { FAQSection } from "@/components/FAQSection";
 import { CONTACT, generateWhatsAppLink } from "@/lib/types";
 import grupoGreciaImg from "@/assets/grupo-grecia-2026.jpg";
 import grupoMarrocosImg from "@/assets/grupo-marrocos-2026.jpg";
-import grupoPatagoniaImg from "@/assets/grupo-patagonia-chilena-2026.jpg";
-import grupoEquadorImg from "@/assets/grupo-equador-galapagos-2026.jpg";
-import grupoTailandiaImg from "@/assets/grupo-tailandia-2026.jpg";
-import grupoCroaciaImg from "@/assets/grupo-croacia-balcas-2026.jpg";
-import grupoAfricaImg from "@/assets/grupo-africa-do-sul-2026.jpg";
-import grupoEgitoImg from "@/assets/grupo-egito-2026.jpg";
-import grupoIslandiaImg from "@/assets/grupo-islandia-2026.jpg";
-import grupoCoreiaJapaoImg from "@/assets/grupo-coreia-japao-2026.jpg";
-import grupoSulItaliaImg from "@/assets/grupo-sul-italia-2026.jpg";
-import grupoJordaniaImg from "@/assets/grupo-jordania-2026.jpg";
 import grupoNepalButaoImg from "@/assets/grupo-nepal-butao-2027.jpg";
 import grupoVietnaLaosCambojaImg from "@/assets/grupo-vietna-laos-camboja-2027.jpg";
-import grupoMexicoImg from "@/assets/grupo-mexico-2026.jpg";
-import grupoAfricaReveillonImg from "@/assets/grupo-africa-do-sul-reveillon-2027.jpg";
-import grupoAfricaDoSulReveillonCapeTownImg from "@/assets/grupo-africa-do-sul-reveillon-cape-town-2027.jpg";
-import grupoTurquiaReveillonImg from "@/assets/grupo-turquia-reveillon-2027.jpg";
-import grupoAfricaPrimaveraImg from "@/assets/grupo-africa-do-sul-primavera-2026.jpg";
-import grupoTurquia2026Img from "@/assets/grupo-turquia-2026.jpg";
-import grupoColombiaImg from "@/assets/grupo-colombia-2026.jpg";
-import grupoBeneluxImg from "@/assets/grupo-benelux-2026.jpg";
-import grupoBalcasAutenticosImg from "@/assets/grupo-balcas-autenticos-2026.jpg";
-import grupoAfricaDoSulOutubroImg from "@/assets/grupo-africa-do-sul-outubro-2026.jpg";
-import grupoPortugalAldeiasImg from "@/assets/grupo-portugal-aldeias-2026.jpg";
-import grupoSulItaliaOutubroImg from "@/assets/grupo-sul-italia-outubro-2026.jpg";
-import grupoChinaImg from "@/assets/grupo-china-2026.jpg";
-import grupoSuicaNorteItaliaImg from "@/assets/grupo-suica-norte-italia-2026.jpg";
-import grupoPortugalNorteSulImg from "@/assets/grupo-portugal-norte-sul-2026.jpg";
-import grupoChileCarreteraImg from "@/assets/grupo-chile-carretera-austral-2026.jpg";
-import grupoEuropaLesteTurquiaImg from "@/assets/grupo-europa-leste-turquia-2026.jpg";
 import grupoEquadorGalapagosCarnavalImg from "@/assets/grupo-equador-galapagos-carnaval-2027.jpg";
 import grupoIndiaSriLankaHoliImg from "@/assets/grupo-india-sri-lanka-holi-2027.jpg";
 import grupoCoreiaJapaoCerejeirasImg from "@/assets/grupo-coreia-japao-cerejeiras-2027.jpg";
@@ -76,8 +50,6 @@ import grupoBalticoImg from "@/assets/grupo-baltico-2027.jpg";
 import grupoEscandinaviaMaioImg from "@/assets/grupo-escandinavia-maio-2027.jpg";
 import grupoPoloniaTchequiaImg from "@/assets/grupo-polonia-tchequia-2027.jpg";
 import grupoSuicaCarnavalImg from "@/assets/grupo-suica-carnaval-2027.jpg";
-import grupoMendoza29Img from "@/assets/grupo-mendoza-reveillon-29-dezembro.jpg";
-import grupoMendoza30Img from "@/assets/grupo-mendoza-reveillon-30-dezembro.jpg";
 import grupoTurquiaJunhoImg from "@/assets/grupo-turquia-junho-2027.jpg";
 import grupoPortugalMaioImg from "@/assets/grupo-portugal-maio-2027.jpg";
 import grupoAfricaDoSulCarnavalImg from "@/assets/grupo-africa-do-sul-carnaval-2027.jpg";
@@ -194,26 +166,6 @@ const RAW_DEPARTURES = [
     status: "Saída confirmada",
   },
   {
-    href: "/grupos/mendoza-reveillon-29-dezembro-2026",
-    img: grupoMendoza29Img,
-    tag: "29/12/2026 a 03/01/2027 · 6 dias · Réveillon",
-    title: "Réveillon em Mendoza",
-    subtitle: "Mendoza · Alta Montanha · Vale do Uco · Maipú",
-    desc: "Vinícolas premiadas, aula de empanadas, Alta Montanha com almoço crioulo e festa de Réveillon no Ahijuna. Voos GOL e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 2.798 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/mendoza-reveillon-30-dezembro-2026",
-    img: grupoMendoza30Img,
-    tag: "30/12/2026 a 04/01/2027 · 6 dias · Réveillon",
-    title: "Mendoza · Réveillon aos pés dos Andes",
-    subtitle: "Mendoza · Alta Montanha · Vale do Uco · Maipú",
-    desc: "Degustações no Vale do Uco, Cerro Aconcágua, almoço crioulo na cordilheira e Réveillon com jantar e show. Voos LATAM e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 2.578 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
     href: "/grupos/suica-carnaval-2027",
     img: grupoSuicaCarnavalImg,
     tag: "03 a 15/02/2027 · 13 dias",
@@ -294,136 +246,6 @@ const RAW_DEPARTURES = [
     status: "Saída confirmada",
   },
   {
-    href: "/grupos/jordania-2026",
-    img: grupoJordaniaImg,
-    tag: "09 a 19/09/2026 · 11 dias",
-    title: "Jordânia Completa",
-    subtitle: "Amã · Jerash · Petra · Wadi Rum · Aqaba · Mar Morto",
-    desc: "Petra rosa, noite beduína em Wadi Rum, snorkel em Aqaba, o sítio do batismo no Rio Jordão e o banho mais singular do planeta. Voos Ethiopian e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 4.173 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/africa-do-sul-2026",
-    img: grupoAfricaImg,
-    tag: "07 a 15/09/2026 · 9 dias",
-    title: "África do Sul",
-    subtitle: "Johanesburgo · Soweto · Kruger · Cape Town",
-    desc: "Safári em reserva privada no Kruger, Soweto e o legado de Mandela, Table Mountain e o Cabo da Boa Esperança. Voos South African Airways e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 5.298 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/egito-2026",
-    img: grupoEgitoImg,
-    tag: "29/09 a 12/10/2026 · 14 dias",
-    title: "Egito",
-    subtitle: "Cairo · GEM · Luxor · Cruzeiro pelo Nilo · Sharm El Sheikh",
-    desc: "Pirâmides de Gizé, o novíssimo Grande Museu Egípcio, cruzeiro pelo Nilo até Assuã e descanso no Mar Vermelho. Voos Turkish Airlines e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 4.598 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/coreia-japao-2026",
-    img: grupoCoreiaJapaoImg,
-    tag: "13 a 27/10/2026 · 15 dias",
-    title: "Coreia & Japão",
-    subtitle: "Seul · DMZ · Osaka · Kyoto · Hakone · Tóquio",
-    desc: "Outono em sua melhor forma: palácios de Seul, a Zona Desmilitarizada, Fushimi Inari, Monte Fuji e Tóquio. Voos Turkish Airlines e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 8.998 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/sul-italia-2026",
-    img: grupoSulItaliaImg,
-    tag: "27/10 a 07/11/2026 · 12 dias",
-    title: "Sul da Itália",
-    subtitle: "Sorrento · Amalfi · Pompeia · Matera · Bari · Alberobello · Lecce",
-    desc: "Outono italiano: Costa Amalfitana, Sassi de Matera, trulli da Puglia e o encontro do Adriático com o Jônico em Santa Maria di Leuca. Voos ITA Airways e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.757 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/islandia-2026",
-    img: grupoIslandiaImg,
-    tag: "12 a 22/11/2026 · 11 dias",
-    title: "Islândia · Aurora Boreal",
-    subtitle: "Reykjavík · Círculo Dourado · Jökulsárlón · Blue Lagoon",
-    desc: "Caça à aurora boreal, Crystal Ice Cave em Vatnajökull, costa sul e cruzeiro noturno em Reykjavík. Voos Lufthansa e guia desde o Brasil.",
-    fromPrice: "A partir de € 5.996 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/tailandia-2026",
-    img: grupoTailandiaImg,
-    tag: "12 a 26/11/2026 · 15 dias",
-    title: "Tailândia · Festival das Lanternas",
-    subtitle: "Phuket · Phi Phi · Bangkok · Ayutthaya · Sukhothai · Chiang Mai",
-    desc: "Praias do Mar de Andaman, templos milenares e a noite mágica do Yi Peng em Chiang Mai. Voos Emirates e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 5.978 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/equador-galapagos-2026",
-    img: grupoEquadorImg,
-    tag: "12 a 22/10/2026 · 11 dias",
-    title: "Equador & Galápagos",
-    subtitle: "Quito · Cotopaxi · Galápagos · Guayaquil",
-    desc: "Dos Andes ao Pacífico: tartarugas gigantes, iguanas marinhas e a Avenida dos Vulcões com voos LATAM e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 3.997 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/croacia-balcas-2026",
-    img: grupoCroaciaImg,
-    tag: "11 a 22/10/2026 · 12 dias",
-    title: "Croácia, Bósnia & Montenegro",
-    subtitle: "Zagreb · Plitvice · Split · Hvar · Mostar · Dubrovnik · Kotor",
-    desc: "Outono dourado nos Bálcãs: lagos da UNESCO, muralhas medievais e o único fiorde do Mediterrâneo, com voos Turkish e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.338 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/patagonia-chilena-2026",
-    img: grupoPatagoniaImg,
-    tag: "04 a 11/10/2026 · 8 dias",
-    title: "Patagônia Chilena",
-    subtitle: "Santiago · Punta Arenas · Torres del Paine · Glaciares",
-    desc: "Primavera no fim do mundo: granito, gelo e estepes patagônicas com voos LATAM e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 3.498 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/grecia-2026",
-    img: grupoGreciaImg,
-    tag: "27/09 a 09/10/2026 · 13 dias",
-    title: "Grécia Eterna",
-    subtitle: "Atenas · Delfos · Meteora · Santorini · Mykonos",
-    desc: "Entre deuses, ilhas e história. Voos Iberia via Madri, hotéis 1ª categoria e guia acompanhante desde São Paulo.",
-    fromPrice: "A partir de € 4.998 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/mexico-2026",
-    img: grupoMexicoImg,
-    tag: "12 a 22/11/2026 · 11 dias",
-    title: "México · Cidades históricas e Pacífico",
-    subtitle: "Cidade do México · Teotihuacán · San Miguel · Guanajuato · Guadalajara · Puerto Vallarta",
-    desc: "Centro histórico, Teotihuacán, cidades coloniais Patrimônio UNESCO, mariachi em Guadalajara e Puerto Vallarta All Inclusive. Voos Aeroméxico e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 4.398 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/marrocos-2026",
-    img: grupoMarrocosImg,
-    tag: "18 a 26/11/2026 · 9 dias",
-    title: "Marrocos Imperial",
-    subtitle: "Rabat · Chefchaouen · Fez · Saara · Marrakech",
-    desc: "Cidades imperiais, a cidade azul e uma noite nas dunas de Erg Chebbi. Curadoria autoral Create Travel com guia desde o Brasil.",
-    fromPrice: "A partir de R$ 18.295 por pessoa (apto duplo)",
-    status: "Vagas limitadas",
-  },
-  {
     href: "/grupos/nepal-butao-2027",
     img: grupoNepalButaoImg,
     tag: "01 a 15/02/2027 · 15 dias · Carnaval",
@@ -441,166 +263,6 @@ const RAW_DEPARTURES = [
     subtitle: "Hanói · Halong · Luang Prabang · Angkor · Hoi An · Hue · Saigon",
     desc: "Carnaval 2027 no Sudeste Asiático: cruzeiro em Halong, Tak Bat em Luang Prabang, templos de Angkor e lanternas de Hoi An. Voos Turkish e guia desde o Brasil.",
     fromPrice: "A partir de US$ 6.798 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/africa-do-sul-reveillon-2027",
-    img: grupoAfricaReveillonImg,
-    tag: "28/12/2026 a 05/01/2027 · 9 dias · Réveillon",
-    title: "África do Sul · Réveillon 2027",
-    subtitle: "Johanesburgo · Soweto · Kruger · Cape Town",
-    desc: "Virada do ano em reserva privada no Kruger, Soweto e o legado de Mandela, Table Mountain e o Cabo da Boa Esperança. Voos South African Airways e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 5.487 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/africa-do-sul-reveillon-cape-town-2027",
-    img: grupoAfricaDoSulReveillonCapeTownImg,
-    tag: "26/12/2026 a 04/01/2027 · 10 dias · Réveillon",
-    title: "África do Sul · Réveillon 2027 — Cape Town + Pilanesberg",
-    subtitle: "Cidade do Cabo · Table Mountain · Vinhedos · Pilanesberg · Joanesburgo",
-    desc: "10 dias na África do Sul com Réveillon em Cape Town, Table Mountain Fast Track, Cape Point, vinhedos com degustações, safáris no Pilanesberg livre de malária e Museu do Apartheid. Voos South African Airways e coordenador desde o Brasil.",
-    fromPrice: "A partir de US$ 4.877 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/turquia-reveillon-2027",
-    img: grupoTurquiaReveillonImg,
-    tag: "28/12/2026 a 09/01/2027 · 13 dias · Réveillon",
-    title: "Turquia · Réveillon 2027",
-    subtitle: "Istambul · Ancara · Capadócia · Pamukkale · Éfeso · Kusadasi · Bursa",
-    desc: "Virada do ano em Istambul, Capadócia no inverno com balões ao amanhecer, piscinas brancas de Pamukkale e ruínas de Éfeso. Voos Turkish Airlines e guia desde o Brasil.",
-    fromPrice: "A partir de € 3.998 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/africa-do-sul-primavera-2026",
-    img: grupoAfricaPrimaveraImg,
-    tag: "16 a 24/11/2026 · 9 dias",
-    title: "África do Sul · Primavera",
-    subtitle: "Johanesburgo · Soweto · Pilanesberg · Pretória · Cape Town",
-    desc: "Safári no Pilanesberg (área livre de malária) em lodge 5 estrelas Shepherd's Tree, Soweto, Pretória, Table Mountain e Cabo da Boa Esperança. Voos South African Airways e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 4.998 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/turquia-2026",
-    img: grupoTurquia2026Img,
-    tag: "21/10 a 01/11/2026 · 12 dias",
-    title: "Turquia Dourada · Outono",
-    subtitle: "Istambul · Ancara · Capadócia · Pamukkale · Éfeso · Kusadasi · Bursa",
-    desc: "Outono cinematográfico: cúpulas e Bósforo em Istambul, balões na Capadócia, piscinas brancas de Pamukkale e ruínas de Éfeso. Voos Turkish Airlines e guia desde o Brasil.",
-    fromPrice: "A partir de € 3.698 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/colombia-2026",
-    img: grupoColombiaImg,
-    tag: "13 a 22/10/2026 · 10 dias",
-    title: "Colômbia · Entre montanhas e Caribe",
-    subtitle: "Bogotá · Zipaquirá · Villa de Leyva · Ráquira · Cartagena",
-    desc: "Catedral de Sal de Zipaquirá, Villa de Leyva colonial, Cartagena das Índias amuralhada e a alegria da Chiva Rumbera. Voos LATAM e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 2.698 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/benelux-2026",
-    img: grupoBeneluxImg,
-    tag: "13 a 23/10/2026 · 11 dias",
-    title: "Países Baixos, Bélgica & Luxemburgo",
-    subtitle: "Amsterdã · Giethoorn · Roterdã · Kinderdijk · Bruges · Gante · Bruxelas · Luxemburgo",
-    desc: "Grand Tour do Benelux no outono: canais de Amsterdã, vila de Giethoorn, moinhos de Kinderdijk, cervejaria trapista e Grand Place. Voos Iberia e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.989 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/balcas-autenticos-2026",
-    img: grupoBalcasAutenticosImg,
-    tag: "13 a 25/10/2026 · 13 dias",
-    title: "Bálcãs Autênticos · Albânia, Kosovo & Macedônia do Norte",
-    subtitle: "Krujë · Prizren · Dečani · Skopje · Ohrid · Berat · Gjirokastër · Butrint · Tirana",
-    desc: "Outono dourado nos Bálcãs mais autênticos: cidadela de Skanderbeg, Mosteiro de Dečani (UNESCO), Lago de Ohrid, Berat e Gjirokastër, Riviera Albanesa e Butrint. Voos ITA Airways e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.759 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/europa-do-leste-turquia-2026",
-    img: grupoEuropaLesteTurquiaImg,
-    tag: "02 a 16/10/2026 · 15 dias",
-    title: "Europa do Leste & Turquia",
-    subtitle: "Budapeste · Viena · Praga · Istambul",
-    desc: "Grupo exclusivo de até 12 pessoas por quatro capitais icónicas: cruzeiro pelo Danúbio, concerto clássico em Schönbrunn, jantar medieval em Praga e o encontro entre Europa e Ásia. Voos Turkish Airlines.",
-    fromPrice: "A partir de R$ 24.935 por pessoa (apto duplo)",
-    status: "Lote esgotado",
-  },
-  {
-    href: "/grupos/africa-do-sul-outubro-2026",
-    img: grupoAfricaDoSulOutubroImg,
-    tag: "12 a 20/10/2026 · 9 dias",
-    title: "África do Sul · Kruger & Cape Town",
-    subtitle: "Johanesburgo · Soweto · Blyde River Canyon · Kruger · Cape Town",
-    desc: "Safári em reserva privada no Mdluli Safari Lodge, Soweto e legado de Mandela, Blyde River Canyon, Table Mountain e Cabo da Boa Esperança. Voos South African Airways e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 4.998 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/portugal-aldeias-historicas-2026",
-    img: grupoPortugalAldeiasImg,
-    tag: "12 a 22/10/2026 · 11 dias",
-    title: "Portugal com Aldeias Históricas",
-    subtitle: "Fátima · Piódão · Marvão · Monsanto · Belmonte · Sortelha · Almeida · Guarda · Trancoso · Viseu · Coimbra · Lisboa",
-    desc: "Procissão das Velas em Fátima no dia 13/10, 12 Aldeias Históricas medievais, vinhos do Dão e Belém. Voos TAP Air Portugal e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.149 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/sul-italia-outubro-2026",
-    img: grupoSulItaliaOutubroImg,
-    tag: "11 a 22/10/2026 · 12 dias",
-    title: "Sul da Itália · Outono",
-    subtitle: "Sorrento · Positano · Amalfi · Pompeia · Matera · Alberobello · Bari · Polignano · Lecce · Otranto · Santa Maria di Leuca",
-    desc: "Outono italiano: Costa Amalfitana, Sassi de Matera, trulli da Puglia e o encontro do Adriático com o Jônico em Santa Maria di Leuca. Voos ITA Airways e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.757 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/china-2026",
-    img: grupoChinaImg,
-    tag: "08 a 21/10/2026 · 14 dias",
-    title: "China Dourada · Outono",
-    subtitle: "Beijing · Grande Muralha · Xi'an · Zhangjiajie · Shanghai",
-    desc: "Cidade Proibida, Grande Muralha, Guerreiros de Terracota, Zhangjiajie (cenário de Avatar) e Shanghai futurista. Voos Ethiopian Airlines e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 5.998 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/suica-norte-italia-2026",
-    img: grupoSuicaNorteItaliaImg,
-    tag: "01 a 13/10/2026 · 13 dias",
-    title: "Suíça & Norte da Itália · Outono",
-    subtitle: "Zurique · Lucerna · Titlis · Jungfrau · Glacier Express · Como · Cinque Terre · Piemonte · Milão",
-    desc: "Alpes dourados, Lindt em Zurique, Glacier Express até St. Moritz, Lago de Como, Riviera Italiana, vinhos do Piemonte e Milão. Voos TAP Air Portugal e guia desde o Brasil.",
-    fromPrice: "A partir de € 6.498 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/portugal-norte-sul-2026",
-    img: grupoPortugalNorteSulImg,
-    tag: "28/09 a 11/10/2026 · 14 dias",
-    title: "Portugal de Norte a Sul · Outono",
-    subtitle: "Porto · Aveiro · Braga · Douro · Serra da Estrela · Fátima · Óbidos · Lisboa · Sintra · Évora · Algarve",
-    desc: "Do Porto ao Algarve no auge do outono: cruzeiro no Douro, queijos da Serra, ginjinha em Óbidos, palácios de Sintra, Évora e praias douradas. Voos Iberia e guia desde o Brasil.",
-    fromPrice: "A partir de € 4.498 por pessoa (apto duplo)",
-    status: "Saída confirmada",
-  },
-  {
-    href: "/grupos/chile-carretera-austral-2026",
-    img: grupoChileCarreteraImg,
-    tag: "28/09 a 05/10/2026 · 8 dias",
-    title: "Chile com Carretera Austral · Primavera",
-    subtitle: "Santiago · Balmaceda · Carretera Austral · Capelas de Mármore · Glaciar San Rafael · Enseada Pérez",
-    desc: "Primavera patagônica: a rota mais cênica do Chile, navegação às Capelas de Mármore, Glaciar San Rafael, cordeiro ao Palo e termas naturais. Voos LATAM e guia desde o Brasil.",
-    fromPrice: "A partir de US$ 3.396 por pessoa (apto duplo)",
     status: "Saída confirmada",
   },
   {
@@ -824,16 +486,6 @@ const RAW_DEPARTURES = [
     status: "Saída confirmada",
   },
   {
-    href: "/grupos/laponia-natal-reveillon-2027",
-    img: `https://id-preview--42652cab-79cf-4f24-aaf7-366f68e48196.lovable.app${grupoLaponiaSignatureImg.url}`,
-    tag: "21/12/2026 a 02/01/2027 · 13 dias · Create Signature",
-    title: "Lapônia · Natal Branco & Réveillon em Oslo",
-    subtitle: "Helsinque · Rovaniemi · Kemi · Tromsø · Oslo",
-    desc: "Natal na Lapônia, Réveillon em Oslo, quebra-gelo, snowmobile, cultura Sami, trenós e duas buscas pela aurora boreal, com guia brasileiro.",
-    fromPrice: "Valor sob consulta",
-    status: "Saída confirmada",
-  },
-  {
     href: "/grupos/laponia-circulo-polar-2027",
     img: `https://id-preview--42652cab-79cf-4f24-aaf7-366f68e48196.lovable.app${grupoLaponiaSignatureImg.url}`,
     tag: "25/03 a 06/04/2027 · 13 dias · Create Signature",
@@ -876,7 +528,7 @@ export const DEPARTURES = RAW_DEPARTURES
   .filter((d) => {
     const today = new Date();
     today.setHours(0, 0, 0, 0);
-    return d.departureDate >= today;
+    return isPublishedGroupDeparture(d.departureDate) && d.departureDate >= today;
   })
   .sort((a, b) => a.departureDate.getTime() - b.departureDate.getTime());
 
@@ -1169,7 +821,7 @@ const EmbarqueComACreate = () => {
         ogImage={grupoGreciaImg}
         ogType="website"
         jsonLd={[jsonLd, faqJsonLd]}
-        keywords="viagem em grupo com guia do Brasil, grupos acompanhados, viagem em grupo internacional, saídas em grupo 2026, viagem em grupo em português, Create Travel grupos"
+        keywords="viagem em grupo com guia do Brasil, grupos acompanhados, viagem em grupo internacional, saídas em grupo 2027, viagem em grupo em português, Create Travel grupos"
       />
       <Header />
       <div className="pt-24">
@@ -1206,7 +858,7 @@ const EmbarqueComACreate = () => {
             className="max-w-3xl"
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/90 text-navy text-xs font-semibold uppercase tracking-wider mb-6">
-              <Plane size={14} /> Portfólio Create · Saídas 2026 · 2027
+              <Plane size={14} /> Portfólio Create · Saídas 2027
             </div>
             <p className="text-caption text-gold mb-4 tracking-[0.3em]">
               PORTFÓLIO CREATE

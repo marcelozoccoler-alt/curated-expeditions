@@ -66,21 +66,21 @@ export const precoDestinos: PrecoDestino[] = [
     slug: "egito",
     nome: "o Egito",
     nomeCurto: "Egito",
-    title: "Quanto custa viajar para o Egito em 2026 e 2027",
+    title: "Quanto custa viajar para o Egito em 2027",
     description:
       "Quanto custa uma viagem ao Egito com cruzeiro pelo Nilo: preços reais de saídas em grupo da Create Travel, o que está incluso e quanto reservar para extras.",
     keywords:
       "quanto custa viajar para o egito, preço viagem egito, cruzeiro nilo preço, egito pacote 2027, viagem egito com guia brasileiro",
     respostaCurta:
-      "Uma viagem completa ao Egito com cruzeiro pelo Nilo custa, nas saídas em grupo da Create Travel, a partir de US$ 4.598 por pessoa em apartamento duplo, em roteiros de 12 a 14 dias que já incluem voos internacionais, hotéis selecionados, o cruzeiro e coordenador desde o Brasil. Roteiros privativos sob medida partem de valores mais altos por incluírem carro e egiptólogo exclusivos.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
     bullets: [
-      "Saída em grupo de 14 dias (Cairo, Grande Museu Egípcio, Luxor, cruzeiro pelo Nilo e Mar Vermelho): a partir de US$ 4.598 por pessoa em apto duplo.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       "Roteiro privativo sob medida com egiptólogo exclusivo: orçamento sob consulta, calculado por datas, hotéis e duração.",
       "Reserve entre US$ 500 e US$ 900 por pessoa para refeições livres, gorjetas, passeio de balão em Luxor e compras.",
       "Visto: emitido na chegada; passaporte com validade mínima de seis meses.",
     ],
     faixas: [
-      { label: "Grupo com coordenador desde o Brasil", value: "A partir de US$ 4.598 por pessoa", note: "14 dias, apto duplo, voos incluídos" },
+      { label: "Grupo com coordenador desde o Brasil", value: "Sob consulta", note: "14 dias, apto duplo, voos incluídos" },
       { label: "Roteiro privativo sob medida", value: "Sob consulta", note: "definido por hotéis, datas e duração" },
       { label: "Extras sugeridos", value: "US$ 500 a US$ 900", note: "refeições livres, gorjetas, balão, compras" },
     ],
@@ -95,7 +95,6 @@ export const precoDestinos: PrecoDestino[] = [
     duracao: "12 a 14 dias é a duração que permite Cairo, Luxor, cruzeiro pelo Nilo e alguns dias no Mar Vermelho sem correria.",
     quandoComprar: "De seis a dez meses antes da partida. As saídas de alta temporada (abril, setembro e outubro) costumam esgotar antes.",
     grupos: [
-      { title: "Egito — Cairo, Nilo e Mar Vermelho", href: "/grupos/egito-2026", date: "29/09 a 12/10/2026 · 14 dias", price: "A partir de US$ 4.598 por pessoa (apto duplo)" },
       { title: "Egito — abril de 2027", href: "/grupos/egito-abril-2027", date: "Abril/2027", price: "Consulte a página do grupo" },
     ],
     incluso: [
@@ -114,7 +113,7 @@ export const precoDestinos: PrecoDestino[] = [
     faq: [
       {
         q: "Quanto custa uma viagem ao Egito por pessoa?",
-        a: "Nas saídas em grupo da Create Travel, a partir de US$ 4.598 por pessoa em apartamento duplo, em roteiro de 14 dias com voos, hotéis, cruzeiro pelo Nilo e coordenador desde o Brasil. Roteiros privativos são orçados sob consulta.",
+        a: "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       },
       {
         q: "O cruzeiro pelo Nilo está incluído no preço?",
@@ -139,21 +138,21 @@ export const precoDestinos: PrecoDestino[] = [
     slug: "japao",
     nome: "o Japão",
     nomeCurto: "Japão",
-    title: "Quanto custa viajar para o Japão em 2026 e 2027",
+    title: "Quanto custa viajar para o Japão em 2027",
     description:
       "Quanto custa uma viagem ao Japão na época das cerejeiras ou no outono: preços reais das saídas em grupo da Create Travel, o que está incluso e extras a prever.",
     keywords:
       "quanto custa viajar para o japão, preço viagem japão, japão cerejeiras 2027 preço, pacote japão com guia brasileiro, viagem japão coreia",
     respostaCurta:
-      "Uma viagem ao Japão de duas a três semanas custa, nas saídas em grupo da Create Travel, a partir de US$ 8.998 por pessoa em apartamento duplo — valor que já inclui voos internacionais, hotéis, trens-bala previstos no roteiro, boa parte das refeições e coordenador desde o Brasil. O roteiro combina Japão e Coreia do Sul em 15 a 16 dias.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
     bullets: [
-      "Saída de 15 dias Coreia & Japão no outono: a partir de US$ 8.998 por pessoa em apto duplo.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       "Saída das cerejeiras (março/abril de 2027), 16 dias: consulte a página do grupo para o valor vigente.",
       "Reserve de US$ 700 a US$ 1.200 por pessoa para refeições livres, transporte urbano e compras.",
       "Brasileiros não precisam de visto para turismo no Japão em estadas de até 90 dias.",
     ],
     faixas: [
-      { label: "Grupo com coordenador desde o Brasil", value: "A partir de US$ 8.998 por pessoa", note: "15 dias, Coreia e Japão, apto duplo" },
+      { label: "Grupo com coordenador desde o Brasil", value: "Sob consulta", note: "15 dias, Coreia e Japão, apto duplo" },
       { label: "Saída das cerejeiras 2027", value: "Consulte a página do grupo", note: "16 dias, alta temporada de sakura" },
       { label: "Roteiro privativo sob medida", value: "Sob consulta", note: "ryokans, guias privativos e ritmo próprio" },
     ],
@@ -168,7 +167,6 @@ export const precoDestinos: PrecoDestino[] = [
     duracao: "15 a 16 dias, quando o roteiro inclui Coreia do Sul. Só Japão, de 12 a 14 dias permite Tóquio, Kyoto, Hakone e os Alpes Japoneses.",
     quandoComprar: "De oito a doze meses antes para cerejeiras e outono — hotéis em Kyoto esgotam com um ano de antecedência.",
     grupos: [
-      { title: "Coreia & Japão — outono", href: "/grupos/coreia-japao-2026", date: "13 a 27/10/2026 · 15 dias", price: "A partir de US$ 8.998 por pessoa (apto duplo)" },
       { title: "Coreia & Japão — cerejeiras", href: "/grupos/coreia-japao-cerejeiras-2027", date: "19/03 a 03/04/2027 · 16 dias", price: "Consulte a página do grupo" },
     ],
     incluso: [
@@ -187,7 +185,7 @@ export const precoDestinos: PrecoDestino[] = [
     faq: [
       {
         q: "Quanto custa uma viagem ao Japão por pessoa?",
-        a: "Nas saídas em grupo da Create Travel, a partir de US$ 8.998 por pessoa em apartamento duplo, em roteiro de 15 dias por Coreia do Sul e Japão com voos, hotéis, deslocamentos e coordenador desde o Brasil.",
+        a: "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       },
       {
         q: "Quanto custa ver as cerejeiras no Japão?",
@@ -208,21 +206,21 @@ export const precoDestinos: PrecoDestino[] = [
     slug: "patagonia",
     nome: "a Patagônia",
     nomeCurto: "Patagônia",
-    title: "Quanto custa viajar para a Patagônia em 2026",
+    title: "Quanto custa viajar para a Patagônia em 2027",
     description:
       "Quanto custa conhecer Torres del Paine e os glaciares patagônicos: preço real da saída em grupo da Create Travel, o que está incluso e a melhor época para ir.",
     keywords:
       "quanto custa viajar para a patagônia, preço torres del paine, patagônia chilena pacote, viagem patagônia com guia brasileiro",
     respostaCurta:
-      "Uma viagem à Patagônia chilena de oito dias custa, na saída em grupo da Create Travel, a partir de US$ 3.498 por pessoa em apartamento duplo, incluindo voos, hospedagem, navegações e caminhadas guiadas em Torres del Paine e coordenador desde o Brasil. A alta temporada vai de outubro a março.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
     bullets: [
-      "Saída de 8 dias (Santiago, Punta Arenas, Torres del Paine e glaciares): a partir de US$ 3.498 por pessoa em apto duplo.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       "Extensões para El Calafate e Ushuaia são orçadas sob consulta.",
       "Reserve de US$ 400 a US$ 700 por pessoa para refeições livres e excursões opcionais.",
       "Não é preciso visto: Chile e Argentina aceitam entrada de brasileiros com passaporte ou RG válido conforme regra vigente.",
     ],
     faixas: [
-      { label: "Grupo com coordenador desde o Brasil", value: "A partir de US$ 3.498 por pessoa", note: "8 dias, apto duplo, voos incluídos" },
+      { label: "Grupo com coordenador desde o Brasil", value: "Sob consulta", note: "8 dias, apto duplo, voos incluídos" },
       { label: "Extensões (El Calafate, Ushuaia)", value: "Sob consulta", note: "orçadas conforme datas e hospedagem" },
       { label: "Roteiro privativo sob medida", value: "Sob consulta", note: "lodges em Torres del Paine e guia exclusivo" },
     ],
@@ -237,8 +235,6 @@ export const precoDestinos: PrecoDestino[] = [
     duracao: "8 dias na Patagônia chilena; de 11 a 13 dias quando o roteiro cruza para El Calafate e Ushuaia.",
     quandoComprar: "De seis a nove meses antes. A hotelaria no entorno de Torres del Paine é limitada e esgota cedo.",
     grupos: [
-      { title: "Patagônia Chilena — primavera", href: "/grupos/patagonia-chilena-2026", date: "04 a 11/10/2026 · 8 dias", price: "A partir de US$ 3.498 por pessoa (apto duplo)" },
-      { title: "Chile — Carretera Austral", href: "/grupos/chile-carretera-austral-2026", date: "2026", price: "Consulte a página do grupo" },
       { title: "Lagos Chilenos — Carnaval 2027", href: "/grupos/lagos-chilenos-carnaval-2027", date: "Carnaval/2027", price: "Consulte a página do grupo" },
     ],
     incluso: [
@@ -255,7 +251,7 @@ export const precoDestinos: PrecoDestino[] = [
     faq: [
       {
         q: "Quanto custa uma viagem à Patagônia?",
-        a: "Na saída em grupo da Create Travel, a partir de US$ 3.498 por pessoa em apartamento duplo, em roteiro de 8 dias com voos, hospedagem, passeios em Torres del Paine e coordenador desde o Brasil.",
+        a: "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       },
       {
         q: "Qual a melhor época para ir à Patagônia?",
@@ -276,21 +272,21 @@ export const precoDestinos: PrecoDestino[] = [
     slug: "marrocos",
     nome: "o Marrocos",
     nomeCurto: "Marrocos",
-    title: "Quanto custa viajar para o Marrocos em 2026",
+    title: "Quanto custa viajar para o Marrocos em 2027",
     description:
       "Quanto custa uma viagem pelas cidades imperiais do Marrocos e pelo Saara: preço real da saída em grupo da Create Travel, o que está incluso e extras a prever.",
     keywords:
-      "quanto custa viajar para o marrocos, preço viagem marrocos, marrocos pacote 2026, deserto do saara preço, marraquexe viagem",
+      "quanto custa viajar para o marrocos, preço viagem marrocos, marrocos pacote 2027, deserto do saara preço, marraquexe viagem",
     respostaCurta:
-      "Uma viagem de nove dias pelo Marrocos imperial, com noite nas dunas de Erg Chebbi, custa a partir de R$ 18.295 por pessoa em apartamento duplo na saída em grupo da Create Travel, incluindo voos, hospedagem, transporte terrestre, guias e coordenador desde o Brasil.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
     bullets: [
-      "Saída de 9 dias (Rabat, Chefchaouen, Fez, Saara e Marraquexe): a partir de R$ 18.295 por pessoa em apto duplo.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       "Roteiro privativo com riads exclusivos e motorista particular: sob consulta.",
       "Reserve de R$ 2.000 a R$ 3.500 por pessoa para refeições livres, gorjetas e compras nos souks.",
       "Brasileiros não precisam de visto para turismo em estadas de até 90 dias.",
     ],
     faixas: [
-      { label: "Grupo com coordenador desde o Brasil", value: "A partir de R$ 18.295 por pessoa", note: "9 dias, apto duplo, voos incluídos" },
+      { label: "Grupo com coordenador desde o Brasil", value: "Sob consulta", note: "9 dias, apto duplo, voos incluídos" },
       { label: "Roteiro privativo sob medida", value: "Sob consulta", note: "riads selecionados e motorista particular" },
       { label: "Extras sugeridos", value: "R$ 2.000 a R$ 3.500", note: "refeições livres, gorjetas e compras" },
     ],
@@ -305,7 +301,6 @@ export const precoDestinos: PrecoDestino[] = [
     duracao: "9 a 11 dias para percorrer as cidades imperiais, Chefchaouen e o Saara sem trechos de estrada exaustivos.",
     quandoComprar: "De cinco a oito meses antes; primavera e outono são as janelas mais procuradas.",
     grupos: [
-      { title: "Marrocos Imperial", href: "/grupos/marrocos-2026", date: "18 a 26/11/2026 · 9 dias", price: "A partir de R$ 18.295 por pessoa (apto duplo)" },
     ],
     incluso: [
       "Voos internacionais em companhia regular",
@@ -322,7 +317,7 @@ export const precoDestinos: PrecoDestino[] = [
     faq: [
       {
         q: "Quanto custa uma viagem ao Marrocos?",
-        a: "Na saída em grupo da Create Travel, a partir de R$ 18.295 por pessoa em apartamento duplo, em roteiro de 9 dias com voos, hospedagem, transporte terrestre, guias e coordenador desde o Brasil.",
+        a: "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       },
       {
         q: "Qual a melhor época para viajar ao Marrocos?",
@@ -343,22 +338,22 @@ export const precoDestinos: PrecoDestino[] = [
     slug: "africa-do-sul",
     nome: "a África do Sul",
     nomeCurto: "África do Sul",
-    title: "Quanto custa um safári na África do Sul em 2026 e 2027",
+    title: "Quanto custa um safári na África do Sul em 2027",
     description:
       "Quanto custa viajar para a África do Sul com safári no Kruger e Cape Town: preços reais das saídas em grupo da Create Travel e o que está incluso.",
     keywords:
       "quanto custa viajar para a áfrica do sul, preço safári kruger, cape town viagem preço, áfrica do sul réveillon 2027, pacote safári áfrica",
     respostaCurta:
-      "Uma viagem de nove a dez dias à África do Sul com safári e Cape Town custa, nas saídas em grupo da Create Travel, a partir de US$ 4.877 por pessoa em apartamento duplo, com voos, lodges, safáris guiados, Table Mountain e coordenador desde o Brasil. Saídas de Réveillon têm valores específicos por data.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
     bullets: [
-      "Kruger e Cape Town, 9 dias: a partir de US$ 4.998 por pessoa em apto duplo.",
-      "Réveillon em Cape Town com safáris no Pilanesberg, 10 dias: a partir de US$ 4.877 por pessoa.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       "Reserve de US$ 500 a US$ 900 por pessoa para refeições livres, gorjetas em lodges e vinhos.",
       "Brasileiros não precisam de visto para turismo em estadas de até 90 dias.",
     ],
     faixas: [
-      { label: "Kruger & Cape Town (9 dias)", value: "A partir de US$ 4.998 por pessoa", note: "apto duplo, voos incluídos" },
-      { label: "Réveillon Cape Town + Pilanesberg (10 dias)", value: "A partir de US$ 4.877 por pessoa", note: "apto duplo, voos incluídos" },
+      { label: "Kruger & Cape Town (9 dias)", value: "Sob consulta", note: "apto duplo, voos incluídos" },
+      { label: "Réveillon Cape Town + Pilanesberg (10 dias)", value: "Sob consulta", note: "apto duplo, voos incluídos" },
       { label: "Safári privativo sob medida", value: "Sob consulta", note: "lodges exclusivos e conservancies privadas" },
     ],
     composicao: [
@@ -372,9 +367,6 @@ export const precoDestinos: PrecoDestino[] = [
     duracao: "9 a 10 dias equilibram safári e Cape Town. Para incluir Rota Jardim ou Cataratas Vitória, prever de 12 a 14 dias.",
     quandoComprar: "De seis a doze meses antes; as saídas de Réveillon são as primeiras a esgotar.",
     grupos: [
-      { title: "África do Sul — Kruger & Cape Town", href: "/grupos/africa-do-sul-outubro-2026", date: "12 a 20/10/2026 · 9 dias", price: "A partir de US$ 4.998 por pessoa (apto duplo)" },
-      { title: "África do Sul — Primavera", href: "/grupos/africa-do-sul-primavera-2026", date: "16 a 24/11/2026 · 9 dias", price: "A partir de US$ 4.998 por pessoa (apto duplo)" },
-      { title: "África do Sul — Réveillon Cape Town + Pilanesberg", href: "/grupos/africa-do-sul-reveillon-cape-town-2027", date: "26/12/2026 a 04/01/2027 · 10 dias", price: "A partir de US$ 4.877 por pessoa (apto duplo)" },
     ],
     incluso: [
       "Voos internacionais e domésticos previstos",
@@ -392,7 +384,7 @@ export const precoDestinos: PrecoDestino[] = [
     faq: [
       {
         q: "Quanto custa um safári na África do Sul?",
-        a: "Nas saídas em grupo da Create Travel, a partir de US$ 4.877 por pessoa em apartamento duplo, em roteiros de 9 a 10 dias que unem safári e Cape Town com voos, lodges e coordenador desde o Brasil.",
+        a: "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       },
       {
         q: "Qual a melhor época para safári na África do Sul?",
@@ -413,7 +405,7 @@ export const precoDestinos: PrecoDestino[] = [
     slug: "turquia",
     nome: "a Turquia",
     nomeCurto: "Turquia",
-    title: "Quanto custa viajar para a Turquia em 2026 e 2027",
+    title: "Quanto custa viajar para a Turquia em 2027",
     description:
       "Quanto custa uma viagem a Istambul e Capadócia: preços das saídas em grupo da Create Travel, o que está incluso, balão na Capadócia e melhor época.",
     keywords:
@@ -422,13 +414,13 @@ export const precoDestinos: PrecoDestino[] = [
       "Uma viagem de 12 a 13 dias pela Turquia, com Istambul, Capadócia e a costa do Egeu, é vendida em saídas de grupo da Create Travel com valor divulgado em cada página de saída, incluindo voos, hotéis, voos domésticos, guias e coordenador desde o Brasil. O voo de balão na Capadócia é opcional e custa em média US$ 250 a US$ 350 por pessoa.",
     bullets: [
       "Saídas de 12 a 13 dias por Istambul, Capadócia, Pamukkale e Éfeso.",
-      "Réveillon em Istambul: saída de 13 dias entre 28/12/2026 e 09/01/2027.",
+      "Os valores das saídas anteriores foram retirados. Consulte os grupos de 2027 e nossa equipe para uma proposta atualizada.",
       "Balão na Capadócia: opcional, em média US$ 250 a US$ 350 por pessoa.",
       "Brasileiros não precisam de visto para turismo em estadas de até 90 dias.",
     ],
     faixas: [
       { label: "Grupo com coordenador desde o Brasil", value: "Consulte a página de cada saída", note: "12 a 13 dias, apto duplo, voos incluídos" },
-      { label: "Europa do Leste e Turquia", value: "R$ 24.935 por pessoa", note: "saída lotada — lista de espera" },
+      { label: "Europa do Leste e Turquia", value: "Sob consulta", note: "saída lotada — lista de espera" },
       { label: "Roteiro privativo sob medida", value: "Sob consulta", note: "hotéis-butique, cave hotels e guia exclusivo" },
     ],
     composicao: [
@@ -442,9 +434,6 @@ export const precoDestinos: PrecoDestino[] = [
     duracao: "12 a 13 dias para unir Istambul, Capadócia e a costa do Egeu com ritmo confortável.",
     quandoComprar: "De seis a dez meses antes; as saídas de Réveillon esgotam com bastante antecedência.",
     grupos: [
-      { title: "Turquia", href: "/grupos/turquia-2026", date: "21/10 a 01/11/2026 · 12 dias", price: "Consulte a página do grupo" },
-      { title: "Turquia — Réveillon 2027", href: "/grupos/turquia-reveillon-2027", date: "28/12/2026 a 09/01/2027 · 13 dias", price: "Consulte a página do grupo" },
-      { title: "Europa do Leste e Istambul", href: "/grupos/europa-do-leste-turquia-2026", date: "2026", price: "R$ 24.935 por pessoa — saída lotada" },
     ],
     incluso: [
       "Voos internacionais e domésticos previstos",

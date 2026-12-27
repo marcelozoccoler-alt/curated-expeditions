@@ -31,12 +31,6 @@ Coleção: https://createtravel.tur.br/create-signature
 - Países: Finlândia, Noruega · Rota: Helsinque, Rovaniemi, Kemi, Tromsø, Oslo
 - Resumo: Aurora boreal, quebra-gelo e culturas do extremo norte. Valor sob consulta.
 
-### Lapônia: Natal Branco & Réveillon em Oslo
-- URL: https://createtravel.tur.br/grupos/laponia-natal-reveillon-2027
-- Data: 21 de dezembro de 2026 a 2 de janeiro de 2027 · Duração: 13 dias / 10 noites
-- Países: Finlândia, Noruega · Rota: Helsinque, Rovaniemi, Kemi, Tromsø, Oslo
-- Resumo: Celebrações nórdicas, aurora boreal e experiências no Círculo Polar. Valor sob consulta.
-
 ## Destinos
 
 188 destinos com roteiro sob medida. Formato: destino (país, região) — melhor época — perfil — destaques — URL.
@@ -1508,82 +1502,61 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Viagens em grupo com guia local (saídas garantidas)
 
-63 circuitos com guia profissional no destino, datas de saída garantidas e roteiro fechado. Condições de parcelamento aplicam-se à parte terrestre; a aérea segue a política da companhia escolhida.
-
-### Ásia Central — Cazaquistão, Quirguistão, Uzbequistão e Tajiquistão
-- URL: https://createtravel.tur.br/grupos-guia-local/asia-central-cazaquistao-quirguistao-uzbequistao-tajiquistao
-- Duração: 17 dias / 16 noites · Países: Cazaquistão, Quirguistão, Uzbequistão, Tajiquistão · Área: Ásia
-- Saídas: 2026-01-05, 2026-02-02, 2026-03-02, 2026-04-06, 2026-05-04, 2026-06-01 (e outras datas)
-- Destaques: Cânion Charyn ao fim da tarde, quando a rocha fica cor de brasa; Lago Issyk Kul entre cumes de sete mil metros — o mar do Quirguistão; Khiva murada, a cidade-museu que se percorre inteira a pé ao anoitecer; Registan de Samarcanda iluminado, o pátio mais fotografado da Ásia; Trem rápido Bukhara–Samarcanda cruzando o deserto do Kyzylkum
-- Resumo: Dezessete dias para atravessar a Ásia Central como os caravaneiros faziam: das montanhas nevadas de Almaty ao azul impossível das cúpulas de Samarcanda, passando por lagos alpinos, desfiladeiros vermelhos e cidades de barro onde o tempo se mede em chá. É a Rota da Seda inteira,…
-
-### Uzbequistão — Coração da Rota da Seda
-- URL: https://createtravel.tur.br/grupos-guia-local/uzbequistao-coracao-da-rota-da-seda
-- Duração: 8 dias / 7 noites · Países: Uzbequistão · Área: Ásia
-- Saídas: 2026-03-16, 2026-03-23, 2026-03-30, 2026-04-06, 2026-04-13, 2026-04-20 (e outras datas)
-- Destaques: A praça do Registan ao amanhecer, antes dos grupos chegarem; Ichan Kala de Khiva, patrimônio da humanidade preservado por inteiro; Bazares milenares de Bukhara sob as cúpulas dos Taki; Necrópole de Shah-i-Zinda e seus corredores de mosaico azul; Trem de alta velocidade entre as cidades históricas
-- Resumo: Oito dias no coração da Rota da Seda, onde cada cidade é uma camada de história: Tashkent soviética e moderna, Khiva intacta dentro das muralhas, Bukhara com seu comércio de tapetes e especiarias, e Samarcanda — a cidade que Tamerlão quis fazer mais bonita que o céu. Azulejo,…
+60 circuitos com guia profissional no destino, datas de saída garantidas e roteiro fechado. Condições de parcelamento aplicam-se à parte terrestre; a aérea segue a política da companhia escolhida.
 
 ### Nova Zelândia de Norte a Sul
 - URL: https://createtravel.tur.br/grupos-guia-local/nova-zelandia-de-norte-a-sul
 - Duração: 16 dias / 15 noites · Países: Nova Zelândia · Área: Oceania
-- Saídas: 2026-04-07, 2026-08-04, 2026-09-15, 2026-10-06, 2026-11-03, 2026-11-17 (e outras datas)
+- Saídas: 2027-01-12, 2027-02-02, 2027-03-09
 - Destaques: Cruzeiro por Milford Sound entre paredões de mil metros e cascatas; Cavernas de Waitomo iluminadas por vaga-lumes, em silêncio absoluto; Cultura maori em Rotorua: hangi, haka e terra que respira vapor; Lago Tekapo e o azul leitoso das águas glaciais sob céu de estrelas; Geleira Franz Josef descendo até a floresta temperada
 - Resumo: Dezesseis dias de uma ilha à outra, atravessando o país que parece ter guardado para si todas as paisagens do mundo: geiseres fumegando em Rotorua, o silêncio glacial do Lago Tekapo, os fiordes de Milford Sound e o verde vertical de Franz Josef. Nova Zelândia é para quem viaja…
 
 ### Austrália Downunder
 - URL: https://createtravel.tur.br/grupos-guia-local/australia-downunder
 - Duração: 10 dias / 9 noites · Países: Austrália · Área: Oceania
-- Saídas: 2026-04-13, 2026-06-29, 2026-08-03, 2026-09-21, 2026-10-12, 2026-11-09 (e outras datas)
+- Saídas: 2027-02-01, 2027-03-08
 - Destaques: Doze Apóstolos ao pôr do sol, na estrada costeira mais bela do mundo; Dia inteiro na Grande Barreira de Coral, com snorkel em recife vivo; Trem histórico de Kuranda e retorno pelo teleférico Skyrail; Bairros e laneways de Melbourne, capital do café australiano; Sydney Opera House e Harbour Bridge vistos da água
 - Resumo: Dez dias para entender por que a Austrália é um continente e não um país: os cafés e vielas de arte de Melbourne, a Great Ocean Road recortando o Oceano Antártico, o corredor de coral vivo em Cairns e, no fim, a baía de Sydney como um último gesto de grandeza.
 
 ### Grande Tour Tunísia Top Deluxe
 - URL: https://createtravel.tur.br/grupos-guia-local/grande-tour-tunisia-top-deluxe
 - Duração: 9 dias / 8 noites · Países: Tunísia · Área: África
-- Saídas: 2026-09-11, 2026-09-18, 2026-09-25, 2026-10-02, 2026-10-09, 2026-10-16 (e outras datas)
+- Saídas: 2027-01-01, 2027-01-08, 2027-01-15, 2027-01-22, 2027-01-29, 2027-02-05 (e outras datas)
 - Destaques: El Jem: o anfiteatro romano mais bem preservado da África; Sidi Bou Said sobre o Mediterrâneo, ao fim da tarde; Museu do Bardo, a maior coleção de mosaicos romanos do mundo; Matmata e as casas escavadas na rocha do sul tunisiano; Oásis de montanha e travessia do Chott El Jerid
 - Resumo: Nove dias na Tunísia em versão deluxe: o azul e branco de Sidi Bou Said, os mosaicos do Bardo, o anfiteatro colossal de El Jem no meio do nada, as casas trogloditas de Matmata e a primeira noite de deserto no Saara. Um país pequeno que guarda Roma, Cartago, o Islã e o cinema em…
 
 ### Grande Tour da Indochina
 - URL: https://createtravel.tur.br/grupos-guia-local/grande-tour-da-indochina
 - Duração: 13 dias / 12 noites · Países: Laos, Vietnã, Camboja · Área: Ásia
-- Saídas: 2026-11-01, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-13, 2026-12-27 (e outras datas)
+- Saídas: 2027-01-10, 2027-01-24, 2027-02-14, 2027-02-28, 2027-03-14, 2027-03-21 (e outras datas)
 - Destaques: Cruzeiro com pernoite na Baía de Halong; Cerimônia das esmolas ao amanhecer em Luang Prabang; Cataratas de Kuang Si e as grutas sagradas de Pak Ou; Hoi An iluminada por lanternas de seda à noite; Nascer do sol em Angkor Wat com guia local
 - Resumo: Treze dias entre Laos, Vietnã e Camboja: monges de laranja ao amanhecer em Luang Prabang, os rochedos verticais da Baía de Halong, as lanternas de Hoi An, o caos doce de Ho Chi Minh e, no encerramento, Angkor emergindo da floresta na primeira luz do dia.
 
 ### Encantos do Japão (guia em português)
 - URL: https://createtravel.tur.br/grupos-guia-local/encantos-do-japao-em-portugues
 - Duração: 10 dias / 9 noites · Países: Japão · Área: Ásia
-- Saídas: 2026-08-11, 2026-09-11, 2026-10-02, 2026-12-11, 2027-01-08, 2027-02-12 (e outras datas)
+- Saídas: 2027-01-08, 2027-02-12, 2027-03-12
 - Destaques: Noite em ryokan tradicional com onsen e jantar kaiseki; Fushimi Inari e os corredores infinitos de torii vermelhos; Shirakawago, as casas de telhado de palha entre montanhas; Arashiyama: floresta de bambu e templos de Quioto; Nara e seus cervos livres em torno do Grande Buda
 - Resumo: Dez dias no Japão com dias em português: Tóquio vertical e elétrica, o Fuji visto de Hakone, os mil portais vermelhos de Fushimi Inari, os bambuzais de Arashiyama, as ruas de madeira de Takayama e uma noite de ryokan com onsen e jantar kaiseki. O país onde o detalhe é o destino.
 
 ### Coreia do Sul: Tradição e Inovação
 - URL: https://createtravel.tur.br/grupos-guia-local/coreia-do-sul-tradicao-inovacao
 - Duração: 7 dias / 6 noites · Países: Coreia do Sul · Área: Ásia
-- Saídas: 2026-08-03, 2026-08-17, 2026-08-24, 2026-08-31, 2026-09-07, 2026-09-14 (e outras datas)
+- Saídas: 2027-01-04, 2027-01-18, 2027-02-08, 2027-02-22, 2027-03-08, 2027-03-15 (e outras datas)
 - Destaques: Palácio Gyeongbokgung e o bairro tradicional de Bukchon; Trem-bala KTX de Seul a Busan em pouco mais de duas horas; Mercado Jagalchi e o vilarejo colorido de Gamcheon; Gangnam, Myeongdong e a Coreia contemporânea; Observatório do Lotte World Tower sobre o rio Han
 - Resumo: Sete dias na Coreia entre o palácio e o arranha-céu: a troca da guarda em Gyeongbokgung pela manhã, o vidro do Lotte World Tower à tarde, o trem-bala rasgando o país e, em Busan, o mercado de peixe mais vivo da Ásia com o mar logo atrás.
 
 ### China Clássica
 - URL: https://createtravel.tur.br/grupos-guia-local/china-classica
 - Duração: 10 dias / 9 noites · Países: China · Área: Ásia
-- Saídas: 2026-08-04, 2026-08-06, 2026-08-11, 2026-08-13, 2026-08-18, 2026-08-20 (e outras datas)
+- Saídas: 2027-01-05, 2027-01-12, 2027-01-19, 2027-01-26, 2027-02-02, 2027-02-09 (e outras datas)
 - Destaques: Grande Muralha da China em trecho panorâmico; Exército de Terracota em Xian, um dos achados do século; Cidade Proibida e Praça Tiananmen com guia local; Navegação pelo Rio Li entre os pães-de-açúcar de Guilin; The Bund e a silhueta futurista de Pudong à noite
 - Resumo: Dez dias na China essencial: caminhar sobre a Grande Muralha, atravessar a Cidade Proibida pátio por pátio, encarar os olhos do Exército de Terracota em Xian, navegar o Rio Li entre os morros de Guilin e terminar em Xangai, com o Bund aceso do outro lado da água.
-
-### Armênia, Geórgia e Azerbaijão
-- URL: https://createtravel.tur.br/grupos-guia-local/armenia-georgia-azerbaijao
-- Duração: 11 dias / 10 noites · Países: Armênia, Geórgia, Azerbaijão · Área: Cáucaso
-- Saídas: 2026-08-08, 2026-08-15, 2026-08-22, 2026-08-29, 2026-09-05, 2026-09-12 (e outras datas)
-- Destaques: Mosteiro de Gueghard e o templo pagão de Garni; Lago Sevan e a floresta de Dilijan; Tbilisi antiga: termas de enxofre, becos e vinho de ânfora; Uplistsikhe, a cidade-caverna, e a cidade natal de Stalin em Gori; Estrada militar da Geórgia até Kazbegi, sob o Monte Kazbek
-- Resumo: Onze dias no Cáucaso, onde a Europa e a Ásia trocam de lugar a cada vale: mosteiros armênios escavados na rocha, o lago Sevan como um mar interior, as varandas de madeira de Tbilisi, as montanhas de Kazbegi e Baku, moderna e ventosa, à beira do Cáspio.
 
 ### Argélia e Tunísia Top Deluxe
 - URL: https://createtravel.tur.br/grupos-guia-local/argelia-tunisia-top-deluxe
 - Duração: 15 dias / 14 noites · Países: Argélia, Tunísia · Área: África
-- Saídas: 2026-09-12, 2026-09-19, 2026-09-26, 2026-10-03, 2026-10-10, 2026-10-17 (e outras datas)
+- Saídas: 2027-01-09, 2027-01-16, 2027-01-23, 2027-01-30, 2027-02-06, 2027-02-13 (e outras datas)
 - Destaques: Djemila e Timgad: Roma preservada no interior da Argélia; Tipaza sobre o mar e a Casbah de Argel; Travessia por Constantina, a cidade suspensa entre pontes; Cartago e Sidi Bou Said em azul e branco; El Jem, o colosso romano no centro da Tunísia
 - Resumo: Quinze dias em dois países que quase ninguém percorre juntos: as ruínas romanas de Djemila e Tipaza sem multidão, a Casbah de Argel, os corais de Tabarka e, na Tunísia, Cartago, Sidi Bou Said e o anfiteatro de El Jem. Norte da África em versão deluxe, do Mediterrâneo ao deserto.
 

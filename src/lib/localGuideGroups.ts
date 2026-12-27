@@ -3,6 +3,7 @@
 // negociação, sem coordenador saindo do Brasil. Preços por pessoa em euros.
 
 import { localGuideGroupsExtra } from "./localGuideExtra";
+import { GROUP_PUBLICATION_CUTOFF } from "./groupPublication";
 
 export interface LocalGuideDay {
   day: number;
@@ -1126,7 +1127,7 @@ const localGuideGroupsCore: LocalGuideGroup[] = [
       "Travessia por Constantina, a cidade suspensa entre pontes",
       "Cartago e Sidi Bou Said em azul e branco",
       "El Jem, o colosso romano no centro da Tunísia",
-      "Hotéis top deluxe e 57 saídas garantidas em 2026–2027",
+      "Hotéis top deluxe e saídas garantidas a partir de 2027",
     ],
     category: "Premium",
     days: 15,
@@ -3969,7 +3970,10 @@ const localGuideGroupsCore: LocalGuideGroup[] = [
 export const localGuideGroups: LocalGuideGroup[] = [
   ...localGuideGroupsCore,
   ...localGuideGroupsExtra,
-];
+].map((group) => ({
+  ...group,
+  departures: group.departures.filter((date) => date >= GROUP_PUBLICATION_CUTOFF),
+})).filter((group) => group.departures.length > 0);
 
 export const LOCAL_GUIDE_INCLUDED = [
   "Guia acompanhante local durante todo o circuito (espanhol e/ou português conforme a saída negociada)",

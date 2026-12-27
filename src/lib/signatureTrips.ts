@@ -70,7 +70,13 @@ export const signatureTrips: SignatureTrip[] = [
     href: "/grupos/laponia-circulo-polar-2027",
     status: "Reservas abertas",
   },
-  {
+];
+
+export const laponiaSignature = signatureTrips.find((t) => t.slug === "laponia-circulo-polar-2027")!;
+/** Grupos especiais Signature com guia local, em destaque no site. */
+export const signatureLocalGuideTrips = signatureTrips.filter((t) => t.guide === "Guia local");
+/** Legacy data retained for the unpublished source page; excluded from the public collection. */
+export const laponiaReveillonSignature: SignatureTrip = {
     slug: "laponia-natal-reveillon-2027",
     title: "Lapônia: Natal Branco & Réveillon em Oslo",
     collection: "Create Signature",
@@ -84,10 +90,4 @@ export const signatureTrips: SignatureTrip[] = [
     imageAlt: "Aurora boreal sobre a paisagem nevada da Lapônia no inverno",
     href: "/grupos/laponia-natal-reveillon-2027",
     status: "Saída confirmada",
-  },
-];
-
-export const laponiaSignature = signatureTrips.find((t) => t.slug === "laponia-circulo-polar-2027")!;
-export const laponiaReveillonSignature = signatureTrips.find((t) => t.slug === "laponia-natal-reveillon-2027")!;
-/** Grupos especiais Signature com guia local, em destaque no site. */
-export const signatureLocalGuideTrips = signatureTrips.filter((t) => t.guide === "Guia local");
+  };

@@ -85,7 +85,7 @@ const whatWeDo = [
     icon: Users,
     title: "Grupos com propósito",
     text: "Viagens em grupo lideradas por especialistas, em datas únicas. Profundidade cultural, convivência rara e curadoria editorial.",
-    href: "/grupos/marrocos-2026",
+    href: "/grupos-guia-brasileiro",
     cta: "Próximas saídas",
   },
 ];

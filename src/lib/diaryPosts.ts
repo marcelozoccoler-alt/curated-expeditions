@@ -3,6 +3,7 @@
 // dos principais concorrentes brasileiros de turismo autoral.
 
 import type { FAQ } from "./types";
+import { RETIRED_GROUP_PATHS } from "./groupPublication";
 import { diaryPostsDestinos } from "./diaryPostsDestinos";
 import { diaryPostsDestinos2 } from "./diaryPostsDestinos2";
 import { diaryPostsUsa } from "./diaryPostsUsa";
@@ -128,7 +129,6 @@ const corePosts: DiaryPost[] = [
     relatedDestinations: [
       { label: "Cruzeiros fluviais", href: "/cruzeiros-fluviais" },
       { label: "Nilo Clássico: Luxor a Aswan", href: "/cruzeiros-fluviais/nilo-2027-classico" },
-      { label: "Grupo Egito 2026", href: "/grupos/egito-2026" },
     ],
     imageAiPrompt:
       "Golden hour on the Nile between Luxor and Aswan, sun deck of a small luxury river ship in the foreground, traditional felucca with white sail passing palm groves and sandstone cliffs, warm amber light, no faces",
@@ -388,8 +388,6 @@ const corePosts: DiaryPost[] = [
       },
     ],
     relatedDestinations: [
-      { label: "Grupo Turquia 2026", href: "/grupos/turquia-2026" },
-      { label: "Grupo Turquia Réveillon 2027", href: "/grupos/turquia-reveillon-2027" },
       { label: "Experiência: Gastronomia", href: "/experiencias/gastronomia" },
     ],
     imageAiPrompt:
@@ -2531,7 +2529,6 @@ const corePosts: DiaryPost[] = [
     relatedDestinations: [
       { label: "China Clássica — Beijing, Xi'an e Shanghai", href: "/destinos/asia/china/classica" },
       { label: "Yunnan — a China que ninguém conta", href: "/destinos/asia/china/yunnan" },
-      { label: "Grupo China Dourada · Outono 2026", href: "/grupos/china-2026" },
     ],
     imageAiPrompt:
       "Overhead flat lay editorial photo of a Chinese banquet table with dim sum bamboo steamers, Sichuan hot pot bubbling red oil, Peking duck sliced on white plate, hand-pulled noodles, tea in porcelain gaiwan, chopsticks, dark rustic wood table, moody warm cinematic light, magazine food photography, no text.",
@@ -3089,7 +3086,6 @@ const corePosts: DiaryPost[] = [
     relatedDestinations: [
       { label: "China — Pequim, Xangai e Guilin", href: "/destinos/asia/china" },
       { label: "Hong Kong — skyline e dim sum", href: "/destinos/asia/hong-kong" },
-      { label: "Grupo China 2026 com guia brasileiro", href: "/grupos/china-2026" },
     ],
     imageAiPrompt:
       "Editorial photograph of the Canton Fair Complex in Pazhou, Guangzhou, at dusk: massive modern exhibition halls, illuminated glass facades, business travelers walking with badges, Guangzhou skyline with Canton Tower in the background, cinematic warm lighting.",
@@ -3384,8 +3380,6 @@ const corePosts: DiaryPost[] = [
       },
     ],
     relatedDestinations: [
-      { label: "Grupo Europa do Leste & Turquia 2026", href: "/grupos/europa-do-leste-turquia-2026" },
-      { label: "Grupo Turquia 2026", href: "/grupos/turquia-2026" },
       { label: "Experiência: Cultura & história", href: "/experiencias/cultura" },
     ],
     imageAiPrompt:
@@ -3683,7 +3677,12 @@ export const diaryPosts: DiaryPost[] = [
   ...diaryPostsUsa,
   ...diaryPostsAsiaCentral,
   ...diaryPostsCombos,
-];
+].map((post) => ({
+  ...post,
+  relatedDestinations: post.relatedDestinations?.filter((link) =>
+    !RETIRED_GROUP_PATHS.includes(link.href) && !/^\/grupos\/.*2026$/.test(link.href)
+  ),
+}));
 
 export const getDiaryPost = (slug: string): DiaryPost | undefined =>
   diaryPosts.find((p) => p.slug === slug);

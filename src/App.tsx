@@ -22,43 +22,13 @@ const ViagemCidade = lazy(() => import("./pages/ViagemCidade"));
 const ViagemParis = lazy(() => import("./pages/ViagemParis"));
 const CreateSignature = lazy(() => import("./pages/CreateSignature"));
 const GrupoLaponiaCirculoPolar2027 = lazy(() => import("./pages/GrupoLaponiaCirculoPolar2027"));
-const GrupoLaponiaNatalReveillon2027 = lazy(() => import("./pages/GrupoLaponiaNatalReveillon2027"));
 
 const QuantoCustaDestino = lazy(() => import("./pages/QuantoCustaDestino"));
 const Depoimentos = lazy(() => import("./pages/Depoimentos"));
 const Regiao = lazy(() => import("./pages/Regiao"));
-const GrupoMarrocos2026 = lazy(() => import("./pages/GrupoMarrocos2026"));
 const GrupoMarrocosMaio2027 = lazy(() => import("./pages/GrupoMarrocosMaio2027"));
-const GrupoGrecia2026 = lazy(() => import("./pages/GrupoGrecia2026"));
-const GrupoPatagoniaChilena2026 = lazy(() => import("./pages/GrupoPatagoniaChilena2026"));
-const GrupoEquadorGalapagos2026 = lazy(() => import("./pages/GrupoEquadorGalapagos2026"));
-const GrupoTailandia2026 = lazy(() => import("./pages/GrupoTailandia2026"));
-const GrupoCroaciaBalcas2026 = lazy(() => import("./pages/GrupoCroaciaBalcas2026"));
-const GrupoAfricaDoSul2026 = lazy(() => import("./pages/GrupoAfricaDoSul2026"));
-const GrupoEgito2026 = lazy(() => import("./pages/GrupoEgito2026"));
-const GrupoIslandia2026 = lazy(() => import("./pages/GrupoIslandia2026"));
-const GrupoCoreiaJapao2026 = lazy(() => import("./pages/GrupoCoreiaJapao2026"));
-const GrupoSulItalia2026 = lazy(() => import("./pages/GrupoSulItalia2026"));
-const GrupoJordania2026 = lazy(() => import("./pages/GrupoJordania2026"));
 const GrupoNepalButao2027 = lazy(() => import("./pages/GrupoNepalButao2027"));
 const GrupoVietnaLaosCamboja2027 = lazy(() => import("./pages/GrupoVietnaLaosCamboja2027"));
-const GrupoMexico2026 = lazy(() => import("./pages/GrupoMexico2026"));
-const GrupoAfricaDoSulReveillon2027 = lazy(() => import("./pages/GrupoAfricaDoSulReveillon2027"));
-const GrupoAfricaDoSulReveillonCapeTown2027 = lazy(() => import("./pages/GrupoAfricaDoSulReveillonCapeTown2027"));
-const GrupoTurquiaReveillon2027 = lazy(() => import("./pages/GrupoTurquiaReveillon2027"));
-const GrupoAfricaDoSulPrimavera2026 = lazy(() => import("./pages/GrupoAfricaDoSulPrimavera2026"));
-const GrupoTurquia2026 = lazy(() => import("./pages/GrupoTurquia2026"));
-const GrupoColombia2026 = lazy(() => import("./pages/GrupoColombia2026"));
-const GrupoBenelux2026 = lazy(() => import("./pages/GrupoBenelux2026"));
-const GrupoBalcasAutenticos2026 = lazy(() => import("./pages/GrupoBalcasAutenticos2026"));
-const GrupoAfricaDoSulOutubro2026 = lazy(() => import("./pages/GrupoAfricaDoSulOutubro2026"));
-const GrupoPortugalAldeias2026 = lazy(() => import("./pages/GrupoPortugalAldeias2026"));
-const GrupoSulItaliaOutubro2026 = lazy(() => import("./pages/GrupoSulItaliaOutubro2026"));
-const GrupoChina2026 = lazy(() => import("./pages/GrupoChina2026"));
-const GrupoSuicaNorteItalia2026 = lazy(() => import("./pages/GrupoSuicaNorteItalia2026"));
-const GrupoPortugalNorteSul2026 = lazy(() => import("./pages/GrupoPortugalNorteSul2026"));
-const GrupoChileCarreteraAustral2026 = lazy(() => import("./pages/GrupoChileCarreteraAustral2026"));
-const GrupoEuropaLesteTurquia2026 = lazy(() => import("./pages/GrupoEuropaLesteTurquia2026"));
 const GrupoEquadorGalapagosCarnaval2027 = lazy(() => import("./pages/GrupoEquadorGalapagosCarnaval2027"));
 const GrupoIndiaSriLankaHoli2027 = lazy(() => import("./pages/GrupoIndiaSriLankaHoli2027"));
 const GrupoCoreiaJapaoCerejeiras2027 = lazy(() => import("./pages/GrupoCoreiaJapaoCerejeiras2027"));
@@ -83,8 +53,6 @@ const GrupoBaltico2027 = lazy(() => import("./pages/GrupoBaltico2027"));
 const GrupoEscandinaviaMaio2027 = lazy(() => import("./pages/GrupoEscandinaviaMaio2027"));
 const GrupoPoloniaTchequia2027 = lazy(() => import("./pages/GrupoPoloniaTchequia2027"));
 const GrupoSuicaCarnaval2027 = lazy(() => import("./pages/GrupoSuicaCarnaval2027"));
-const GrupoMendozaReveillon29Dezembro = lazy(() => import("./pages/GrupoMendozaReveillon29Dezembro"));
-const GrupoMendozaReveillon30Dezembro = lazy(() => import("./pages/GrupoMendozaReveillon30Dezembro"));
 const GrupoTurquiaJunho2027 = lazy(() => import("./pages/GrupoTurquiaJunho2027"));
 const GrupoPortugalMaio2027 = lazy(() => import("./pages/GrupoPortugalMaio2027"));
 const GrupoAfricaDoSulCarnaval2027 = lazy(() => import("./pages/GrupoAfricaDoSulCarnaval2027"));
@@ -192,19 +160,7 @@ const App = () => (
 
         <Route path="/perguntas-frequentes/:kind/:slug" element={<FaqTema />} />
         <Route path="/depoimentos" element={<Depoimentos />} />
-        <Route path="/grupos/marrocos-2026" element={<GrupoMarrocos2026 />} />
         <Route path="/grupos/marrocos-maio-2027" element={<GrupoMarrocosMaio2027 />} />
-        <Route path="/grupos/grecia-2026" element={<GrupoGrecia2026 />} />
-        <Route path="/grupos/patagonia-chilena-2026" element={<GrupoPatagoniaChilena2026 />} />
-        <Route path="/grupos/equador-galapagos-2026" element={<GrupoEquadorGalapagos2026 />} />
-        <Route path="/grupos/tailandia-2026" element={<GrupoTailandia2026 />} />
-        <Route path="/grupos/croacia-balcas-2026" element={<GrupoCroaciaBalcas2026 />} />
-        <Route path="/grupos/africa-do-sul-2026" element={<GrupoAfricaDoSul2026 />} />
-        <Route path="/grupos/egito-2026" element={<GrupoEgito2026 />} />
-        <Route path="/grupos/islandia-2026" element={<GrupoIslandia2026 />} />
-        <Route path="/grupos/coreia-japao-2026" element={<GrupoCoreiaJapao2026 />} />
-        <Route path="/grupos/sul-italia-2026" element={<GrupoSulItalia2026 />} />
-        <Route path="/grupos/jordania-2026" element={<GrupoJordania2026 />} />
         <Route path="/grupos/nepal-butao-2027" element={<GrupoNepalButao2027 />} />
         <Route path="/grupos/vietna-laos-camboja-2027" element={<GrupoVietnaLaosCamboja2027 />} />
         <Route path="/grupos/sicilia-malta-abril-2027" element={<GrupoSiciliaMalta2027 />} />
@@ -212,8 +168,6 @@ const App = () => (
         <Route path="/grupos/escandinavia-maio-2027" element={<GrupoEscandinaviaMaio2027 />} />
         <Route path="/grupos/polonia-tchequia-maio-2027" element={<GrupoPoloniaTchequia2027 />} />
         <Route path="/grupos/suica-carnaval-2027" element={<GrupoSuicaCarnaval2027 />} />
-        <Route path="/grupos/mendoza-reveillon-29-dezembro-2026" element={<GrupoMendozaReveillon29Dezembro />} />
-        <Route path="/grupos/mendoza-reveillon-30-dezembro-2026" element={<GrupoMendozaReveillon30Dezembro />} />
         <Route path="/grupos/turquia-junho-2027" element={<GrupoTurquiaJunho2027 />} />
         <Route path="/grupos/portugal-maio-2027" element={<GrupoPortugalMaio2027 />} />
         <Route path="/grupos/africa-do-sul-carnaval-2027" element={<GrupoAfricaDoSulCarnaval2027 />} />
@@ -228,23 +182,6 @@ const App = () => (
             <Route path="/grupos/africa-do-sul-maio-2027" element={<GrupoAfricaDoSulMaio2027 />} />
             <Route path="/grupos/china-coreia-junho-2027" element={<GrupoChinaCoreia2027 />} />
             <Route path="/grupos/*" element={<GrupoLotePage />} />
-        <Route path="/grupos/mexico-2026" element={<GrupoMexico2026 />} />
-        <Route path="/grupos/africa-do-sul-reveillon-2027" element={<GrupoAfricaDoSulReveillon2027 />} />
-        <Route path="/grupos/africa-do-sul-reveillon-cape-town-2027" element={<GrupoAfricaDoSulReveillonCapeTown2027 />} />
-        <Route path="/grupos/turquia-reveillon-2027" element={<GrupoTurquiaReveillon2027 />} />
-        <Route path="/grupos/africa-do-sul-primavera-2026" element={<GrupoAfricaDoSulPrimavera2026 />} />
-        <Route path="/grupos/turquia-2026" element={<GrupoTurquia2026 />} />
-        <Route path="/grupos/colombia-2026" element={<GrupoColombia2026 />} />
-        <Route path="/grupos/benelux-2026" element={<GrupoBenelux2026 />} />
-        <Route path="/grupos/balcas-autenticos-2026" element={<GrupoBalcasAutenticos2026 />} />
-        <Route path="/grupos/africa-do-sul-outubro-2026" element={<GrupoAfricaDoSulOutubro2026 />} />
-        <Route path="/grupos/portugal-aldeias-historicas-2026" element={<GrupoPortugalAldeias2026 />} />
-        <Route path="/grupos/sul-italia-outubro-2026" element={<GrupoSulItaliaOutubro2026 />} />
-        <Route path="/grupos/china-2026" element={<GrupoChina2026 />} />
-        <Route path="/grupos/suica-norte-italia-2026" element={<GrupoSuicaNorteItalia2026 />} />
-        <Route path="/grupos/portugal-norte-sul-2026" element={<GrupoPortugalNorteSul2026 />} />
-        <Route path="/grupos/chile-carretera-austral-2026" element={<GrupoChileCarreteraAustral2026 />} />
-        <Route path="/grupos/europa-do-leste-turquia-2026" element={<GrupoEuropaLesteTurquia2026 />} />
         <Route path="/grupos/equador-galapagos-carnaval-2027" element={<GrupoEquadorGalapagosCarnaval2027 />} />
         <Route path="/grupos/india-sri-lanka-holi-2027" element={<GrupoIndiaSriLankaHoli2027 />} />
         <Route path="/grupos/coreia-japao-cerejeiras-2027" element={<GrupoCoreiaJapaoCerejeiras2027 />} />
@@ -269,7 +206,6 @@ const App = () => (
         <Route path="/grupos/singapura-tailandia-2027" element={<GrupoSingapuraTailandia2027 />} />
         <Route path="/grupos/egito-abril-2027" element={<GrupoEgitoAbril2027 />} />
         <Route path="/grupos/laponia-circulo-polar-2027" element={<GrupoLaponiaCirculoPolar2027 />} />
-        <Route path="/grupos/laponia-natal-reveillon-2027" element={<GrupoLaponiaNatalReveillon2027 />} />
           {/* Brasil hierarchical navigation — must come before /:regionSlug */}
           <Route path="/brasil-vivo" element={<BrasilVivo />} />
           <Route path="/:lang/brasil-vivo" element={<BrasilVivo />} />

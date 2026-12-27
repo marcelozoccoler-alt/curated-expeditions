@@ -1,0 +1,37 @@
+/** Departures through December 2026 were withdrawn by the owner, including New Year trips. */
+export const GROUP_PUBLICATION_CUTOFF = "2027-01-01";
+export const RETIRED_GROUP_PATHS: readonly string[] = [
+  "/grupos/marrocos-2026",
+  "/grupos/grecia-2026",
+  "/grupos/patagonia-chilena-2026",
+  "/grupos/equador-galapagos-2026",
+  "/grupos/tailandia-2026",
+  "/grupos/croacia-balcas-2026",
+  "/grupos/africa-do-sul-2026",
+  "/grupos/egito-2026",
+  "/grupos/islandia-2026",
+  "/grupos/coreia-japao-2026",
+  "/grupos/sul-italia-2026",
+  "/grupos/jordania-2026",
+  "/grupos/mendoza-reveillon-29-dezembro-2026",
+  "/grupos/mendoza-reveillon-30-dezembro-2026",
+  "/grupos/mexico-2026",
+  "/grupos/africa-do-sul-reveillon-2027",
+  "/grupos/africa-do-sul-reveillon-cape-town-2027",
+  "/grupos/turquia-reveillon-2027",
+  "/grupos/africa-do-sul-primavera-2026",
+  "/grupos/turquia-2026",
+  "/grupos/colombia-2026",
+  "/grupos/benelux-2026",
+  "/grupos/balcas-autenticos-2026",
+  "/grupos/africa-do-sul-outubro-2026",
+  "/grupos/portugal-aldeias-historicas-2026",
+  "/grupos/sul-italia-outubro-2026",
+  "/grupos/china-2026",
+  "/grupos/suica-norte-italia-2026",
+  "/grupos/portugal-norte-sul-2026",
+  "/grupos/chile-carretera-austral-2026",
+  "/grupos/europa-do-leste-turquia-2026",
+  "/grupos/laponia-natal-reveillon-2027"
+];
+export const isPublishedGroupDeparture = (date: Date) => Number.isFinite(date.getTime()) && date.getFullYear() >= 2027;

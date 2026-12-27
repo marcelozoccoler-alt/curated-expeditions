@@ -9,6 +9,7 @@
  *  - /destinos?tags=<single-tag> (+ pagination)
  *  - /destinos/<slug> for every destination
  */
+import { RETIRED_GROUP_PATHS } from "../src/lib/groupPublication";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -237,7 +238,7 @@ push("/depoimentos", 0.8, "monthly");
 push("/grupos-guia-brasileiro", 0.95, "weekly");
 push("/create-signature", 0.95, "weekly");
 push("/lua-de-mel-personalizada", 0.9, "weekly");
-for (const g of GRUPOS) push(`/grupos/${g}`, 0.85, "monthly");
+for (const g of GRUPOS.filter((slug) => !RETIRED_GROUP_PATHS.includes(`/grupos/${slug}`))) push(`/grupos/${g}`, 0.85, "monthly");
 
 // Grupos com guia local (saídas garantidas)
 push("/grupos-guia-local", 0.95, "weekly");
