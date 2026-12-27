@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 27/12: LCP da home — avisos de Toaster/Sonner carregados em Suspense separado sem bloquear Routes. Entrada 457,34→405,27 KB (gzip 145,59→130,45 KB). Mediana de três cargas por versão, celular 1,6 Mbps/CPU 4x: 2,440→2,184 s. Menus, formulário WhatsApp e ambos os sistemas de aviso conferidos sem enviar mensagens nem gravar cadastros (erro de cadastro simulado). 354 testes aprovados; prévia validada. Sem publicar; real p75 4,057 s/66 medições inclui versões anteriores.
+
 - [x] 27/12: reforçada a descoberta do Portfólio Brasil — link na abertura da home, seção antecipada antes dos destaques internacionais e atalhos em Grupos com guia brasileiro, Embarque com a Create, Carnaval, Blog e Hotéis de Luxo, com três links diretos de destinos. Índice estático dos hotéis também aponta para o portfólio. Acesso conferido no computador/celular; 354 testes e verificação final aprovados. Sem alterar preços, publicar ou ativar anúncios.
 
 - [x] 27/12: etapa 10 África — Sabi Sabi Bush Lodge e Lion Sands River Lodge, ambos em Sabi Sand, sem duplicatas e com duas fotos oficiais por propriedade. Total 327→329; África e Ilhas 23→25; África do Sul 12→14; Sabi Sand 5→7. Quatro fotos aprovadas e carregadas na prévia; fichas conferidas no computador, filtros e navegação conferidos no celular. 354 testes e build OK; sitemap 1281 URLs e llms-full atualizados. Fontes e totais em africa-etapa-10-fontes-conferencia.json. Sem publicação nem compra de créditos.
