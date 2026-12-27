@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { BrasilPortfolioSpotlight } from "@/components/BrasilPortfolioSpotlight";
 import { WhatsAppSubscribeForm } from "@/components/WhatsAppSubscribeForm";
 import { SEO } from "@/components/SEO";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -49,6 +50,8 @@ const Diario = () => {
       <div className="container-editorial pt-6">
         <Breadcrumbs items={[{ label: "Início", href: "/" }, { label: "Blog" }]} />
       </div>
+
+      <BrasilPortfolioSpotlight />
 
       {/* Category chips */}
       <div className="container-editorial pt-4">

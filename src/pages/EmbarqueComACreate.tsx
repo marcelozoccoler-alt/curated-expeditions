@@ -17,6 +17,7 @@ import {
 import { Header } from "@/components/Header";
 import { GRUPOS_LOTE } from "@/lib/gruposLote";
 import { Footer } from "@/components/Footer";
+import { BrasilPortfolioSpotlight } from "@/components/BrasilPortfolioSpotlight";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SEO } from "@/components/SEO";
@@ -1239,6 +1240,8 @@ const EmbarqueComACreate = () => {
           ]}
         />
       </div>
+
+      <BrasilPortfolioSpotlight />
 
       {/* Por que viajar acompanhado */}
       <section className="section-padding">

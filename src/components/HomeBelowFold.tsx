@@ -68,6 +68,75 @@ const HomeBelowFold = () => {
         departuresCount={DEPARTURES.length}
       />
 
+      {/* Portfólio Brasil — roteiros de natureza por todo o país */}
+      <section className="section-padding bg-background">
+        <div className="container-editorial">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="max-w-3xl mx-auto text-center mb-10"
+          >
+            <p className="text-caption text-gold mb-4">Portfólio Brasil</p>
+            <h2 className="heading-section text-foreground mb-5">
+              {PORTFOLIO_TRIP_COUNT} roteiros de natureza pelo Brasil
+            </h2>
+            <p className="text-lg text-muted-foreground font-light leading-relaxed">
+              Uma coleção aberta de roteiros autorais em {PORTFOLIO_PLACE_COUNT} lugares de{" "}
+              {PORTFOLIO_STATE_COUNT} estados — do igapó de Anavilhanas aos cânions do Sul, do
+              Corumbau à Chapada dos Guimarães. Cada um traz o dia a dia, a hospedagem e
+              o valor a partir de, e pode ser ajustado ao seu ritmo.
+            </p>
+          </motion.div>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-10">
+            {PORTFOLIO_HIGHLIGHTS.map((p, i) => (
+              <motion.div
+                key={p.slug}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+              >
+                <Link
+                  to={placePath(p.slug)}
+                  className="group block overflow-hidden rounded-2xl border border-border bg-card shadow-elegant"
+                >
+                  <div className="relative h-52 overflow-hidden">
+                    <img
+                      src={p.photo ?? ""}
+                      alt={p.alt}
+                      loading="lazy"
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent" />
+                  </div>
+                  <div className="p-5">
+                    <p className="text-caption text-gold mb-1.5">{p.region}</p>
+                    <h3 className="font-serif text-xl font-bold text-foreground leading-snug">
+                      {p.name}
+                    </h3>
+                    <p className="text-sm text-muted-foreground mt-2">
+                      {p.trips} {p.trips === 1 ? "roteiro" : "roteiros"} a partir de{" "}
+                      {p.from ? formatBRL(p.from) : "consulte nossa equipe"}
+                    </p>
+                  </div>
+                </Link>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link to="/roteiros-brasil" className="btn-accent inline-flex items-center gap-2">
+              Ver todos os roteiros <ArrowRight size={18} />
+            </Link>
+            <WhatsAppButton variant="cta" label="Quero um roteiro pelo Brasil" />
+          </div>
+        </div>
+      </section>
+
+
       <SignatureLocalSpotlight />
 
       {/* Spotlight: Egito Eterno · Abril 2027 */}
@@ -296,75 +365,6 @@ const HomeBelowFold = () => {
 
       {/* Regiões que trabalhamos */}
       <RegionsWeWork />
-
-
-      {/* Portfólio Brasil — roteiros de natureza por todo o país */}
-      <section className="section-padding bg-background">
-        <div className="container-editorial">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="max-w-3xl mx-auto text-center mb-10"
-          >
-            <p className="text-caption text-gold mb-4">Portfólio Brasil</p>
-            <h2 className="heading-section text-foreground mb-5">
-              {PORTFOLIO_TRIP_COUNT} roteiros de natureza pelo Brasil
-            </h2>
-            <p className="text-lg text-muted-foreground font-light leading-relaxed">
-              Uma coleção aberta de roteiros autorais em {PORTFOLIO_PLACE_COUNT} lugares de{" "}
-              {PORTFOLIO_STATE_COUNT} estados — do igapó de Anavilhanas aos cânions do Sul, do
-              Corumbau à Chapada dos Guimarães. Cada um traz o dia a dia, a hospedagem e
-              o valor a partir de, e pode ser ajustado ao seu ritmo.
-            </p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-10">
-            {PORTFOLIO_HIGHLIGHTS.map((p, i) => (
-              <motion.div
-                key={p.slug}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: i * 0.1 }}
-              >
-                <Link
-                  to={placePath(p.slug)}
-                  className="group block overflow-hidden rounded-2xl border border-border bg-card shadow-elegant"
-                >
-                  <div className="relative h-52 overflow-hidden">
-                    <img
-                      src={p.photo ?? ""}
-                      alt={p.alt}
-                      loading="lazy"
-                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent" />
-                  </div>
-                  <div className="p-5">
-                    <p className="text-caption text-gold mb-1.5">{p.region}</p>
-                    <h3 className="font-serif text-xl font-bold text-foreground leading-snug">
-                      {p.name}
-                    </h3>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      {p.trips} {p.trips === 1 ? "roteiro" : "roteiros"} a partir de{" "}
-                      {p.from ? formatBRL(p.from) : "consulte nossa equipe"}
-                    </p>
-                  </div>
-                </Link>
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-            <Link to="/roteiros-brasil" className="btn-accent inline-flex items-center gap-2">
-              Ver todos os roteiros <ArrowRight size={18} />
-            </Link>
-            <WhatsAppButton variant="cta" label="Quero um roteiro pelo Brasil" />
-          </div>
-        </div>
-      </section>
 
 
       {/* Experience Tags */}

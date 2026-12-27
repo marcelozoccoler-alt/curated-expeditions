@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { BrasilPortfolioSpotlight } from "@/components/BrasilPortfolioSpotlight";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SEO } from "@/components/SEO";
 import { FAQSection } from "@/components/FAQSection";
@@ -111,6 +112,8 @@ const CarnavalAndes2027 = () => (
     <section className="section-padding">
       <div className="container-editorial max-w-3xl"><FAQSection faqs={faqs} /></div>
     </section>
+      <BrasilPortfolioSpotlight />
+
     <Footer />
   </div>
 );

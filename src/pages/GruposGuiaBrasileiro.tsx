@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Users, Plane, Globe, Check, Calendar } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { BrasilPortfolioSpotlight } from "@/components/BrasilPortfolioSpotlight";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SEO } from "@/components/SEO";
 import { FAQSection } from "@/components/FAQSection";
@@ -156,6 +157,8 @@ const GruposGuiaBrasileiro = () => {
           </div>
         </div>
       </section>
+
+      <BrasilPortfolioSpotlight />
 
       <CapitaisFilm />
 

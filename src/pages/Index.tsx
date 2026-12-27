@@ -60,6 +60,9 @@ const Index = () => {
                 <ArrowRight size={20} />
               </Link>
             </div>
+            <Link to="/roteiros-brasil" className="mt-6 inline-flex items-center gap-2 text-white underline underline-offset-4 hover:text-gold-light transition-colors">
+              Pacotes e roteiros pelo Brasil <ArrowRight size={18} />
+            </Link>
           </div>
         </div>
 

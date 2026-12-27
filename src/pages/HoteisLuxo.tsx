@@ -1,6 +1,7 @@
 import { Link, useSearchParams } from "react-router-dom";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { BrasilPortfolioSpotlight } from "@/components/BrasilPortfolioSpotlight";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SEO } from "@/components/SEO";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -90,6 +91,8 @@ const HoteisLuxo = () => {
             <p className="mt-4 text-lg text-white/90">{TOTAL} propriedades selecionadas no Brasil e no mundo</p>
           </div>
         </section>
+
+      <BrasilPortfolioSpotlight />
 
         <section className="container-editorial max-w-4xl py-12 text-lg leading-relaxed text-foreground/85">
           {HOTEL_INTRO.map((text, i) => <p key={text} className={i ? "mt-4" : undefined}>{text}</p>)}
