@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 329 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 331 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3532,6 +3532,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Joanesburgo, África do Sul · África e Ilhas
 - Perfil: Cidade · Um refúgio de jardins nativos e arte africana no coração da Cidade do Ouro
 - Contexto: Atrás dos portões de Sandhurst, o bairro residencial mais cobiçado de Joanesburgo, o ruído da metrópole se dissolve em jardins nativos, espelhos d'água e lareiras acesas. O Saxon é um esconderijo de poucas e amplas suítes, onde a arte africana conversa com influências asiáticas e o serviço tem a discrição das grandes casas. Aqui a suíte que leva o nome de Nelson Mandela é lenda, e a alta…
+
+### Lion Sands Narina Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-narina-lodge
+- Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Entre copas antigas e o rio Sabie, uma pausa elevada na natureza
+- Contexto: No Narina, a floresta parece entrar pela janela. Nove suítes sobre palafitas acompanham o curso do Sabie, com decks e piscinas privativas que convidam a permanecer entre uma saída de safári e outra. A atmosfera é contemplativa: madeira, sombra e água compõem uma casa para reencontrar o próprio ritmo.
+
+### Lion Sands Tinga Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-tinga-lodge
+- Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · O safári em família encontra uma casa acolhedora à beira do Sabie
+- Contexto: O Tinga acolhe diferentes gerações com a linguagem clássica de uma casa de safári. Árvores maduras sombreiam os espaços comuns, enquanto as suítes se abrem para o Sabie com piscinas privativas. Há tempo para observar, conversar e compartilhar a paisagem — uma viagem em que adultos e crianças podem encontrar seu próprio compasso.
 
 ### Singita Lebombo Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-lebombo
