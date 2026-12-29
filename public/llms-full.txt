@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 334 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 335 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3538,6 +3538,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Madikwe, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Uma casa de safári para diferentes gerações, com privacidade e encontros junto à natureza
 - Contexto: Lelapa equilibra a liberdade de estar junto com o conforto de ter o próprio espaço. Suítes sob tetos de palha se abrem para decks e piscinas privativas, enquanto o ponto de água diante do camp reúne olhares e conversas. Em Madikwe, a viagem ganha um ritmo acolhedor: descobertas na natureza, pausas tranquilas e tempo compartilhado entre gerações.
+
+### Molori Safari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/molori-safari-lodge
+- Localização: Madikwe, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Arte, privacidade e horizontes abertos na paisagem de Madikwe
+- Contexto: No Molori Safari, a paisagem entra pela casa: portas de vidro se recolhem, os decks prolongam os interiores e a vegetação acompanha as pausas entre os safáris. Arte africana, cores e peças de design criam uma atmosfera expressiva, sem apagar o entorno. É uma estadia para quem aprecia espaço próprio, boa mesa e tempo para observar a natureza.
 
 ### Lion Sands Narina Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-narina-lodge

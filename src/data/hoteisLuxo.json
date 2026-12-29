@@ -21302,5 +21302,57 @@
         "alt": "Deck de Family Suite do Lelapa Camp com piscina privativa diante da vegetação ao entardecer"
       }
     ]
-  }
+  },
+{
+  "slug": "molori-safari-lodge",
+  "name": "Molori Safari",
+  "country": "África do Sul",
+  "city": "Madikwe",
+  "region": "África e Ilhas",
+  "types": [
+    "natureza-safari"
+  ],
+  "subtitle": "Arte, privacidade e horizontes abertos na paisagem de Madikwe",
+  "intro": "No Molori Safari, a paisagem entra pela casa: portas de vidro se recolhem, os decks prolongam os interiores e a vegetação acompanha as pausas entre os safáris. Arte africana, cores e peças de design criam uma atmosfera expressiva, sem apagar o entorno. É uma estadia para quem aprecia espaço próprio, boa mesa e tempo para observar a natureza.",
+  "lugar": [
+    "O lodge fica na reserva Madikwe, na África do Sul, entre colinas e vistas para as montanhas Dwarsberg. A reserva abrange cerca de 75 mil hectares e abriga uma fauna diversificada. O ponto de água diante da propriedade e os espaços de observação aproximam o viajante da paisagem, mas encontros com animais dependem das condições naturais.",
+    "A chegada pode ser organizada por estrada desde Joanesburgo, por voo fretado até a pista de Madikwe ou por helicóptero até o heliponto do lodge. O site oficial indica cerca de quatro horas de carro desde Joanesburgo, referência que varia com o trajeto e as condições de viagem. A Create Travel confirma conexões e traslados para integrar a estadia ao restante do roteiro."
+  ],
+  "propriedade": [
+    {
+      "h": "Três suítes e duas villas, uma propriedade",
+      "t": [
+        "Molori reúne cinco acomodações: as suítes Lesedi e Ngwedi, a Family Premier Suite Sephiri e as villas Metsi e Molelo. Todas fazem parte do mesmo lodge, não de hotéis distintos. Interiores espaçosos se abrem para decks, piscinas privativas e duchas externas; a configuração e a ocupação são confirmadas para cada categoria."
+      ]
+    },
+    {
+      "h": "Design com identidade africana",
+      "t": [
+        "Os interiores concebidos pelo estúdio sul-africano Hesse Kleinloog combinam texturas, cores, arte africana e mobiliário elaborado para os ambientes. Portas de vidro do piso ao teto aproximam salas e áreas de descanso da vegetação. A proposta é contemporânea e expressiva, com diferentes espaços para alternar privacidade e convívio."
+      ]
+    },
+    {
+      "h": "Mesa, observação e bem-estar",
+      "t": [
+        "A cozinha trabalha ingredientes frescos e sazonais, com referências de diferentes tradições culinárias. Áreas de refeições, decks e lounges permitem variar o cenário da estadia. O lodge também apresenta spa, observatório de estrelas com teto retrátil e um espaço de observação junto ao ponto de água, conectado a um bar. Tratamentos, refeições especiais e atividades dependem de organização e disponibilidade."
+      ]
+    },
+    {
+      "h": "Um safári no próprio ritmo",
+      "t": [
+        "Safáris guiados e momentos de contemplação podem ser combinados com descanso e experiências na propriedade. Molori é uma opção para casais e famílias que valorizam design, privacidade e atendimento personalizado. A Create Travel verifica regras de idade, participação nas atividades e necessidades dos viajantes antes da reserva, sem prometer avistamentos ou experiências específicas em todos os dias."
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "molori-safari-lodge-1.webp",
+      "alt": "Lounge do Molori Safari com piano e lustre, aberto para a piscina e a paisagem de Madikwe"
+    },
+    {
+      "file": "molori-safari-lodge-2.webp",
+      "alt": "Suíte Lesedi do Molori Safari com cama, teto de palha e mobiliário de design"
+    }
+  ]
+}
 ]
