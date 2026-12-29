@@ -1,18 +1,17 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import { Menu, X, MessageCircle, Info, Mail, BookOpen, ChevronDown } from "lucide-react";
+import { Menu, X, MessageCircle } from "lucide-react";
 import { generateWhatsAppLink } from "@/lib/types";
 import { generateIncomingWhatsAppLink } from "@/lib/whatsappI18n";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { NavDropdown } from "@/components/NavDropdown";
 import { useLang } from "@/hooks/useLang";
 import logo from "@/assets/logo.jpg";
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [brasilOpen, setBrasilOpen] = useState(false);
-  const [gruposOpen, setGruposOpen] = useState(false);
   const location = useLocation();
   const { t } = useTranslation();
   const lang = useLang();
@@ -69,6 +68,18 @@ export const Header = () => {
         ]
       : [];
 
+  // Em português a barra só cabe inteira em telas largas: abaixo de 2xl, "Sobre" e
+  // "Cruzeiros fluviais" vão para o menu "Mais"; abaixo de xl, tudo vai para o menu móvel.
+  const isPt = lang === "pt";
+  const maisSubItems = [
+    { label: t("nav.sobre"), href: "/sobre", className: "2xl:hidden" },
+    { label: "Cruzeiros fluviais", href: "/cruzeiros-fluviais", className: "2xl:hidden" },
+    { label: "Livro Autoral", href: "/livro-autoral" },
+    { label: "Blog", href: "/diario" },
+    { label: "Nós viajamos!", href: "/depoimentos" },
+    { label: t("nav.contato"), href: "/contato" },
+  ];
+
   const allNavItems =
     lang === "pt"
       ? [
@@ -99,7 +110,7 @@ export const Header = () => {
           : "bg-transparent"
       }`}
     >
-      <div className="container-editorial">
+      <div className={`container-editorial ${isPt ? "2xl:max-w-[100rem]" : ""}`}>
         <div className="flex items-center justify-between h-24 gap-4">
           {/* Left area: Logo + Secondary vertical nav */}
           <div className="flex items-center gap-3 shrink-0">
@@ -120,7 +131,7 @@ export const Header = () => {
           </div>
 
           {/* Desktop Primary Navigation */}
-          <nav className="hidden lg:flex items-center gap-4 xl:gap-6">
+          <nav className={`hidden items-center ${isPt ? "xl:flex gap-4 2xl:gap-6" : "lg:flex gap-4 xl:gap-6"}`}>
             {primaryNavItems.map((item) => (
               <Link
                 key={item.href}
@@ -131,107 +142,20 @@ export const Header = () => {
                   isScrolled ? "text-foreground" : "text-primary-foreground"
                 } ${
                   item.href !== "/hoteis-de-luxo" && location.pathname.startsWith(item.href) ? "text-gold" : ""
-                }`}
+                } ${isPt && item.href === "/sobre" ? "hidden 2xl:block" : ""}`}
               >
                 {item.href === "/hoteis-de-luxo" ? <span className="flex flex-col leading-tight"><span>Create Signature -</span><span>Hotéis de Luxo</span></span> : item.label}
               </Link>
             ))}
 
-            {/* Brasil dropdown */}
-            {lang === "pt" && (
-              <div
-                className="relative"
-                onMouseEnter={() => setBrasilOpen(true)}
-                onMouseLeave={() => setBrasilOpen(false)}
-              >
-                <button
-                  className={`flex items-center gap-1 text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                    isScrolled ? "text-foreground" : "text-primary-foreground"
-                  } ${
-                    brasilSubItems.some((i) =>
-                      location.pathname.startsWith(i.href)
-                    )
-                      ? "text-gold"
-                      : ""
-                  }`}
-                >
-                  <span>Brasil</span>
-                  <ChevronDown size={14} />
-                </button>
-
-                  {brasilOpen && (
-                    <div
-                      className="animate-in fade-in slide-in-from-top-1 duration-150 absolute top-full left-0 mt-2 py-2 px-3 rounded-lg bg-background/95 backdrop-blur-md shadow-lg border border-border min-w-[10rem]"
-                    >
-                      {brasilSubItems.map((item) => (
-                        <Link
-                          key={item.href}
-                          to={item.href}
-                          className={`block py-1.5 text-sm font-medium transition-colors hover:text-gold ${
-                            location.pathname.startsWith(item.href)
-                              ? "text-gold"
-                              : "text-foreground"
-                          }`}
-                        >
-                          {item.label}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-
-              </div>
-            )}
-
-            {/* Grupos dropdown */}
-            {lang === "pt" && (
-              <div
-                className="relative"
-                onMouseEnter={() => setGruposOpen(true)}
-                onMouseLeave={() => setGruposOpen(false)}
-              >
-                <button
-                  className={`flex items-center gap-1 text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                    isScrolled ? "text-foreground" : "text-primary-foreground"
-                  } ${
-                    gruposSubItems.some((i) =>
-                      location.pathname.startsWith(i.href)
-                    )
-                      ? "text-gold"
-                      : ""
-                  }`}
-                >
-                  <span>Grupos</span>
-                  <ChevronDown size={14} />
-                </button>
-
-                  {gruposOpen && (
-                    <div
-                      className="animate-in fade-in slide-in-from-top-1 duration-150 absolute top-full left-0 mt-2 py-2 px-3 rounded-lg bg-background/95 backdrop-blur-md shadow-lg border border-border min-w-[10rem]"
-                    >
-                      {gruposSubItems.map((item) => (
-                        <Link
-                          key={item.href}
-                          to={item.href}
-                          className={`block py-1.5 text-sm font-medium transition-colors hover:text-gold ${
-                            location.pathname.startsWith(item.href) || ("highlight" in item && item.highlight)
-                              ? "text-gold"
-                              : "text-foreground"
-                          }`}
-                        >
-                          {item.label}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-
-              </div>
-            )}
+            {isPt && <NavDropdown label="Brasil" items={brasilSubItems} isScrolled={isScrolled} />}
+            {isPt && <NavDropdown label="Grupos" items={gruposSubItems} isScrolled={isScrolled} />}
 
             {/* Cruzeiros fluviais — seção independente */}
             {lang === "pt" && (
               <Link
                 to="/cruzeiros-fluviais"
-                className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
+                className={`hidden 2xl:block text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
                   isScrolled ? "text-foreground" : "text-primary-foreground"
                 } ${
                   location.pathname.startsWith("/cruzeiros-fluviais")
@@ -243,58 +167,11 @@ export const Header = () => {
               </Link>
             )}
 
-            {/* Blog & Contato — same style as other primary links */}
-            {lang === "pt" && (
-              <>
-                <Link
-                  to="/livro-autoral"
-                  className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                    location.pathname.startsWith("/livro-autoral") || location.pathname.startsWith("/viagem")
-                      ? "text-gold"
-                      : isScrolled
-                        ? "text-foreground"
-                        : "text-primary-foreground"
-                  }`}
-                >
-                  Livro Autoral
-                </Link>
-                <Link
-
-                  to="/diario"
-                  className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                    isScrolled ? "text-foreground" : "text-primary-foreground"
-                  } ${
-                    location.pathname.startsWith("/diario") ? "text-gold" : ""
-                  }`}
-                >
-                  Blog
-                </Link>
-                <Link
-                  to="/depoimentos"
-                  className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                    isScrolled ? "text-foreground" : "text-primary-foreground"
-                  } ${
-                    location.pathname.startsWith("/depoimentos") ? "text-gold" : ""
-                  }`}
-                >
-                  Nós viajamos!
-                </Link>
-                <Link
-                  to="/contato"
-                  className={`text-sm font-medium transition-colors hover:text-gold whitespace-nowrap ${
-                    isScrolled ? "text-foreground" : "text-primary-foreground"
-                  } ${
-                    location.pathname.startsWith("/contato") ? "text-gold" : ""
-                  }`}
-                >
-                  {t("nav.contato")}
-                </Link>
-              </>
-            )}
+            {isPt && <NavDropdown label="Mais" items={maisSubItems} isScrolled={isScrolled} align="right" />}
           </nav>
 
           {/* CTA + Language */}
-          <div className="hidden lg:flex items-center gap-4 shrink-0">
+          <div className={`hidden items-center gap-4 shrink-0 ${isPt ? "xl:flex" : "lg:flex"}`}>
             <LanguageSwitcher variant={isScrolled ? "light" : "dark"} />
             <a
               href={whatsappLink}
@@ -308,7 +185,7 @@ export const Header = () => {
           </div>
 
           {/* Mobile actions */}
-          <div className="lg:hidden flex items-center gap-2">
+          <div className={`flex items-center gap-2 ${isPt ? "xl:hidden" : "lg:hidden"}`}>
             <LanguageSwitcher variant={isScrolled ? "light" : "dark"} />
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -329,7 +206,7 @@ export const Header = () => {
 
         {isOpen && (
           <div
-            className="animate-in fade-in slide-in-from-top-2 duration-200 lg:hidden bg-background border-t border-border max-h-[calc(100vh-6rem)] overflow-y-auto"
+            className={`animate-in fade-in slide-in-from-top-2 duration-200 ${isPt ? "xl:hidden" : "lg:hidden"} bg-background border-t border-border max-h-[calc(100vh-6rem)] overflow-y-auto`}
           >
             <nav className="container-editorial py-6 flex flex-col gap-4">
               {allNavItems.map((item) => {
