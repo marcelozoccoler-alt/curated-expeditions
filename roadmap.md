@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 29/12: etapa 15 África — The Highlands, Ngorongoro, Tanzânia; duas fotos oficiais conferidas, sem duplicata. Catálogo 335→336; África e Ilhas 31→32. Tanzânia 5→6; Ngorongoro 0→1. Ficha, fotos e filtros conferidos no computador/celular; 362 testes e build OK. 337 páginas estáticas abaixo do teto de 350; sitemap 1253 URLs e llms-full atualizados. Fontes em africa-etapa-15-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 29/12: etapa 14 África — Molori Safari, Madikwe; ficha sem duplicatas, duas fotos oficiais conferidas. Catálogo 334→335; África e Ilhas 30→31; África do Sul 19→20; Madikwe 1→2. Ficha, duas fotos, filtros e navegação conferidos no computador/celular; 361 testes e build OK. 336 páginas estáticas abaixo do teto de 350; sitemap 1252 URLs e llms-full regenerados. Fontes oficiais e pendências em africa-etapa-14-fontes-conferencia.json. Sem publicar nem comprar créditos.
 
 - [x] 29/12: etapa 13 África — Lelapa Camp (Lelapa Lodge no inventário), Madikwe; duas fotos oficiais aprovadas, sem duplicata. Catálogo 333→334; África e Ilhas 29→30; África do Sul 18→19; Madikwe 0→1. Ficha, duas fotos, total, filtros e navegação conferidos em computador/celular. 360 testes e build OK; 335 páginas estáticas abaixo do teto de 350; sitemap 1251 URLs e llms-full atualizados. Fontes e correspondência de nome em africa-etapa-13-fontes-conferencia.json. Sem publicar nem comprar créditos.

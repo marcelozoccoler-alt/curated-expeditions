@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 335 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 336 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3677,6 +3677,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Grumeti, Tanzânia · África e Ilhas
 - Perfil: Natureza e safári · Uma casa de horizonte aberto sobre as planícies do Serengeti
 - Contexto: Em Sasakwa, a vastidão do Serengeti encontra a intimidade de uma casa de campo. Gramados, portas altas e varandas acompanham a paisagem, enquanto livros, fotografias e objetos ocupam salões de inspiração clássica. Os cottages criam espaços de recolhimento entre os safáris, sem perder de vista o motivo da viagem: a vida que se move pelas planícies de Grumeti.
+
+### The Highlands
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-highlands-ngorongoro
+- Localização: Ngorongoro, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Cúpulas entre florestas e horizontes vulcânicos nas terras altas de Ngorongoro
+- Contexto: Nas encostas de Olmoti, The Highlands troca a imagem clássica da tenda por cúpulas que acolhem a luz e a paisagem. O fogo da lareira acompanha as noites nas terras altas, enquanto o dia convida a descobrir crateras, trilhas e a vida selvagem. É uma base para explorar Ngorongoro com outro ritmo: alternando safáris e caminhadas com o conforto de um refúgio entre árvores.
 
 ### Four Seasons Safari Lodge Serengeti
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-safari-lodge-serengeti

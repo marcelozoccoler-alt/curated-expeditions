@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 335 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(335);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(335);
+  it("tem 336 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(336);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(336);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 31,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 32,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -89,6 +89,13 @@ describe("Portfólio de hotéis de luxo", () => {
       expect(matches[0].photos.map(p => p.file)).toEqual([`${slug}-1.webp`, `${slug}-2.webp`]);
     }
     expect(hotels.some(h => h.slug === "lion-sands-hinkwenu-villa")).toBe(false);
+  });
+  it("conta The Highlands uma única vez em Ngorongoro sem separar as suítes", () => {
+    const matches = hotels.filter(h => /highlands/i.test(h.name));
+    expect(matches).toHaveLength(1);
+    expect([matches[0].slug, matches[0].country, matches[0].city, matches[0].region]).toEqual(["the-highlands-ngorongoro", "Tanzânia", "Ngorongoro", "África e Ilhas"]);
+    expect(matches[0].photos.map(p => p.file)).toEqual(["the-highlands-ngorongoro-1.webp", "the-highlands-ngorongoro-2.webp"]);
+    expect(filterHotels(hotels, { pais: "Tanzânia", cidade: "Ngorongoro" }).map(h => h.slug)).toContain("the-highlands-ngorongoro");
   });
   it("conta Molori uma única vez em Madikwe, sem separar suítes e villas", () => {
     const matches = hotels.filter(h => /molori/i.test(h.name));

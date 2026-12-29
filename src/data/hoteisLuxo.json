@@ -21354,5 +21354,58 @@
       "alt": "Suíte Lesedi do Molori Safari com cama, teto de palha e mobiliário de design"
     }
   ]
+},
+{
+  "slug": "the-highlands-ngorongoro",
+  "name": "The Highlands",
+  "country": "Tanzânia",
+  "city": "Ngorongoro",
+  "region": "África e Ilhas",
+  "types": [
+    "natureza-safari"
+  ],
+  "subtitle": "Cúpulas entre florestas e horizontes vulcânicos nas terras altas de Ngorongoro",
+  "intro": "Nas encostas de Olmoti, The Highlands troca a imagem clássica da tenda por cúpulas que acolhem a luz e a paisagem. O fogo da lareira acompanha as noites nas terras altas, enquanto o dia convida a descobrir crateras, trilhas e a vida selvagem. É uma base para explorar Ngorongoro com outro ritmo: alternando safáris e caminhadas com o conforto de um refúgio entre árvores.",
+  "lugar": [
+    "The Highlands fica na Área de Conservação de Ngorongoro, na Tanzânia, junto à floresta das encostas da cratera Olmoti. A localização permite combinar a descida para safáris na cratera de Ngorongoro com passeios nas terras altas. A página oficial indica aproximadamente uma hora até a cratera, referência sujeita ao percurso e às condições locais.",
+    "A pista de Lake Manyara é a opção aérea mais próxima indicada pelo camp, com cerca de três horas de deslocamento por estrada até a propriedade. A Create Travel organiza as conexões e verifica horários, bagagem e condições de acesso para integrar a estadia a outras regiões da Tanzânia."
+  ],
+  "propriedade": [
+    {
+      "h": "Oito suítes em forma de cúpula",
+      "t": [
+        "As oito suítes combinam lona e painéis transparentes, com vistas para a vegetação e os horizontes das terras altas. Todas têm banheiro privativo, água quente e lareira a lenha. A configuração familiar interligada e a suíte de lua de mel com banheira de hidromassagem externa são categorias da mesma propriedade, não hotéis separados."
+      ]
+    },
+    {
+      "h": "Convívio, gastronomia e bem-estar",
+      "t": [
+        "O lounge em forma de cúpula é o ponto de encontro do camp, com espaços para descansar e conversar após os passeios. A cozinha utiliza ingredientes frescos da região de Karatu e pode atender restrições alimentares informadas antecipadamente. Spa e tratamentos complementam a estadia, sujeitos a confirmação e disponibilidade."
+      ]
+    },
+    {
+      "h": "Além do safári na cratera",
+      "t": [
+        "Safáris na cratera de Ngorongoro podem ser combinados com caminhadas em Olmoti e Empakaai e encontros culturais com a comunidade Maasai. A página oficial informa idade mínima de 12 anos para essas caminhadas. A participação depende de preparo físico, segurança e condições naturais; não se garantem encontros com animais nem presença de flamingos em cada passeio."
+      ]
+    },
+    {
+      "h": "Perfil da viagem e época",
+      "t": [
+        "O camp recebe crianças com cinco anos ou mais e oferece uma configuração familiar. É uma opção para casais e famílias interessados em arquitetura, natureza e exploração das terras altas. Manhãs e noites podem ser frias, por isso roupas em camadas ajudam no conforto. A Create Travel confirma as regras específicas de cada atividade antes da reserva.",
+        "The Highlands informa funcionamento durante todo o ano. De junho a setembro, predominam condições mais secas e frescas; as chuvas prolongadas entre meados de março e maio podem dificultar trechos de estrada. A escolha da época deve considerar o circuito completo e o perfil dos viajantes, sem tratar as condições sazonais como garantia meteorológica."
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "the-highlands-ngorongoro-1.webp",
+      "alt": "Cúpulas de The Highlands iluminadas ao entardecer e conectadas por passarelas de madeira"
+    },
+    {
+      "file": "the-highlands-ngorongoro-2.webp",
+      "alt": "Suíte em cúpula de The Highlands com lareira e vista para a floresta pelas janelas panorâmicas"
+    }
+  ]
 }
 ]
