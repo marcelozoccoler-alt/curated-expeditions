@@ -19,7 +19,6 @@ export function hotelStaticPages() {
     {
       path: "/hoteis-de-luxo", title: `${HOTEL_PORTFOLIO_NAME} | Create Travel`, description: HOTEL_PORTFOLIO_DESCRIPTION,
       body: `<h1>${esc(HOTEL_PORTFOLIO_NAME)}</h1>` + HOTEL_INTRO.map(p).join("") +
-        `<aside>${link("/roteiros-brasil", "Conhecer o Portfólio Brasil: pacotes e roteiros personalizados")}</aside>` +
         HOTEL_REGIONS.map(r => `<section><h2>${esc(r)}</h2><ul>${LUXURY_HOTELS.filter(h => h.region === r).map(h =>
           `<li>${link(hotelPath(h.slug), `${h.name} · ${h.city} · ${h.country}`)}${p(h.subtitle)}</li>`).join("")}</ul></section>`).join("") + closing,
     },
