@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 331 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 333 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3557,6 +3557,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Sete suítes sob a copa das árvores, à beira do rio Sweni
 - Contexto: Sweni se esconde na mata ciliar e vive do que acontece à beira d’água. A luz filtrada pelas folhas desenha os ambientes, e uma paleta viva, inspirada em besouros, camaleões e asas de pássaros, dá ao lodge um humor próprio. É uma casa de escala contida, em que o som dos hipopótamos e das aves faz parte da estada.
 
+### Lion Sands Ivory Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-ivory-lodge
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Oito suítes junto ao Sabie, com espaço para a paisagem e para o próprio ritmo
+- Contexto: No Ivory Lodge, o rio Sabie acompanha a estadia como uma presença constante. Suítes amplas, terraços e piscinas privativas prolongam os interiores até a vegetação, enquanto os decks comuns convidam à conversa no fim do dia. A elegância tem um tom sereno: uma casa de safári para alternar descobertas e descanso com privacidade.
+
 ### Lion Sands River Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-river-lodge
 - Localização: Sabi Sand, África do Sul · África e Ilhas
@@ -3568,6 +3574,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Sabi Sand, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Arte africana, encontros à mesa e o espírito acolhedor do safári contemporâneo
 - Contexto: No coração da reserva Sabi Sabi, o Bush Lodge combina peças e texturas africanas com uma atmosfera de casa de campo sofisticada. Entre o safari deck, as piscinas e o boma, os dias alternam descobertas na natureza e momentos de convívio. É o lodge mais antigo da coleção e também o mais voltado a receber famílias com crianças.
+
+### Sabi Sabi Earth Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sabi-sabi-earth-lodge
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Arquitetura orgânica e silêncio desenham outra maneira de viver o safári
+- Contexto: O Earth Lodge parece nascer do terreno: curvas, texturas minerais e luz natural aproximam os ambientes da paisagem africana. Entre uma saída para observar a fauna e uma pausa na piscina privativa, o design conduz uma experiência de recolhimento. É a interpretação contemporânea da Sabi Sabi para quem deseja contemplar a natureza sem abrir mão da arquitetura e da boa mesa.
 
 ### Sabi Sabi Little Bush Camp
 - URL: https://createtravel.tur.br/hoteis-de-luxo/sabi-sabi-little-bush-camp
