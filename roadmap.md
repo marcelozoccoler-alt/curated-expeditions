@@ -1,7 +1,10 @@
 # Roadmap
 
+- [x] 29/12: velocidade das páginas de hotéis — cada ficha baixa só os próprios dados (cerca de 3 KB) e o índice usa um resumo leve, no lugar do catálogo inteiro (1,4 MB). Falha de carregamento mostra aviso com nova tentativa.
+- [x] 29/12: etapa 17 África — 108 propriedades de uma vez, 204 fotos oficiais. Catálogo 346→454; África e Ilhas 42→150. Duas fichas sem foto (Four Seasons Anahita e Desroches: site oficial bloqueou). Fontes em africa-etapa-17-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 29/12: etapa 16 África — lote de dez: Royal Malewane, Cheetah Plains, La Residence, Babylonstoren, Ellerman House, Motse e Loapi (Tswalu), Angama Mara, Angama Amboseli e Bisate. Vinte fotos oficiais. Catálogo 336→346; África e Ilhas 32→42. Teto de páginas estáticas ampliado de 350 para 2.000. Fontes em africa-etapa-16-fontes-conferencia.json. Sem publicar nem comprar créditos.
-- [ ] África: seguir em lotes de 8 a 10. Lista reconciliada em africa-reconciliacao-2026-12-29.json (usar esta, não a de 159): 120 pendentes, 27 no portfólio, 7 nomes genéricos, 5 repetidos. Giraffe Manor aguarda fotos (site oficial bloqueou o acesso); Tarkuni pendente.
+- [ ] África: restam 11 propriedades que dependem de confirmação externa (motivos em africa-reconciliacao-2026-12-29.json): Giraffe Manor, Ngorongoro Crater Lodge, Zuri, Table Bay, Stanley & Livingstone, Khwai River, Makanyane, Kusini, Bazaruto, Medjumbe e Quilalea. Próxima etapa da ampliação: Europa.
 
 - [x] 29/12: etapa 15 África — The Highlands, Ngorongoro, Tanzânia; duas fotos oficiais conferidas, sem duplicata. Catálogo 335→336; África e Ilhas 31→32. Tanzânia 5→6; Ngorongoro 0→1. Ficha, fotos e filtros conferidos no computador/celular; 362 testes e build OK. 337 páginas estáticas abaixo do teto de 350; sitemap 1253 URLs e llms-full atualizados. Fontes em africa-etapa-15-fontes-conferencia.json. Sem publicar nem comprar créditos.
 

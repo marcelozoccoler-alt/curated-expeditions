@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 346 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 454 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3509,6 +3509,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Histórico · Uma fazenda de arquitetura Cape Dutch organizada em torno de um grande jardim cultivado
 - Contexto: Em Babylonstoren, o dia começa no jardim. Paredes caiadas, frontões elegantes e lareiras lembram a longa história da fazenda; o desenho contemporâneo dos interiores traz leveza. Entre árvores frutíferas, vinhedos e montanhas, os hóspedes podem colher, caminhar, provar vinhos e redescobrir o prazer das coisas feitas com tempo.
 
+### Cape Cadogan Boutique Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/cape-cadogan
+- Localização: Cidade do Cabo, África do Sul · África e Ilhas
+- Perfil: Cidade, Histórico · Casa histórica de vinte e nove quartos perto da Kloof Street
+- Contexto: A Kloof Street desce com livrarias, cafés e gente bem-vestida sem esforço. Cape Cadogan fica logo ao lado, atrás de uma fachada do século XIX, com veludo verde e um leve ar de casa emprestada por amigos elegantes.
+
+### Cape Grace, A Fairmont Managed Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/cape-grace
+- Localização: Cidade do Cabo, África do Sul · África e Ilhas
+- Perfil: Cidade, Praia · No cais privativo do V&A Waterfront, diante da Table Mountain
+- Contexto: Barcos entram devagar pela marina. A montanha está logo atrás, às vezes clara, às vezes coberta pela nuvem que os moradores chamam de toalha. Cape Grace fica exatamente entre as duas vistas.
+
 ### Ellerman House
 - URL: https://createtravel.tur.br/hoteis-de-luxo/ellerman-house
 - Localização: Cidade do Cabo, África do Sul · África e Ilhas
@@ -3527,11 +3539,29 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Entre a marina e a montanha, um respiro cosmopolita no Cabo
 - Contexto: No One&Only Cape Town, a Cidade do Cabo se revela pelo encontro entre água, montanha e vida urbana. Voltado para a marina do Victoria & Alfred Waterfront, o resort combina a atmosfera reservada de um refúgio com a energia multicultural da cidade. A Table Mountain ocupa o horizonte, enquanto restaurantes, experiências ligadas à conservação e acomodações generosas dão diferentes ritmos à estadia.
 
+### Taj Cape Town
+- URL: https://createtravel.tur.br/hoteis-de-luxo/taj-cape-town
+- Localização: Cidade do Cabo, África do Sul · África e Ilhas
+- Perfil: Cidade, Histórico · O antigo banco central transformado em hotel no centro histórico
+- Contexto: O cofre virou salão. As colunas continuam no lugar. No antigo Banco Central da África do Sul, a solidez de outros tempos encontrou a hospitalidade indiana.
+
 ### The Silo Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-silo-hotel
 - Localização: Cidade do Cabo, África do Sul · África e Ilhas
 - Perfil: Cidade · Um antigo silo de grãos transformado em lanterna de vidro sobre o porto do Cabo
 - Contexto: Do alto de um antigo silo de grãos, as janelas almofadadas do The Silo acendem-se à noite como uma lanterna sobre o porto da Cidade do Cabo. Por dentro, cores ousadas, lustres de cristal e uma coleção de arte africana contemporânea transformam cada suíte em galeria particular. Abaixo, o maior museu de arte contemporânea africana do mundo; ao fundo, a Table Mountain. Poucos hotéis dialogam tão…
+
+### The Twelve Apostles Hotel and Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-twelve-apostles
+- Localização: Cidade do Cabo, África do Sul · África e Ilhas
+- Perfil: Praia, Montanha e campo · Entre a cordilheira dos Doze Apóstolos e o Atlântico
+- Contexto: A estrada faz uma curva, a cidade desaparece e só restam pedra e mar. O hotel fica ali, sozinho no costão, com o Atlântico ocupando quase todas as janelas.
+
+### Victoria & Alfred Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/victoria-and-alfred-hotel
+- Localização: Cidade do Cabo, África do Sul · África e Ilhas
+- Perfil: Cidade, Histórico · Um armazém portuário de 1904 convertido em hotel
+- Contexto: O edifício guardava mercadorias que chegavam pelo mar. Hoje guarda histórias mais leves: um café diante do porto, a montanha na janela, a cidade a poucos passos.
 
 ### La Residence
 - URL: https://createtravel.tur.br/hoteis-de-luxo/la-residence-franschhoek
@@ -3539,11 +3569,59 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Uma propriedade privada entre vinhedos e montanhas no vale de Franschhoek
 - Contexto: La Residence tem o espírito de uma casa de colecionador aberta para as montanhas. Lustres, antiguidades europeias e tecidos de cores intensas dividem o olhar com vinhedos, jardins e o silêncio do vale. É um endereço para viver Franschhoek com calma: uma taça à tarde, um jantar demorado, a manhã junto à piscina.
 
+### Le Quartier Français
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-quartier-francais
+- Localização: Franschhoek, África do Sul · África e Ilhas
+- Perfil: Montanha e campo · Jardins perfumados e grandes mesas no centro de Franschhoek
+- Contexto: Aqui se atravessa o jardim para jantar e se atravessa a rua para ver arte. Le Quartier Français faz da vila o próprio saguão, com o cheiro das ervas e o som de copos ao longe.
+
+### Leeu Estates
+- URL: https://createtravel.tur.br/hoteis-de-luxo/leeu-estates
+- Localização: Franschhoek, África do Sul · África e Ilhas
+- Perfil: Montanha e campo · Casa-sede, vinhedos e arte aberta sobre o vale de Franschhoek
+- Contexto: A luz do fim do dia chega primeiro às esculturas. Depois toca a grama, os vinhedos e a casa branca. Leeu Estates parece ter sido desenhada para essa hora.
+
+### Leeu House
+- URL: https://createtravel.tur.br/hoteis-de-luxo/leeu-house
+- Localização: Franschhoek, África do Sul · África e Ilhas
+- Perfil: Montanha e campo, Histórico · Uma casa serena na rua principal de Franschhoek
+- Contexto: Do lado de fora, a vila passa conversando. Do lado de dentro, a lareira, os tecidos naturais e o jardim fazem o mundo baixar a voz. Leeu House guarda essa fronteira com elegância.
+
+### Mont Rochelle
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mont-rochelle
+- Localização: Franschhoek, África do Sul · África e Ilhas
+- Perfil: Montanha e campo · Vinhedo e hotel de 26 quartos aos pés da serra
+- Contexto: A névoa descansa no vale até o café da manhã. Depois sobe, devagar, revelando fileiras de videiras. Em Mont Rochelle, a primeira decisão importante do dia pode ser branco ou tinto.
+
+### Sterrekopje
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sterrekopje-farm
+- Localização: Franschhoek, África do Sul · África e Ilhas
+- Perfil: Montanha e campo · Uma fazenda de cura, arte e silêncio nas montanhas do Cabo
+- Contexto: As flores caem primeiro na banheira, depois na mesa, depois no caderno de desenho. Em Sterrekopje, nada parece ter uma única utilidade. A horta alimenta, perfuma e ensina a ir mais devagar.
+
+### Jabulani Safari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/jabulani-safari
+- Localização: Grande Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Um lodge fundado para acolher uma manada de elefantes resgatados
+- Contexto: Jabulani era um filhote quando chegou. O lodge nasceu depois, para sustentar a família que se formou ao redor dele. É raro encontrar uma hospitalidade que comece dessa forma.
+
+### Rattray’s Lodge — MalaMala
+- URL: https://createtravel.tur.br/hoteis-de-luxo/rattrays-lodge-malamala
+- Localização: Grande Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Oito villas clássicas às margens do rio Sand
+- Contexto: Cortinas, porcelana, livros de capa gasta. A poucos passos, um leopardo atravessa a areia do rio. Rattray’s vive desse contraste e nunca parece forçar a combinação.
+
 ### Royal Malewane
 - URL: https://createtravel.tur.br/hoteis-de-luxo/royal-malewane
 - Localização: Grande Kruger, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Quatro lodges de personalidades distintas em uma reserva sem cercas do Grande Kruger
 - Contexto: Em Royal Malewane, o safári clássico convive com cor, arte e boa mesa. Há a serenidade dos telhados de palha do Malewane Lodge, o desenho vibrante de Waterside, a intimidade de Farmstead e as tendas do Masiya’s Camp. Em comum, todos olham para a mesma savana, percorrida com guias e rastreadores que fizeram do conhecimento da natureza a marca da casa.
+
+### Fairlawns Boutique Hotel & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fairlawns-boutique-hotel
+- Localização: Joanesburgo, África do Sul · África e Ilhas
+- Perfil: Cidade · Jardins, suítes e ritmo de residência em Sandton
+- Contexto: O trânsito fica do outro lado das árvores. Em Fairlawns, a chegada a Joanesburgo se faz em voz baixa, com jardins desenhados, um chá e a sensação de que a viagem pode começar amanhã.
 
 ### Four Seasons Hotel the Westcliff, Johannesburg
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-the-westcliff-johannesburg
@@ -3557,6 +3635,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Um refúgio de jardins nativos e arte africana no coração da Cidade do Ouro
 - Contexto: Atrás dos portões de Sandhurst, o bairro residencial mais cobiçado de Joanesburgo, o ruído da metrópole se dissolve em jardins nativos, espelhos d'água e lareiras acesas. O Saxon é um esconderijo de poucas e amplas suítes, onde a arte africana conversa com influências asiáticas e o serviço tem a discrição das grandes casas. Aqui a suíte que leva o nome de Nelson Mandela é lenda, e a alta…
 
+### The Peech Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-peech-hotel
+- Localização: Joanesburgo, África do Sul · África e Ilhas
+- Perfil: Cidade · Design sul-africano e jardins no bairro de Melrose
+- Contexto: The Peech tem madeira, vidro e muitas folhas. É urbano, mas não apressado. O tipo de endereço em que uma escala vira jantar, conversa e vontade de conhecer Joanesburgo melhor.
+
 ### Loapi — Tswalu Kalahari
 - URL: https://createtravel.tur.br/hoteis-de-luxo/tswalu-loapi
 - Localização: Kalahari, África do Sul · África e Ilhas
@@ -3569,17 +3653,41 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · O camp original de Tswalu, diante das montanhas Korannaberg
 - Contexto: Pedra, barro, madeira e palha dão a Motse a cor da terra que o cerca. O nome do camp e o de suas suítes, legae, “casa” em setswana, anunciam o modo de receber: fogo aceso, jardins de plantas nativas e um ponto de água onde a vida do Kalahari se revela aos poucos. O espaço, aqui, é o maior luxo.
 
+### Tarkuni — Tswalu Kalahari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tswalu-tarkuni
+- Localização: Kalahari, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Uma casa inteira no Kalahari, com equipe e veículo próprios
+- Contexto: Tarkuni não tem vizinhos de mesa. O fogo é aceso para uma família, o guia ajusta a hora da saída, as crianças correm até o próximo capítulo da história. Lá fora, o Kalahari faz sua parte.
+
+### Jamala Madikwe
+- URL: https://createtravel.tur.br/hoteis-de-luxo/jamala-madikwe
+- Localização: Madikwe, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Cinco villas e atenção direta dos proprietários
+- Contexto: Os elefantes bebem enquanto o café é servido. Ninguém levanta a voz. Jamala conserva o ritual de casa de campo e põe a savana na cadeira de honra.
+
 ### Lelapa Camp — Madikwe Safari Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lelapa-lodge
 - Localização: Madikwe, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Uma casa de safári para diferentes gerações, com privacidade e encontros junto à natureza
 - Contexto: Lelapa equilibra a liberdade de estar junto com o conforto de ter o próprio espaço. Suítes sob tetos de palha se abrem para decks e piscinas privativas, enquanto o ponto de água diante do camp reúne olhares e conversas. Em Madikwe, a viagem ganha um ritmo acolhedor: descobertas na natureza, pausas tranquilas e tempo compartilhado entre gerações.
 
+### Madikwe Hills Private Game Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/madikwe-hills
+- Localização: Madikwe, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Suítes de vidro escondidas na colina, diante do ponto de água
+- Contexto: As passarelas sobem entre as pedras e, de repente, a savana aparece inteira. Madikwe Hills fica camuflado na colina, como quem aprendeu com os animais a observar primeiro.
+
 ### Molori Safari
 - URL: https://createtravel.tur.br/hoteis-de-luxo/molori-safari-lodge
 - Localização: Madikwe, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Arte, privacidade e horizontes abertos na paisagem de Madikwe
 - Contexto: No Molori Safari, a paisagem entra pela casa: portas de vidro se recolhem, os decks prolongam os interiores e a vegetação acompanha as pausas entre os safáris. Arte africana, cores e peças de design criam uma atmosfera expressiva, sem apagar o entorno. É uma estadia para quem aprecia espaço próprio, boa mesa e tempo para observar a natureza.
+
+### &Beyond Ngala Safari Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-ngala-safari-lodge
+- Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Chalés sob as árvores em uma concessão privada do Kruger
+- Contexto: Ngala pertence ao tempo dos safáris em família: a boma iluminada, a mesa comprida, a história do dia contada por três gerações. Lá fora, 14.700 hectares sem cercas internas fazem o resto.
 
 ### Lion Sands Narina Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-narina-lodge
@@ -3611,6 +3719,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Três villas de uso exclusivo, arquitetura contemporânea e safáris silenciosos
 - Contexto: Concreto, madeira e água desenham o horizonte de Cheetah Plains. Aqui o safári acontece em escala de casa: cada villa recebe apenas um grupo, com sua própria equipe, sua mesa e seu veículo elétrico. Sem o ruído do motor, a savana se aproxima pelo som, e o dia segue o ritmo de quem viaja.
 
+### Chitwa Chitwa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/chitwa-chitwa
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Uma casa de família à beira da água, na reserva Sabi Sand
+- Contexto: O nome homenageia uma velha girafa que os Brink aprenderam a querer bem. Desde 1991, a antiga casa da família recebe visitantes, mas a história ainda é contada na primeira pessoa.
+
+### Dulini Private Game Reserve
+- URL: https://createtravel.tur.br/hoteis-de-luxo/dulini-private-game-reserve
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Três lodges reservados entre ébanos e o rio Sand
+- Contexto: O rio Sand reflete a última luz e devolve o silêncio. Dulini reparte esse cenário em três casas de personalidade própria, unidas pela mesma ideia: poucos hóspedes, boa mesa e tempo.
+
 ### Lion Sands Ivory Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-ivory-lodge
 - Localização: Sabi Sand, África do Sul · África e Ilhas
@@ -3622,6 +3742,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Sabi Sand, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Uma casa animada à beira do Sabie, entre encontros e o silêncio da mata
 - Contexto: Às margens do rio Sabie, o River Lodge tem a energia de uma casa de safári feita para encontros. Decks, piscina e mesas ao ar livre convidam à conversa, enquanto os quartos preservam a vista e o recolhimento. Entre uma saída e outra para a natureza, o rio dita o ritmo da paisagem.
+
+### Londolozi
+- URL: https://createtravel.tur.br/hoteis-de-luxo/londolozi
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Cinco acampamentos e uma longa história com os leopardos
+- Contexto: Em Londolozi, fala-se dos leopardos como quem fala de famílias conhecidas. Há histórias, linhagens, territórios. O safári ganha memória, e o hóspede passa a fazer parte de alguns minutos dela.
 
 ### Sabi Sabi Bush Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/sabi-sabi-bush-lodge
@@ -3665,17 +3791,275 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Decks suspensos e suítes abertas para a mata às margens do rio Sand
 - Contexto: Ebony se acomoda à vegetação ribeirinha como uma casa que aprendeu a escutar a paisagem. Madeira, lona e vidro aproximam os ambientes da mata, enquanto passarelas e decks acompanham o movimento do rio. A atmosfera combina a memória do safári clássico com uma leitura contemporânea, feita de luz natural, arte africana e espaços generosos de convivência.
 
+### Ulusaba Private Game Reserve
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ulusaba
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Do alto da rocha ou entre as árvores, dois modos de viver Sabi Sand
+- Contexto: Rock Lodge observa tudo de cima. Safari Lodge prefere a margem, a sombra e o som dos hipopótamos. Ulusaba permite escolher entre horizonte e proximidade, ou ficar tempo suficiente para os dois.
+
+### Delaire Graff Estate
+- URL: https://createtravel.tur.br/hoteis-de-luxo/delaire-graff-estate
+- Localização: Stellenbosch, África do Sul · África e Ilhas
+- Perfil: Montanha e campo · Vinhedos, arte e chalés com piscina diante da montanha Simonsberg
+- Contexto: O vale começa na taça e termina na montanha. Entre um ponto e outro há esculturas, jardins e uma sucessão de salas em que a arte não parece decoração. Delaire é uma propriedade para olhar devagar.
+
+### &Beyond Chobe Under Canvas
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-chobe-under-canvas
+- Localização: Chobe, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Cinco tendas e nenhuma distração no reino dos elefantes
+- Contexto: Sem sinal, sem tela. A lanterna acesa na entrada da tenda basta. Chobe Under Canvas devolve ao safári sua forma mais antiga: dormir perto do chão, escutar, acordar com as aves.
+
+### Chobe Chilwero Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/chobe-chilwero-lodge
+- Localização: Chobe, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Quinze suítes em jardins elevados sobre o rio Chobe
+- Contexto: Do jardim, a vista passa pelas ilhas do rio e segue até a Namíbia. Elefantes parecem pequenos à distância. Depois, no barco, a proporção se corrige.
+
+### Ngoma Safari Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ngoma-safari-lodge
+- Localização: Chobe, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · No alto de um platô, com a planície do Chobe inteira pela frente
+- Contexto: O horizonte em Ngoma não termina: vai mudando de cor. Do alto do platô, a planície alagável do Chobe se abre em faixas de capim, água e poeira. No fim da tarde, o sol desce sem pressa sobre a Namíbia.
+
+### Savute Elephant Lodge, A Belmond Safari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/savute-elephant-lodge-belmond
+- Localização: Chobe, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Um ponto de água permanente no coração do Savute
+- Contexto: O canal Savute desaparece por décadas e retorna sem explicação. Os elefantes parecem levar isso com naturalidade. Diante do lodge, a água permanente mantém o encontro marcado, mesmo quando o rio decide ficar ausente.
+
+### &Beyond Sandibe Okavango Safari Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-sandibe-okavango
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Arquitetura inspirada em um pangolim, entre palmeiras e canais
+- Contexto: Primeiro aparece uma curva de madeira. Depois outra, coberta de ripas como escamas. O lodge tem a forma de um pangolim adormecido, e as suítes lembram ninhos de tecelão. No Okavango, até a arquitetura prefere se esconder.
+
+### Baines’ Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/baines-lodge
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Seis suítes sobre palafitas, inspiradas nas aquarelas de Thomas Baines
+- Contexto: Thomas Baines percorreu a região no século XIX e pintou o que via. O novo lodge parece dialogar com suas aquarelas: tons de papiro, madeira e água, molduras abertas para o Delta. A obra muda a cada hora.
+
+### Chief’s Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/chiefs-camp
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Suítes amplas na Ilha Chief, dentro de Moremi
+- Contexto: A ilha já foi território de caça de um chefe local. O privilégio agora é apenas observar. Quando a água sobe, os animais procuram a terra firme, e Chief’s ocupa justamente o lugar onde eles chegam.
+
+### Duba Explorers Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/duba-explorers-camp
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Cinco tendas em uma ilha do Okavango, no espírito das expedições
+- Contexto: Uma ilha do Okavango pode ter começado por um cupinzeiro. É o tipo de detalhe que muda o olhar, e Duba Explorers existe para isso. À sombra das figueiras, a lona se move com o vento e a água desenha o caminho.
+
+### Duba Plains Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/duba-plains-camp
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Cinco suítes na casa africana dos cineastas Dereck e Beverly Joubert
+- Contexto: Os leões de Duba aprenderam a nadar. Atravessam canais atrás de búfalos e antílopes, e foi essa história que manteve os cineastas Dereck e Beverly Joubert aqui por quase vinte anos. O acampamento tem o conforto de uma casa e a vista de um documentário.
+
+### Eagle Island Lodge, A Belmond Safari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/eagle-island-lodge-belmond
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Doze acomodações na ilha Xaxaba, cercadas pelo Okavango
+- Contexto: Xaxaba significa “ilha das árvores altas”. Foi abrigo de exploradores e recebeu, no início do século XX, o primeiro acampamento permanente do Delta. A aventura mudou de forma, mas ainda começa com o voo rasante de uma águia-pescadora.
+
+### Kiri Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kiri-camp
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Tendas elevadas entre os ébanos, diante das planícies do rio Kiri
+- Contexto: O rio Kiri corre raso, cheio de plantas aquáticas e pequenos sons. O acampamento acompanha a encosta e deixa a planície livre para quem chega sem reserva: búfalos, leões, girafas.
+
+### Stanley’s Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/stanleys-camp
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Dez tendas em uma concessão privada ao sul do Delta
+- Contexto: O percurso da pista ao acampamento leva vinte e cinco minutos e já é um safári. Quando a primeira xícara de café chega às mãos, a mata está acordada há muito tempo.
+
+### Wilderness Mombo
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-mombo
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Suítes amplas em Moremi, onde o Okavango se divide em canais
+- Contexto: Em Mombo, a manhã pode começar com um elefante passando devagar diante do deque. A planície se estende logo adiante, clara, aberta, sempre em movimento. Poucos lugares explicam tão bem por que o Okavango é tratado como um tesouro.
+
+### Wilderness Qorokwe
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-qorokwe
+- Localização: Delta do Okavango, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Entre dois rios permanentes, ao lado de Moremi
+- Contexto: O nome conta uma história: Qorokwe é o lugar onde o búfalo abriu caminho pelo mato até a água. Ainda hoje eles vêm. O acampamento observa do alto, com deques abertos, madeira e a luz do Delta entrando por todos os lados.
+
+### Linyanti Ebony
+- URL: https://createtravel.tur.br/hoteis-de-luxo/linyanti-ebony
+- Localização: Linyanti, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Quatro tendas familiares na medida, de frente para os pântanos
+- Contexto: A piscina acende as lanternas quando o céu ainda está rosa. Adiante, papiro e água; atrás, árvores antigas. Linyanti Ebony tem o tamanho de uma casa, e é assim que melhor funciona.
+
+### Wilderness DumaTau
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-dumatau
+- Localização: Linyanti, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Oito suítes sobre a lagoa, entre dois corredores de elefantes
+- Contexto: Há um momento, no fim da tarde, em que a lagoa de Linyanti deixa de ser paisagem e passa a ser caminho. Os elefantes entram na água, atravessam entre os nenúfares e somem na outra margem. DumaTau, “rugido do leão” em setswana, foi erguido no meio dessa rota, sobre passarelas de madeira que deixam o chão para quem já estava ali.
+
+### Wilderness King’s Pool
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-kings-pool
+- Localização: Linyanti, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Oito suítes de palha e lona diante de uma lagoa silenciosa
+- Contexto: King’s Pool deve o nome à realeza sueca, mas quem ocupa a primeira fila é a savana. No esconderijo ao nível da água, os olhos ficam à altura das patas de um elefante. Lá em cima, sob as árvores de ébano africano, o almoço espera sem pressa.
+
+### Wilderness Savuti
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-savuti
+- Localização: Linyanti, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Seis suítes às margens de um canal que aparece e desaparece
+- Contexto: Savuti quer dizer mistério. O nome cabe a este canal, que pode correr cheio durante anos e depois se recolher, deixando no lugar uma planície dourada. Do deque, o hóspede observa a paisagem que o tempo escolheu para aquela temporada.
+
+### Selinda Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/selinda-camp
+- Localização: Reserva Selinda, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Três suítes e um acampamento desenhado como homenagem aos elefantes
+- Contexto: Duas esculturas em forma de crânio de elefante recebem quem chega. Não são ornamento: Dereck Joubert desenhou Selinda para falar dessa relação antiga entre pessoas e gigantes. O resto da conversa acontece lá fora, à beira da água.
+
+### Selinda Explorers Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/selinda-explorers-camp
+- Localização: Reserva Selinda, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Quatro tendas e pés na areia, como em um acampamento dos anos 1930
+- Contexto: Tapetes persas sobre a areia, latão polido, uma mesa posta sob as árvores. Selinda Explorers parece saído do caderno de campo de um naturalista. A diferença é que aqui o jantar chega na hora e a água do banho está quente.
+
+### Zarafa Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/zarafa-camp
+- Localização: Reserva Selinda, Botsuana · África e Ilhas
+- Perfil: Natureza e safári · Quatro suítes sobre a lagoa Zibadianja
+- Contexto: A lagoa Zibadianja amanhece coberta de nenúfares. Hipopótamos marcam o espelho d’água, e do outro lado os elefantes descem para beber. Zarafa tem quatro suítes, o suficiente para que esse cenário pareça particular.
+
+### Four Seasons Resort Mauritius at Anahita
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-mauritius-anahita
+- Localização: Beau Champ, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha · Villas com piscina entre jardins, lagoa e campos de golfe
+- Contexto: As pontes ligam jardins, piscinas e pequenos trechos de água. Em Anahita, a lagoa entra na paisagem antes mesmo de o hóspede chegar à praia.
+
+### The Residence Mauritius
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-residence-mauritius
+- Localização: Belle Mare, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha · Uma residência branca diante das areias de Belle Mare
+- Contexto: O saguão tem pé-direito de outra época; a praia, luz de agora. The Residence recorda as grandes casas do Índico sem perder o hábito mais importante da ilha: tirar os sapatos.
+
+### Royal Palm Beachcomber Luxury
+- URL: https://createtravel.tur.br/hoteis-de-luxo/royal-palm-beachcomber
+- Localização: Grand Baie, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha · Um clássico de Maurício protegido dos ventos, em Grand Baie
+- Contexto: Há hotéis que mudam de rosto a cada temporada. O Royal Palm prefere ser reconhecido pelo nome dos funcionários, pela curva da praia e pelo jeito de servir. São mais de quarenta anos dessa discrição.
+
+### The St. Regis Le Morne Resort, Mauritius
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-st-regis-le-morne
+- Localização: Le Morne, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha, Montanha e campo · Arquitetura de casa colonial aos pés do monte Le Morne
+- Contexto: Le Morne muda de rosto com a luz: pela manhã, rocha; ao entardecer, silhueta. Diante dele, o resort se estende entre palmeiras e varandas, com o mar raso logo adiante.
+
+### One&Only Le Saint Géran
+- URL: https://createtravel.tur.br/hoteis-de-luxo/one-and-only-le-saint-geran
+- Localização: Pointe de Flacq, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha · Uma península de palmeiras entre o oceano e a lagoa
+- Contexto: De um lado, ondas e brisa. Do outro, a lagoa quase imóvel. Le Saint Géran ocupa a península entre esses dois humores do Índico, com veleiros e palmeiras completando a frase.
+
+### Constance Prince Maurice
+- URL: https://createtravel.tur.br/hoteis-de-luxo/constance-prince-maurice
+- Localização: Poste de Flacq, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha · Villas sobre a água e uma adega celebrada entre lagoa e jardim
+- Contexto: Aqui a água chega por dois caminhos: de um lado, o oceano; do outro, o barachois, antigo viveiro de peixes. As villas sobre palafitas parecem repousar no reflexo das palmeiras.
+
+### Shangri-La Le Touessrok
+- URL: https://createtravel.tur.br/hoteis-de-luxo/shangri-la-le-touessrok
+- Localização: Trou d’Eau Douce, Ilhas Maurício · África e Ilhas
+- Perfil: Praia, Ilha · Lagoa, areia clara e ilhas privativas na costa leste de Maurício
+- Contexto: O barco para a ilha parte devagar, cruzando um azul que parece ter sido diluído com leite. Le Touessrok vive entre uma margem e outra, com o café na praia e o almoço em outro pedaço de areia.
+
+### Anjajavy Le Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/anjajavy-le-lodge
+- Localização: Anjajavy, Madagascar · África e Ilhas
+- Perfil: Praia, Natureza e safári · Lêmures, tsingy e baobás em uma península remota
+- Contexto: No fim da tarde, os sifakas saltam pelo jardim como quem atravessa uma sala. O chá esfria um pouco. Em Anjajavy, é difícil competir com a leveza de um lêmure.
+
+### Constance Tsarabanjina
+- URL: https://createtravel.tur.br/hoteis-de-luxo/constance-tsarabanjina
+- Localização: Arquipélago Mitsio, Madagascar · África e Ilhas
+- Perfil: Praia, Ilha · Vinte e cinco villas de palha em uma ilha de areia clara
+- Contexto: Não há porta principal: chega-se pela praia. A ilha tem rocha vulcânica, floresta e vinte e cinco villas de palha. O resto do dia pode ser resolvido por um par de nadadeiras.
+
+### Miavana by Time + Tide
+- URL: https://createtravel.tur.br/hoteis-de-luxo/miavana-time-tide
+- Localização: Nosy Ankao, Madagascar · África e Ilhas
+- Perfil: Praia, Ilha · Uma ilha privativa entre recife, vento e florestas de lêmures
+- Contexto: O helicóptero desenha a chegada: recife, areia, uma faixa de casas claras. Miavana significa “reunir”, e é isso que a ilha faz com mar, floresta e tempo livre.
+
+### &Beyond Benguerra Island Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-benguerra-island
+- Localização: Arquipélago de Bazaruto, Moçambique · África e Ilhas
+- Perfil: Praia, Ilha · Treze casas entre a floresta e o Índico
+- Contexto: O barco encosta na areia e a sandália fica por ali. Benguerra tem dunas altas, lagos no interior e um mar que troca de cor o dia inteiro. À tarde, os pescadores voltam sob velas remendadas, e a ilha parece caber inteira nesse gesto.
+
+### Azura Benguerra Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/azura-benguerra-island
+- Localização: Arquipélago de Bazaruto, Moçambique · África e Ilhas
+- Perfil: Praia, Ilha · Villas construídas por mãos da ilha, diante de um mar protegido
+- Contexto: As velas dos barcos aparecem primeiro, depois os pescadores. A ilha de Benguerra trabalha enquanto o hóspede descansa, e Azura fica melhor quando se aprende a olhar para os dois lados.
+
+### Kisawa Sanctuary
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kisawa-sanctuary
+- Localização: Arquipélago de Bazaruto, Moçambique · África e Ilhas
+- Perfil: Praia, Ilha · Trezentos hectares de dunas, arte africana e arquitetura experimental
+- Contexto: A palha parece antiga, mas parte da casa nasceu de impressão em três dimensões. Kisawa mistura técnica, areia e artesanato até que a pergunta sobre o que veio primeiro perca importância.
+
+### Sussurro
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sussurro
+- Localização: Sul de Moçambique, Moçambique · África e Ilhas
+- Perfil: Praia · Bangalôs de palha e silêncio diante de uma lagoa morna
+- Contexto: O nome serve de instrução. Em Sussurro, a voz diminui, a porta de madeira fica aberta e a lagoa ocupa o fim do quarto. O luxo está no que não foi acrescentado.
+
+### Shipwreck Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/shipwreck-lodge
+- Localização: Costa dos Esqueletos, Namíbia · África e Ilhas
+- Perfil: Natureza e safári, Praia · Dez cabanas em forma de navio nas dunas do Atlântico
+- Contexto: A neblina apaga primeiro o mar, depois as dunas. Quando se abre, aparecem dez cascos de madeira encalhados na areia. São quartos, mas a imaginação demora um pouco a acreditar.
+
+### Wilderness Hoanib Skeleton Coast Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-hoanib-skeleton-coast
+- Localização: Kunene, Namíbia · África e Ilhas
+- Perfil: Natureza e safári · Oito tendas claras no vale por onde passam os elefantes do deserto
+- Contexto: À distância, as tendas lembram a crista de uma onda parada na areia. É uma boa imagem para um lugar que fica entre o deserto e o Atlântico. Ali, um elefante atravessando o leito seco do rio parece improvável, até acontecer.
+
+### Wilderness Serra Cafema
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-serra-cafema
+- Localização: Kunene, Namíbia · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · Oito suítes à margem do rio Kunene, no extremo norte da Namíbia
+- Contexto: Depois de tanto deserto, o verde chega como um respiro: uma faixa de vegetação acompanha o Kunene e separa dois países. Serra Cafema fica nessa margem, onde o silêncio tem peso e a água corre entre montanhas antigas.
+
 ### &Beyond Sossusvlei Desert Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-sossusvlei-desert-lodge
 - Localização: Sossusvlei, Namíbia · África e Ilhas
 - Perfil: Natureza e safári · Pedra, vidro e estrelas na imensidão do deserto do Namibe
 - Contexto: O Sossusvlei Desert Lodge se desenha com as mesmas linhas da paisagem que o cerca. Pedra, vidro e aço aproximam os ambientes das montanhas e das planícies do Namibe, enquanto a luz atravessa os quartos e muda a cor do horizonte. À noite, o olhar deixa as dunas e encontra o céu: a arquitetura também foi pensada para esse encontro silencioso.
 
+### Wilderness Little Kulala
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-little-kulala
+- Localização: Sossusvlei, Namíbia · África e Ilhas
+- Perfil: Natureza e safári · Piscina na suíte e cama sob as estrelas, perto das dunas do Namibe
+- Contexto: No Namibe, a cor muda antes que a luz termine de chegar. As dunas passam do cinza ao rosa e depois ao vermelho. Em Little Kulala, é possível assistir a essa passagem da própria cama, levada para o deque nas noites mais claras.
+
 ### Angama Amboseli
 - URL: https://createtravel.tur.br/hoteis-de-luxo/angama-amboseli
 - Localização: Amboseli, Quênia · África e Ilhas
 - Perfil: Natureza e safári · Dez suítes entre acácias amarelas, elefantes e a silhueta do Kilimanjaro
 - Contexto: Em Kimana, os elefantes fazem parte do caminho. Eles atravessam a floresta de acácias, bebem junto à piscina e inspiram até a textura das paredes. Ao fundo, quando as nuvens se abrem, aparece o Kilimanjaro. Angama Amboseli é um lodge pequeno para começar ou encerrar com serenidade uma viagem pela África Oriental.
+
+### Tawi Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tawi-lodge
+- Localização: Amboseli, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Uma conservação privada aos pés do Kilimanjaro
+- Contexto: Amboseli é um lugar de poeira e água, neve ao longe e elefantes por perto. Tawi fica no intervalo entre esses mundos, com o Kilimanjaro aparecendo quando decide aceitar visitas.
+
+### ol Donyo Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ol-donyo-lodge
+- Localização: Chyulu Hills, Quênia · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · Entre Tsavo e Amboseli, com o Kilimanjaro no horizonte
+- Contexto: O Kilimanjaro aparece quando quer. Em ol Donyo, a espera não pesa: há elefantes no ponto de água, cavalos selados para a planície e uma cama no terraço para quem prefere dormir com o céu inteiro.
 
 ### &Beyond Bateleur Camp
 - URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-bateleur-camp
@@ -3689,6 +4073,67 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Suítes suspensas na borda da escarpa Oloololo, sobre as planícies do Mara
 - Contexto: O nome vem de uma expressão suaíli para algo “suspenso no ar”. A imagem se cumpre ao amanhecer, quando a planície surge cerca de 300 metros abaixo e os balões começam a cruzar o Mara. Neste lugar onde foram filmadas cenas de Entre Dois Amores, cada suíte tem o vale inteiro como janela.
 
+### Mara Bushtops
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mara-bushtops
+- Localização: Masai Mara, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Tendas de grande deque diante de um ponto de sal natural
+- Contexto: O sal atrai os animais, e os animais atraem o silêncio dos hóspedes. Em Mara Bushtops, a refeição pode parar no meio porque alguém viu uma sombra na encosta.
+
+### Mara Expedition Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mara-expedition-camp
+- Localização: Masai Mara, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Lanternas, lona clara e o vale do Mara diante da mesa
+- Contexto: Baixo entre as acácias, Mara Expedition quase não se vê de longe. De perto, há lanternas, sofás de couro e uma cozinha onde se conversa com o chef antes do jantar. O vale começa logo depois da última cadeira.
+
+### Mara Plains Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mara-plains-camp
+- Localização: Masai Mara, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Sete suítes de lona entre a mata ciliar e a savana
+- Contexto: Chega-se por uma ponte suspensa. Do outro lado do rio Ntiakitiak, a mata se abre em planície, e o acampamento aparece quase sem anunciar presença. É o Mara dos grandes felinos, visto com calma.
+
+### Olonana Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/olonana-lodge
+- Localização: Masai Mara, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Quinze suítes sobre o rio Mara e seus hipopótamos
+- Contexto: Os hipopótamos falam durante a noite. Primeiro parece risada, depois ronco, por fim apenas uma presença vizinha. As suítes de Olonana ficam acima do rio, com vidro suficiente para acompanhar tudo.
+
+### Hemingways Nairobi
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hemingways-nairobi
+- Localização: Nairóbi, Quênia · África e Ilhas
+- Perfil: Cidade · Quarenta e cinco suítes entre jardins, com as colinas Ngong ao fundo
+- Contexto: As colinas Ngong têm a forma de nós de dedos, contam os maasai. Do terraço de Hemingways, elas aparecem atrás dos jardins e fazem Nairóbi parecer mais distante do que é.
+
+### House of Waine
+- URL: https://createtravel.tur.br/hoteis-de-luxo/house-of-waine
+- Localização: Nairóbi, Quênia · África e Ilhas
+- Perfil: Cidade · Onze quartos em uma casa de jardim no bairro de Karen
+- Contexto: A palmeira imperial marca a entrada; o jardim faz o resto. House of Waine tem onze quartos e a boa medida das casas em que se pode atravessar a sala de roupão.
+
+### Palacina The Residence & The Suites
+- URL: https://createtravel.tur.br/hoteis-de-luxo/palacina-nairobi
+- Localização: Nairóbi, Quênia · África e Ilhas
+- Perfil: Cidade · Suítes e apartamentos de residência no bairro State House
+- Contexto: Palacina foi pensada para quem chega com malas e gostaria de encontrar uma casa. Há cozinha, sala, jardim e a cidade esperando do outro lado de uma rua tranquila.
+
+### Tribe Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tribe-hotel-nairobi
+- Localização: Nairóbi, Quênia · África e Ilhas
+- Perfil: Cidade · Arte africana e design contemporâneo junto ao Village Market
+- Contexto: O saguão tem plantas suspensas, metal, pedra e obras que não pedem licença. Tribe olha para o futuro de Nairóbi sem esquecer quem fez os objetos à sua volta.
+
+### Nyungwe Tea Forest Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nyungwe-tea-forest-resort
+- Localização: Nyungwe, Ruanda · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · Casas em uma plantação de chá, na borda da floresta de Nyungwe
+- Contexto: O verde do chá termina exatamente onde o outro verde começa. A floresta de Nyungwe sobe em camadas, com névoa e colobos, e as casas ficam nessa linha entre o cultivado e o selvagem.
+- Informação importante: Até recentemente, a propriedade era conhecida como One&Only Nyungwe House. O novo nome foi confirmado no site oficial; equipe e administração permanecem as mesmas.
+
+### One&Only Gorilla’s Nest
+- URL: https://createtravel.tur.br/hoteis-de-luxo/one-and-only-gorillas-nest
+- Localização: Parque Nacional dos Vulcões, Ruanda · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · Casas entre eucaliptos, aos pés dos vulcões Virunga
+- Contexto: A piscina solta vapor no frio da manhã. Ao redor, eucaliptos, flores e a expectativa da trilha. Quando alguém volta tendo encontrado os gorilas, quase sempre começa pelo olhar.
+
 ### Singita Kwitonda Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-kwitonda
 - Localização: Parque Nacional dos Vulcões, Ruanda · África e Ilhas
@@ -3701,11 +4146,53 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári, Montanha e campo · Seis villas em forma de ninho na floresta, junto ao território dos gorilas-das-montanhas
 - Contexto: As villas de Bisate parecem ter crescido na encosta. Redondas, cobertas de palha e aquecidas pela lareira, elas olham para os vulcões Bisoke, Karisimbi e Mikeno. Pela manhã, a névoa se levanta e começa a caminhada em busca dos gorilas. À tarde, uma muda de árvore plantada pelo hóspede ajuda a floresta a voltar.
 
+### Wilderness Sabyinyo
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-sabyinyo
+- Localização: Parque Nacional dos Vulcões, Ruanda · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · Chalés de pedra com lareira aos pés do vulcão Sabyinyo
+- Contexto: Sabyinyo significa “dentes do velho”, e o contorno serrilhado do vulcão explica o apelido. Aos seus pés, chalés de pedra guardam a lareira acesa para a volta da trilha. O encontro com os gorilas dura uma hora; a lembrança costuma ocupar o jantar inteiro.
+
+### Sundy Praia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sundy-praia
+- Localização: Ilha do Príncipe, São Tomé e Príncipe · África e Ilhas
+- Perfil: Praia, Ilha · Quinze villas de lona entre a floresta do cacau e o mar
+- Contexto: No Príncipe, a floresta chega até a areia. Papagaios cruzam o céu, o cacau amadurece à sombra e a tarde cheira a fruta. Sundy Praia aprendeu a falar baixo nesse cenário.
+
+### Four Seasons Resort Seychelles at Desroches Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-desroches-island
+- Localização: Ilha Desroches, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Uma ilha de coral para pedalar entre praia, floresta e tartarugas
+- Contexto: A bicicleta fica diante da villa porque a ilha pede pouco mais do que isso. Pedala-se entre coqueiros, para-se por uma tartaruga e chega-se ao outro lado antes do almoço.
+
 ### Six Senses Zil Pasyon
 - URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-zil-pasyon
 - Localização: Ilha Félicité, Seychelles · África e Ilhas
 - Perfil: Ilha, Praia · Granito, coral e tartarugas numa ilha particular no verão perpétuo das Seychelles
 - Contexto: Em Félicité, blocos de granito do tamanho de casas mergulham num mar que vai do turquesa ao índigo, e tartarugas-de-pente sobem à praia em plena luz do dia para desovar. O Six Senses Zil Pasyon ocupa um terço dessa ilha protegida, com villas tão discretas que parecem nascer da rocha. É um refúgio de verão perpétuo, onde o bem-estar se mistura à restauração da própria natureza e o luxo se mede em…
+
+### Fregate Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fregate-island
+- Localização: Ilha Frégate, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Dezessete villas e uma ilha devolvida às tartarugas
+- Contexto: A tartaruga cruza o caminho sem conceder prioridade. Em Fregate, são milhares delas, e a boa educação é esperar. A arquitetura nova voa baixo, inspirada na ave que deu nome à ilha.
+
+### Waldorf Astoria Seychelles Platte Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/waldorf-astoria-platte-island
+- Localização: Ilha Platte, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Uma ilha de coral remota, com villas e seis mesas diferentes
+- Contexto: Vista do avião, Platte parece uma vírgula verde no azul. De perto, são praia, coqueiros e aves. A distância não é obstáculo: é o começo do descanso.
+
+### Anantara Maia Seychelles Villas
+- URL: https://createtravel.tur.br/hoteis-de-luxo/anantara-maia-seychelles
+- Localização: Mahé, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Trinta villas de Bill Bensley sobre a baía de Anse Louis
+- Contexto: A península de Maia sobe entre granito e flores. Em cada curva, uma villa se esconde; em cada terraço, o mar aparece como se tivesse sido enquadrado de propósito.
+
+### Constance Ephelia Seychelles
+- URL: https://createtravel.tur.br/hoteis-de-luxo/constance-ephelia
+- Localização: Mahé, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Duas praias e cento e vinte hectares junto ao parque marinho
+- Contexto: Quando um lado está agitado, o outro pode estar sereno. Ephelia ocupa o encontro entre duas praias, com encosta de granito e mata suficiente para esconder o tamanho do resort.
 
 ### Four Seasons Resort Seychelles
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-resort-seychelles
@@ -3713,6 +4200,24 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Ilha · Entre o granito e o Índico, vilas voltadas para Petite Anse
 - Contexto: Na encosta tropical que acompanha Petite Anse, o Four Seasons Resort Seychelles distribui suas vilas entre vegetação, granito e vistas do Oceano Índico. A paisagem orienta a experiência: piscinas privativas prolongam o tempo ao ar livre, o spa ocupa o alto da colina e a praia convida a alternar mergulhos com refeições sobre a areia.
 - Informação importante: A Royal Suite de três quartos foi recentemente renovada, conforme informado pelo hotel.
+
+### North Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/north-island-seychelles
+- Localização: North Island, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Onze villas de madeira e pedra em uma ilha privativa
+- Contexto: As portas parecem feitas com o que a floresta e o mar deixaram pela manhã. Takamaka, granito, vidro reciclado. North Island ensina que uma casa pode ser generosa sem pedir desculpas à paisagem.
+
+### Constance Lemuria Seychelles
+- URL: https://createtravel.tur.br/hoteis-de-luxo/constance-lemuria
+- Localização: Praslin, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Três praias, granito e golfe entre a floresta e o mar
+- Contexto: O campo de golfe sobe até o alto da colina, e o jogador costuma esquecer a bola. Abaixo, granito, mata e a curva de Anse Georgette. Lemuria põe a paisagem em primeiro lugar.
+
+### Raffles Seychelles
+- URL: https://createtravel.tur.br/hoteis-de-luxo/raffles-seychelles
+- Localização: Praslin, Seychelles · África e Ilhas
+- Perfil: Praia, Ilha · Oitenta e sete villas com piscina voltadas para Curieuse
+- Contexto: Curieuse aparece do outro lado da água, verde e desabitada. Em Raffles, quase todas as conversas terminam apontando para ela, da piscina ou da mesa do café.
 
 ### Singita Explore
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-explore
@@ -3738,11 +4243,41 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Uma casa de horizonte aberto sobre as planícies do Serengeti
 - Contexto: Em Sasakwa, a vastidão do Serengeti encontra a intimidade de uma casa de campo. Gramados, portas altas e varandas acompanham a paisagem, enquanto livros, fotografias e objetos ocupam salões de inspiração clássica. Os cottages criam espaços de recolhimento entre os safáris, sem perder de vista o motivo da viagem: a vida que se move pelas planícies de Grumeti.
 
+### Ngorongoro Crater Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ngorongoro-crater-camp
+- Localização: Ngorongoro, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Dez suítes em tenda entre pastagens e montanhas vulcânicas
+- Contexto: As girafas atravessam o acampamento como vizinhas educadas. A cratera fica perto, mas não esgota a paisagem: há montanhas, comunidades maasai e um chão que guarda milhões de anos.
+
 ### The Highlands
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-highlands-ngorongoro
 - Localização: Ngorongoro, Tanzânia · África e Ilhas
 - Perfil: Natureza e safári · Cúpulas entre florestas e horizontes vulcânicos nas terras altas de Ngorongoro
 - Contexto: Nas encostas de Olmoti, The Highlands troca a imagem clássica da tenda por cúpulas que acolhem a luz e a paisagem. O fogo da lareira acompanha as noites nas terras altas, enquanto o dia convida a descobrir crateras, trilhas e a vida selvagem. É uma base para explorar Ngorongoro com outro ritmo: alternando safáris e caminhadas com o conforto de um refúgio entre árvores.
+
+### Kichakani Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kichakani-camp
+- Localização: Serengeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Acampamento móvel que acompanha dois tempos da grande migração
+- Contexto: Migração não é um dia no calendário. É chuva, capim, espera e movimento. Kichakani muda de endereço para acompanhar parte dessa história, com lona, fogo e uma ducha preparada na hora.
+
+### One Nature Nyaruswiga
+- URL: https://createtravel.tur.br/hoteis-de-luxo/one-nature-nyaruswiga
+- Localização: Serengeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Tendas de design no centro do Serengeti, perto de Seronera
+- Contexto: O fogo gira no centro da tenda, a banheira fica junto à lona e a planície começa depois do vidro. Nyaruswiga atualiza o romance do safári sem apagar o som da noite.
+
+### Roving Bushtops
+- URL: https://createtravel.tur.br/hoteis-de-luxo/roving-bushtops
+- Localização: Serengeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Oito tendas sobre rodas para seguir o movimento do Serengeti
+- Contexto: A casa chega sobre rodas, abre suas paredes de lona e vira paisagem. De noite, a Via Láctea ocupa o que restou do teto. Roving Bushtops leva a ideia de acampamento a uma engenharia improvável.
+
+### Serengeti Bushtops
+- URL: https://createtravel.tur.br/hoteis-de-luxo/serengeti-bushtops
+- Localização: Serengeti, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Tendas de 120 metros quadrados com banheira aquecida no deque
+- Contexto: É possível estar na água quente e ouvir os cascos antes de ver a primeira silhueta. No norte do Serengeti, Bushtops transforma o deque em camarote, desde que a natureza aceite subir ao palco.
 
 ### Four Seasons Safari Lodge Serengeti
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-safari-lodge-serengeti
@@ -3750,11 +4285,125 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Onde os elefantes vêm beber à beira da piscina e a savana não tem fim
 - Contexto: No coração do Serengeti, a terra que os maasai chamam de planícies sem fim, o lodge da Four Seasons se debruça sobre um bebedouro natural onde elefantes surgem ao longo do dia. Aqui o safári não termina quando o jipe estaciona: continua na borda infinita da piscina, no terraço do quarto, no jantar à luz de tochas. É a savana vista de perto, com a serenidade de quem tem o tempo inteiro do mundo.
 
+### &Beyond Grumeti Serengeti River Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-grumeti-serengeti-river-lodge
+- Localização: Serengeti Ocidental, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Dez suítes diante de um afluente habitado por hipopótamos
+- Contexto: Os hipopótamos são os primeiros a falar pela manhã. O rio responde devagar, a mata clareia e o café chega ao deque. No oeste do Serengeti, longe das rotas mais concorridas, a imensidão ganha escala de casa.
+
+### Nimali Tarangire
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nimali-tarangire
+- Localização: Tarangire, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Oito suítes e um esconderijo subterrâneo em conservação privada
+- Contexto: No esconderijo, a janela fica ao nível do chão. O elefante se aproxima e ocupa tudo. Por alguns minutos, conversa vira cochicho e fotografia vira detalhe.
+
+### Swala Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/swala-camp
+- Localização: Tarangire, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Doze suítes sob acácias, no sul tranquilo de Tarangire
+- Contexto: Os impalas estavam ali primeiro, e o acampamento ficou com o nome deles em suaíli. O baobá faz sombra na piscina, os elefantes chegam para beber, e Tarangire segue seu próprio relógio.
+
+### Tarangire Treetops
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tarangire-treetops
+- Localização: Tarangire, Tanzânia · África e Ilhas
+- Perfil: Natureza e safári · Vinte casas na altura das copas, entre baobás e marulas
+- Contexto: Sobe-se até o quarto. Lá em cima, o baobá deixa de ser árvore e vira vizinho. Os elefantes passam no chão, sem saber que a casa inteira parou para vê-los.
+
+### &Beyond Mnemba Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-mnemba-island
+- Localização: Zanzibar, Tanzânia · África e Ilhas
+- Perfil: Praia, Ilha · Doze bandas em uma ilha privativa cercada por recifes
+- Contexto: Mnemba se percorre a pé, sem sapatos e sem relógio. No centro, uma pequena floresta; ao redor, areia clara; depois dela, o recife. O luxo aqui é não precisar de quase nada.
+
+### Baraza Resort & Spa Zanzibar
+- URL: https://createtravel.tur.br/hoteis-de-luxo/baraza-resort-spa
+- Localização: Zanzibar, Tanzânia · África e Ilhas
+- Perfil: Praia, Ilha · Trinta villas de arcos suaíli diante da praia de Bwejuu
+- Contexto: Baraza é o banco de pedra onde se senta para conversar. O resort tomou emprestado o nome e o desenho: arcos, lanternas, paredes entalhadas e lugares para ficar um pouco mais.
+
+### Kilindi Zanzibar
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kilindi-zanzibar
+- Localização: Zanzibar, Tanzânia · África e Ilhas
+- Perfil: Praia, Ilha · Quinze pavilhões de cúpulas brancas entre jardim tropical e mar
+- Contexto: As cúpulas aparecem entre as palmeiras como conchas grandes. A brisa atravessa arcos abertos, a água da piscina cai em pequenos degraus e, lá embaixo, o mar decide a cor do dia.
+
+### The Palms Zanzibar
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-palms-zanzibar
+- Localização: Zanzibar, Tanzânia · África e Ilhas
+- Perfil: Praia, Ilha · Sete villas para adultos na costa de Bwejuu
+- Contexto: Sete villas. Coqueiros, mar e uma escala em que o garçom aprende rápido como se prefere o café. The Palms encontra o luxo na repetição de dias tranquilos.
+
+### Gorilla Forest Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/gorilla-forest-lodge
+- Localização: Bwindi, Uganda · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · O lodge dentro do parque onde vivem os gorilas de Bwindi
+- Contexto: A mata de Bwindi tem o nome certo: impenetrável. O caminho se abre por alguém que conhece folhas, silêncio e direção. Quando o grupo volta, a lareira já está acesa.
+
+### Anantara Kafue River Tented Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/anantara-kafue-river
+- Localização: Kafue, Zâmbia · África e Ilhas
+- Perfil: Natureza e safári · Villas em tenda à beira do rio, no maior parque da Zâmbia
+- Contexto: Primeiro o barco, depois a varanda, depois o silêncio. As águas do Kafue passam largas, e o acampamento ocupa as margens com a calma de quem não tem vizinhos à vista.
+
+### Royal Chundu Island Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/royal-chundu-island-lodge
+- Localização: Livingstone, Zâmbia · África e Ilhas
+- Perfil: Natureza e safári · Villas em uma ilha do Zambeze, com banheira ao ar livre
+- Contexto: A ilha começa quando o barco desliga o motor. Restam as árvores, a corrente e as luzes de poucas villas. O Zambeze faz o resto da conversa.
+
+### Royal Chundu River Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/royal-chundu-river-lodge
+- Localização: Livingstone, Zâmbia · África e Ilhas
+- Perfil: Natureza e safári · Dez villas de palha na margem do Zambeze
+- Contexto: A névoa da manhã se desprende da água e, por alguns minutos, o outro lado do Zambeze desaparece. Uma canoa passa. O dia chega depois.
+
+### The Royal Livingstone Victoria Falls Zambia Hotel by Anantara
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-royal-livingstone
+- Localização: Livingstone, Zâmbia · África e Ilhas
+- Perfil: Histórico, Natureza e safári · Zebras no gramado e as Cataratas Vitória a poucos passos
+- Contexto: As zebras pastam no gramado sem dar importância ao horário do chá. Mais adiante, a névoa das cataratas sobe. O Royal Livingstone vive dessa naturalidade improvável.
+
+### Wilderness Toka Leya
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-toka-leya
+- Localização: Livingstone, Zâmbia · África e Ilhas
+- Perfil: Natureza e safári · Tendas elevadas à margem do Zambeze, perto das Cataratas Vitória
+- Contexto: O Zambeze passa largo e calmo diante de Toka Leya, como se não soubesse o que o espera poucos quilômetros abaixo. Do deque, é fácil perder a hora entre hipopótamos, aves e o desenho da correnteza.
+
+### Wilderness Linkwasha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-linkwasha
+- Localização: Hwange, Zimbábue · África e Ilhas
+- Perfil: Natureza e safári · À beira das planícies de Ngamo, com os elefantes ao alcance do olhar
+- Contexto: Do esconderijo rebaixado, primeiro se vê a pele. As dobras, a lama seca, o movimento lento da tromba. Só depois o elefante aparece inteiro. Linkwasha oferece essa outra escala do safári, no encontro entre as planícies de Ngamo e a água.
+
 ### Singita Pamushana Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-pamushana
 - Localização: Malilangwe, Zimbábue · África e Ilhas
 - Perfil: Natureza e safári · Decks sobre o lago e arquitetura de pedra no sudeste do Zimbábue
 - Contexto: O espelho d’água de Malilangwe acompanha a vida do Pamushana: muda de cor ao entardecer, recebe o movimento dos animais e prolonga a paisagem para além dos decks. Entre árvores que atravessam a arquitetura, pedra e palha compõem um refúgio de interiores expressivos. A viagem encontra aqui um ritmo próprio, alternando o horizonte aberto da reserva com a intimidade das suítes.
+
+### Wilderness Little Ruckomechi
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-little-ruckomechi
+- Localização: Mana Pools, Zimbábue · África e Ilhas
+- Perfil: Natureza e safári · Refúgio de poucas tendas entre o Zambeze e a escarpa do Rift
+- Contexto: Os elefantes passam primeiro. Depois vem a conversa, o café, a canoa. Em Little Ruckomechi, a ordem do dia é decidida pela sombra das árvores e pela luz sobre o Zambeze.
+
+### Wilderness Ruckomechi
+- URL: https://createtravel.tur.br/hoteis-de-luxo/wilderness-ruckomechi
+- Localização: Mana Pools, Zimbábue · África e Ilhas
+- Perfil: Natureza e safári · Dez suítes à sombra das acácias albida, diante do Zambeze
+- Contexto: Em Ruckomechi, os elefantes têm preferência. As vagens das acácias os trazem para dentro do acampamento, entre a piscina e as suítes. Quando a noite cai, a banheira ao ar livre recebe velas e o som dos grilos.
+
+### Mpala Jena Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mpala-jena
+- Localização: Victoria Falls, Zimbábue · África e Ilhas
+- Perfil: Natureza e safári · Suítes de lona e palha nas areias claras do Zambeze
+- Contexto: Antes da queda, o Zambeze é praia. Mpala Jena ocupa uma dessas margens de areia clara, sob árvores antigas, com a piscina perto do rio. As cataratas ficam ali adiante; a pressa, bem mais longe.
+
+### The Victoria Falls Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-victoria-falls-hotel
+- Localização: Victoria Falls, Zimbábue · África e Ilhas
+- Perfil: Histórico, Natureza e safári · A dama eduardiana diante da ponte e da névoa das cataratas
+- Contexto: O chá chega no gramado, a névoa sobe do desfiladeiro e a ponte de ferro atravessa o quadro. Desde 1904, o hotel conhece a força das cataratas sem jamais elevar o tom.
 
 ### Rosewood Doha
 - URL: https://createtravel.tur.br/hoteis-de-luxo/rosewood-doha

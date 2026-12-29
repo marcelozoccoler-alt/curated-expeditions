@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 346 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(346);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(346);
+  it("tem 454 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(454);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(454);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 42,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -104,7 +104,7 @@ describe("Portfólio de hotéis de luxo", () => {
     expect(matches[0].slug).toBe("molori-safari-lodge");
     expect([matches[0].region, matches[0].country, matches[0].city]).toEqual(["África e Ilhas", "África do Sul", "Madikwe"]);
     expect(matches[0].photos.map(p => p.file)).toEqual(["molori-safari-lodge-1.webp", "molori-safari-lodge-2.webp"]);
-    expect(filterHotels(hotels, { cidade: "Madikwe" }).map(h => h.slug).sort()).toEqual(["lelapa-lodge", "molori-safari-lodge"]);
+    expect(filterHotels(hotels, { cidade: "Madikwe" }).map(h => h.slug).sort()).toEqual(["jamala-madikwe", "lelapa-lodge", "madikwe-hills", "molori-safari-lodge"]);
   });
   it("conta Lelapa uma vez em Madikwe, sem dividir as categorias de suítes", () => {
     const matches = hotels.filter(h => h.slug === "lelapa-lodge");
@@ -128,7 +128,32 @@ describe("Portfólio de hotéis de luxo", () => {
       for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
       expect(matches[0].photos, slug).toHaveLength(2);
     }
-    expect(hotels.filter(h => /tswalu/i.test(h.name))).toHaveLength(2);
+    expect(hotels.filter(h => /tswalu/i.test(h.name))).toHaveLength(3);
+  });
+  it("completa a etapa da África com cada propriedade contada uma vez no seu país", () => {
+    const paises = Object.fromEntries([...new Set(hotels.filter(h => h.region === "África e Ilhas").map(h => h.country))]
+      .map(c => [c, filterHotels(hotels, { regiao: "África e Ilhas", pais: c }).length]));
+    expect(paises).toEqual({
+      "Botsuana": 21,
+      "Ilhas Maurício": 7,
+      "Madagascar": 3,
+      "Moçambique": 4,
+      "Namíbia": 5,
+      "Quênia": 13,
+      "Ruanda": 5,
+      "Seychelles": 10,
+      "São Tomé e Príncipe": 1,
+      "Tanzânia": 19,
+      "Uganda": 1,
+      "Zimbábue": 6,
+      "Zâmbia": 5,
+      "África do Sul": 50,
+    });
+    for (const h of hotels) for (const p of h.photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    // Sem foto oficial acessível, a ficha fica sem foto em vez de usar imagem de outro lugar.
+    for (const slug of ["four-seasons-mauritius-anahita", "four-seasons-desroches-island"])
+      expect(hotels.find(h => h.slug === slug)!.photos).toEqual([]);
+    expect(hotels.find(h => h.slug === "nyungwe-tea-forest-resort")!.notice).toContain("One&Only Nyungwe House");
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);
