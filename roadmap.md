@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 29/12: etapa 18 Europa — dez propriedades novas: Villa d’Este, Santa Caterina, Il Pellicano, Le Burgundy Paris, Château de La Messardière, Marbella Club, Finca Cortesín, Vila Joya, Gstaad Palace e Amanzoe. Vinte fotos oficiais. Catálogo 454→464; Europa 161→171. Duplicatas evitadas: La Réserve Paris e La Residencia já existiam e foram substituídas antes da integração. Fontes em europa-etapa-18-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 29/12: velocidade das páginas de hotéis — cada ficha baixa só os próprios dados (cerca de 3 KB) e o índice usa um resumo leve, no lugar do catálogo inteiro (1,4 MB). Falha de carregamento mostra aviso com nova tentativa.
 - [x] 29/12: etapa 17 África — 108 propriedades de uma vez, 204 fotos oficiais. Catálogo 346→454; África e Ilhas 42→150. Duas fichas sem foto (Four Seasons Anahita e Desroches: site oficial bloqueou). Fontes em africa-etapa-17-fontes-conferencia.json. Sem publicar nem comprar créditos.
 

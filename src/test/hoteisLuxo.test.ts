@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 454 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(454);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(454);
+  it("tem 464 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(464);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(464);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 171, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -154,6 +154,23 @@ describe("Portfólio de hotéis de luxo", () => {
     for (const slug of ["four-seasons-mauritius-anahita", "four-seasons-desroches-island"])
       expect(hotels.find(h => h.slug === slug)!.photos).toEqual([]);
     expect(hotels.find(h => h.slug === "nyungwe-tea-forest-resort")!.notice).toContain("One&Only Nyungwe House");
+  });
+  it("acrescenta dez hotéis europeus realmente novos, com país e fotos corretos", () => {
+    const lote = [
+      ["villa-deste", "Itália"], ["hotel-santa-caterina", "Itália"], ["hotel-il-pellicano", "Itália"],
+      ["le-burgundy-paris", "França"], ["chateau-de-la-messardiere", "França"],
+      ["marbella-club", "Espanha"], ["finca-cortesin", "Espanha"], ["vila-joya", "Portugal"],
+      ["gstaad-palace", "Suíça"], ["amanzoe", "Grécia"],
+    ] as const;
+    for (const [slug, country] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].region, matches[0].country], slug).toEqual(["Europa", country]);
+      expect(matches[0].photos, slug).toHaveLength(2);
+      for (const photo of matches[0].photos) expect(hotelPhotoUrl(photo.file), photo.file).toBeTruthy();
+    }
+    expect(hotels.filter(h => h.name === "La Réserve Paris")).toHaveLength(1);
+    expect(hotels.filter(h => h.name === "La Residencia, A Belmond Hotel")).toHaveLength(1);
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);
