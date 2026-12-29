@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 333 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 334 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3532,6 +3532,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Joanesburgo, África do Sul · África e Ilhas
 - Perfil: Cidade · Um refúgio de jardins nativos e arte africana no coração da Cidade do Ouro
 - Contexto: Atrás dos portões de Sandhurst, o bairro residencial mais cobiçado de Joanesburgo, o ruído da metrópole se dissolve em jardins nativos, espelhos d'água e lareiras acesas. O Saxon é um esconderijo de poucas e amplas suítes, onde a arte africana conversa com influências asiáticas e o serviço tem a discrição das grandes casas. Aqui a suíte que leva o nome de Nelson Mandela é lenda, e a alta…
+
+### Lelapa Camp — Madikwe Safari Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lelapa-lodge
+- Localização: Madikwe, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Uma casa de safári para diferentes gerações, com privacidade e encontros junto à natureza
+- Contexto: Lelapa equilibra a liberdade de estar junto com o conforto de ter o próprio espaço. Suítes sob tetos de palha se abrem para decks e piscinas privativas, enquanto o ponto de água diante do camp reúne olhares e conversas. Em Madikwe, a viagem ganha um ritmo acolhedor: descobertas na natureza, pausas tranquilas e tempo compartilhado entre gerações.
 
 ### Lion Sands Narina Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-narina-lodge

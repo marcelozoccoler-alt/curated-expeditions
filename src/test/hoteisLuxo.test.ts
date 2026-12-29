@@ -7,11 +7,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 333 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(333);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(333);
+  it("tem 334 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(334);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(334);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 29,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 30,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -89,6 +89,14 @@ describe("Portfólio de hotéis de luxo", () => {
       expect(matches[0].photos.map(p => p.file)).toEqual([`${slug}-1.webp`, `${slug}-2.webp`]);
     }
     expect(hotels.some(h => h.slug === "lion-sands-hinkwenu-villa")).toBe(false);
+  });
+  it("conta Lelapa uma vez em Madikwe, sem dividir as categorias de suítes", () => {
+    const matches = hotels.filter(h => h.slug === "lelapa-lodge");
+    expect(matches).toHaveLength(1);
+    expect(matches[0].name).toBe("Lelapa Camp — Madikwe Safari Lodge");
+    expect([matches[0].region, matches[0].country, matches[0].city]).toEqual(["África e Ilhas", "África do Sul", "Madikwe"]);
+    expect(matches[0].photos.map(p => p.file)).toEqual(["lelapa-lodge-1.webp", "lelapa-lodge-2.webp"]);
+    expect(hotels.filter(h => /lelapa/i.test(h.name))).toHaveLength(1);
   });
   it("inclui Earth e Ivory uma única vez em Sabi Sand com duas fotos oficiais", () => {
     for (const slug of ["sabi-sabi-earth-lodge", "lion-sands-ivory-lodge"]) {

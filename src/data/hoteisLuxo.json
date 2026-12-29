@@ -21250,5 +21250,57 @@
         "alt": "Terraço de suíte do Lion Sands Ivory Lodge com piscina privativa e vista para a vegetação"
       }
     ]
+  },
+  {
+    "slug": "lelapa-lodge",
+    "name": "Lelapa Camp — Madikwe Safari Lodge",
+    "country": "África do Sul",
+    "city": "Madikwe",
+    "region": "África e Ilhas",
+    "types": [
+      "natureza-safari"
+    ],
+    "subtitle": "Uma casa de safári para diferentes gerações, com privacidade e encontros junto à natureza",
+    "intro": "Lelapa equilibra a liberdade de estar junto com o conforto de ter o próprio espaço. Suítes sob tetos de palha se abrem para decks e piscinas privativas, enquanto o ponto de água diante do camp reúne olhares e conversas. Em Madikwe, a viagem ganha um ritmo acolhedor: descobertas na natureza, pausas tranquilas e tempo compartilhado entre gerações.",
+    "lugar": [
+      "O Lelapa Camp integra o Madikwe Safari Lodge, na reserva Madikwe, na África do Sul. A reserva abrange cerca de 75 mil hectares em uma zona de transição na borda do Kalahari. O ponto de água diante do camp aproxima a observação da fauna dos espaços de convívio, sem garantir a presença de animais em qualquer horário.",
+      "A chegada pode ser planejada por voo desde Joanesburgo até a pista Eastern Airstrip de Madikwe, seguido de traslado, ou por estrada. A Create Travel combina essas conexões ao restante da viagem, confirmando horários, bagagem e duração dos deslocamentos para cada roteiro."
+    ],
+    "propriedade": [
+      {
+        "h": "Doze suítes, uma única propriedade",
+        "t": [
+          "O site oficial apresenta sete Luxury Suites e cinco Family Suites. São acomodações de um único camp, distinto de Kopano e Dithaba, que também integram a coleção Madikwe Safari Lodge. O nome atual é Lelapa Camp; Lelapa Lodge é a identificação encontrada no diretório da seleção."
+        ]
+      },
+      {
+        "h": "Privacidade e espaço para a família",
+        "t": [
+          "As suítes têm lounge, lareira, deck, piscina privativa de imersão e ducha externa. As Family Suites acrescentam um quarto para crianças próximo ao dormitório principal, mantendo a família reunida sem eliminar os espaços próprios. Configuração de camas e ocupação são confirmadas antes da reserva."
+        ]
+      },
+      {
+        "h": "Mesa e bem-estar com vista para a reserva",
+        "t": [
+          "Piscina comum, lounges, bar, decks de refeições e boma criam ambientes de encontro. Safari Spa, academia e boutique complementam os intervalos dos safáris. A gastronomia pode atender preferências alimentares informadas antecipadamente; refeições especiais e tratamentos dependem de organização, disponibilidade e condições locais."
+        ]
+      },
+      {
+        "h": "Para viajar entre gerações",
+        "t": [
+          "Lelapa recebe crianças de todas as idades e conta com a Eco House para atividades voltadas aos mais jovens. Também oferece suítes e espaços tranquilos para casais e viajantes que desejam alternar privacidade e convívio. A Create Travel confirma as regras de participação nos safáris e caminhadas de acordo com idade, segurança e condições naturais, sem prometer avistamentos."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "lelapa-lodge-1.webp",
+        "alt": "Luxury Suite do Lelapa Camp com lounge, cama e teto alto de palha"
+      },
+      {
+        "file": "lelapa-lodge-2.webp",
+        "alt": "Deck de Family Suite do Lelapa Camp com piscina privativa diante da vegetação ao entardecer"
+      }
+    ]
   }
 ]
