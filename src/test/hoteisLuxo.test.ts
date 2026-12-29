@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 505 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(505);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(505);
+  it("tem 525 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(525);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(525);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 212, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 232, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -236,6 +236,37 @@ describe("Portfólio de hotéis de luxo", () => {
       ["hotel-sacher-salzburg", "Áustria", "Hotel Sacher Salzburg"],
       ["hotel-adlon-kempinski-berlin", "Alemanha", "Hotel Adlon Kempinski Berlin"],
       ["the-dylan-amsterdam", "Holanda", "The Dylan Amsterdam"],
+    ] as const;
+    for (const [slug, country, name] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].region, matches[0].country, matches[0].name], slug).toEqual(["Europa", country, name]);
+      expect(matches[0].photos, slug).toHaveLength(2);
+      for (const photo of matches[0].photos) expect(hotelPhotoUrl(photo.file), photo.file).toBeTruthy();
+    }
+  });
+  it("acrescenta o lote europeu 21 uma única vez, com nome vigente e duas fotos oficiais", () => {
+    const lote = [
+      ["masseria-san-domenico", "Itália", "Masseria San Domenico"],
+      ["casa-angelina", "Itália", "Casa Angelina"],
+      ["hotel-caesar-augustus", "Itália", "Hotel Caesar Augustus"],
+      ["villa-spalletti-trivelli", "Itália", "Villa Spalletti Trivelli"],
+      ["l-albereta", "Itália", "L’Albereta"],
+      ["villa-cora", "Itália", "Villa Cora"],
+      ["nolinski-paris", "França", "Nolinski Paris"],
+      ["airelles-val-disere", "França", "Airelles Val d’Isère"],
+      ["pan-dei-palais", "França", "Pan Deï Palais"],
+      ["hotel-belles-rives", "França", "Hôtel Belles Rives"],
+      ["la-ferme-saint-simeon", "França", "La Ferme Saint Siméon"],
+      ["les-hauts-de-loire", "França", "Les Hauts de Loire"],
+      ["urso-hotel-spa", "Espanha", "URSO Hotel & Spa"],
+      ["areias-do-seixo", "Portugal", "Areias do Seixo"],
+      ["beau-rivage-geneve", "Suíça", "Beau-Rivage Genève"],
+      ["riffelalp-resort", "Suíça", "Riffelalp Resort 2222m"],
+      ["inverlochy-castle", "Reino Unido", "Inverlochy Castle Hotel"],
+      ["porto-zante", "Grécia", "Porto Zante Villas & Spa"],
+      ["belvedere-hotel-mykonos", "Grécia", "Belvedere Hotel"],
+      ["esplanade-zagreb", "Croácia", "Esplanade Zagreb Hotel"],
     ] as const;
     for (const [slug, country, name] of lote) {
       const matches = hotels.filter(h => h.slug === slug);
