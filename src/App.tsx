@@ -243,6 +243,7 @@ const App = ({ Router = BrowserRouter }: { Router?: ComponentType<{ children: Re
           <Route path="/roteiros-brasil" element={<Suspense fallback={<div className="min-h-screen" />}><RoteirosBrasil /></Suspense>} />
           <Route path="/roteiros-brasil/:slug" element={<Suspense fallback={<div className="min-h-screen" />}><RoteirosBrasilLugar /></Suspense>} />
           <Route path="/hoteis-de-luxo" element={<Suspense fallback={<div className="min-h-screen" />}><HoteisLuxo /></Suspense>} />
+          <Route path="/hoteis-de-luxo/chateau-de-la-messardiere" element={<Navigate to="/hoteis-de-luxo/airelles-saint-tropez-chateau-de-la-messardiere" replace />} />
           <Route path="/hoteis-de-luxo/:slug" element={<Suspense fallback={<div className="min-h-screen" />}><HotelLuxo /></Suspense>} />
           <Route path="/brasil" element={<BrasilEstados />} />
           <Route path="/brasil/:estadoSlug" element={<BrasilEstado />} />

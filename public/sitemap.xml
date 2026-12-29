@@ -3571,11 +3571,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://createtravel.tur.br/hoteis-de-luxo/chateau-de-la-messardiere</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://createtravel.tur.br/hoteis-de-luxo/marbella-club</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3597,6 +3592,61 @@
   </url>
   <url>
     <loc>https://createtravel.tur.br/hoteis-de-luxo/amanzoe</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/villa-la-massa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/castello-di-reschio</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/sao-lourenco-do-barrocal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/kalesma-mykonos</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/burgenstock-hotel-alpine-spa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/chateau-de-la-chevre-dor</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/domaine-les-crayeres</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/argos-in-cappadocia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/gleneagles</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/nimb-hotel</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/villa-dubrovnik</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

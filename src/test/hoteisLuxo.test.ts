@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 464 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(464);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(464);
+  it("tem 474 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(474);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(474);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 171, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 181, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -155,10 +155,10 @@ describe("Portfólio de hotéis de luxo", () => {
       expect(hotels.find(h => h.slug === slug)!.photos).toEqual([]);
     expect(hotels.find(h => h.slug === "nyungwe-tea-forest-resort")!.notice).toContain("One&Only Nyungwe House");
   });
-  it("acrescenta dez hotéis europeus realmente novos, com país e fotos corretos", () => {
+  it("acrescenta nove hotéis europeus novos, com país e fotos corretos", () => {
     const lote = [
       ["villa-deste", "Itália"], ["hotel-santa-caterina", "Itália"], ["hotel-il-pellicano", "Itália"],
-      ["le-burgundy-paris", "França"], ["chateau-de-la-messardiere", "França"],
+      ["le-burgundy-paris", "França"],
       ["marbella-club", "Espanha"], ["finca-cortesin", "Espanha"], ["vila-joya", "Portugal"],
       ["gstaad-palace", "Suíça"], ["amanzoe", "Grécia"],
     ] as const;
@@ -171,6 +171,37 @@ describe("Portfólio de hotéis de luxo", () => {
     }
     expect(hotels.filter(h => h.name === "La Réserve Paris")).toHaveLength(1);
     expect(hotels.filter(h => h.name === "La Residencia, A Belmond Hotel")).toHaveLength(1);
+  });
+  it("acrescenta onze hotéis europeus novos, com país e duas fotos oficiais", () => {
+    const lote = [
+      ["villa-la-massa", "Itália"],
+      ["castello-di-reschio", "Itália"],
+      ["sao-lourenco-do-barrocal", "Portugal"],
+      ["kalesma-mykonos", "Grécia"],
+      ["burgenstock-hotel-alpine-spa", "Suíça"],
+      ["chateau-de-la-chevre-dor", "França"],
+      ["domaine-les-crayeres", "França"],
+      ["argos-in-cappadocia", "Turquia"],
+      ["gleneagles", "Reino Unido"],
+      ["nimb-hotel", "Dinamarca"],
+      ["villa-dubrovnik", "Croácia"],
+    ] as const;
+    for (const [slug, country] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].region, matches[0].country], slug).toEqual(["Europa", country]);
+      expect(matches[0].photos, slug).toHaveLength(2);
+      for (const photo of matches[0].photos) expect(hotelPhotoUrl(photo.file), photo.file).toBeTruthy();
+    }
+  });
+  it("não cadastra o mesmo hotel duas vezes com e sem o nome da rede", () => {
+    const norm = (s: string) => s.normalize("NFD").replace(/[^a-zA-Z0-9]+/g, " ").toLowerCase().trim();
+    const repeated: string[] = [];
+    for (const a of hotels) for (const b of hotels)
+      if (a !== b && a.country === b.country && ` ${norm(a.name)} `.includes(` ${norm(b.name)} `)) repeated.push(`${a.name} | ${b.name}`);
+    // Mahé e Desroches são hotéis distintos, em ilhas diferentes.
+    expect(repeated).toEqual(["Four Seasons Resort Seychelles at Desroches Island | Four Seasons Resort Seychelles"]);
+    expect(hotels.filter(h => /messardi/i.test(h.slug)).map(h => h.slug)).toEqual(["airelles-saint-tropez-chateau-de-la-messardiere"]);
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);

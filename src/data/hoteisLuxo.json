@@ -27780,65 +27780,6 @@
     ]
   },
   {
-    "slug": "chateau-de-la-messardiere",
-    "name": "Château de La Messardière",
-    "region": "Europa",
-    "country": "França",
-    "city": "Saint-Tropez",
-    "types": [
-      "praia",
-      "historico"
-    ],
-    "subtitle": "Um château do século XIX entre pinheiros, jardins e a baía de Pampelonne",
-    "intro": "No alto de Saint-Tropez, o Château de La Messardière olha para a baía de Pampelonne por cima de um jardim de pinheiros e oliveiras. A construção do século XIX alterna referências orientais, mediterrâneas e provençais; ao redor, terraços e piscinas convidam a acompanhar a mudança da luz sobre o Mediterrâneo.",
-    "lugar": [
-      "O domínio fica nas colinas de Saint-Tropez, entre os vinhedos de Ramatuelle e a baía de Pampelonne. A posição é afastada do movimento do centro, mas permite combinar praia, cidade e campo na mesma estadia.",
-      "O aeroporto de Nice fica a cerca de uma hora e meia de carro; o de Marseille Provence, a duas horas e meia. A Create Travel organiza o traslado e os passeios pela Riviera conforme a estação."
-    ],
-    "propriedade": [
-      {
-        "h": "Do presente de casamento ao palace",
-        "t": [
-          "O château foi construído no século XIX como presente de Gabriel Dupuy d’Angeac à filha Louise e a Henry Brisson de La Messardière. Louise o transformou em hotel depois da morte do marido. O restauro conduzido pelo arquiteto Jean-Claude Rochette começou em 1989; o château integrou a coleção Airelles em 2019 e reabriu após renovação em julho de 2021."
-        ]
-      },
-      {
-        "h": "Quartos e suítes",
-        "t": [
-          "São 83 quartos e suítes em tons suaves inspirados pela Provença. Muitos têm terraço privativo e vista para o mar, as colinas ou os jardins. Há opções comunicantes para famílias, suítes com dois quartos, residências maiores e La Bastide para grupos de até oito pessoas."
-        ]
-      },
-      {
-        "h": "Restaurantes e sabores",
-        "t": [
-          "La Table de La Messardière serve café da manhã e buffets mediterrâneos; Palladio trabalha sabores mediterrâneos; Matsuhisa reúne cozinha japonesa e peruana. O Jardin Tropezina, na praia, tem cozinha provençal assinada por Jean-François Piège."
-        ]
-      },
-      {
-        "h": "Spa e atividades",
-        "t": [
-          "O Spa Airelles ocupa mil metros quadrados, com piscina interna, nove cabines, hammam e sauna. Há tratamentos LBA e Valmont, academia ao ar livre, tênis, padel e yoga. O espaço combina madeira clara e tons naturais aos jardins mediterrâneos."
-        ]
-      },
-      {
-        "h": "Para quem é",
-        "t": [
-          "Para famílias e casais que querem uma base ampla perto de Saint-Tropez, com praia, gastronomia e atividades sem depender de deslocamentos a todo momento. A época da viagem influencia a oferta de experiências ao ar livre."
-        ]
-      }
-    ],
-    "photos": [
-      {
-        "file": "chateau-de-la-messardiere-1.webp",
-        "alt": "Château de La Messardière ao entardecer entre jardins, piscina e colinas de Saint-Tropez"
-      },
-      {
-        "file": "chateau-de-la-messardiere-2.webp",
-        "alt": "Quarto claro do Château de La Messardière com cama branca, detalhes em laranja e janela para a paisagem"
-      }
-    ]
-  },
-  {
     "slug": "marbella-club",
     "name": "Marbella Club",
     "region": "Europa",
@@ -28135,5 +28076,661 @@
       }
     ],
     "notice": "Funcionamento sazonal: o site oficial informa reabertura em 24 de março de 2027 para a temporada de verão."
+  },
+  {
+    "slug": "villa-la-massa",
+    "name": "Villa La Massa",
+    "region": "Europa",
+    "country": "Itália",
+    "city": "Florença",
+    "types": [
+      "historico",
+      "montanha-campo"
+    ],
+    "subtitle": "Uma villa do século XIII em uma curva do rio Arno, nos arredores de Florença",
+    "intro": "Florença está a poucos minutos, mas em Villa La Massa o que se ouve é o Arno. A villa amarela surge entre ciprestes e árvores antigas, com limoeiros em vasos de terracota e uma mesa posta sobre o rio. É a Toscana de campo para quem também quer passar o dia entre museus e ateliês.",
+    "lugar": [
+      "A propriedade fica em Candeli, às margens do Arno, cercada por oliveiras, caminhos de ciprestes e jardins. Um deles, o Iris Garden, reúne variedades raras da flor ligada à história de Florença.",
+      "A cidade serve de ponto de partida para Siena, Pisa, San Gimignano, Montepulciano e as vinhas do Chianti. A Create Travel combina visitas culturais, degustações e traslados privados no ritmo de cada viajante."
+    ],
+    "propriedade": [
+      {
+        "h": "Da nobreza florentina à hospitalidade",
+        "t": [
+          "Construída no século XIII como casa de campo de uma família nobre, a villa passou por diferentes dinastias europeias e tornou-se hotel em 1948. Hoje integra o Villa d’Este Group, o mesmo do endereço histórico no Lago de Como."
+        ]
+      },
+      {
+        "h": "Seis casas no jardim",
+        "t": [
+          "A Villa Nobile, coração da propriedade, tem 21 quartos. Il Mulino, antigo moinho de água, abriga nove quartos e suítes; La Limonaia, que protegia os limoeiros no inverno, foi renovada em 2019 e tem dez quartos com jardim ou varanda sobre o rio. Il Villino soma sete quartos, a Casa Colonica reúne suítes em uma casa rural do século XIX e a Villa Hombert foi dividida em três apartamentos."
+        ]
+      },
+      {
+        "h": "A mesa sobre o Arno",
+        "t": [
+          "Il Verrocchio serve cozinha italiana e toscana, sob a direção do chef executivo Stefano Ballarino. L’Oliveto ocupa um antigo celeiro de pedra junto à piscina. O Bar Mediceo, na Villa Nobile, e a adega completam o percurso; há aulas de cozinha, de coquetéis e degustações."
+        ]
+      },
+      {
+        "h": "Arno Spa",
+        "t": [
+          "Instalado nas antigas adegas, o spa conserva abóbadas de tijolo e pisos de terracota. O circuito tem banho turco, sauna e hidromassagem de inspiração romana, com tratamentos que usam produtos da Officina Profumo-Farmaceutica di Santa Maria Novella."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para quem quer Florença por perto e silêncio à noite. As diferentes casas acomodam casais, famílias e pequenos grupos de amigos."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "villa-la-massa-1.webp",
+        "alt": "Fachada amarela de Villa La Massa entre ciprestes, gramado e vasos de terracota sob a luz da tarde"
+      },
+      {
+        "file": "villa-la-massa-2.webp",
+        "alt": "Quarto de Villa La Massa com cama de dossel, tecidos vermelhos estampados e teto de vigas"
+      }
+    ],
+    "notice": "O site oficial informa que os restaurantes funcionam de abril a novembro. Confirme as datas da temporada antes da reserva."
+  },
+  {
+    "slug": "castello-di-reschio",
+    "name": "Castello di Reschio",
+    "region": "Europa",
+    "country": "Itália",
+    "city": "Lisciano Niccone",
+    "types": [
+      "historico",
+      "montanha-campo"
+    ],
+    "subtitle": "Um castelo do ano 1050 devolvido à vida pela família Bolza, nas colinas da Úmbria",
+    "intro": "Há mil anos o castelo observa os mesmos bosques. O que mudou foi o olhar: a família Bolza passou três décadas restaurando pedra por pedra, desenhando luminárias, camas e mesas para uma casa que parece ter sido habitada desde sempre. Em Reschio, o tempo não foi apagado; ganhou lençóis de linho e uma lareira acesa.",
+    "lugar": [
+      "A propriedade privada ocupa cerca de 1.500 hectares de bosques e campos em Lisciano Niccone, na província de Perugia, entre a Úmbria e a Toscana. Mais de 50 casas rurais se espalham pelas colinas, muitas delas já restauradas.",
+      "O acesso pode ser feito pelos aeroportos de Perugia, Florença, Bolonha, Pisa ou Roma. De trem, a estação mais próxima é Terontola-Cortona, na linha entre Florença e Roma. A Create Travel organiza o traslado e as etapas vizinhas."
+    ],
+    "propriedade": [
+      {
+        "h": "Um castelo, um ateliê",
+        "t": [
+          "Construído em 1050, o Castello foi restaurado com seu traçado original. O estúdio de arquitetura e design de Benedikt Bolza, instalado na propriedade, assina ambientes e peças produzidas com artesãos da região."
+        ]
+      },
+      {
+        "h": "Quartos sem repetição",
+        "t": [
+          "Dentro das muralhas, nenhum quarto é igual ao outro. Alguns são amplos e solenes, outros mais íntimos, com janelas que lembram a função defensiva do castelo. Móveis antigos e pinturas convivem com criações do estúdio; as categorias vão de quartos a suítes. Há também casas para hospedagem reservada na propriedade."
+        ]
+      },
+      {
+        "h": "Dois restaurantes e recantos escondidos",
+        "t": [
+          "O Ristorante al Castello fica junto às muralhas, com terraço voltado para o pôr do sol. No Alle Scuderie, a cozinha segue as estações em ambiente mais descontraído, com mesas no jardim. O Palm Court Bar ocupa o pátio do castelo, e o Bar Torrino atende à beira da piscina."
+        ]
+      },
+      {
+        "h": "Bathhouse e vida ao ar livre",
+        "t": [
+          "Nas antigas adegas, a Bathhouse tem banho romano de água salgada morna, sala de vapor de inspiração otomana e sauna, à luz do fogo. Fora das muralhas há piscina entre pinheiros, tênis, bicicletas elétricas, trilhas, passeios a cavalo e um lago para remar."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para quem se interessa por arquitetura, ofícios e paisagem, e prefere ficar alguns dias no mesmo lugar em vez de trocar de cidade a cada manhã."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "castello-di-reschio-1.webp",
+        "alt": "Torre do Castello di Reschio refletida na piscina oval, entre pinheiros e ciprestes ao entardecer"
+      },
+      {
+        "file": "castello-di-reschio-2.webp",
+        "alt": "Quarto do Castello di Reschio com cama de dossel, vigas de madeira, retratos antigos e sofá claro"
+      }
+    ]
+  },
+  {
+    "slug": "sao-lourenco-do-barrocal",
+    "name": "São Lourenço do Barrocal",
+    "region": "Europa",
+    "country": "Portugal",
+    "city": "Monsaraz",
+    "types": [
+      "montanha-campo",
+      "historico"
+    ],
+    "subtitle": "Uma aldeia agrícola alentejana, na mesma família há mais de 200 anos",
+    "intro": "Abre-se a porta do quarto e pisa-se na rua principal de um antigo monte alentejano. As casas são brancas, a parreira cobre as mesas de madeira e, no horizonte, Monsaraz vigia a planície do alto da colina. São Lourenço do Barrocal continua sendo uma fazenda; hospedar-se ali é entrar nessa rotina sem pressa.",
+    "lugar": [
+      "A propriedade de 780 hectares fica aos pés da vila medieval de Monsaraz e perto do lago Alqueva, entre azinheiras, olivais e vinhas. Nela estão 16 antas neolíticas e menires de cerca de sete mil anos.",
+      "O aeroporto de Lisboa fica a 165 quilômetros, cerca de 1h45 de carro; Sevilha está a duas horas. A estação de trem de Évora fica a 50 quilômetros. A Create Travel pode unir o Alentejo a Lisboa ou à Andaluzia em um mesmo roteiro."
+    ],
+    "propriedade": [
+      {
+        "h": "Oito gerações",
+        "t": [
+          "No século XIX, o monte era uma aldeia com oficinas, escola e praça de touros, e sustentava até 50 famílias. José António Uva, da oitava geração, conduziu a recuperação do conjunto e transformou as construções agrícolas em hotel, mantendo a fazenda em atividade."
+        ]
+      },
+      {
+        "h": "Quartos e casas",
+        "t": [
+          "Os quartos e as casas ocupam os edifícios caiados do monte. Peças portuguesas antigas dividem espaço com mobiliário contemporâneo de feitura artesanal. Há quartos ligados à fazenda, à adega e ao pátio, além de suítes e casas de um, dois ou três quartos."
+        ]
+      },
+      {
+        "h": "Da horta, da vinha e do olival",
+        "t": [
+          "O restaurante trabalha receitas do Alentejo com ingredientes da horta orgânica, da propriedade e de pequenos produtores. No verão, o Hortelão serve legumes e carnes na grelha. O bar fica em uma sala abobadada que fez parte de um lagar de azeite, e os vinhos são produzidos ali mesmo."
+        ]
+      },
+      {
+        "h": "Spa e piscina de granito",
+        "t": [
+          "O Susanne Kaufmann Spa se organiza ao longo de uma nave abobadada de 40 metros, com salas de tratamento e saunas secas. Na piscina, uma rocha de granito de quatro metros foi mantida dentro da água. Passeios a cavalo e provas de vinho completam os dias."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para famílias e casais que gostam de campo, vinho e história antiga, com espaço para as crianças circularem e boas razões para ficar mais de duas noites."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "sao-lourenco-do-barrocal-1.webp",
+        "alt": "Vista aérea das casas brancas de São Lourenço do Barrocal entre olivais e azinheiras ao pôr do sol"
+      },
+      {
+        "file": "sao-lourenco-do-barrocal-2.webp",
+        "alt": "Quarto de São Lourenço do Barrocal com cama de madeira clara, manta xadrez e porta para o exterior"
+      }
+    ]
+  },
+  {
+    "slug": "kalesma-mykonos",
+    "name": "Kalesma Mykonos",
+    "region": "Europa",
+    "country": "Grécia",
+    "city": "Mykonos",
+    "types": [
+      "ilha",
+      "praia"
+    ],
+    "subtitle": "Uma aldeia cicládica contemporânea na encosta de Aleomandra, diante de Delos",
+    "intro": "Em grego, kalesma quer dizer convite. A palavra explica bem a casa: muros brancos, pátios e caminhos de pedra que seguem o desenho da colina e terminam sempre em uma vista do Egeu. O sol nasce de um lado, se põe do outro, atrás de Delos, e a mesa costuma ser o lugar onde o dia se demora.",
+    "lugar": [
+      "O hotel fica na encosta de Aleomandra, com vista para a baía de Ornos e a ilha sagrada de Delos. A posição é mais reservada que a do centro, mas continua próxima dele.",
+      "Mykonos Town está a cerca de cinco quilômetros e o aeroporto, a quatro; os trajetos levam em geral de 10 a 20 minutos. A Create Travel organiza traslados, passeios de barco e a combinação com outras ilhas gregas."
+    ],
+    "propriedade": [
+      {
+        "h": "Uma casa que virou aldeia",
+        "t": [
+          "O projeto parte da antiga casa de família que reunia parentes e amigos nesta encosta. As construções caiadas, os pátios e os caminhos de pedra reproduzem a escala de uma aldeia das Cíclades com linguagem contemporânea."
+        ]
+      },
+      {
+        "h": "Suítes e villas",
+        "t": [
+          "As acomodações incluem quarto com vista para o mar, Junior Suite com hidromassagem externa e suítes com piscina privativa aquecida. As villas têm versões de um quarto e casas maiores, como a Apollon, de 240 metros quadrados e três quartos. Terraços e áreas de estar externas fazem parte do desenho."
+        ]
+      },
+      {
+        "h": "Do kafenion ao pôr do sol",
+        "t": [
+          "No Pere Ubu, o chef executivo Costas Tsingas interpreta sabores cicládicos entre o nascer e o pôr do sol. O Kuveda retoma o espírito do café de aldeia, com mezze para dividir. O Aloni ocupa uma antiga eira voltada para Delos e recebe o fim de tarde."
+        ]
+      },
+      {
+        "h": "Bem-estar ao ar livre",
+        "t": [
+          "O spa tem duas salas de tratamento, hammam, sauna e imersão fria, com tratamentos faciais Dr. Barbara Sturm. O Open-Air Wellness Sanctuary, desenhado pelo Studio Bonarchi, leva o cuidado para fora, com espaços externos de massagem, hidroterapia e uma cascata inspirada no monte Kynthos."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para casais e grupos de amigos que querem Mykonos com privacidade, piscina própria e boa mesa, perto das praias e da vila."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "kalesma-mykonos-1.webp",
+        "alt": "Terraço de suíte do Kalesma Mykonos com piscina privativa e o sol baixo sobre o mar Egeu"
+      },
+      {
+        "file": "kalesma-mykonos-2.webp",
+        "alt": "Quarto do Kalesma Mykonos com cortinas claras e porta aberta para o terraço e a baía"
+      }
+    ],
+    "notice": "Funcionamento sazonal: o hotel abre nos meses mais quentes e as datas variam a cada ano. Confirme o período antes da reserva."
+  },
+  {
+    "slug": "burgenstock-hotel-alpine-spa",
+    "name": "Bürgenstock Hotel & Alpine Spa",
+    "region": "Europa",
+    "country": "Suíça",
+    "city": "Obbürgen",
+    "types": [
+      "montanha-campo",
+      "historico"
+    ],
+    "subtitle": "Um mirante sobre o Lago dos Quatro Cantões, com hospitalidade desde 1873",
+    "intro": "O Bürgenstock parece pousado na borda da montanha. Lá embaixo, o Lago dos Quatro Cantões muda de cor ao longo do dia; em volta, os Alpes fecham o quadro. A tradição de receber neste alto existe desde 1873, hoje com arquitetura contemporânea e uma piscina que avança em direção à paisagem.",
+    "lugar": [
+      "O hotel integra o Bürgenstock Resort, que ocupa mais de 60 hectares em Obbürgen, acima do lago. O conjunto inclui outros endereços de hospedagem, trilhas e áreas de lazer.",
+      "Chega-se de carro, por transporte público ou combinando barco e funicular, que sobe da margem do lago. A Create Travel organiza o trajeto e a ligação com Lucerna e outras etapas suíças."
+    ],
+    "propriedade": [
+      {
+        "h": "Uma tradição de montanha",
+        "t": [
+          "O destino recebe viajantes desde 1873 e figura entre os pioneiros da hotelaria de resort na Suíça. O hotel atual reúne alas de perfis diferentes, uma contemporânea e outra ligada à herança do lugar."
+        ]
+      },
+      {
+        "h": "Quartos e suítes",
+        "t": [
+          "São 211 quartos e suítes, com desenho contemporâneo e vistas para o lago e os Alpes suíços conforme a categoria e a posição. Para mais espaço, o resort mantém ainda suítes residenciais em edifícios próprios."
+        ]
+      },
+      {
+        "h": "Mesas de vários sotaques",
+        "t": [
+          "O resort reúne cozinhas distintas: Spices Kitchen & Terrace, Oak Grill & Pool Patio, Verbena by Christian Scharrer, o persa Parisa, a Osteria Alpina e a Taverne. O Lakeview Bar & Lounge aproveita a vista para o lago."
+        ]
+      },
+      {
+        "h": "Alpine Spa",
+        "t": [
+          "São dez mil metros quadrados dedicados ao bem-estar, com cinco piscinas, saunas, salas de repouso e tratamentos. A piscina de borda infinita, suspensa sobre a encosta, é a imagem mais conhecida da casa."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para quem quer Suíça com vista, spa de verdade e muitas opções no mesmo lugar, no inverno ou no verão. Tênis, golfe alpino, cinema e o elevador panorâmico Hammetschwand ajudam a preencher os dias."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "burgenstock-hotel-alpine-spa-1.webp",
+        "alt": "Bürgenstock Hotel ao anoitecer sobre a encosta arborizada, com o Lago dos Quatro Cantões ao fundo"
+      },
+      {
+        "file": "burgenstock-hotel-alpine-spa-2.webp",
+        "alt": "Piscina externa de borda infinita do Bürgenstock Alpine Spa diante do lago e das montanhas"
+      }
+    ],
+    "notice": "Os horários de restaurantes e áreas de lazer variam ao longo do ano. Confirme o que estará aberto nas datas da viagem."
+  },
+  {
+    "slug": "chateau-de-la-chevre-dor",
+    "name": "Château de La Chèvre d’Or",
+    "region": "Europa",
+    "country": "França",
+    "city": "Èze",
+    "types": [
+      "historico",
+      "praia"
+    ],
+    "subtitle": "Uma vila medieval no alto do rochedo, com o Mediterrâneo inteiro à frente",
+    "intro": "Em Èze, o hotel não ocupa um edifício: ele se espalha pela vila. Portas de madeira, escadas de pedra e vielas floridas levam aos quartos; no fim de cada caminho, o Mediterrâneo aparece lá embaixo. Foi esse cenário que conquistou o hoteleiro Robert Wolf em 1953 e segue sendo o motivo da viagem.",
+    "lugar": [
+      "La Chèvre d’Or fica no coração da vila medieval de Èze, entre Nice e Mônaco, no topo de um pico rochoso com vista para o litoral da Côte d’Azur.",
+      "O acesso dentro da vila é feito somente a pé, sem elevador, e a maior parte das acomodações tem escadas internas. A Create Travel considera esse ponto na escolha e pode propor outro endereço da Riviera para viajantes com mobilidade reduzida."
+    ],
+    "propriedade": [
+      {
+        "h": "Uma lenda da Riviera",
+        "t": [
+          "Robert Wolf comprou o château em 1953 para abrir um restaurante. Segundo a casa, foi Walt Disney quem o incentivou a criar o hotel, depois de uma visita com a filha. Casas da vila foram incorporadas aos poucos, sempre no traçado medieval."
+        ]
+      },
+      {
+        "h": "45 quartos e suítes",
+        "t": [
+          "Cada acomodação é única, distribuída pelas ruelas. A maioria tem vista panorâmica para o mar, com terraço ou varanda; outras se voltam para a vila ou o jardim. As suítes Panoramic e Nietzsche têm piscina privativa."
+        ]
+      },
+      {
+        "h": "Duas estrelas sobre o mar",
+        "t": [
+          "O restaurante La Chèvre d’Or tem duas estrelas Michelin. O chef Tom Meyer, Meilleur Ouvrier de France, comanda a cozinha desde 2024, com sobremesas de Florent Margaillan e cítricos do próprio jardim. Les Remparts e Le Café du Jardin são opções mais descontraídas, com mesas ao ar livre."
+        ]
+      },
+      {
+        "h": "Jardins e bem-estar",
+        "t": [
+          "Os jardins em terraços descem pela encosta entre esculturas, oliveiras e piscina. A área de bem-estar oferece massagens com reserva, sauna e hidromassagem com vista para o Mediterrâneo, sala de ginástica e yoga diante do mar."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para viagens a dois, celebrações e apreciadores de gastronomia. As caminhadas em pedra e os degraus fazem parte da experiência e pedem disposição."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "chateau-de-la-chevre-dor-1.webp",
+        "alt": "Piscina e jardins de La Chèvre d’Or no alto de Èze, com a costa da Riviera e o mar azul abaixo"
+      },
+      {
+        "file": "chateau-de-la-chevre-dor-2.webp",
+        "alt": "Terraço de restaurante de La Chèvre d’Or com mesas postas diante do mar ao entardecer"
+      }
+    ],
+    "notice": "A vila de Èze tem acesso somente para pedestres e muitos degraus; o hotel informa que não há elevador. Confirme a categoria e as datas da temporada antes da reserva."
+  },
+  {
+    "slug": "domaine-les-crayeres",
+    "name": "Domaine Les Crayères",
+    "region": "Europa",
+    "country": "França",
+    "city": "Reims",
+    "types": [
+      "historico",
+      "cidade"
+    ],
+    "subtitle": "Um château na capital do champagne, em um parque de seis hectares",
+    "intro": "Reims guarda catedral, caves e, atrás de um portão discreto, um château cercado de árvores altas. Domaine Les Crayères foi casa da família de Polignac e ainda recebe com esse espírito: janelas para o parque, tecidos floridos e uma taça de champagne servida sem pressa no fim da tarde.",
+    "lugar": [
+      "A propriedade fica em Reims, na região da Champagne, em um parque de seis hectares junto à colina de Saint-Nicaise, área reconhecida como Patrimônio Mundial da UNESCO.",
+      "É uma base natural para visitar a cidade e as casas de champagne. A Create Travel organiza visitas às caves, passeios pelas vinhas e o deslocamento desde Paris."
+    ],
+    "propriedade": [
+      {
+        "h": "Da família de Polignac aos hóspedes",
+        "t": [
+          "O antigo palacete dos de Polignac mantém o vocabulário do château francês, com salões e boiserie, atualizado para a hospedagem contemporânea. O hotel é membro da Relais & Châteaux."
+        ]
+      },
+      {
+        "h": "Vinte quartos e suítes",
+        "t": [
+          "As acomodações se dividem entre o Château e o Cottage. Papéis de parede estampados, dosséis e mobiliário clássico dão personalidade a cada uma, com vista para o pátio ou para o parque. Alguns quartos têm varanda ou terraço."
+        ]
+      },
+      {
+        "h": "Le Parc e Le Jardin",
+        "t": [
+          "Le Parc, com duas estrelas Michelin, é conduzido pelo chef Christophe Moret e tem uma carta com mais de mil champagnes. A brasserie Le Jardin oferece uma cozinha mais descontraída, e o bar La Rotonde se abre para o parque."
+        ]
+      },
+      {
+        "h": "O ritmo do parque",
+        "t": [
+          "Os jardins convidam a caminhar entre uma visita e outra. O hotel dispõe de bicicletas e pode indicar golfe, equitação e trilhas. O projeto de um spa Guerlain junto aos jardins históricos é anunciado pela casa."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para apreciadores de vinho e alta gastronomia, e para quem deseja transformar o bate e volta de Paris em duas noites bem vividas na Champagne."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "domaine-les-crayeres-1.webp",
+        "alt": "Fachada clara do château Les Crayères com terraço, guarda-sóis e jardins em um dia de sol"
+      },
+      {
+        "file": "domaine-les-crayeres-2.webp",
+        "alt": "Quarto do Domaine Les Crayères com dossel rosado, papel de parede floral e sofá aos pés da cama"
+      }
+    ],
+    "notice": "O hotel costuma fechar uma vez por ano, de meados de dezembro a meados de janeiro. Confirme também o funcionamento do spa e os dias do restaurante Le Parc antes da reserva."
+  },
+  {
+    "slug": "argos-in-cappadocia",
+    "name": "Argos in Cappadocia",
+    "region": "Europa",
+    "country": "Turquia",
+    "city": "Uçhisar",
+    "types": [
+      "historico",
+      "montanha-campo"
+    ],
+    "subtitle": "Uma antiga aldeia escavada na rocha, diante do Vale dos Pombos",
+    "intro": "Na Capadócia, a pedra é casa há milhares de anos. O Argos recuperou um pedaço de Uçhisar onde havia mosteiro, túneis, capela e cavernas, e fez dali um hotel que se percorre como aldeia. À noite, as lareiras iluminam as abóbadas; de manhã, o vale aparece inteiro do jardim.",
+    "lugar": [
+      "O hotel fica em Uçhisar, na província de Nevşehir, com vista para o Vale dos Pombos e suas formações de rocha vulcânica.",
+      "A localização facilita visitas a vales, cidades subterrâneas e igrejas rupestres da região. A Create Travel organiza traslados, guias privados e voo de balão, sempre sujeito às condições do tempo, em conjunto com Istambul."
+    ],
+    "propriedade": [
+      {
+        "h": "A aldeia restaurada",
+        "t": [
+          "O projeto de restauro e preservação reuniu capela, caravançarai, casa de moinho, cavernas e túneis. Os espaços ganharam novas funções, e vestígios de diferentes épocas continuam visíveis nas fachadas e nas passagens."
+        ]
+      },
+      {
+        "h": "71 quartos, 71 histórias",
+        "t": [
+          "Os quartos se distribuem por nove mansões. Alguns foram escavados na rocha; outros têm paredes de pedra lavrada, e há os que unem as duas tradições. Várias categorias têm lareira, e as suítes Splendid contam com piscina privativa interna. Há quartos sem janela, detalhe que a Create Travel confere na escolha da categoria."
+        ]
+      },
+      {
+        "h": "Anatólia à mesa",
+        "t": [
+          "O Nahita revisita receitas da Anatólia com ingredientes da estação. O Seki segue uma linha internacional e tem sommeliers próprios. A adega subterrânea, em caverna, guarda cerca de 22 mil garrafas, e parte dos ingredientes vem do jardim do hotel."
+        ]
+      },
+      {
+        "h": "Água e pedra",
+        "t": [
+          "O Argos Spa tem piscina interna em caverna, esfoliações e envoltórios com ervas da região e tratamentos Valmont. A piscina externa, aquecida nos meses frios, funciona o ano inteiro e tem vista para o vale."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para viajantes interessados em história e arquitetura, que preferem se hospedar dentro da paisagem da Capadócia. O terreno em desnível e as escadas devem ser considerados no planejamento."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "argos-in-cappadocia-1.webp",
+        "alt": "Jardim do Argos in Cappadocia com fonte de pedra, arcos e o relevo da Capadócia ao fundo"
+      },
+      {
+        "file": "argos-in-cappadocia-2.webp",
+        "alt": "Quarto em caverna do Argos in Cappadocia com arco de pedra, tapete vermelho e luz de abajur"
+      }
+    ]
+  },
+  {
+    "slug": "gleneagles",
+    "name": "Gleneagles",
+    "region": "Europa",
+    "country": "Reino Unido",
+    "city": "Auchterarder",
+    "types": [
+      "montanha-campo",
+      "historico"
+    ],
+    "subtitle": "Um século de vida de campo escocesa em 850 acres de Perthshire",
+    "intro": "Quando abriu, em 1924, Gleneagles foi apresentado como uma Riviera nas Highlands. A comparação ficou pequena: aqui o programa é tacos de golfe, cavalos, colinas de urze e uma lareira acesa no fim do dia. O hotel tem a escala de um grande palácio e o humor de uma casa de campo em fim de semana.",
+    "lugar": [
+      "A propriedade fica em Auchterarder, em Perthshire, na Escócia, e ocupa 850 acres, cerca de 340 hectares, entre campos, bosques e colinas.",
+      "A região combina bem com Edimburgo e com roteiros pelas Highlands. A Create Travel organiza traslados, visitas a destilarias e castelos e a ordem das etapas."
+    ],
+    "propriedade": [
+      {
+        "h": "A visão de um ferroviário",
+        "t": [
+          "Donald Matheson, gerente da Caledonian Railway, imaginou o hotel em 1910. A guerra interrompeu a obra, retomada em 1922, e a abertura ocorreu em 7 de junho de 1924, com baile transmitido pela rádio BBC."
+        ]
+      },
+      {
+        "h": "Quartos e suítes",
+        "t": [
+          "São 205 quartos e 28 suítes, todos decorados individualmente com cores e materiais inspirados na paisagem de Perthshire. A Royal Lochnagar e a Tower Suite são as mais imponentes. Quartos comunicantes e os chalés Glenmor atendem famílias."
+        ]
+      },
+      {
+        "h": "De Andrew Fairlie ao American Bar",
+        "t": [
+          "O restaurante Andrew Fairlie tem duas estrelas Michelin e cozinha de inspiração francesa. The Strathearn preserva o serviço à mesa e o piano; The Birnam segue uma linha italiana. O American Bar revive os anos 1920, e o Century Bar reúne 400 uísques."
+        ]
+      },
+      {
+        "h": "Golfe, campo e spa",
+        "t": [
+          "Os campos King’s e Queen’s, desenhados por James Braid, são de 1919; o PGA Centenary, de Jack Nicklaus, abriu em 1993. Há equitação, tiro, falcoaria, tênis e padel. O spa tem duas piscinas internas, piscina termal externa e área térmica reservada a adultos."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para golfistas, famílias de várias gerações e quem quer viver o campo escocês com muita atividade durante o dia e mesa caprichada à noite."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "gleneagles-1.webp",
+        "alt": "Fachada de pedra do hotel Gleneagles com torre e bandeira, entre gramados e árvores altas"
+      },
+      {
+        "file": "gleneagles-2.webp",
+        "alt": "Quarto do Gleneagles com cama clássica, quadros de paisagem e baú estofado verde"
+      }
+    ]
+  },
+  {
+    "slug": "nimb-hotel",
+    "name": "Nimb Hotel",
+    "region": "Europa",
+    "country": "Dinamarca",
+    "city": "Copenhague",
+    "types": [
+      "cidade",
+      "historico"
+    ],
+    "subtitle": "Um palácio mourisco branco dentro dos jardins de Tivoli",
+    "intro": "Poucos hotéis dividem o endereço com um parque de encantos. O Nimb ocupa um palácio branco de cúpulas e arcos mouriscos em Tivoli, no centro de Copenhague; das janelas, veem-se as luzes, os lagos e as árvores do jardim. Por dentro, o tom é outro: antiguidades, arte escolhida quarto a quarto e lareira.",
+    "lugar": [
+      "O hotel fica nos jardins de Tivoli, inaugurados em 1843, no centro da capital dinamarquesa.",
+      "A localização permite explorar museus, lojas de design e canais a pé ou de bicicleta. A Create Travel organiza traslados, visitas guiadas e mesas nos restaurantes da cidade."
+    ],
+    "propriedade": [
+      {
+        "h": "Do Bazar à família Nimb",
+        "t": [
+          "O edifício original, o Bazar, abrigava lojas de chocolate, luvas e flores no primeiro ano de Tivoli. O palácio atual, a terceira versão, é de 1909 e leva a assinatura de Knud Arne Petersen. O nome homenageia Vilhelm e Louise Nimb, que abriram ali seu primeiro restaurante em 1872."
+        ]
+      },
+      {
+        "h": "38 quartos e suítes",
+        "t": [
+          "As acomodações vão de 23 a 240 metros quadrados e são todas diferentes, com antiguidades, equipamentos Bang & Olufsen e obras escolhidas para cada ambiente. Com exceção de um quarto, todas têm vista para Tivoli. Algumas contam com terraço ou varanda."
+        ]
+      },
+      {
+        "h": "Brasserie, smørrebrød e coquetéis",
+        "t": [
+          "A Nimb Brasserie serve clássicos franceses ao longo do dia. No Fru Nimb, o protagonista é o smørrebrød, o tradicional sanduíche aberto dinamarquês. O Nimb Bar é conhecido pelos coquetéis e pelo chá da tarde; o Cakenhagen, pelos doces."
+        ]
+      },
+      {
+        "h": "Hammam e piscina no terraço",
+        "t": [
+          "O Nimb Wellness tem 300 metros quadrados, com hammam marroquino abobadado, área de relaxamento, tratamentos e academia. No Nimb Roof, a piscina verde-esmeralda tem vista para a cidade e os jardins."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para casais e famílias que querem Copenhague a pé e um hotel de escala reservada, com os jardins de Tivoli do lado de fora da janela."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "nimb-hotel-1.webp",
+        "alt": "Suíte do Nimb Hotel com janelas em arco, cama de dossel escura, poltronas e flores coloridas"
+      },
+      {
+        "file": "nimb-hotel-2.webp",
+        "alt": "Palácio do Nimb iluminado à noite, entre árvores com luzes nos jardins de Tivoli"
+      }
+    ],
+    "notice": "O calendário de Tivoli é dividido em temporadas. Confirme se o parque estará aberto nas datas da viagem."
+  },
+  {
+    "slug": "villa-dubrovnik",
+    "name": "Villa Dubrovnik",
+    "region": "Europa",
+    "country": "Croácia",
+    "city": "Dubrovnik",
+    "types": [
+      "praia",
+      "historico"
+    ],
+    "subtitle": "Modernismo sobre a falésia, com a cidade murada do outro lado da água",
+    "intro": "A vista chega antes de tudo: as muralhas de Dubrovnik, a ilha de Lokrum, o Adriático embaixo. A Villa Dubrovnik nasceu nos anos 1960 como arquitetura racional, colada à falésia de Sveti Jakov, e foi redesenhada para deixar que essa paisagem entre nos quartos.",
+    "lugar": [
+      "O hotel fica na área de Sveti Jakov, sobre uma falésia coberta de pinheiros antigos, com jardim mediterrâneo e praia reservada junto às rochas. A cidade murada e a praia de Sveti Jakov ficam a uma curta caminhada.",
+      "A Create Travel organiza traslados, passeios de barco às ilhas Elafiti, visitas aos vinhedos da península de Pelješac e roteiros pela costa croata."
+    ],
+    "propriedade": [
+      {
+        "h": "De residência oficial a hotel",
+        "t": [
+          "O arquiteto Mladen Frka projetou o edifício em 1961 como residência para a elite política. Em 1963 tornou-se anexo do Hotel Argentina e, por volta de 1970, um pequeno hotel independente. Depois de reabrir em 2010, fechou em outubro de 2023 para um novo ciclo de renovação."
+        ]
+      },
+      {
+        "h": "Interiores de Studio Arthur Casas",
+        "t": [
+          "O escritório do arquiteto brasileiro Arthur Casas assina os quartos e suítes, com pedra croata, tons de areia, móveis de Gio Ponti e da marca local Prostoria. Os tecidos trazem um padrão inspirado nos trajes de Dubrovnik. A Villa Kolin, mais reservada, tem acesso próprio e piscina privativa."
+        ]
+      },
+      {
+        "h": "Pjerin, Giardino e Galanto",
+        "t": [
+          "O Pjerin, recomendado pelo Guia Michelin, apresenta alta cozinha mediterrânea sob o comando do chef Robert Račić. O Giardino serve pratos mais informais entre pinheiros, e o Galanto ocupa a cobertura, no melhor horário para ver o sol se pôr sobre a cidade antiga."
+        ]
+      },
+      {
+        "h": "Villa Spa e Adriático",
+        "t": [
+          "A piscina interna aquecida é cercada por janelas do piso ao teto e se abre para um solário. O spa tem sauna, academia e tratamentos com ingredientes locais, como a flor de imortela e a alfarroba, além da linha Sodashi."
+        ]
+      },
+      {
+        "h": "Para quem é",
+        "t": [
+          "Para casais e apreciadores de design que querem estar perto da cidade antiga e longe do movimento. A assinatura brasileira nos interiores acrescenta uma camada de familiaridade."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "file": "villa-dubrovnik-1.webp",
+        "alt": "Villa Dubrovnik sobre a falésia e o mar Adriático cintilante, com a costa rochosa ao redor"
+      },
+      {
+        "file": "villa-dubrovnik-2.webp",
+        "alt": "Quarto da Villa Dubrovnik com sofá claro, poltrona terracota e varanda diante da ilha de Lokrum"
+      }
+    ],
+    "notice": "Funcionamento sazonal: o site oficial informa abertura em 26 de março de 2027."
   }
 ]
