@@ -4,6 +4,7 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 import { prerenderIncoming } from "./scripts/prerender-incoming";
 import { prerenderHotels } from "./scripts/prerender-hoteis";
+import { prerenderHome } from "./scripts/prerender-home";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
@@ -14,7 +15,7 @@ export default defineConfig(({ mode }) => ({
       overlay: false,
     },
   },
-  plugins: [react(), mode === "development" && componentTagger(), prerenderIncoming(), prerenderHotels()].filter(Boolean),
+  plugins: [react(), mode === "development" && componentTagger(), prerenderIncoming(), prerenderHotels(), prerenderHome()].filter(Boolean),
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

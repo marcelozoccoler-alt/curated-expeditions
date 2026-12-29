@@ -80,6 +80,9 @@ i18n
       it: { translation: it },
       de: { translation: de },
     },
+    // A home é sempre em português: fixar aqui mantém o texto igual ao da
+    // versão estática e evita a troca visível de idioma na abertura.
+    lng: typeof window === "undefined" || window.location.pathname === "/" ? "pt" : undefined,
     fallbackLng: "pt",
     supportedLngs: SUPPORTED_LANGS as unknown as string[],
     interpolation: { escapeValue: false },
