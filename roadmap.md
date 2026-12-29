@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 29/12: etapa 22 Europa — 30 propriedades, 60 fotos oficiais, nomes vigentes conferidos nos sites oficiais. Catálogo 525→555; Europa 232→262. Países: Itália, França, Espanha, Portugal, Suíça, Grécia, Alemanha e Turquia. Amanruya incluído com aviso de fechamento temporário sem data de reabertura. Adiadas: Terre Blanche e Farol Hotel (fotos oficiais de baixa resolução); Château de Bagnols (site oficial o apresenta como espaço exclusivo para eventos). Fontes em europa-etapa-22-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 29/12: etapa 21 Europa — 20 propriedades, 40 fotos oficiais, nomes vigentes. Catálogo 505→525; Europa 212→232. Adiadas: Bad Ragaz, Borgo Pignano, Vier Jahreszeiten (fotos ou textos insuficientes). Fontes em europa-etapa-21-fontes-conferencia.json. Sem publicar nem comprar créditos.
 
 - [x] 29/12: etapa 20 Europa — 31 propriedades em 14 países, 62 fotos oficiais, nomes vigentes conferidos no site de cada hotel. Catálogo 474→505; Europa 181→212. Adiadas: Jumeirah Capri Palace e Anantara New York Palace (fotos insuficientes) e Le Manoir aux Quat’Saisons (fechado para obras até o fim do verão de 2027). Fontes em europa-etapa-20-fontes-conferencia.json. Sem publicar nem comprar créditos.

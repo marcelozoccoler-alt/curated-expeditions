@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 525 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(525);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(525);
+  it("tem 555 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(555);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(555);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 232, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 262, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -267,6 +267,47 @@ describe("Portfólio de hotéis de luxo", () => {
       ["porto-zante", "Grécia", "Porto Zante Villas & Spa"],
       ["belvedere-hotel-mykonos", "Grécia", "Belvedere Hotel"],
       ["esplanade-zagreb", "Croácia", "Esplanade Zagreb Hotel"],
+    ] as const;
+    for (const [slug, country, name] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].region, matches[0].country, matches[0].name], slug).toEqual(["Europa", country, name]);
+      expect(matches[0].photos, slug).toHaveLength(2);
+      for (const photo of matches[0].photos) expect(hotelPhotoUrl(photo.file), photo.file).toBeTruthy();
+    }
+  });
+  it("acrescenta o lote europeu 22 uma única vez, com nome vigente e duas fotos oficiais", () => {
+    const lote = [
+      ["principe-di-savoia", "Itália", "Hotel Principe di Savoia"],
+      ["como-castello-del-nero", "Itália", "COMO Castello Del Nero"],
+      ["anantara-convento-di-amalfi", "Itália", "Anantara Convento di Amalfi Grand Hotel"],
+      ["brunelleschi-hotel", "Itália", "Brunelleschi Hotel"],
+      ["palazzo-ripetta", "Itália", "Palazzo Ripetta"],
+      ["aman-le-melezin", "França", "Aman Le Mélézin"],
+      ["chateau-la-cheneviere", "França", "Château La Chenevière"],
+      ["le-royal-monceau", "França", "Le Royal Monceau – Raffles Paris"],
+      ["a-quinta-da-auga", "Espanha", "A Quinta da Auga Hotel Spa Relais & Châteaux"],
+      ["almanac-barcelona", "Espanha", "Almanac Barcelona"],
+      ["quinta-do-paral", "Portugal", "Quinta do Paral"],
+      ["palacio-ludovice", "Portugal", "Palácio Ludovice Wine Experience Hotel"],
+      ["land-vineyards", "Portugal", "L’AND Vineyards"],
+      ["viceroy-ombria", "Portugal", "Viceroy at Ombria Algarve"],
+      ["cervo-mountain-resort", "Suíça", "CERVO Mountain Resort"],
+      ["the-chedi-andermatt", "Suíça", "The Chedi Andermatt"],
+      ["le-grand-bellevue", "Suíça", "Le Grand Bellevue"],
+      ["the-dolli", "Grécia", "The Dolli at Acropolis"],
+      ["das-stue", "Alemanha", "Das Stue"],
+      ["amanruya", "Turquia", "Amanruya"],
+      ["ariana-lodge", "Turquia", "Ariana Sustainable Luxury Lodge"],
+      ["shangri-la-bosphorus", "Turquia", "Shangri-La Bosphorus, Istanbul"],
+      ["cavo-tagoo-mykonos", "Grécia", "Cavo Tagoo Mykonos"],
+      ["7pines-sardinia", "Itália", "7Pines Resort Sardinia"],
+      ["le-kaila", "França", "Le Kaïla"],
+      ["lesante-blu", "Grécia", "Lesante Blu Exclusive Beach Resort"],
+      ["naxian-collection", "Grécia", "Naxian Collection"],
+      ["andronis-minois", "Grécia", "Andronis Minois"],
+      ["le-k2-palace", "França", "Le K2 Palace"],
+      ["mykonos-grand", "Grécia", "Mykonos Grand Hotel & Resort"],
     ] as const;
     for (const [slug, country, name] of lote) {
       const matches = hotels.filter(h => h.slug === slug);
