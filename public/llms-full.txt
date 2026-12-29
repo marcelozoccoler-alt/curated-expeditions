@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 575 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 626 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -2633,11 +2633,30 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Poucos hotéis dividem o endereço com um parque de encantos. O Nimb ocupa um palácio branco de cúpulas e arcos mouriscos em Tivoli, no centro de Copenhague; das janelas, veem-se as luzes, os lagos e as árvores do jardim. Por dentro, o tom é outro: antiguidades, arte escolhida quarto a quarto e lareira.
 - Informação importante: O calendário de Tivoli é dividido em temporadas. Confirme se o parque estará aberto nas datas da viagem.
 
+### SHA Spain
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sha-spain
+- Localização: Alicante, Espanha · Europa
+- Perfil: Montanha e campo, Praia · Saúde integrativa entre a serra e o Mediterrâneo
+- Contexto: Entre a montanha e o mar, a viagem muda de propósito: dormir melhor, comer com intenção, entender o próprio corpo. SHA Spain, conhecido por muitos anos como SHA Wellness Clinic, une medicina, nutrição e descanso.
+
 ### Almanac Barcelona
 - URL: https://createtravel.tur.br/hoteis-de-luxo/almanac-barcelona
 - Localização: Barcelona, Espanha · Europa
 - Perfil: Cidade · Barcelona do alto do Azimuth e das varandas
 - Contexto: Barcelona é uma cidade de fachadas, praças e terraços. O Almanac acompanha esse movimento com quartos voltados para a cidade e o Azimuth Rooftop, onde o skyline muda de cor ao fim da tarde.
+
+### El Palace Barcelona
+- URL: https://createtravel.tur.br/hoteis-de-luxo/el-palace-barcelona
+- Localização: Barcelona, Espanha · Europa
+- Perfil: Cidade, Histórico · O grande endereço da cidade desde 1919
+- Contexto: Barcelona ainda desenhava sua vida cosmopolita quando este hotel abriu as portas como Ritz. Mais de um século depois, lustres, lareiras e chá da tarde convivem com um jardim no terraço de onde se vê a Sagrada Família.
+
+### Hotel Arts Barcelona
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-arts-barcelona
+- Localização: Barcelona, Espanha · Europa
+- Perfil: Cidade, Praia · Arte e Mediterrâneo no Port Olímpic
+- Contexto: Uma torre de aço e vidro diante do mar, com o peixe dourado de Frank Gehry a seus pés. O Hotel Arts traduz a Barcelona moderna: luminosa, criativa e sempre voltada para a água.
+- Informação importante: O site oficial informa que a renovação do hotel segue até maio de 2027, com possíveis fechamentos parciais e temporários de áreas. O restaurante Enoteca Paco Pérez está fechado para obras.
 
 ### Majestic Hotel & Spa Barcelona
 - URL: https://createtravel.tur.br/hoteis-de-luxo/majestic-hotel-and-spa-barcelona
@@ -2669,6 +2688,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Ilha, Praia · Entre pinheiros e falésias, o horizonte de Es Vedrà
 - Contexto: Sobre as falésias da costa oeste de Ibiza, o 7Pines Resort Ibiza reúne casas brancas, jardins e vistas abertas para o Mediterrâneo. A arquitetura de inspiração ibicenca dá ao conjunto a escala acolhedora de uma vila, onde elegância e descontração convivem. Entre suítes com terraços, mesas voltadas para o mar e o spa Pure Seven, o ritmo encontra seu compasso na paisagem e na luz do pôr do sol.
 
+### Aguas de Ibiza Grand Luxe Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/aguas-de-ibiza
+- Localização: Ibiza, Espanha · Europa
+- Perfil: Praia, Ilha · Santa Eulalia em ritmo de mar
+- Contexto: Em Santa Eulalia, a Ibiza que amanhece cedo encontra a que contempla o fim da tarde. Terraços voltados para a baía, luz clara e um spa amplo fazem do hotel um refúgio perto do porto.
+
 ### Nobu Hotel Ibiza Bay
 - URL: https://createtravel.tur.br/hoteis-de-luxo/nobu-hotel-ibiza-bay
 - Localização: Ibiza, Espanha · Europa
@@ -2693,6 +2718,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Um palacete do século XIX em uma rua tranquila de Madri
 - Contexto: Nos anos 1920, encenavam-se peças de teatro dentro deste palacete. Hoje o Hotel Orfila guarda o gosto pela cena íntima: um pátio florido, chá servido em porcelana, papéis de parede e o silêncio raro de uma rua residencial no centro de Madri.
 
+### Hotel Único Madrid
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-unico-madrid
+- Localização: Madri, Espanha · Europa
+- Perfil: Cidade, Histórico · Um pequeno palácio com jardim em Salamanca
+- Contexto: Atrás de um portal discreto da Claudio Coello, Madri baixa a voz. Um palácio do século XIX guarda um jardim onde o almoço se alonga e a noite começa sem pressa.
+
 ### Mandarin Oriental Ritz, Madrid
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-ritz-madrid
 - Localização: Madri, Espanha · Europa
@@ -2710,6 +2741,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Madri, Espanha · Europa
 - Perfil: Cidade, Histórico · Sob a cúpula, a memória de Madri encontra o presente
 - Contexto: Desde 1912, o The Palace, a Luxury Collection Hotel, Madrid faz parte da vida cultural da capital espanhola, com uma trajetória que reúne artistas, membros da realeza e viajantes. Uma ampla restauração aproximou seu patrimônio histórico do conforto contemporâneo. Entre interiores renovados e a emblemática cúpula de vitrais, o hotel preserva uma relação estreita com a arte, a gastronomia e a…
+
+### The Principal Madrid
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-principal-madrid
+- Localização: Madri, Espanha · Europa
+- Perfil: Cidade, Histórico · Terraços sobre a Gran Vía
+- Contexto: Na esquina em que Madri ganha ares de cinema, um edifício histórico observa a Gran Vía do alto. The Principal troca o ruído da avenida por jardins suspensos, luz de fim de tarde e quartos de sobriedade urbana.
 
 ### Thompson Madrid, by Hyatt
 - URL: https://createtravel.tur.br/hoteis-de-luxo/thompson-madrid-by-hyatt
@@ -2748,6 +2785,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Ilha, Histórico, Montanha e campo · Entre oliveiras e ateliês, a luz de Deià encontra abrigo
 - Contexto: Na encosta de Deià, em Mallorca, o La Residencia, A Belmond Hotel, aproxima a intimidade de antigas casas senhoriais da liberdade de um ateliê. A arte atravessa os ambientes, enquanto oliveiras, árvores cítricas e montanhas compõem o cenário. O espírito boêmio ganha expressão em suítes de personalidade, mesas mediterrâneas e espaços onde contemplar e criar fazem parte da mesma estadia.
 
+### Anantara Villa Padierna Palace Benahavís Marbella Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/anantara-villa-padierna
+- Localização: Marbella, Espanha · Europa
+- Perfil: Montanha e campo, Histórico · Um palácio andaluz entre campos de golfe
+- Contexto: A serra ao fundo, um lago sereno e uma villa de inspiração palaciana. Em Benahavís, a Costa del Sol ganha outra leitura: arte, água termal e tardes longas sobre o verde.
+
 ### Marbella Club
 - URL: https://createtravel.tur.br/hoteis-de-luxo/marbella-club
 - Localização: Marbella, Espanha · Europa
@@ -2759,6 +2802,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Marbella, Espanha · Europa
 - Perfil: Praia · Uma aldeia andaluza entre jardins e a Milha de Ouro
 - Contexto: Puente Romano tem jeito de aldeia branca: muros caiados, água correndo e plantas que tomam conta dos caminhos. Caminha-se entre palmeiras até a praia e decide-se o jantar pelo cheiro que vem da praça.
+
+### Son Vell, Vestige Collection
+- URL: https://createtravel.tur.br/hoteis-de-luxo/son-vell-menorca
+- Localização: Menorca, Espanha · Europa
+- Perfil: Ilha, Montanha e campo, Histórico · Uma propriedade senhorial na Menorca rural
+- Contexto: Muros de pedra, oliveiras e o mar a uma caminhada de distância. Son Vell devolve vida a uma casa senhorial do século XVIII e convida a conhecer a Menorca das trilhas, das enseadas e do tempo longo.
 
 ### Hotel Maria Cristina, a Luxury Collection Hotel, San Sebastian
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-maria-cristina-a-luxury-collection-hotel-san-sebastian
@@ -2777,6 +2826,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Sevilha, Espanha · Europa
 - Perfil: Cidade, Histórico · Memória real entre pátios e jardins andaluzes
 - Contexto: No Hotel Alfonso XIII, a Luxury Collection Hotel, Seville, a história se expressa na arquitetura e no cuidado ornamental dos interiores. Inaugurado em 1928 por iniciativa do rei Afonso XIII, o hotel preserva uma identidade profundamente sevilhana. Entre detalhes mouriscos, um pátio de colunas e jardins, a vida urbana encontra espaço para desacelerar.
+
+### Hotel Colón Gran Meliá
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-colon-gran-melia
+- Localização: Sevilha, Espanha · Europa
+- Perfil: Cidade, Histórico · Uma cúpula modernista no centro de Sevilha
+- Contexto: Há hotéis que contam uma cidade antes mesmo da primeira caminhada. No Colón, a luz atravessa a cúpula modernista e encontra a memória taurina, a arte andaluza e a elegância de Sevilha.
 
 ### Mas de Torrent
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mas-de-torrent
@@ -2798,6 +2853,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre jardins provençais e ecos de Florença
 - Contexto: Na Villa Gallici, a intimidade de uma residência provençal encontra o gosto italiano pela beleza dos detalhes. Instalada em uma bastide do século XVIII, a propriedade reúne decoração barroca, jardins à francesa e uma atmosfera de recolhimento em Aix-en-Provence. A lavanda perfuma os ambientes, enquanto a mesa e o spa dão ao tempo um ritmo mais sereno.
 
+### Cap d’Antibes Beach Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/cap-d-antibes-beach-hotel
+- Localização: Antibes, França · Europa
+- Perfil: Praia · Linhas puras à beira do Mediterrâneo
+- Contexto: Muros brancos, guarda-sóis cor de coral e o mar a poucos passos da cama. O Beach Hotel olha para a Riviera pela geometria das casas modernistas e pela luz do verão.
+
 ### Hotel du Cap-Eden-Roc
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-du-cap-eden-roc
 - Localização: Antibes, França · Europa
@@ -2816,6 +2877,20 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Cannes, França · Europa
 - Perfil: Praia, Cidade, Histórico · Entre a memória do cinema e a luz do Mediterrâneo
 - Contexto: Na Croisette, o Carlton Cannes, a Regent Hotel reúne a presença de um palácio Belle Époque e a leveza da vida à beira-mar. Inaugurado em 1913, mantém uma ligação duradoura com o cinema e com a história da Riviera Francesa. Entre quartos luminosos, jardins e praia privativa, a hospedagem alterna o movimento de Cannes com espaços dedicados à pausa.
+
+### Hameau Albert 1er
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hameau-albert-1er
+- Localização: Chamonix, França · Europa
+- Perfil: Montanha e campo · Tradição de família aos pés do Mont Blanc
+- Contexto: O Mont Blanc surge entre flores no verão e atrás da neve no inverno. A família Carrier recebe viajantes em Chamonix desde 1903, com a mesa sempre no centro da casa.
+- Informação importante: O site oficial informa a temporada de inverno 2026–2027 até 10 de abril de 2027. Confirme o calendário para outras datas.
+
+### Les Sources de Cheverny
+- URL: https://createtravel.tur.br/hoteis-de-luxo/les-sources-de-cheverny
+- Localização: Cheverny, Vale do Loire, França · Europa
+- Perfil: Montanha e campo, Histórico · Uma aldeia particular entre os castelos do Loire
+- Contexto: A névoa levanta sobre o lago e a floresta aparece aos poucos. Les Sources de Cheverny reúne castelo, casas de pedra e cabanas em uma propriedade que convida a andar devagar.
+- Informação importante: O site oficial informa fechamento de inverno de 3 de janeiro a 3 de fevereiro, com reabertura em 4 de fevereiro.
 
 ### Aman Le Mélézin
 - URL: https://createtravel.tur.br/hoteis-de-luxo/aman-le-melezin
@@ -2843,6 +2918,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Um pequeno vilarejo alpino inspirado no Himalaia
 - Contexto: No alto de Courchevel 1850, o Le K2 Palace parece um pequeno vilarejo. Madeira, pedra e referências ao Himalaia dão unidade a quartos, suítes e chalés, sempre com os Trois Vallées ao alcance dos esquis.
 - Informação importante: Confirme com nossa equipe as datas de abertura da temporada de inverno antes da reserva.
+
+### Le Strato
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-strato
+- Localização: Courchevel, França · Europa
+- Perfil: Montanha e campo · Herança do esqui em Courchevel 1850
+- Contexto: O nome vem de um esqui que marcou gerações. No alto de Courchevel, a família Boix-Vives transformou essa memória esportiva em uma casa de arte, calor e boa mesa.
 
 ### Les Airelles Courchevel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-courchevel
@@ -2914,6 +2995,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Chalés de madeira antiga reunidos como um vilarejo em Megève
 - Contexto: Em Megève, o luxo fala baixo e cheira a pinho. Les Fermes de Marie junta chalés de madeira como se fossem vizinhos de longa data, com neve no telhado, lareira acesa e uma fondue que ninguém tem pressa de terminar.
 
+### Le Coucou Méribel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-coucou
+- Localização: Méribel, França · Europa
+- Perfil: Montanha e campo · Um chalé bem-humorado diante das pistas
+- Contexto: Tapetes estampados, madeira clara e neve na janela. Le Coucou leva cor e leveza aos Alpes franceses, sem perder o conforto que se espera depois de um dia de esqui.
+
 ### Le Kaïla
 - URL: https://createtravel.tur.br/hoteis-de-luxo/le-kaila
 - Localização: Méribel, França · Europa
@@ -2938,6 +3025,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Paris, França · Europa
 - Perfil: Cidade · À beira do Sena, Paris emoldurada pela intimidade
 - Contexto: No Cheval Blanc Paris, a cidade participa da vida interior: o Sena, as fachadas e os monumentos entram no cotidiano pelas janelas. A linguagem residencial concebida por Peter Marino aproxima elegância clássica e desenho contemporâneo, enquanto a gastronomia e o Dior Spa oferecem outros ritmos à estadia. É um endereço onde contemplar Paris e recolher-se não são gestos opostos.
+
+### Fouquet’s Paris
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fouquets-paris
+- Localização: Paris, França · Europa
+- Perfil: Cidade, Histórico · Champs-Élysées, cinema e vida parisiense
+- Contexto: Toldos vermelhos em uma das esquinas mais conhecidas da avenida. Desde 1899, Fouquet’s é palco de estreias, conversas e reencontros, e o hotel prolonga essa Paris para além da mesa.
 
 ### Four Seasons Hotel George V Paris
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-george-v
@@ -3016,6 +3109,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Paris, França · Europa
 - Perfil: Cidade, Histórico · Na Place Vendôme, o palco onde Paris ensaia sua lenda desde 1898
 - Contexto: Proust escreveu sob seus lustres, Chanel fez dele sua casa, Hemingway deu nome a um bar. Desde 1898, o número 15 da Place Vendôme é menos um hotel do que um teatro social, onde cada salão guarda uma história e cada suíte conversa com um personagem. Restaurado com minúcia, o Ritz Paris segue fiel ao próprio mito sem jamais virar museu.
+
+### Shangri-La Paris
+- URL: https://createtravel.tur.br/hoteis-de-luxo/shangri-la-paris
+- Localização: Paris, França · Europa
+- Perfil: Cidade, Histórico · A antiga residência de um príncipe diante da Torre Eiffel
+- Contexto: O príncipe Roland Bonaparte colecionava o mundo em sua residência parisiense. Hoje, as portas se abrem para salões históricos, jardim e janelas que emolduram a Torre Eiffel.
 
 ### The Peninsula Paris
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-peninsula-paris
@@ -3115,6 +3214,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Val d’Isère tem uma igreja barroca, ruas de pedra e pistas que terminam quase na porta. O Airelles fica no meio disso, com fachada de madeira quente e o tipo de quarto em que ver nevar já conta como programa.
 - Informação importante: Funcionamento por temporada. Confirme com nossa equipe as datas de abertura da temporada antes da reserva.
 
+### Le K2 Chogori
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-k2-chogori
+- Localização: Val d’Isère, França · Europa
+- Perfil: Montanha e campo · Inspiração do Himalaia nos Alpes franceses
+- Contexto: Pedra, madeira e ardósia sob o nome que os povos da região dão ao K2. Em Val d’Isère, Le K2 Chogori fala de altitude com delicadeza e silêncio.
+
+### Les Barmes de l’Ours
+- URL: https://createtravel.tur.br/hoteis-de-luxo/les-barmes-de-l-ours
+- Localização: Val d’Isère, França · Europa
+- Perfil: Montanha e campo · Quatro mundos alpinos aos pés de Bellevarde
+- Contexto: Cada andar conta uma montanha diferente: escandinava, norte-americana, alpina, contemporânea. Do lado de fora, a Face de Bellevarde desce até quase a porta.
+
 ### Château Saint-Martin & Spa
 - URL: https://createtravel.tur.br/hoteis-de-luxo/chateau-saint-martin-and-spa
 - Localização: Vence, França · Europa
@@ -3161,6 +3272,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · A Acrópole a poucos passos, em uma casa de 46 quartos
 - Contexto: Atenas pode ser intensa, mas há endereços que organizam o silêncio. O The Dolli fica a poucos passos da Acrópole e transforma a proximidade com a história em uma experiência de escala residencial.
 
+### Mandarin Oriental, Costa Navarino
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-costa-navarino
+- Localização: Costa Navarino, Messênia, Grécia · Europa
+- Perfil: Praia, Montanha e campo · Villas na encosta da baía de Navarino
+- Contexto: A baía de Navarino guarda história, e a encosta se cobre de vegetação até o mar. O resort quase desaparece na paisagem, deixando que a luz do Peloponeso conduza a estada.
+
+### Amirandes
+- URL: https://createtravel.tur.br/hoteis-de-luxo/amirandes
+- Localização: Creta, Grécia · Europa
+- Perfil: Praia, Ilha · Lagoas e memória minoica em Creta
+- Contexto: Entre palmeiras e espelhos d’água, a arquitetura lembra que Creta foi terra de palácios. Amirandes acompanha a luz do dia até que o mar e as lagoas pareçam uma coisa só.
+
 ### Katikies Garden
 - URL: https://createtravel.tur.br/hoteis-de-luxo/katikies-garden
 - Localização: Fira, Santorini, Grécia · Europa
@@ -3180,6 +3303,13 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Ilha, Praia · A Mykonos que se encontra em volta da piscina
 - Contexto: Mykonos vive de encontros, e muitos começam aqui. No Belvedere, a manhã é branca e quieta; à noite, a piscina vira praça. O hotel cresceu ao redor de uma antiga mansão que já recebia artistas quando a ilha ainda era assunto de poucos.
 - Informação importante: Confirme com nossa equipe as datas de abertura da temporada antes da reserva.
+
+### Bill & Coo Mykonos
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bill-and-coo
+- Localização: Mykonos, Grécia · Europa
+- Perfil: Praia, Ilha · O Egeu ao fim da tarde
+- Contexto: A piscina parece terminar no mar e o sol faz o resto. Perto da cidade de Mykonos, Bill & Coo cultiva um luxo de poucos gestos, voltado para o horizonte.
+- Informação importante: O site oficial indica operação sazonal de maio a setembro. Confirme as datas de abertura para sua viagem.
 
 ### Cavo Tagoo Mykonos
 - URL: https://createtravel.tur.br/hoteis-de-luxo/cavo-tagoo-mykonos
@@ -3246,6 +3376,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Paros equilibra aldeias brancas, praias e uma vida mais serena que a das ilhas mais agitadas. Em Parasporos, o Andronis Minois traduz esse equilíbrio em 44 suítes e espaços voltados para o Egeu.
 - Informação importante: Confirme com nossa equipe as datas de abertura da temporada antes da reserva.
 
+### Parīlio
+- URL: https://createtravel.tur.br/hoteis-de-luxo/parilio
+- Localização: Paros, Grécia · Europa
+- Perfil: Praia, Ilha · Minimalismo cicládico em Paros
+- Contexto: O nome evoca um fenômeno da luz, quando o sol parece ganhar companhia. Em Paros, Parīlio usa cal, sombra e água para falar das Cíclades com poucas palavras.
+
 ### Amanzoe
 - URL: https://createtravel.tur.br/hoteis-de-luxo/amanzoe
 - Localização: Porto Heli, Grécia · Europa
@@ -3266,6 +3402,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Ilha · Villas à beira do Mar Jônico, cada uma com sua piscina
 - Contexto: O Jônico é mais verde que o Egeu, e Zakynthos também. No Porto Zante, a casa abre para o jardim, o jardim para a piscina e a piscina para o mar. O caminho inteiro pode ser feito descalço.
 - Informação importante: Confirme com nossa equipe as datas de abertura da temporada antes da reserva.
+
+### Anantara Grand Hotel Krasnapolsky Amsterdam
+- URL: https://createtravel.tur.br/hoteis-de-luxo/anantara-krasnapolsky
+- Localização: Amsterdã, Holanda · Europa
+- Perfil: Cidade, Histórico · Mais de 150 anos na Praça Dam
+- Contexto: Pela janela, a Praça Dam acorda com bicicletas e sinos. O Krasnapolsky acompanha Amsterdã há mais de um século e meio, do jardim de inverno às mesas do café.
 
 ### De L'Europe Amsterdam
 - URL: https://createtravel.tur.br/hoteis-de-luxo/de-leurope
@@ -3291,6 +3433,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre a memória da justiça e a poesia dos canais
 - Contexto: À beira do Prinsengracht, o Rosewood Amsterdam ocupa o antigo Palácio da Justiça e aproxima a memória da cidade de uma expressão contemporânea do design holandês. Arte, texturas e cores profundas dão aos interiores uma atmosfera residencial. Entre o jardim, a mesa guiada pelas estações e os passeios sobre a água, a vida de Amsterdã encontra aqui um ritmo mais contemplativo.
 
+### Sofitel Legend The Grand Amsterdam
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sofitel-legend-the-grand
+- Localização: Amsterdã, Holanda · Europa
+- Perfil: Cidade, Histórico · Seis séculos em torno de um pátio
+- Contexto: Já foi convento, hospedaria de príncipes, sede do Almirantado e prefeitura. Hoje, The Grand recebe quem procura uma Amsterdã de tijolo, jardim interno e histórias em camadas.
+
 ### The Dylan Amsterdam
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-dylan-amsterdam
 - Localização: Amsterdã, Holanda · Europa
@@ -3308,6 +3456,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Dublin, Irlanda · Europa
 - Perfil: Cidade, Histórico · Quatro casas georgianas e um jardim no centro de Dublin
 - Contexto: Dublin é uma cidade de portas coloridas, e atrás de quatro delas está o Merrion. Lareiras acesas, uma coleção de arte irlandesa e um jardim silencioso formam o tipo de casa em que a chuva é um bom motivo para ficar.
+
+### The Retreat at Blue Lagoon Iceland
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-retreat-blue-lagoon
+- Localização: Grindavík, Islândia · Europa
+- Perfil: Natureza e safári · Suítes entre lava, musgo e águas minerais
+- Contexto: Do lado de fora, a lava guarda séculos de silêncio sob um manto de musgo. Do lado de dentro, a água quente dita o ritmo: The Retreat reúne hotel, spa subterrâneo e uma lagoa reservada em uma das paisagens mais singulares da Islândia.
 
 ### Hotel Borg
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-borg
@@ -3365,6 +3519,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Ilha · Entre telhados brancos e memórias da Dolce Vita
 - Contexto: No Capri Tiberio Palace, a memória da Dolce Vita encontra uma leitura contemporânea da hospitalidade mediterrânea. Azuis, amarelos e tons de coral aproximam os interiores da paisagem, enquanto peças vintage dão aos ambientes uma personalidade própria. No coração de Capri, o hotel boutique reúne vistas para o mar, cozinha de raízes locais e espaços de bem-estar que convidam a desacelerar.
 
+### Grand Hotel Quisisana
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-quisisana
+- Localização: Capri, Itália · Europa
+- Perfil: Ilha, Histórico · O centro da vida de Capri desde 1845
+- Contexto: Na Via Camerelle, Capri passa devagar. Do lado de dentro, jardins, piso de cerâmica pintada e o azul dos Faraglioni lembram por que a ilha nunca saiu do imaginário dos viajantes.
+
 ### Hotel La Palma
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-la-palma
 - Localização: Capri, Itália · Europa
@@ -3386,6 +3546,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: No Castello di Casole, a paisagem muda de cor mais vezes do que o relógio muda de hora. O castelo medieval virou uma casa de campo com horta, vinhos e uma mesa premiada, onde o dia começa com neblina no vale e termina com luz dourada na pedra.
 - Informação importante: Funcionamento sazonal: o site oficial informa reabertura em 11 de março de 2027.
 
+### Castel Monastero
+- URL: https://createtravel.tur.br/hoteis-de-luxo/castel-monastero
+- Localização: Castelnuovo Berardenga, Itália · Europa
+- Perfil: Montanha e campo, Histórico · Quase mil anos de Toscana em uma aldeia
+- Contexto: As pedras da praça guardam passos do século XI. Em Castel Monastero, uma aldeia medieval inteira virou hospedagem, com ciprestes ao redor e o Chianti como horizonte.
+
 ### L’Andana
 - URL: https://createtravel.tur.br/hoteis-de-luxo/l-andana
 - Localização: Castiglione della Pescaia, Itália · Europa
@@ -3404,6 +3570,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Histórico, Praia · Um mosteiro dominicano do século XVII suspenso sobre o Golfo de Salerno
 - Contexto: As religiosas que viviam aqui criaram a sfogliatella Santa Rosa, um dos doces mais queridos da região. O silêncio do mosteiro ficou; a ele se somaram jardins em terraços, uma piscina na beira do penhasco e vinte quartos voltados para o mar.
 
+### La Perla Corvara
+- URL: https://createtravel.tur.br/hoteis-de-luxo/la-perla-corvara
+- Localização: Corvara, Alta Badia, Itália · Europa
+- Perfil: Montanha e campo · Hospitalidade ladina nas Dolomitas
+- Contexto: O Sassongher muda de cor com a tarde, e a casa da família Costa acende as luzes. Em La Perla, a montanha não é cenário: é idioma, mesa, música e memória ladina.
+
 ### L’Albereta
 - URL: https://createtravel.tur.br/hoteis-de-luxo/l-albereta
 - Localização: Erbusco, Franciacorta, Itália · Europa
@@ -3415,6 +3587,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Florença, Itália · Europa
 - Perfil: Cidade, Histórico · A Florença dos artesãos vista de uma torre medieval
 - Contexto: Em Florença, a história não fica apenas nos museus. No Brunelleschi, ela aparece na torre de pedra, nas paredes dos quartos e nos tetos Liberty, a poucos passos das ruas que levam ao Duomo.
+
+### Collegio alla Querce, Auberge Collection
+- URL: https://createtravel.tur.br/hoteis-de-luxo/collegio-alla-querce
+- Localização: Florença, Itália · Europa
+- Perfil: Cidade, Histórico · Um antigo colégio diante dos telhados de Florença
+- Contexto: Florença aparece inteira, com a cúpula ao centro, vista da colina. O antigo colégio renasceu como hotel entre jardins, capela, teatro e a serenidade de uma casa de campo.
 
 ### Four Seasons Hotel Firenze
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-firenze
@@ -3461,6 +3639,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Florença é intensa, e é por isso que faz bem vê-la de longe. Na Villa San Michele, a cidade aparece inteira no vale enquanto o jantar é servido sob os arcos. O Renascimento, aqui, é o chão que se pisa.
 - Informação importante: Funcionamento sazonal. Confirme as datas de abertura antes da reserva.
 
+### La Fiermontina Luxury Home
+- URL: https://createtravel.tur.br/hoteis-de-luxo/la-fiermontina
+- Localização: Lecce, Puglia, Itália · Europa
+- Perfil: Cidade, Histórico · Pedra, oliveiras e arte no Salento
+- Contexto: A pedra de Lecce tem cor de mel, e as oliveiras antigas filtram a luz do sul. La Fiermontina transforma memória de família em hospitalidade, com esculturas entre jardim e abóbadas.
+
 ### Castello di Reschio
 - URL: https://createtravel.tur.br/hoteis-de-luxo/castello-di-reschio
 - Localização: Lisciano Niccone, Itália · Europa
@@ -3485,6 +3669,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre afrescos e jardins, a moda encontra outra cadência
 - Contexto: No Four Seasons Hotel Milano, a memória de um convento do século XV convive com a energia do bairro da moda. O edifício histórico abriga suítes de tetos altos e afrescos, enquanto o jardim interior oferece um contraponto ao movimento das ruas. Entre a cozinha italiana, o spa e os passeios pela cidade, a estadia combina patrimônio e vida contemporânea milanesa.
 
+### Galleria Vik Milano – Townhouse Galleria
+- URL: https://createtravel.tur.br/hoteis-de-luxo/galleria-vik-milano
+- Localização: Milão, Itália · Europa
+- Perfil: Cidade, Histórico · Dormir dentro da Galleria Vittorio Emanuele II
+- Contexto: Poucos endereços colocam o viajante tão no coração de Milão. Depois que os últimos passos ecoam sob a cúpula, a Galleria se torna vizinha, e a arte segue porta adentro.
+
 ### Hotel Principe di Savoia
 - URL: https://createtravel.tur.br/hoteis-de-luxo/principe-di-savoia
 - Localização: Milão, Itália · Europa
@@ -3496,6 +3686,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Milão, Itália · Europa
 - Perfil: Cidade, Histórico · Entre palácios e pátios, a elegância milanesa encontra seu ritmo
 - Contexto: Em quatro palácios do século XVIII, o Mandarin Oriental, Milan aproxima a memória da cidade de uma interpretação contemporânea do morar italiano. O desenho dos interiores combina a sobriedade milanesa com discretas referências asiáticas. Entre suítes de vocação residencial, mesas abertas aos pátios e um spa voltado ao recolhimento, o hotel oferece um contraponto sereno ao movimento da capital da…
+
+### Palazzo Parigi Hotel & Grand Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/palazzo-parigi
+- Localização: Milão, Itália · Europa
+- Perfil: Cidade · Mármore, jardim e vistas do Duomo
+- Contexto: Uma escadaria monumental recebe quem chega da pressa milanesa. Em Palazzo Parigi, o luxo clássico encontra um jardim antigo e terraços de onde o Duomo desenha o horizonte.
 
 ### Park Hyatt Milano
 - URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-milano
@@ -3545,6 +3741,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Montalcino, Itália · Europa
 - Perfil: Montanha e campo, Histórico · Entre pedras medievais e colinas que guardam o tempo
 - Contexto: Em Montalcino, Castiglion del Bosco reúne a intimidade de uma casa toscana à escala de uma antiga propriedade rural. O borgo medieval é seu centro afetivo, cercado por vinhedos, bosques e colinas. Restaurado pela família Ferragamo, o conjunto aproxima arquitetura histórica, hospitalidade contemporânea e uma cultura do vinho que atravessa gerações.
+
+### Palazzo Seneca
+- URL: https://createtravel.tur.br/hoteis-de-luxo/palazzo-seneca
+- Localização: Norcia, Úmbria, Itália · Europa
+- Perfil: Histórico, Montanha e campo · Tradição umbra em um palácio do século XVI
+- Contexto: Em Norcia, madeira entalhada, lareira e trufa contam a mesma história. Palazzo Seneca guarda o saber dos artesãos da Úmbria em salas onde o silêncio é parte do conforto.
 
 ### Villa Igiea
 - URL: https://createtravel.tur.br/hoteis-de-luxo/villa-igiea
@@ -3634,6 +3836,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · A luz de Roma entre salões e jardins suspensos
 - Contexto: No Hotel Eden, a vida romana encontra uma expressão serena, entre interiores elegantes e perspectivas abertas sobre a cidade. Inaugurado em 1889, o hotel combina memória e desenho contemporâneo sem perder o calor de uma residência italiana. A mesa na cobertura, os quartos luminosos e o spa reservado compõem uma estadia em que contemplação e vida urbana se equilibram.
 
+### Hotel Vilòn
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-vilon
+- Localização: Roma, Itália · Europa
+- Perfil: Cidade, Histórico · Um segredo verde ao lado do Palazzo Borghese
+- Contexto: Uma porta coberta de trepadeiras, em uma rua antiga de Campo Marzio. Hotel Vilòn cabe na categoria dos lugares que Roma parece mostrar em voz baixa.
+
+### J.K. Place Roma
+- URL: https://createtravel.tur.br/hoteis-de-luxo/jk-place-roma
+- Localização: Roma, Itália · Europa
+- Perfil: Cidade · A elegância de uma casa particular em Roma
+- Contexto: A sensação é a de entrar no apartamento de um colecionador romano. Mármore, livros e obras escolhidas fazem do J.K. Place Roma um endereço para voltar entre uma igreja barroca e um café.
+
 ### Orient Express La Minerva
 - URL: https://createtravel.tur.br/hoteis-de-luxo/orient-express-la-minerva
 - Localização: Roma, Itália · Europa
@@ -3670,11 +3884,23 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · A residência de uma condessa diante dos jardins do Quirinal
 - Contexto: Nas tardes de quinta-feira, a condessa Gabriella Rasponi recebia aqui políticos, escritores e gente de ideias. A casa ainda guarda esse hábito: salas com livros e tapeçarias, conversa sem pressa e uma Roma que parece esperar do lado de fora.
 
+### Fonteverde
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fonteverde
+- Localização: San Casciano dei Bagni, Itália · Europa
+- Perfil: Montanha e campo, Histórico · Águas termais e horizonte de Val d’Orcia
+- Contexto: A água nasce quente e a paisagem faz o resto. No sul da Toscana, um pórtico dos Medici deu origem a um refúgio onde o banho dura o tempo do pôr do sol.
+
 ### Il Borro
 - URL: https://createtravel.tur.br/hoteis-de-luxo/il-borro
 - Localização: San Giustino Valdarno, Itália · Europa
 - Perfil: Histórico, Montanha e campo · Um vilarejo toscano de mil anos restaurado pela família Ferragamo
 - Contexto: Il Borro não imita um vilarejo: ele é um. Suas ruas de pedra têm mais de mil anos, e nelas trabalham ourives, sapateiros e restauradores. Em volta, 1.100 hectares de agricultura orgânica explicam de onde vêm o vinho, o azeite e o sabor do almoço.
+
+### Grand Hotel Miramare
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-miramare
+- Localização: Santa Margherita Ligure, Itália · Europa
+- Perfil: Praia, Histórico · A Riviera italiana em estilo Art Nouveau
+- Contexto: O mar da Ligúria brilha entre palmeiras e balaústres. No Miramare, o verão italiano tem ritual: café no terraço, mergulho de água salgada e aperitivo quando o céu muda de cor.
 
 ### Cheval Blanc Pitrizza
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-pitrizza
@@ -3727,6 +3953,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Histórico · Pedras antigas, vinhedos e o tempo sereno do Chianti
 - Contexto: No Borgo San Felice Resort, a vida de uma aldeia histórica encontra a hospitalidade do campo toscano. Entre construções de pedra, uma praça e vielas, a memória do lugar permanece integrada à hospedagem. A vinícola, os restaurantes e o spa dão diferentes expressões a esse vínculo com a terra, em uma estadia marcada pela paisagem e pelo prazer de desacelerar.
 
+### Grand Hotel Excelsior Vittoria
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-excelsior-vittoria
+- Localização: Sorrento, Itália · Europa
+- Perfil: Praia, Histórico · Entre a Piazza Tasso e o golfo de Nápoles
+- Contexto: De um lado, a vida de Sorrento; do outro, o Vesúvio no horizonte. O Excelsior Vittoria ocupa esse intervalo privilegiado desde o século XIX, no alto da falésia.
+
 ### Grand Hotel Timeo, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-timeo
 - Localização: Taormina, Itália · Europa
@@ -3770,6 +4002,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre afrescos e jardins, um palácio ao ritmo do Grande Canal
 - Contexto: No Aman Venice, a Veneza dos salões ornamentados encontra a contenção do desenho contemporâneo. Instalado no Palazzo Papadopoli, um dos oito palácios monumentais da cidade, o hotel aproxima obras rococó dos interiores de Jean-Michel Gathy. Entre afrescos, jardins privados e vistas para o Grande Canal, a experiência se desenha nesse contraste: a densidade da história e o espaço para contemplá-la.
 
+### Ca’ Sagredo Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ca-sagredo
+- Localização: Veneza, Itália · Europa
+- Perfil: Cidade, Histórico · Um palácio-monumento no Grande Canal
+- Contexto: A chegada é pela água, como convém a um palácio veneziano. Lá dentro, afrescos e estuques fazem de cada subida pela escadaria um encontro com outra Veneza.
+
 ### Hotel Cipriani, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-cipriani
 - Localização: Veneza, Itália · Europa
@@ -3807,6 +4045,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · A Belle Époque em diálogo com o Mediterrâneo
 - Contexto: No Hôtel Hermitage Monte-Carlo, a elegância da Belle Époque convive com uma hospitalidade de tom íntimo e discreto. A cúpula Eiffel e as vistas para o mar dão identidade a esse endereço de Mônaco, onde arte e cultura permanecem presentes. Entre as mesas de Yannick Alléno e o recolhimento dos Thermes Marins, a estadia alterna descobertas gastronômicas e tempo para si.
 
+### Hotel Metropole Monte-Carlo
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-metropole-monte-carlo
+- Localização: Monte Carlo, Mônaco · Europa
+- Perfil: Cidade, Histórico · Belle Époque a passos do Casino
+- Contexto: Ciprestes escondem a entrada e, de repente, Monte Carlo desaparece. No Metropole, a cidade volta pela varanda: o Casino, os jardins e o Mediterrâneo até onde a vista alcança.
+
+### One&Only Portonovi
+- URL: https://createtravel.tur.br/hoteis-de-luxo/oneonly-portonovi
+- Localização: Herceg Novi, Baía de Kotor, Montenegro · Europa
+- Perfil: Praia, Montanha e campo · Montanhas e mar na entrada da Baía de Kotor
+- Contexto: As montanhas descem quase até a água e a baía guarda a calma de um lago. One&Only Portonovi apresenta Montenegro com arquitetura de inspiração veneziana e mesa à beira-mar.
+
 ### Hotel Continental
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-continental-oslo
 - Localização: Oslo, Noruega · Europa
@@ -3833,6 +4083,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Histórico · Uma casa de família sobre a Praia da Galé, com jardins e cozinha de autor
 - Contexto: Vila Joya parece uma casa que foi crescendo para receber melhor o mar. São poucos quartos e suítes, todos diferentes, entre palmeiras, ciprestes e jardins que descem em direção à Praia da Galé. A mesa tem papel central: o menu muda todos os dias, seguindo o produto e a inspiração do chef.
 - Informação importante: Funcionamento sazonal: o site oficial informa reabertura em 21 de março, sem indicar o ano na página consultada. Confirme as datas antes da reserva.
+
+### Monverde Wine Experience Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/monverde
+- Localização: Amarante, Portugal · Europa
+- Perfil: Montanha e campo · Dias entre vinhas do Vinho Verde
+- Contexto: As fileiras de videira chegam até perto da janela. Em Amarante, Monverde mostra o norte de Portugal pela terra, pela taça e por uma arquitetura que se deita na paisagem.
 
 ### Convento do Espinheiro
 - URL: https://createtravel.tur.br/hoteis-de-luxo/convento-do-espinheiro
@@ -3906,11 +4162,23 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Arquitetura contemporânea e céu aberto no Alentejo
 - Contexto: No Alentejo, o céu é parte da arquitetura. No L’AND Vineyards, ele entra pelas Sky Suites, cujos tetos se abrem, e pelas linhas baixas dos edifícios desenhados para não interromper a paisagem.
 
+### The Vintage House Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-vintage-house
+- Localização: Pinhão, Vale do Douro, Portugal · Europa
+- Perfil: Montanha e campo, Histórico · O Douro da varanda
+- Contexto: O rio passa lento diante das vinhas em socalcos. No Pinhão, uma antiga casa de vinhos virou hotel, e todas as janelas foram convidadas para o espetáculo.
+
 ### Vila Vita Parc
 - URL: https://createtravel.tur.br/hoteis-de-luxo/vila-vita-parc
 - Localização: Porches, Algarve, Portugal · Europa
 - Perfil: Praia · Vinte e dois hectares de jardim sobre as falésias do Algarve
 - Contexto: No Algarve, a falésia dourada faz metade do trabalho. O Vila Vita Parc cuida da outra metade: jardins que descem até a areia, casas de inspiração mourisca e uma mesa que justifica a viagem por si só.
+
+### Bela Vista Hotel & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bela-vista-hotel-spa
+- Localização: Portimão, Algarve, Portugal · Europa
+- Perfil: Praia, Histórico · Um palacete de 1918 sobre a Praia da Rocha
+- Contexto: Azulejos, torre e Atlântico: o Bela Vista guarda o Algarve de outros verões. No alto da falésia, a casa olha a Praia da Rocha com a intimidade de quem está ali há mais de um século.
 
 ### The Yeatman
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-yeatman
@@ -4075,6 +4343,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · O encontro do chalé alpino com a hospitalidade asiática
 - Contexto: Andermatt é uma aldeia de montanha com horizonte de grandes vales. No The Chedi, a madeira e a pedra dos Alpes encontram uma hospitalidade de inspiração asiática, com quartos amplos e lareiras que aquecem o fim do dia.
 
+### Grand Resort Bad Ragaz
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-resort-bad-ragaz
+- Localização: Bad Ragaz, Suíça · Europa
+- Perfil: Montanha e campo, Histórico · A cultura das águas termais desde 1840
+- Contexto: A água chega morna das profundezas e define o lugar há gerações. Em Bad Ragaz, a montanha acompanha dias de banho, medicina preventiva, golfe e alta gastronomia.
+
 ### Grand Hotel Les Trois Rois
 - URL: https://createtravel.tur.br/hoteis-de-luxo/les-trois-rois
 - Localização: Basileia, Suíça · Europa
@@ -4100,6 +4374,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Golfe, vistas alpinas e suítes de atmosfera residencial
 - Contexto: O panorama dos Alpes entra pela janela e acompanha a mesa, o descanso e as manhãs na montanha. Em Crans-Montana, Guarda Golf Hotel & Residences combina quartos acolhedores e apartamentos de suíte com uma hospitalidade voltada ao tempo bem vivido.
 - Informação importante: O site oficial informa a temporada de inverno 2026–2027 de 11 de dezembro a 29 de março. Confirme o calendário de abertura para outras datas.
+
+### Six Senses Crans-Montana
+- URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-crans-montana
+- Localização: Crans-Montana, Suíça · Europa
+- Perfil: Montanha e campo · Um chalé contemporâneo junto à pista
+- Contexto: Quatorze mil hastes de madeira flutuam sobre a piscina, e a floresta começa logo depois do vidro. Em Crans-Montana, Six Senses faz do descanso uma extensão da montanha.
 
 ### Beau-Rivage Genève
 - URL: https://createtravel.tur.br/hoteis-de-luxo/beau-rivage-geneve
@@ -4139,6 +4419,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Em Gstaad, a discrição é um idioma. The Alpina Gstaad fala com sotaque local: madeira antiga, pedra da região, armários pintados à mão. Do terraço, as montanhas fazem o resto, no branco do inverno e no verde do verão.
 - Informação importante: Funcionamento por temporadas de inverno e verão. Confirme as datas de abertura antes da reserva.
 
+### The Park Gstaad, A Four Seasons Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-park-gstaad
+- Localização: Gstaad, Suíça · Europa
+- Perfil: Montanha e campo, Histórico · Um clássico alpino de 1910 em nova fase
+- Contexto: O primeiro cinco estrelas de Gstaad abriu suas janelas para os Alpes em 1910. Agora sob a bandeira Four Seasons, o antigo Park Gstaad reencontra a vila com fogo, madeira e novos rituais.
+
 ### Victoria-Jungfrau Grand Hotel & Spa
 - URL: https://createtravel.tur.br/hoteis-de-luxo/victoria-jungfrau
 - Localização: Interlaken, Suíça · Europa
@@ -4176,6 +4462,19 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: St. Moritz, Suíça · Europa
 - Perfil: Montanha e campo, Histórico · Torres de pedra e telhados verdes sobre o lago, guardando um século de glamour alpino
 - Contexto: Há hotéis que acompanham a história de um lugar; o Badrutt's Palace ajudou a escrevê-la. Desde 1896, sua torre de pedra vigia o lago de St. Moritz como um castelo de conto, e por seus salões passaram Coco Chanel, Charlie Chaplin, Alfred Hitchcock e Marlene Dietrich. Entre o crepitar das lareiras e o vapor das piscinas na neve, o mito segue vivo, de geração em geração.
+
+### Carlton Hotel St. Moritz
+- URL: https://createtravel.tur.br/hoteis-de-luxo/carlton-hotel-st-moritz
+- Localização: St. Moritz, Suíça · Europa
+- Perfil: Montanha e campo, Histórico · Janelas para o lago de St. Moritz
+- Contexto: A neve reflete no lago e todos os quartos parecem voltados para esse encontro. O Carlton vive o inverno de St. Moritz com humor, cor e serviço reservado.
+- Informação importante: O site oficial informa a temporada de inverno de 11 de dezembro de 2026 a 21 de março de 2027. Confirme o calendário para outras datas.
+
+### Grand Hotel des Bains Kempinski St. Moritz
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-des-bains-kempinski
+- Localização: St. Moritz, Suíça · Europa
+- Perfil: Montanha e campo, Histórico · Águas, neve e tradição no Engadin
+- Contexto: A fachada branca se destaca entre a floresta e o céu azul do Engadin. Aqui, a história das águas de St. Moritz encontra o esqui, a mesa e um spa de grandes proporções.
 
 ### Kulm Hotel St. Moritz
 - URL: https://createtravel.tur.br/hoteis-de-luxo/kulm-hotel-st-moritz
@@ -4258,11 +4557,25 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Na península de Bodrum, o Amanruya foi desenhado como uma sequência de pavilhões de pedra, piscinas privadas e jardins. A arquitetura procura o silêncio do Egeu e a distância certa entre uma casa e outra.
 - Informação importante: O Amanruya está temporariamente fechado para melhorias. O site oficial ainda não informa data de reabertura; confirme com nossa equipe antes de planejar a viagem.
 
+### Çırağan Palace Kempinski Istanbul
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ciragan-palace
+- Localização: Istambul, Turquia · Europa
+- Perfil: Cidade, Histórico · Um palácio otomano às margens do Bósforo
+- Contexto: Barcos cruzam o Bósforo enquanto as colunas do palácio guardam a luz da tarde. No Çırağan, Istambul se vê pela água, entre dois continentes e muitas épocas.
+- Informação importante: O site oficial informa fechamento sazonal de alguns espaços ao ar livre, entre eles o Bosphorus Grill. Confirme quais restaurantes estarão abertos em suas datas.
+
 ### Shangri-La Bosphorus, Istanbul
 - URL: https://createtravel.tur.br/hoteis-de-luxo/shangri-la-bosphorus
 - Localização: Istambul, Turquia · Europa
 - Perfil: Cidade, Histórico · Um palácio junto ao Bósforo, em Beşiktaş
 - Contexto: Em Istambul, o Bósforo não separa apenas continentes: organiza o dia. O Shangri-La fica em Beşiktaş, junto à água, com os barcos passando diante da fachada e a cidade se movendo dos dois lados.
+
+### Six Senses Kaplankaya
+- URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-kaplankaya
+- Localização: Kaplankaya, Turquia · Europa
+- Perfil: Praia, Montanha e campo · Bem-estar diante do Egeu turco
+- Contexto: A encosta desce em terraços até águas transparentes. Kaplankaya é a Turquia do silêncio, onde o dia pode começar com ioga e terminar com meze junto ao mar.
+- Informação importante: As políticas do site oficial indicam operação sazonal, com datas de março a outubro. Confirme a abertura para sua viagem.
 
 ### Argos in Cappadocia
 - URL: https://createtravel.tur.br/hoteis-de-luxo/argos-in-cappadocia

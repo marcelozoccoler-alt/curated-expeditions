@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 575 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(575);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(575);
+  it("tem 626 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(626);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(626);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 282, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 333, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -340,6 +340,70 @@ describe("Portfólio de hotéis de luxo", () => {
     }
     expect(hotels.find(h => h.slug === "hotel-imperial-vienna")!.notice).toContain("5 de fevereiro de 2027");
     expect(hotels.find(h => h.slug === "nira-alpina")!.notice).toContain("25 de junho");
+  });
+  it("inclui o lote europeu 25 sem duplicatas, com nome vigente e fotos oficiais disponíveis", () => {
+    const lote = [
+      ["the-retreat-blue-lagoon", "The Retreat at Blue Lagoon Iceland", "Islândia", 2],
+      ["the-principal-madrid", "The Principal Madrid", "Espanha", 2],
+      ["hotel-colon-gran-melia", "Hotel Colón Gran Meliá", "Espanha", 2],
+      ["el-palace-barcelona", "El Palace Barcelona", "Espanha", 2],
+      ["hotel-arts-barcelona", "Hotel Arts Barcelona", "Espanha", 2],
+      ["hotel-unico-madrid", "Hotel Único Madrid", "Espanha", 2],
+      ["son-vell-menorca", "Son Vell, Vestige Collection", "Espanha", 2],
+      ["aguas-de-ibiza", "Aguas de Ibiza Grand Luxe Hotel", "Espanha", 2],
+      ["sha-spain", "SHA Spain", "Espanha", 2],
+      ["anantara-villa-padierna", "Anantara Villa Padierna Palace Benahavís Marbella Resort", "Espanha", 2],
+      ["galleria-vik-milano", "Galleria Vik Milano – Townhouse Galleria", "Itália", 2],
+      ["palazzo-parigi", "Palazzo Parigi Hotel & Grand Spa", "Itália", 2],
+      ["hotel-vilon", "Hotel Vilòn", "Itália", 2],
+      ["la-perla-corvara", "La Perla Corvara", "Itália", 2],
+      ["collegio-alla-querce", "Collegio alla Querce, Auberge Collection", "Itália", 2],
+      ["palazzo-seneca", "Palazzo Seneca", "Itália", 2],
+      ["grand-hotel-miramare", "Grand Hotel Miramare", "Itália", 2],
+      ["ca-sagredo", "Ca’ Sagredo Hotel", "Itália", 2],
+      ["grand-hotel-excelsior-vittoria", "Grand Hotel Excelsior Vittoria", "Itália", 2],
+      ["jk-place-roma", "J.K. Place Roma", "Itália", 1],
+      ["grand-hotel-quisisana", "Grand Hotel Quisisana", "Itália", 2],
+      ["castel-monastero", "Castel Monastero", "Itália", 2],
+      ["fonteverde", "Fonteverde", "Itália", 2],
+      ["la-fiermontina", "La Fiermontina Luxury Home", "Itália", 2],
+      ["shangri-la-paris", "Shangri-La Paris", "França", 2],
+      ["les-sources-de-cheverny", "Les Sources de Cheverny", "França", 2],
+      ["cap-d-antibes-beach-hotel", "Cap d’Antibes Beach Hotel", "França", 2],
+      ["fouquets-paris", "Fouquet’s Paris", "França", 2],
+      ["le-coucou", "Le Coucou Méribel", "França", 2],
+      ["hameau-albert-1er", "Hameau Albert 1er", "França", 1],
+      ["les-barmes-de-l-ours", "Les Barmes de l’Ours", "França", 2],
+      ["le-strato", "Le Strato", "França", 2],
+      ["le-k2-chogori", "Le K2 Chogori", "França", 2],
+      ["bill-and-coo", "Bill & Coo Mykonos", "Grécia", 2],
+      ["mandarin-oriental-costa-navarino", "Mandarin Oriental, Costa Navarino", "Grécia", 2],
+      ["amirandes", "Amirandes", "Grécia", 2],
+      ["parilio", "Parīlio", "Grécia", 2],
+      ["six-senses-kaplankaya", "Six Senses Kaplankaya", "Turquia", 2],
+      ["ciragan-palace", "Çırağan Palace Kempinski Istanbul", "Turquia", 2],
+      ["carlton-hotel-st-moritz", "Carlton Hotel St. Moritz", "Suíça", 1],
+      ["the-park-gstaad", "The Park Gstaad, A Four Seasons Hotel", "Suíça", 1],
+      ["six-senses-crans-montana", "Six Senses Crans-Montana", "Suíça", 2],
+      ["grand-hotel-des-bains-kempinski", "Grand Hotel des Bains Kempinski St. Moritz", "Suíça", 2],
+      ["grand-resort-bad-ragaz", "Grand Resort Bad Ragaz", "Suíça", 1],
+      ["bela-vista-hotel-spa", "Bela Vista Hotel & Spa", "Portugal", 2],
+      ["the-vintage-house", "The Vintage House Hotel", "Portugal", 2],
+      ["monverde", "Monverde Wine Experience Hotel", "Portugal", 2],
+      ["hotel-metropole-monte-carlo", "Hotel Metropole Monte-Carlo", "Mônaco", 2],
+      ["oneonly-portonovi", "One&Only Portonovi", "Montenegro", 2],
+      ["anantara-krasnapolsky", "Anantara Grand Hotel Krasnapolsky Amsterdam", "Holanda", 2],
+      ["sofitel-legend-the-grand", "Sofitel Legend The Grand Amsterdam", "Holanda", 2],
+    ] as const;
+    for (const [slug, name, country, photos] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, "Europa"]);
+      expect(matches[0].photos, slug).toHaveLength(photos);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    }
+    expect(hotels.find(h => h.slug === "les-sources-de-cheverny")!.notice).toContain("4 de fevereiro");
+    expect(hotels.find(h => h.slug === "hotel-arts-barcelona")!.notice).toContain("maio de 2027");
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);
