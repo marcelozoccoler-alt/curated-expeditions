@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 565 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 575 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -2521,6 +2521,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre o rio e a floresta, a Belle Époque encontra um novo ritmo
 - Contexto: Às margens do Oos, o Brenners Park Hotel & Spa aproxima a tradição dos grandes hotéis europeus de uma ideia contemporânea de cuidado. Em Baden-Baden, sua história, iniciada em 1872, ganha novos contornos após uma transformação de dois anos. Tecidos, jardins e luz natural compõem uma hospitalidade em que a vida cultural da cidade e o recolhimento do spa dividem o mesmo endereço.
 
+### Kempinski Hotel Berchtesgaden
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kempinski-berchtesgaden
+- Localização: Berchtesgaden, Alemanha · Europa
+- Perfil: Montanha e campo · Cozinha bávara e descanso entre montanhas
+- Contexto: A paisagem dos Alpes bávaros muda com a luz e com as estações. Kempinski Hotel Berchtesgaden acompanha esse cenário com quartos de atmosfera acolhedora, cozinha regional e piscinas para viver a montanha também nos momentos de descanso.
+
 ### Das Stue
 - URL: https://createtravel.tur.br/hoteis-de-luxo/das-stue
 - Localização: Berlim, Alemanha · Europa
@@ -2564,6 +2570,13 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · O grande hotel histórico de Salzburgo, à beira do Salzach
 - Contexto: Salzburgo tem Mozart no ar e uma fortaleza no alto. O Hotel Sacher ficou entre os dois, na margem do rio, com janelas para a cidade antiga e uma fatia de torta que carrega quase dois séculos de história.
 
+### Hotel Imperial, a Luxury Collection Hotel, Vienna
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-imperial-vienna
+- Localização: Viena, Áustria · Europa
+- Perfil: Cidade, Histórico · Um antigo palácio na Viena da Ringstrasse
+- Contexto: A escadaria, os lustres e as paredes revestidas de seda dão forma a uma Viena de grande tradição. No Hotel Imperial, um antigo palácio se transforma em hospedagem, com quartos de atmosfera histórica e a cidade cultural do lado de fora.
+- Informação importante: O site oficial informa que a academia ficará fechada para obras de 18 de janeiro a 5 de fevereiro de 2027. Confirme as alternativas disponíveis para suas datas.
+
 ### Hotel Sacher Wien
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-sacher-wien
 - Localização: Viena, Áustria · Europa
@@ -2581,6 +2594,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Viena, Áustria · Europa
 - Perfil: Cidade, Histórico · Entre cristais e telhados, Viena encontra seu tempo presente
 - Contexto: Na Petersplatz, o Rosewood Vienna aproxima duas expressões da capital austríaca: a solenidade de suas fachadas históricas e a inventividade de sua cultura contemporânea. Dentro de um edifício do século 19, arte local, tecidos e cristais dão textura à estadia. Nos andares superiores, a cozinha austríaca e os coquetéis encontram uma cidade que também se revela pelo alto.
+
+### The Ritz-Carlton, Vienna
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ritz-carlton-vienna
+- Localização: Viena, Áustria · Europa
+- Perfil: Cidade, Histórico · Quatro palácios na Ringstrasse e uma cidade de arte
+- Contexto: A Ringstrasse reúne o desenho monumental de Viena, e quatro palácios dão forma a esta hospedagem. The Ritz-Carlton, Vienna combina referências históricas, quartos atuais e espaços gastronômicos para uma estada ligada à arte e à vida cultural da capital.
 
 ### Hotel Amigo
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-amigo
@@ -4062,6 +4081,26 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Mais de três séculos à beira do Reno, no centro antigo de Basileia
 - Contexto: James Joyce, Picasso e a imperatriz Michiko assinaram o livro de hóspedes. O Reno passa sob as janelas como sempre passou, e Basileia, cidade de museus e feiras de arte, continua marcando encontro neste endereço.
 
+### Giardino Mountain
+- URL: https://createtravel.tur.br/hoteis-de-luxo/giardino-mountain
+- Localização: Champfèr–St. Moritz, Suíça · Europa
+- Perfil: Montanha e campo · Casas do Engadin, desenho atual e cozinha de autor
+- Contexto: A história das casas alpinas encontra interiores de desenho atual entre Corvatsch e Corviglia. Giardino Mountain reúne a paisagem do Engadin, quartos de caráter individual e uma coleção gastronômica para transformar o inverno em uma viagem de sabores e descanso.
+- Informação importante: O site oficial apresenta o hotel principal como propriedade de inverno, com início da temporada 2026–2027 em 16 de dezembro de 2026. A oferta Bed & Breakfast é distinta; confirme a configuração e os serviços antes da reserva.
+
+### Crans Ambassador
+- URL: https://createtravel.tur.br/hoteis-de-luxo/crans-ambassador
+- Localização: Crans-Montana, Suíça · Europa
+- Perfil: Montanha e campo · Arquitetura marcante diante dos Alpes do Valais
+- Contexto: Os Alpes do Valais desenham o horizonte, enquanto madeira, pedra e tons de âmbar dão calor aos interiores. Crans Ambassador reúne quartos voltados à floresta ou à montanha, uma mesa de encontros culturais e o cuidado do Spa Nescens.
+
+### Guarda Golf Hotel & Residences
+- URL: https://createtravel.tur.br/hoteis-de-luxo/guarda-golf
+- Localização: Crans-Montana, Suíça · Europa
+- Perfil: Montanha e campo · Golfe, vistas alpinas e suítes de atmosfera residencial
+- Contexto: O panorama dos Alpes entra pela janela e acompanha a mesa, o descanso e as manhãs na montanha. Em Crans-Montana, Guarda Golf Hotel & Residences combina quartos acolhedores e apartamentos de suíte com uma hospitalidade voltada ao tempo bem vivido.
+- Informação importante: O site oficial informa a temporada de inverno 2026–2027 de 11 de dezembro a 29 de março. Confirme o calendário de abertura para outras datas.
+
 ### Beau-Rivage Genève
 - URL: https://createtravel.tur.br/hoteis-de-luxo/beau-rivage-geneve
 - Localização: Genebra, Suíça · Europa
@@ -4112,12 +4151,25 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre a memória do palácio e a luz do Léman
 - Contexto: Às margens do Lago de Genebra, o Beau-Rivage Palace faz da paisagem uma companhia constante. Inaugurado em 1861, o hotel combina a herança de seus salões históricos com quartos luminosos e suítes de decoração singular. A gastronomia de Anne-Sophie Pic e o Guerlain Spa acrescentam novas camadas a esse endereço de Lausanne, onde o olhar encontra repouso entre a água e as montanhas.
 
+### Mandarin Oriental Palace, Luzern
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-palace-luzern
+- Localização: Lucerna, Suíça · Europa
+- Perfil: Cidade, Histórico · Belle Époque às margens do Lago de Lucerna
+- Contexto: O lago acompanha a chegada, e a arquitetura Belle Époque preserva o gesto de uma grande casa europeia. Mandarin Oriental Palace, Luzern combina a história de 1906 com quartos de desenho atual, vistas alpinas e uma coleção gastronômica voltada aos detalhes.
+
 ### Bürgenstock Hotel & Alpine Spa
 - URL: https://createtravel.tur.br/hoteis-de-luxo/burgenstock-hotel-alpine-spa
 - Localização: Obbürgen, Suíça · Europa
 - Perfil: Montanha e campo, Histórico · Um mirante sobre o Lago dos Quatro Cantões, com hospitalidade desde 1873
 - Contexto: O Bürgenstock parece pousado na borda da montanha. Lá embaixo, o Lago dos Quatro Cantões muda de cor ao longo do dia; em volta, os Alpes fecham o quadro. A tradição de receber neste alto existe desde 1873, hoje com arquitetura contemporânea e uma piscina que avança em direção à paisagem.
 - Informação importante: Os horários de restaurantes e áreas de lazer variam ao longo do ano. Confirme o que estará aberto nas datas da viagem.
+
+### Nira Alpina
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nira-alpina
+- Localização: Silvaplana, Suíça · Europa
+- Perfil: Montanha e campo · Desenho contemporâneo junto ao teleférico de Corvatsch
+- Contexto: Madeira clara, grandes janelas e as montanhas do Engadin criam um refúgio de linhas atuais. Em Silvaplana, Nira Alpina aproxima a hospedagem da paisagem, com ligação ao teleférico de Corvatsch e espaços para repousar depois dos dias ao ar livre.
+- Informação importante: Temporadas informadas no site oficial: inverno de 4 de dezembro de 2026 a 4 de abril de 2027; verão de 25 de junho a 10 de outubro de 2027. Confirme as condições para suas datas.
 
 ### Badrutt's Palace Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/badrutt-s-palace-hotel
@@ -4130,6 +4182,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: St. Moritz, Suíça · Europa
 - Perfil: Montanha e campo, Histórico · Memória alpina, novos olhares sobre o lago
 - Contexto: No Kulm Hotel St. Moritz, a tradição alpina convive com uma curiosidade viva pelo presente. Ligado ao nascimento do turismo de inverno em 1864, o hotel preserva uma hospitalidade feita de discrição e atenção aos detalhes. Acima do lago, entre interiores de personalidade e perspectivas das montanhas, sua história encontra novas expressões no design, na gastronomia e no bem-estar.
+
+### W Verbier
+- URL: https://createtravel.tur.br/hoteis-de-luxo/w-verbier
+- Localização: Verbier, Suíça · Europa
+- Perfil: Montanha e campo · Vida alpina e desenho urbano junto às pistas
+- Contexto: Madeira e pedra encontram cores e linhas de energia urbana em Verbier. W Verbier transforma a montanha em uma estada de movimento e descanso, com quartos de lareira, residências familiares e espaços de convívio depois dos dias ao ar livre.
 
 ### CERVO Mountain Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/cervo-mountain-resort
@@ -4168,6 +4226,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Zurique, Suíça · Europa
 - Perfil: Cidade · Entre o desenho do lago e os gestos da cidade
 - Contexto: Na Paradeplatz, o Mandarin Oriental Savoy, Zurich aproxima a vida urbana de uma atmosfera de recolhimento. Os interiores combinam trabalho artesanal, cores inspiradas na paisagem suíça e um olhar contemporâneo sobre o conforto, enquanto as janelas enquadram diferentes perspectivas de Zurique. Entre a cozinha italiana, o chá da tarde e o bar no terraço, a gastronomia acompanha esse diálogo com a…
+
+### Park Hyatt Zurich
+- URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-zurich
+- Localização: Zurique, Suíça · Europa
+- Perfil: Cidade · Desenho contemporâneo e sabores sazonais em Zurique
+- Contexto: Zurique encontra uma pausa de linhas atuais em Beethovenstrasse. Park Hyatt Zurich reúne quartos de atmosfera tranquila, experiências gastronômicas sazonais e uma base central para explorar a cidade e a paisagem do lago.
 
 ### The Dolder Grand
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-dolder-grand
