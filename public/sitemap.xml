@@ -4836,6 +4836,51 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/le-sarto</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/zannier-le-chalet</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/rocco-forte-private-villas</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/ultima-megeve</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/ultima-crans-montana</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/ultima-quai-wilson-geneva</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/ultima-grand-villa-geneva</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/le-grand-jardin-cannes-by-ultima-collection</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/ultima-hotel-courchevel</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://createtravel.tur.br/guias</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

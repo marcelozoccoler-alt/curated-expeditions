@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 711 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 720 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -2957,6 +2957,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Cidade, Histórico · Entre a memória do cinema e a luz do Mediterrâneo
 - Contexto: Na Croisette, o Carlton Cannes, a Regent Hotel reúne a presença de um palácio Belle Époque e a leveza da vida à beira-mar. Inaugurado em 1913, mantém uma ligação duradoura com o cinema e com a história da Riviera Francesa. Entre quartos luminosos, jardins e praia privativa, a hospedagem alterna o movimento de Cannes com espaços dedicados à pausa.
 
+### Le Grand Jardin Cannes by Ultima Collection
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-grand-jardin-cannes-by-ultima-collection
+- Localização: Cannes, França · Europa
+- Perfil: Ilha, Histórico · Uma fortaleza e um jardim na ilha de Sainte-Marguerite
+- Contexto: A chegada é pelo mar. Cannes fica para trás, a torre surge entre as árvores e o jardim cheira a cítricos e pinheiros. Le Grand Jardin é uma propriedade privativa na ilha de Sainte-Marguerite.
+
 ### Hameau Albert 1er
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hameau-albert-1er
 - Localização: Chamonix, França · Europa
@@ -3047,6 +3053,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · O chalé entre os pinheiros
 - Contexto: Fundada em 1980 por Jean Cattelin, um dos pioneiros de Courchevel, a Sivolière fica onde a estação encontra o bosque. O barulho some, a neve fica.
 
+### Ultima Hotel Courchevel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ultima-hotel-courchevel
+- Localização: Courchevel, França · Europa
+- Perfil: Montanha e campo · Treze chalés à beira da pista
+- Contexto: Os esquis descansam na varanda e a pista começa logo ali. O Ultima Hotel Courchevel, antes conhecido como Ultima Courchevel Belvédère, reúne treze chalés com serviço de hotel.
+
 ### Hotel Crillon Le Brave
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-crillon-le-brave
 - Localização: Crillon-le-Brave, França · Europa
@@ -3123,11 +3135,29 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Um chalé no centro da vila
 - Contexto: Megève nunca deixou de ser vila, e essa é sua maior sofisticação. O M fica bem no centro, a passos do teleférico, com varandas de madeira e um pátio de espelhos d’água.
 
+### Le Sarto
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-sarto
+- Localização: Megève, França · Europa
+- Perfil: Montanha e campo, Histórico · Um chalé de 1941 para chamar de seu
+- Contexto: Madeira talhada, linhas art déco e a lareira acesa: Le Sarto conta a Megève elegante dos primeiros esquiadores. O chalé, construído em 1941 pelo arquiteto Henry Jacques Le Même e renovado pela Iconic House, recebe uma única família ou grupo por vez.
+
 ### Les Fermes de Marie
 - URL: https://createtravel.tur.br/hoteis-de-luxo/les-fermes-de-marie
 - Localização: Megève, França · Europa
 - Perfil: Montanha e campo · Chalés de madeira antiga reunidos como um vilarejo em Megève
 - Contexto: Em Megève, o luxo fala baixo e cheira a pinho. Les Fermes de Marie junta chalés de madeira como se fossem vizinhos de longa data, com neve no telhado, lareira acesa e uma fondue que ninguém tem pressa de terminar.
+
+### Ultima Megève
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ultima-megeve
+- Localização: Megève, França · Europa
+- Perfil: Montanha e campo · Dois chalés interligados com vista para o Mont Blanc
+- Contexto: Há cavalos no pasto, pedra rústica nas paredes e o Mont Blanc na janela. Ultima Megève reúne dois chalés de madeira e pedra em um refúgio reservado para um único grupo.
+
+### Zannier Le Chalet
+- URL: https://createtravel.tur.br/hoteis-de-luxo/zannier-le-chalet
+- Localização: Megève, França · Europa
+- Perfil: Montanha e campo · Três chalés de madeira diante das montanhas
+- Contexto: O fogo crepita, a madeira guarda o calor e a neve desenha a janela. O Zannier Le Chalet reúne três chalés alpinos em Megève, com a escala e o silêncio de uma casa de montanha.
 
 ### Hôtel La Chaudanne
 - URL: https://createtravel.tur.br/hoteis-de-luxo/la-chaudanne
@@ -4360,6 +4390,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Os Cavaleiros de Malta usavam esta torre para vigiar o mar. Hoje, quem olha dela não procura velas inimigas: procura a hora do mergulho. Paredes brancas, oliveiras antigas e uma piscina de água salgada resumem a Puglia que se deixa ficar.
 - Informação importante: Confirme com nossa equipe as datas de abertura da temporada antes da reserva.
 
+### Rocco Forte Private Villas
+- URL: https://createtravel.tur.br/hoteis-de-luxo/rocco-forte-private-villas
+- Localização: Sciacca, Itália · Europa
+- Perfil: Praia, Ilha · Uma villa siciliana entre o golfe e o mar
+- Contexto: Oliveiras, laranjais e uma linha azul no horizonte. As Rocco Forte Private Villas oferecem a privacidade de uma casa na costa sul da Sicília, com a estrutura do Verdura Resort por perto.
+
 ### Verdura Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/verdura-resort
 - Localização: Sciacca, Itália · Europa
@@ -4867,6 +4903,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Um chalé contemporâneo junto à pista
 - Contexto: Quatorze mil hastes de madeira flutuam sobre a piscina, e a floresta começa logo depois do vidro. Em Crans-Montana, Six Senses faz do descanso uma extensão da montanha.
 
+### Ultima Crans-Montana
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ultima-crans-montana
+- Localização: Crans-Montana, Suíça · Europa
+- Perfil: Montanha e campo · Um refúgio alpino com spa só para o seu grupo
+- Contexto: Entre os pinheiros do Plateau de Plan-Mayens, dois chalés guardam uma piscina aquecida que fumega no frio. Do alto, a vista alcança do Matterhorn ao Mont Blanc.
+
 ### Beau-Rivage Genève
 - URL: https://createtravel.tur.br/hoteis-de-luxo/beau-rivage-geneve
 - Localização: Genebra, Suíça · Europa
@@ -4884,6 +4926,19 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Genebra, Suíça · Europa
 - Perfil: Cidade, Histórico · Entre o ritmo do Rhône e a quietude dos Alpes
 - Contexto: Às margens do Rhône, o Mandarin Oriental, Geneva aproxima a vida urbana da serenidade das águas e das montanhas. Inaugurado como Hôtel du Rhône em 1950, o hotel preserva seu lugar na história de Genebra com interiores de linguagem contemporânea. Entre suítes com terraços, uma mesa de inspiração mediterrânea e a cozinha japonesa, a estadia encontra diferentes maneiras de acompanhar o ritmo da…
+
+### Ultima Grand Villa Geneva
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ultima-grand-villa-geneva
+- Localização: Genebra, Suíça · Europa
+- Perfil: Cidade, Montanha e campo · Uma villa contemporânea perto do lago
+- Contexto: Vidro, jardim e água: a Ultima Grand Villa Geneva apaga a fronteira entre dentro e fora. A casa contemporânea fica perto do Lago de Genebra e recebe um grupo por vez.
+
+### Ultima Quai Wilson Geneva
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ultima-quai-wilson-geneva
+- Localização: Genebra, Suíça · Europa
+- Perfil: Cidade · Um andar inteiro diante do Jet d’Eau
+- Contexto: O lago ilumina as salas e o Jet d’Eau marca o horizonte. Ultima Quai Wilson Geneva reúne cinco residências em um edifício imponente à margem do Lago de Genebra.
+- Informação importante: A propriedade informa que o serviço de restaurante ainda será inaugurado. Consulte nossa equipe sobre refeições durante a estada.
 
 ### Romantik Hotel Schweizerhof Grindelwald
 - URL: https://createtravel.tur.br/hoteis-de-luxo/schweizerhof-grindelwald

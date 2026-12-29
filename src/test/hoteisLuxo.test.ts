@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 711 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(711);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(711);
+  it("tem 720 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(720);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(720);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 418, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 427, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -502,6 +502,27 @@ describe("Portfólio de hotéis de luxo", () => {
     }
     expect(hotels.find(h => h.slug === "le-manoir-aux-quat-saisons")!.notice).toContain("2027");
     expect(hotels.find(h => h.slug === "terre-blanche")!.notice).toContain("25 de março");
+  });
+  it("inclui casas e villas de uso exclusivo, aprovadas por Marcelo, identificadas como tal", () => {
+    const lote = [
+      ["le-sarto", "Le Sarto", "França", 2],
+      ["zannier-le-chalet", "Zannier Le Chalet", "França", 2],
+      ["rocco-forte-private-villas", "Rocco Forte Private Villas", "Itália", 0],
+      ["ultima-megeve", "Ultima Megève", "França", 2],
+      ["ultima-crans-montana", "Ultima Crans-Montana", "Suíça", 2],
+      ["ultima-quai-wilson-geneva", "Ultima Quai Wilson Geneva", "Suíça", 2],
+      ["ultima-grand-villa-geneva", "Ultima Grand Villa Geneva", "Suíça", 2],
+      ["le-grand-jardin-cannes-by-ultima-collection", "Le Grand Jardin Cannes by Ultima Collection", "França", 2],
+      ["ultima-hotel-courchevel", "Ultima Hotel Courchevel", "França", 2],
+    ] as const;
+    for (const [slug, name, country, photos] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, "Europa"]);
+      expect(matches[0].photos, slug).toHaveLength(photos);
+      expect(JSON.stringify(matches[0].propriedade), slug).toMatch(/por inteiro|propriedade inteira|em conjunto|propriedade completa/);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    }
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);

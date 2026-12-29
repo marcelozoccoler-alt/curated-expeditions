@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 29/12: etapa 27 Europa — 9 casas, villas e hotéis de chalés (casas inteiras aprovadas por Marcelo) em 3 países, 16 fotos oficiais, nomes vigentes conferidos nos sites oficiais e sem duplicatas. Catálogo 711→720; Europa 418→427. Avisos de funcionamento em 1 fichas. Só uma foto aprovada: . Adiados com motivo em europa-etapa-27-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 29/12: etapa 26 Europa — 85 hotéis em 15 países, 166 fotos oficiais, nomes vigentes conferidos nos sites oficiais e sem duplicatas. Catálogo 626→711; Europa 333→418. Avisos de funcionamento em 6 fichas. Só uma foto aprovada: Rosapetra Spa Resort, Hôtel Le Pigonnet, Mykonos Blu, Steigenberger Icon Frankfurter Hof. Adiados com motivo em europa-etapa-26-fontes-conferencia.json. Sem publicar nem comprar créditos.
 
 - [x] 29/12: etapa 25 Europa — 51 hotéis em 11 países, 97 fotos oficiais, nomes vigentes conferidos nos sites oficiais e sem duplicatas. Catálogo 575→626; Europa 282→333. Avisos de temporada, fechamento ou obras em sete fichas. Só uma foto aprovada: J.K. Place Roma, Hameau Albert 1er, Carlton St. Moritz, Park Gstaad e Bad Ragaz. Adiados com motivo em europa-etapa-25-fontes-conferencia.json. Sem publicar nem comprar créditos.
