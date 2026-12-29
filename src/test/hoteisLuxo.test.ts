@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 626 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(626);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(626);
+  it("tem 711 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(711);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(711);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 333, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 418, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -404,6 +404,104 @@ describe("Portfólio de hotéis de luxo", () => {
     }
     expect(hotels.find(h => h.slug === "les-sources-de-cheverny")!.notice).toContain("4 de fevereiro");
     expect(hotels.find(h => h.slug === "hotel-arts-barcelona")!.notice).toContain("maio de 2027");
+  });
+  it("inclui o lote europeu 26 sem duplicatas, com nome vigente e fotos oficiais disponíveis", () => {
+    const lote = [
+      ["silica-hotel", "Silica Hotel", "Islândia", 2],
+      ["canopy-reykjavik", "Canopy by Hilton Reykjavik City Centre", "Islândia", 2],
+      ["deplar-farm", "Eleven Deplar Farm", "Islândia", 2],
+      ["villa-agrippina", "Villa Agrippina Gran Meliá", "Itália", 2],
+      ["don-serafino", "Locanda Don Serafino", "Itália", 2],
+      ["le-fontanelle", "Hotel Le Fontanelle", "Itália", 2],
+      ["palazzo-margherita", "Palazzo Margherita", "Itália", 2],
+      ["first-dolce", "The First Dolce", "Itália", 2],
+      ["st-regis-rome", "The St. Regis Rome", "Itália", 2],
+      ["ancora-cortina", "Ancora Cortina", "Itália", 2],
+      ["hotel-d-inghilterra", "Hotel d’Inghilterra", "Itália", 2],
+      ["rosapetra", "Rosapetra Spa Resort", "Itália", 1],
+      ["excelsior-florence", "The Excelsior, a Luxury Collection Hotel, Florence", "Itália", 2],
+      ["relais-roncolo", "Relais Roncolo 1888", "Itália", 2],
+      ["cala-del-porto", "Cala del Porto Resort", "Itália", 2],
+      ["cervo-costa-smeralda", "Cervo Hotel, Costa Smeralda Resort", "Itália", 2],
+      ["hotel-spinale", "Hotel Spinale", "Itália", 2],
+      ["chalet-del-sogno", "Chalet del Sogno", "Itália", 2],
+      ["le-massif", "Pestana Le Massif Courmayeur", "Itália", 2],
+      ["terre-blanche", "Terre Blanche", "França", 2],
+      ["le-pigonnet", "Hôtel Le Pigonnet", "França", 1],
+      ["le-prieure", "Le Prieuré-Baumanière", "França", 2],
+      ["la-tortiniere", "Domaine de la Tortinière", "França", 2],
+      ["fitz-roy", "Le Fitz Roy", "França", 2],
+      ["louise-de-la-valliere", "Château Louise de La Vallière", "França", 2],
+      ["la-chaudanne", "Hôtel La Chaudanne", "França", 2],
+      ["fouquets-courchevel", "Fouquet’s Courchevel", "França", 2],
+      ["rosewood-courchevel", "Rosewood Courchevel", "França", 2],
+      ["sax-paris", "Hôtel SAX Paris", "França", 2],
+      ["m-de-megeve", "Le M de Megève", "França", 2],
+      ["royal-deauville", "Le Royal Deauville", "França", 2],
+      ["artigny", "Château d’Artigny", "França", 2],
+      ["beauvois", "Château de Beauvois", "França", 2],
+      ["la-mourra", "La Mourra", "França", 2],
+      ["noirieux", "Château de Noirieux", "França", 2],
+      ["esprit-saint-germain", "Hôtel Esprit Saint Germain", "França", 2],
+      ["le-lana", "Le Lana", "França", 2],
+      ["la-sivoliere", "Sivolière Hôtel & Résidence", "França", 2],
+      ["alpaga", "L’Alpaga", "França", 2],
+      ["altapura", "Altapura", "França", 2],
+      ["mont-blanc-chamonix", "Hôtel Mont-Blanc Chamonix", "França", 2],
+      ["annapurna", "Hôtel Annapurna", "França", 2],
+      ["epi-baie-de-pampelonne", "Épi Baie de Pampelonne", "França", 2],
+      ["monte-carlo-beach", "Monte-Carlo Beach", "França", 2],
+      ["vedema", "Vedema, a Luxury Collection Resort, Santorini", "Grécia", 2],
+      ["mystique", "Mystique, a Luxury Collection Hotel, Santorini", "Grécia", 2],
+      ["nous-santorini", "NOŪS Santorini", "Grécia", 2],
+      ["erema", "Eréma", "Grécia", 2],
+      ["mykonos-blu", "Mykonos Blu", "Grécia", 1],
+      ["myconian-korali", "Myconian Korali", "Grécia", 2],
+      ["lesante-classic", "Lesante Classic Luxury Hotel & Spa", "Grécia", 2],
+      ["milos-breeze", "Milos Breeze Boutique Hotel", "Grécia", 2],
+      ["casa-delfino", "Casa Delfino Boutique Hotel", "Grécia", 2],
+      ["liostasi", "Liostasi Hotel & Suites", "Grécia", 2],
+      ["andronis-arcadia", "Andronis Arcadia", "Grécia", 2],
+      ["st-george-lycabettus", "St. George Lycabettus Lifestyle Hotel", "Grécia", 2],
+      ["st-regis-istanbul", "The St. Regis Istanbul", "Turquia", 2],
+      ["park-hyatt-istanbul", "Park Hyatt Istanbul – Maçka Palas", "Turquia", 2],
+      ["madrid-edition", "The Madrid EDITION", "Espanha", 2],
+      ["barcelona-edition", "The Barcelona EDITION", "Espanha", 2],
+      ["hospes-baeza", "Hospes Las Casas del Rey de Baeza", "Espanha", 2],
+      ["mardavall", "The St. Regis Mardavall Mallorca Resort", "Espanha", 2],
+      ["nomade-madrid", "Nômade Temple Madrid", "Espanha", 2],
+      ["me-ibiza", "ME Ibiza", "Espanha", 2],
+      ["marques-de-riscal", "Hotel Marqués de Riscal, a Luxury Collection Hotel, Elciego", "Espanha", 2],
+      ["sublime-lisboa", "Sublime Lisboa", "Portugal", 2],
+      ["martinhal-chiado", "Martinhal Chiado", "Portugal", 2],
+      ["flor-da-rosa", "Pousada Mosteiro Crato", "Portugal", 2],
+      ["tivoli-marina-vilamoura", "Tivoli Marina Vilamoura Algarve Resort", "Portugal", 2],
+      ["tivoli-carvoeiro", "Tivoli Carvoeiro Algarve Resort", "Portugal", 2],
+      ["altis-belem", "Altis Belém Hotel & Spa", "Portugal", 2],
+      ["altis-avenida", "Altis Avenida Hotel", "Portugal", 2],
+      ["experimental-porto", "Experimental Porto", "Portugal", 2],
+      ["farol-hotel", "Farol Hotel", "Portugal", 2],
+      ["frankfurter-hof", "Steigenberger Icon Frankfurter Hof", "Alemanha", 1],
+      ["schweizerhof-grindelwald", "Romantik Hotel Schweizerhof Grindelwald", "Suíça", 2],
+      ["fouquets-gstaad", "Fouquet’s Gstaad", "Suíça", 2],
+      ["waldorf-amsterdam", "Waldorf Astoria Amsterdam", "Holanda", 2],
+      ["le-manoir-aux-quat-saisons", "Le Manoir aux Quat’Saisons", "Reino Unido", 2],
+      ["scotsman", "The Scotsman Hotel", "Reino Unido", 2],
+      ["the-college-green-hotel-dublin", "The College Green Hotel Dublin, Autograph Collection", "Irlanda", 2],
+      ["adriana-hvar", "Adriana Hvar Spa Hotel", "Croácia", 2],
+      ["le-meridien-lav", "Le Méridien Lav, Split", "Croácia", 2],
+      ["goldener-hirsch", "Hotel Goldener Hirsch, a Luxury Collection Hotel, Salzburg", "Áustria", 2],
+      ["augustine-hotel-praga", "Augustine Hotel", "Tchéquia", 2],
+    ] as const;
+    for (const [slug, name, country, photos] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, "Europa"]);
+      expect(matches[0].photos, slug).toHaveLength(photos);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    }
+    expect(hotels.find(h => h.slug === "le-manoir-aux-quat-saisons")!.notice).toContain("2027");
+    expect(hotels.find(h => h.slug === "terre-blanche")!.notice).toContain("25 de março");
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);
