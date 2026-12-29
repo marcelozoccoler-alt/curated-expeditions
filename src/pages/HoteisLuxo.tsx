@@ -3,21 +3,21 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SEO } from "@/components/SEO";
+import { HotelDataStatus } from "@/components/HotelDataStatus";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CONTACT } from "@/lib/types";
 import {
-  HOTEL_INTRO, HOTEL_PORTFOLIO_DESCRIPTION, filterHotels, hotelPath, hotelPhotoUrl, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, LUXURY_HOTELS, type LuxuryHotel,
+  HOTEL_INTRO, HOTEL_PORTFOLIO_DESCRIPTION, filterHotels, hotelPath, useHotelIndex, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, type HotelCardData,
 } from "@/lib/hoteisLuxo";
 
-const TOTAL = LUXURY_HOTELS.length;
 const uniq = (xs: string[]) => [...new Set(xs)].sort((a, b) => a.localeCompare(b, "pt"));
 
-const HotelCard = ({ h }: { h: LuxuryHotel }) => {
-  const photo = hotelPhotoUrl(h.photos[0]?.file);
+const HotelCard = ({ h }: { h: HotelCardData }) => {
+  const { photo } = h;
   return (
     <Link to={hotelPath(h.slug)} className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition hover:shadow-card">
       <div className="aspect-[3/2] overflow-hidden bg-muted">
-        {photo && <img src={photo} alt={h.photos[0].alt} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />}
+        {photo && <img src={photo.url} alt={photo.alt} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />}
       </div>
       <div className="flex flex-1 flex-col p-5">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">{h.city} · {h.country}</p>
@@ -30,6 +30,13 @@ const HotelCard = ({ h }: { h: LuxuryHotel }) => {
 };
 
 const HoteisLuxo = () => {
+  const { data, isPending, isError, refetch } = useHotelIndex();
+  if (isPending || !data) return <HotelDataStatus error={!isPending || isError} onRetry={() => refetch()} />;
+  return <Portfolio hotels={data} />;
+};
+
+const Portfolio = ({ hotels }: { hotels: HotelCardData[] }) => {
+  const total = hotels.length;
   const [sp, setSp] = useSearchParams();
   const regiao = sp.get("regiao") ?? "";
   const pais = sp.get("pais") ?? "";
@@ -42,10 +49,10 @@ const HoteisLuxo = () => {
     setSp(n, { replace: true });
   };
   const filtering = !!(regiao || pais || cidade || tipo);
-  const inRegion = filterHotels(LUXURY_HOTELS, { regiao });
+  const inRegion = filterHotels(hotels, { regiao });
   const inCountry = filterHotels(inRegion, { pais });
-  const results = filterHotels(LUXURY_HOTELS, { regiao, pais, cidade, tipo });
-  const regions = HOTEL_REGIONS.filter((r) => LUXURY_HOTELS.some((h) => h.region === r));
+  const results = filterHotels(hotels, { regiao, pais, cidade, tipo });
+  const regions = HOTEL_REGIONS.filter((r) => hotels.some((h) => h.region === r));
 
   const jsonLd = [
     {
@@ -57,13 +64,13 @@ const HoteisLuxo = () => {
     },
     {
       "@context": "https://schema.org", "@type": "ItemList", name: "Create Signature - Hotéis de Luxo",
-      numberOfItems: TOTAL,
-      itemListElement: LUXURY_HOTELS.map((h, i) => ({
+      numberOfItems: total,
+      itemListElement: hotels.map((h, i) => ({
         "@type": "ListItem", position: i + 1, name: h.name, url: `${CONTACT.domain}${hotelPath(h.slug)}`,
       })),
     },
   ];
-  const cover = hotelPhotoUrl(LUXURY_HOTELS.find((h) => h.photos.length)?.photos[0].file);
+  const cover = hotels.find((h) => h.photo)?.photo;
   const sel = "h-11 w-full min-w-0 rounded-md border border-input bg-background px-3 text-sm";
 
   return (
@@ -72,14 +79,14 @@ const HoteisLuxo = () => {
         title="Create Signature - Hotéis de Luxo | Create Travel"
         description={HOTEL_PORTFOLIO_DESCRIPTION}
         canonicalPath="/hoteis-de-luxo"
-        ogImage={cover ?? undefined}
+        ogImage={cover?.url ?? undefined}
         keywords="hotéis de luxo, melhores hotéis do mundo, hotel de luxo Brasil, hotel de luxo Europa, resort de luxo, lodge de safári, viagem de luxo personalizada"
         jsonLd={jsonLd}
       />
       <Header />
       <main>
         <section className="relative flex min-h-[460px] items-end overflow-hidden bg-navy">
-          {cover && <img src={cover} alt={LUXURY_HOTELS.find((h) => h.photos.length)!.photos[0].alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" />}
+          {cover && <img src={cover.url} alt={cover.alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" />}
           <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/40 to-transparent" />
           <div className="container-editorial relative z-10 pb-12 text-white">
             <div className="[&_.breadcrumb]:flex-wrap [&_.breadcrumb]:text-white/80 [&_.breadcrumb_span]:text-white/80 [&_.breadcrumb_a]:text-white/80">
@@ -87,7 +94,7 @@ const HoteisLuxo = () => {
             </div>
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold">Create Travel · Portfólio</p>
             <h1 className="mt-2 font-serif text-4xl md:text-6xl">Create Signature - Hotéis de Luxo</h1>
-            <p className="mt-4 text-lg text-white/90">{TOTAL} propriedades selecionadas no Brasil e no mundo</p>
+            <p className="mt-4 text-lg text-white/90">{total} propriedades selecionadas no Brasil e no mundo</p>
           </div>
         </section>
 
@@ -132,7 +139,7 @@ const HoteisLuxo = () => {
             )
           ) : (
             regions.map((r) => {
-              const list = LUXURY_HOTELS.filter((h) => h.region === r);
+              const list = hotels.filter((h) => h.region === r);
               return (
                 <section key={r} className="mt-14">
                   <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">{list.length} {list.length === 1 ? "propriedade" : "propriedades"}</p>

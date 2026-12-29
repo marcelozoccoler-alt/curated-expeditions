@@ -1,10 +1,22 @@
-export * from "./hoteisLuxoContent";
+import { useQuery } from "@tanstack/react-query";
+import { HOTEL_INDEX_URL, hotelDataUrl, type HotelCardData, type HotelPageData } from "./hoteisLuxoShared";
 
-const PHOTO_ASSETS = import.meta.glob<{ url: string }>("@/assets/hoteis-luxo/*.asset.json", { eager: true, import: "default" });
-/** URL da foto oficial do hotel, pelo nome do arquivo registrado nos dados; null quando não há foto. */
-export const hotelPhotoUrl = (file?: string): string | null => {
-  if (!file) return null;
-  const hit = Object.entries(PHOTO_ASSETS).find(([k]) => k.endsWith(`/${file}.asset.json`));
-  return hit?.[1].url ?? null;
-};
+export * from "./hoteisLuxoShared";
 
+/** null = o arquivo não existe (o site responde a página inicial no lugar do JSON). */
+export async function fetchHotelJson<T>(url: string): Promise<T | null> {
+  const res = await fetch(url);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Falha ao carregar ${url}: ${res.status}`);
+  if (!res.headers.get("content-type")?.includes("json")) return null;
+  return res.json();
+}
+
+export const useHotelIndex = () =>
+  useQuery({ queryKey: ["hoteis-luxo", "indice"], staleTime: Infinity, queryFn: () => fetchHotelJson<HotelCardData[]>(HOTEL_INDEX_URL) });
+
+export const useHotelPage = (slug = "") =>
+  useQuery({
+    queryKey: ["hoteis-luxo", slug], staleTime: Infinity,
+    queryFn: () => (/^[a-z0-9-]+$/.test(slug) ? fetchHotelJson<HotelPageData>(hotelDataUrl(slug)) : null),
+  });

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import data from "@/data/hoteisLuxo.json";
-import { filterHotels, hotelPhotoUrl, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, type LuxuryHotel } from "@/lib/hoteisLuxo";
+import { filterHotels, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, type LuxuryHotel } from "@/lib/hoteisLuxo";
+import { hotelPhotoUrl } from "../../scripts/prerender-hoteis";
 
 const hotels = data as unknown as LuxuryHotel[];
 const json = JSON.stringify(hotels);

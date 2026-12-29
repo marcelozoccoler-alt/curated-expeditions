@@ -4,20 +4,21 @@ import { Footer } from "@/components/Footer";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SEO } from "@/components/SEO";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { HotelDataStatus } from "@/components/HotelDataStatus";
 import NotFound from "@/pages/NotFound";
 import { CONTACT } from "@/lib/types";
 import {
-  relatedHotels, hotelDescription, findHotel, hotelPath, hotelPhotoUrl, HOTEL_CLOSING, HOTEL_QUOTE_LINE, HOTEL_TYPES, LUXURY_HOTELS,
+  hotelDescription, hotelPath, useHotelPage, HOTEL_CLOSING, HOTEL_QUOTE_LINE, HOTEL_TYPES,
 } from "@/lib/hoteisLuxo";
 
 const HotelLuxo = () => {
   const { slug } = useParams();
-  const h = findHotel(slug);
+  const { data: h, isPending, isError, refetch } = useHotelPage(slug);
+  if (isPending || isError) return <HotelDataStatus error={isError} onRetry={() => refetch()} />;
   if (!h) return <NotFound />;
-  const photos = h.photos.map((p) => ({ ...p, url: hotelPhotoUrl(p.file) })).filter((p) => p.url);
+  const { photos, related } = h;
   const [cover, ...gallery] = photos;
   const url = `${CONTACT.domain}${hotelPath(h.slug)}`;
-  const related = relatedHotels(h);
   const description = hotelDescription(h);
 
   const jsonLd = [
@@ -49,7 +50,7 @@ const HotelLuxo = () => {
       <Header />
       <main>
         <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy">
-          {cover && <img src={cover.url!} alt={cover.alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" {...{ fetchpriority: "high" }} />}
+          {cover && <img src={cover.url} alt={cover.alt} className="absolute inset-0 h-full w-full object-cover" loading="eager" {...{ fetchpriority: "high" }} />}
           <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/40 to-transparent" />
           <div className="container-editorial relative z-10 pb-12 text-white">
             <div className="[&_.breadcrumb]:flex-wrap [&_.breadcrumb]:text-white/80 [&_.breadcrumb_span]:text-white/80 [&_.breadcrumb_a]:text-white/80">
@@ -81,8 +82,8 @@ const HotelLuxo = () => {
           <section className="container-editorial pb-4">
             <div className={`grid gap-3 ${gallery.length > 1 ? "sm:grid-cols-2" : ""} ${gallery.length > 2 ? "lg:grid-cols-3" : ""}`}>
               {gallery.map((p) => (
-                <figure key={p.file}>
-                  <img src={p.url!} alt={p.alt} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg object-cover" />
+                <figure key={p.url}>
+                  <img src={p.url} alt={p.alt} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg object-cover" />
                   {p.credit && <figcaption className="mt-1 text-xs text-muted-foreground">Foto: {p.credit}</figcaption>}
                 </figure>
               ))}
