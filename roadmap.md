@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 29/12: etapa 20 Europa — 31 propriedades em 14 países, 62 fotos oficiais, nomes vigentes conferidos no site de cada hotel. Catálogo 474→505; Europa 181→212. Adiadas: Jumeirah Capri Palace e Anantara New York Palace (fotos insuficientes) e Le Manoir aux Quat’Saisons (fechado para obras até o fim do verão de 2027). Fontes em europa-etapa-20-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 29/12: etapa 19 Europa — onze propriedades: Villa La Massa, Castello di Reschio, São Lourenço do Barrocal, Kalesma Mykonos, Bürgenstock, La Chèvre d’Or, Les Crayères, Argos in Cappadocia, Gleneagles, Nimb e Villa Dubrovnik. Vinte e duas fotos oficiais. Corrigida duplicata da etapa 18: Château de La Messardière já existia como Airelles Saint-Tropez; ficha repetida retirada e endereço redirecionado. Catálogo 464→474; Europa 171→181. Teste novo compara nomes com e sem a rede. Fontes em europa-etapa-19-fontes-conferencia.json. Sem publicar nem comprar créditos.
 - [ ] Depois da próxima publicação: excluir as duas fotos sem uso chateau-de-la-messardiere-1/2 (a página repetida ainda está no ar e as utiliza).
 

@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 474 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(474);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(474);
+  it("tem 505 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(505);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(505);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 181, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 212, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -202,6 +202,48 @@ describe("Portfólio de hotéis de luxo", () => {
     // Mahé e Desroches são hotéis distintos, em ilhas diferentes.
     expect(repeated).toEqual(["Four Seasons Resort Seychelles at Desroches Island | Four Seasons Resort Seychelles"]);
     expect(hotels.filter(h => /messardi/i.test(h.slug)).map(h => h.slug)).toEqual(["airelles-saint-tropez-chateau-de-la-messardiere"]);
+  });
+  it("acrescenta o lote europeu 20 uma única vez, com nome vigente e duas fotos oficiais", () => {
+    const lote = [
+      ["le-sirenuse", "Itália", "Le Sirenuse"],
+      ["palazzo-avino", "Itália", "Palazzo Avino"],
+      ["monastero-santa-rosa", "Itália", "Monastero Santa Rosa Hotel & Spa"],
+      ["jk-place-capri", "Itália", "J.K. Place Capri"],
+      ["splendido-portofino", "Itália", "Splendido, A Belmond Hotel, Portofino"],
+      ["villa-san-michele-florence", "Itália", "Villa San Michele, A Belmond Hotel"],
+      ["castello-di-casole", "Itália", "Castello di Casole, A Belmond Hotel"],
+      ["il-borro", "Itália", "Il Borro"],
+      ["l-andana", "Itália", "L’Andana"],
+      ["royal-riviera", "França", "Royal-Riviera"],
+      ["les-sources-de-caudalie", "França", "Les Sources de Caudalie"],
+      ["hotel-byblos-saint-tropez", "França", "Hôtel Byblos Saint-Tropez"],
+      ["casadelmar", "França", "Casadelmar"],
+      ["les-fermes-de-marie", "França", "Les Fermes de Marie"],
+      ["le-grand-mazarin", "França", "Le Grand Mazarin"],
+      ["puente-romano-marbella", "Espanha", "Puente Romano Marbella"],
+      ["mas-de-torrent", "Espanha", "Mas de Torrent"],
+      ["hotel-orfila", "Espanha", "Hotel Orfila"],
+      ["vila-vita-parc", "Portugal", "Vila Vita Parc"],
+      ["reids-palace-madeira", "Portugal", "Reid’s Palace, A Belmond Hotel, Madeira"],
+      ["valverde-lisboa", "Portugal", "Valverde Lisboa"],
+      ["herdade-da-malhadinha-nova", "Portugal", "Herdade da Malhadinha Nova"],
+      ["les-trois-rois", "Suíça", "Grand Hotel Les Trois Rois"],
+      ["the-alpina-gstaad", "Suíça", "The Alpina Gstaad"],
+      ["grace-hotel-santorini", "Grécia", "Grace Hotel, Auberge Collection"],
+      ["grand-hotel-stockholm", "Suécia", "Grand Hôtel"],
+      ["hotel-dangleterre-copenhague", "Dinamarca", "Hotel d’Angleterre"],
+      ["the-merrion-dublin", "Irlanda", "The Merrion Hotel"],
+      ["hotel-sacher-salzburg", "Áustria", "Hotel Sacher Salzburg"],
+      ["hotel-adlon-kempinski-berlin", "Alemanha", "Hotel Adlon Kempinski Berlin"],
+      ["the-dylan-amsterdam", "Holanda", "The Dylan Amsterdam"],
+    ] as const;
+    for (const [slug, country, name] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].region, matches[0].country, matches[0].name], slug).toEqual(["Europa", country, name]);
+      expect(matches[0].photos, slug).toHaveLength(2);
+      for (const photo of matches[0].photos) expect(hotelPhotoUrl(photo.file), photo.file).toBeTruthy();
+    }
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);

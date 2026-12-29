@@ -28733,5 +28733,1652 @@
    }
   ],
   "notice": "Funcionamento sazonal: o site oficial informa abertura em 26 de março de 2027."
+ },
+ {
+  "slug": "le-sirenuse",
+  "name": "Le Sirenuse",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Positano",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "A casa de verão que quatro irmãos abriram para Positano em 1951",
+  "intro": "“Positano morde fundo”, escreveu John Steinbeck depois de sua passagem em 1953. Dois anos antes, os irmãos Sersale haviam transformado a antiga Villa Giulietta em hotel. As paredes brancas ainda são repintadas a cada inverno, e o mar continua entrando pelas janelas antes de qualquer outra coisa.",
+  "lugar": [
+   "O nome vem de Li Galli, as ilhotas diante de Positano que os antigos chamavam de Le Sirenuse e associavam às sereias do mito grego. O hotel ocupa a encosta da vila, com vista para o casario e o Mediterrâneo.",
+   "O aeroporto mais próximo é o de Nápoles, a cerca de 90 minutos de carro. No verão, em geral entre abril e outubro, barcos rápidos ligam Positano a Capri e a outros pontos da costa. A Create Travel organiza traslados e passeios de barco."
+  ],
+  "propriedade": [
+   {
+    "h": "De casa a hotel",
+    "t": [
+     "Anna, Aldo, Paolo e Franco Sersale deram à casa da família um nome menos doméstico e mais ligado ao lugar. O ambiente de residência permanece em estantes, quadros, antiguidades e varandas que cada hóspede adota como suas."
+    ]
+   },
+   {
+    "h": "58 quartos cheios de luz",
+    "t": [
+     "Nenhum quarto é igual ao outro. Tetos abobadados no estilo da costa, cortinas de algodão e pisos claros refletem o Mediterrâneo; muitos têm terraço com vista."
+    ]
+   },
+   {
+    "h": "La Sponda e o Franco’s Bar",
+    "t": [
+     "La Sponda é o endereço do jantar, com clima mais elegante. O Franco’s Bar, ao ar livre, recebe para o aperitivo sem código de vestimenta. Outros dois espaços completam a oferta de mesa e bar."
+    ]
+   },
+   {
+    "h": "Piscina, spa e montanha",
+    "t": [
+     "A piscina é também uma obra de arte, revestida em desenho ondulado azul. O spa trabalha com Aveda e tem sauna, banho turco de granito e sala de gelo. Alongamentos matinais e caminhadas guiadas fazem parte da programação."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "le-sirenuse-1.webp",
+    "alt": "Piscina de Le Sirenuse com mosaico em ondas azuis, diante da fachada vermelha"
+   },
+   {
+    "file": "le-sirenuse-2.webp",
+    "alt": "Quarto claro de Le Sirenuse com porta em arco aberta para Positano"
+   }
+  ]
+ },
+ {
+  "slug": "palazzo-avino",
+  "name": "Palazzo Avino",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Ravello",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Um palácio do século XII a 350 metros sobre a Costa Amalfitana",
+  "intro": "Em Ravello, o mar se vê de cima. O palácio cor-de-rosa atravessou séculos de famílias nobres, um tempo de abandono e uma restauração completa até encontrar a família que hoje lhe dá nome. Entre arcos mouriscos e buganvílias, a tarde se mede pela mudança do azul.",
+  "lugar": [
+   "O hotel fica na Via San Giovanni del Toro, no antigo bairro aristocrático de Ravello, com as montanhas de um lado e o golfo do outro.",
+   "A vila é conhecida pela música: os concertos da Villa Rufolo acontecem, segundo o hotel, de março a outubro. A Create Travel verifica o calendário e combina Ravello com Amalfi, Positano e Capri."
+  ],
+  "propriedade": [
+   {
+    "h": "Do Palazzo Sasso ao Palazzo Avino",
+    "t": [
+     "A família Sasso comprou o palácio por volta de 1710. Já como hotel, ele hospedou nomes como Ingrid Bergman e Roberto Rossellini. Depois de 19 anos fechado, reabriu em 1997 e, em 2013, recebeu o nome da família Avino."
+    ]
+   },
+   {
+    "h": "43 quartos e suítes",
+    "t": [
+     "São 43 acomodações, dez delas suítes, com antiguidades e detalhes escolhidos peça a peça. Os espaços preservam trechos medievais, e a antiga capela de 1756 é hoje o lobby."
+    ]
+   },
+   {
+    "h": "Jardins e terraços",
+    "t": [
+     "Os jardins em patamares descem pela encosta, com recantos para ler, tomar um aperitivo ou apenas olhar a costa. A piscina fica de frente para o golfo."
+    ]
+   },
+   {
+    "h": "Uma casa à beira-mar",
+    "t": [
+     "A cerca de 15 minutos de Ravello, o hotel mantém uma villa particular com acesso direto à água, para quem deseja alternar altura e mergulho no mesmo dia."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "palazzo-avino-1.webp",
+    "alt": "Jardim florido do Palazzo Avino com poltronas claras e parede coberta de hera"
+   },
+   {
+    "file": "palazzo-avino-2.webp",
+    "alt": "Suíte do Palazzo Avino vista através de três arcos em estilo mourisco"
+   }
+  ],
+  "notice": "Funcionamento sazonal: o hotel fecha no inverno. Confirme as datas de abertura antes da reserva."
+ },
+ {
+  "slug": "monastero-santa-rosa",
+  "name": "Monastero Santa Rosa Hotel & Spa",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Conca dei Marini",
+  "types": [
+   "historico",
+   "praia"
+  ],
+  "subtitle": "Um mosteiro dominicano do século XVII suspenso sobre o Golfo de Salerno",
+  "intro": "As religiosas que viviam aqui criaram a sfogliatella Santa Rosa, um dos doces mais queridos da região. O silêncio do mosteiro ficou; a ele se somaram jardins em terraços, uma piscina na beira do penhasco e vinte quartos voltados para o mar.",
+  "lugar": [
+   "O mosteiro fica no alto de Conca dei Marini, vila de pescadores entre Amalfi e Positano.",
+   "A posição permite conhecer a costa de carro ou de barco e voltar a um lugar recolhido no fim do dia. A Create Travel coordena a chegada por Nápoles e os passeios."
+  ],
+  "propriedade": [
+   {
+    "h": "De claustro a hotel",
+    "t": [
+     "A construção dominicana do século XVII conserva abóbadas, passagens e a pequena igreja. A restauração equilibrou a sobriedade original com conforto atual."
+    ]
+   },
+   {
+    "h": "Vinte quartos com nome de planta",
+    "t": [
+     "Todos os vinte quartos e suítes têm vista para o mar. Cada um recebeu o nome de uma erva ou planta que as religiosas usavam em suas preparações."
+    ]
+   },
+   {
+    "h": "Il Refettorio",
+    "t": [
+     "O restaurante, com uma estrela Michelin, tem cozinha do chef Alfonso Crescenzo, baseada em pescados e produtos da Campânia. Há ainda opções informais junto à piscina e no bar da biblioteca."
+    ]
+   },
+   {
+    "h": "Spa sob abóbadas",
+    "t": [
+     "As salas mantêm os tetos do século XVII. O circuito térmico liga ambientes quentes por arcos e desníveis, e a Spa Suite, com 80 m², tem jardim próprio."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "monastero-santa-rosa-1.webp",
+    "alt": "Monastero Santa Rosa no alto do penhasco, com jardins em terraços e piscina sobre o mar"
+   },
+   {
+    "file": "monastero-santa-rosa-2.webp",
+    "alt": "Pátio de pedra do Monastero Santa Rosa ao entardecer, com a torre da igreja ao fundo"
+   }
+  ]
+ },
+ {
+  "slug": "jk-place-capri",
+  "name": "J.K. Place Capri",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Capri",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Uma casa azul e branca voltada para o Golfo de Nápoles",
+  "intro": "Há hotéis que recebem; este parece ter deixado a porta aberta. Os salões do J.K. Place Capri têm sofás listrados, livros, flores frescas e janelas inteiras de mar. O azul-marinho lembra os iates dos anos 1930, e a ilha começa logo do lado de fora.",
+  "lugar": [
+   "O hotel fica na encosta acima de Marina Grande, com vista para o golfo. De lá se parte para o Monte Solaro, a Villa Jovis e o Sentiero dei Fortini, percursos que o hotel organiza com guias.",
+   "Chega-se de barco, em cerca de 50 minutos de hidrofólio desde Nápoles, ou de helicóptero até Anacapri. A Create Travel alinha voo, porto e bagagem."
+  ],
+  "propriedade": [
+   {
+    "h": "Mais de um século de história",
+    "t": [
+     "O endereço já recebia viajantes como Hotel Continental antes de 1897. Passou por outros nomes até se tornar J.K. Place Capri."
+    ]
+   },
+   {
+    "h": "Nove tipos de acomodação",
+    "t": [
+     "As categorias vão do Classic Room à Penthouse Suite. Camas de dossel, tecidos claros e detalhes náuticos mantêm a sensação de casa particular."
+    ]
+   },
+   {
+    "h": "O terraço e a mesa",
+    "t": [
+     "O restaurante serve cozinha mediterrânea no terraço panorâmico, do café da manhã ao jantar, com destaque para a pesca do dia e a confeitaria. No bar, coquetéis vêm acompanhados de porções da estação."
+    ]
+   },
+   {
+    "h": "Piscina e J.K. Spa",
+    "t": [
+     "A piscina fica entre o jardim e o mar. O spa tem banho turco e tratamentos que unem tradições mediterrâneas e técnicas atuais; a academia usa equipamentos Technogym."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "jk-place-capri-1.webp",
+    "alt": "Fachada branca do J.K. Place Capri sobre a encosta verde da ilha"
+   },
+   {
+    "file": "jk-place-capri-2.webp",
+    "alt": "Quarto do J.K. Place Capri com cama de dossel, paredes azuis e varanda"
+   }
+  ],
+  "notice": "Funcionamento sazonal. Confirme as datas de abertura antes da reserva."
+ },
+ {
+  "slug": "splendido-portofino",
+  "name": "Splendido, A Belmond Hotel, Portofino",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Portofino",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Um antigo mosteiro entre jardins, no alto da baía de Portofino",
+  "intro": "Portofino vista do porto é um cartão-postal. Vista do Splendido, é uma respiração longa: pinheiros, o promontório, um veleiro entrando devagar. Depois de três anos de restauro, o hotel voltou a mostrar o que sempre teve de melhor, a posição e a calma.",
+  "lugar": [
+   "O hotel ocupa a colina acima da baía, cercado por jardins, com o vilarejo e o porto logo abaixo.",
+   "Portofino combina bem com Santa Margherita, Camogli e a costa da Ligúria. A Create Travel organiza a chegada, os barcos e a continuação para Milão, Toscana ou Riviera Francesa."
+  ],
+  "propriedade": [
+   {
+    "h": "Monges, um barão e a dolce vita",
+    "t": [
+     "A história começa em um mosteiro beneditino. No século XIX, o barão Baratta comprou o edifício e o reformou como casa de verão da família. A restauração recente foi conduzida pelo Martin Brudnizki Design Studio."
+    ]
+   },
+   {
+    "h": "Quartos sobre o jardim ou o mar",
+    "t": [
+     "Quartos, suítes e Signature Suites têm móveis clássicos, cerâmicas, tecidos leves e janelas voltadas para a paisagem."
+    ]
+   },
+   {
+    "h": "Sabores da Ligúria",
+    "t": [
+     "O chef Corrado Corti trabalha com camarões de Santa Margherita, avelãs de Chiavari e o açafrão de Portofino. Há jantar com vista, mesa italiana mais leve durante o dia e bar de coquetéis."
+    ]
+   },
+   {
+    "h": "Dior Spa",
+    "t": [
+     "O hotel abriga o primeiro Dior Spa da Itália, integrado ao jardim. Tênis, treinos individuais e caminhadas completam os dias."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "splendido-portofino-1.webp",
+    "alt": "Promontório de Portofino emoldurado pelo terraço do Splendido"
+   },
+   {
+    "file": "splendido-portofino-2.webp",
+    "alt": "Quarto do Splendido com portas abertas para a varanda e o jardim"
+   }
+  ],
+  "notice": "Funcionamento sazonal: o site oficial informa reabertura em 5 de março de 2027."
+ },
+ {
+  "slug": "villa-san-michele-florence",
+  "name": "Villa San Michele, A Belmond Hotel",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Florença",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Um edifício do século XV nas colinas de Fiesole, com Florença aos pés",
+  "intro": "Florença é intensa, e é por isso que faz bem vê-la de longe. Na Villa San Michele, a cidade aparece inteira no vale enquanto o jantar é servido sob os arcos. O Renascimento, aqui, é o chão que se pisa.",
+  "lugar": [
+   "A propriedade fica em Fiesole, no alto das colinas, voltada para Florença e o vale do Arno.",
+   "É possível passar o dia entre os Uffizi e os ateliês de Oltrarno e dormir entre ciprestes. A Create Travel prepara visitas com guia e traslados no horário de cada casal ou família."
+  ],
+  "propriedade": [
+   {
+    "h": "Seis séculos de história",
+    "t": [
+     "O edifício remonta ao século XV e preserva loggia, jardins e a elegância contida do Renascimento toscano. A renovação recente devolveu frescor aos espaços."
+    ]
+   },
+   {
+    "h": "39 acomodações",
+    "t": [
+     "São 36 quartos e suítes, além de três Signature Suites, com antiguidades, tapeçarias e vistas para o jardim ou para o vale."
+    ]
+   },
+   {
+    "h": "A mesa diante da cidade",
+    "t": [
+     "Os restaurantes servem cozinha italiana com Florença no horizonte. O bar, totalmente renovado, é o lugar do Negroni no fim da tarde."
+    ]
+   },
+   {
+    "h": "Guerlain e jardins",
+    "t": [
+     "O spa leva a assinatura Guerlain. A programação inclui ioga, respiração e banhos de som, e a academia tem vista panorâmica."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "villa-san-michele-florence-1.webp",
+    "alt": "Fachada renascentista da Villa San Michele vista do jardim, sob pérgola"
+   },
+   {
+    "file": "villa-san-michele-florence-2.webp",
+    "alt": "Quarto da Villa San Michele com cama ampla e tapeçaria na parede"
+   }
+  ],
+  "notice": "Funcionamento sazonal. Confirme as datas de abertura antes da reserva."
+ },
+ {
+  "slug": "castello-di-casole",
+  "name": "Castello di Casole, A Belmond Hotel",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Casole d’Elsa",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Um castelo medieval no alto das colinas, entre Siena e Florença",
+  "intro": "No Castello di Casole, a paisagem muda de cor mais vezes do que o relógio muda de hora. O castelo medieval virou uma casa de campo com horta, vinhos e uma mesa premiada, onde o dia começa com neblina no vale e termina com luz dourada na pedra.",
+  "lugar": [
+   "O castelo está no topo de uma colina em Casole d’Elsa, na Toscana, com campos, ciprestes e vinhas ao redor.",
+   "Siena, San Gimignano e Volterra entram com facilidade no roteiro. A Create Travel combina cidades medievais, vinícolas e dias sem agenda."
+  ],
+  "propriedade": [
+   {
+    "h": "Raízes etruscas",
+    "t": [
+     "A região guarda herança etrusca, e a propriedade cultiva a ideia de autossuficiência em suas hortas. As paredes de pedra lembram a origem medieval."
+    ]
+   },
+   {
+    "h": "39 suítes e duas villas",
+    "t": [
+     "Cada suíte tem desenho próprio, com tecidos encorpados e obras originais; algumas têm jardim ou pátio. As villas seguem o estilo rural toscano e têm vários quartos."
+    ]
+   },
+   {
+    "h": "Tosca, estrela Michelin",
+    "t": [
+     "O restaurante do chef Daniele Sera recebeu sua primeira estrela no Guia Michelin Itália 2027 e serve dois menus-degustação. O Emporio é a opção mais familiar, e a adega guarda rótulos toscanos."
+    ]
+   },
+   {
+    "h": "Spa na antiga adega",
+    "t": [
+     "O spa ocupa o espaço abobadado onde antes se guardava vinho. Do lado de fora, o campo convida a caminhar."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "castello-di-casole-1.webp",
+    "alt": "Sala do Castello di Casole com vigas de madeira e portas abertas para as colinas"
+   },
+   {
+    "file": "castello-di-casole-2.webp",
+    "alt": "Suíte do Castello di Casole com arco de pedra sobre a cama"
+   }
+  ],
+  "notice": "Funcionamento sazonal: o site oficial informa reabertura em 11 de março de 2027."
+ },
+ {
+  "slug": "il-borro",
+  "name": "Il Borro",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "San Giustino Valdarno",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Um vilarejo toscano de mil anos restaurado pela família Ferragamo",
+  "intro": "Il Borro não imita um vilarejo: ele é um. Suas ruas de pedra têm mais de mil anos, e nelas trabalham ourives, sapateiros e restauradores. Em volta, 1.100 hectares de agricultura orgânica explicam de onde vêm o vinho, o azeite e o sabor do almoço.",
+  "lugar": [
+   "A propriedade fica no Valdarno, aos pés do Pratomagno, a cerca de 60 km de Florença, 60 km de Siena e 20 km de Arezzo.",
+   "Há área para pouso de helicóptero, mediante autorização. A Create Travel organiza a chegada e as visitas às cidades de arte da região."
+  ],
+  "propriedade": [
+   {
+    "h": "Da fortaleza ao recomeço",
+    "t": [
+     "Fortaleza no século XII, o lugar pertenceu ao duque Amedeo di Savoia-Aosta e passou em 1993 a Ferruccio Ferragamo, que conduziu a restauração."
+    ]
+   },
+   {
+    "h": "Dormir no vilarejo ou no campo",
+    "t": [
+     "As acomodações se distribuem entre o borgo medieval e as casas da propriedade, o que permite escolher entre ruas de pedra e jardins abertos."
+    ]
+   },
+   {
+    "h": "Da horta à mesa",
+    "t": [
+     "A Osteria del Borro tem cozinha autoral do chef Andrea Campani. O Tuscan Bistro é o ponto de encontro informal, e Il Pomario serve pizzas de forno junto à piscina de borda infinita."
+    ]
+   },
+   {
+    "h": "Vinho, cavalos e bem-estar",
+    "t": [
+     "São 85 hectares de vinhedos, com degustações, aulas de cozinha, passeios a cavalo e trilhas. A Spa La Corte trabalha com La Prairie e tem circuito de águas de uso privativo."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "il-borro-1.webp",
+    "alt": "Vilarejo medieval de Il Borro entre bosques e campos ao pôr do sol"
+   },
+   {
+    "file": "il-borro-2.webp",
+    "alt": "Piscina de Il Borro com espreguiçadeiras e construção baixa de telhas"
+   }
+  ]
+ },
+ {
+  "slug": "l-andana",
+  "name": "L’Andana",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Castiglione della Pescaia",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Uma propriedade rural na Maremma, a Toscana que encontra o mar",
+  "intro": "A alameda de pinheiros anuncia uma Toscana menos percorrida. Na Maremma, os campos terminam na praia e o tempo tem outra largura. L’Andana guarda lareiras de pedra, oliveiras em linha e jantares debaixo das árvores.",
+  "lugar": [
+   "O hotel fica em Castiglione della Pescaia, a 20 km de Grosseto, junto ao Parque Natural da Maremma.",
+   "A localização combina praias do Tirreno, vilarejos de pedra e vinícolas. A Create Travel monta percursos de carro com motorista ou para quem prefere dirigir."
+  ],
+  "propriedade": [
+   {
+    "h": "Villa, Fattoria e La Casa",
+    "t": [
+     "A Villa e a Fattoria são unidas por um jardim de inverno envidraçado. La Casa ocupa outra construção, entre colinas e oliveiras."
+    ]
+   },
+   {
+    "h": "47 quartos e suítes",
+    "t": [
+     "A Villa tem 33 acomodações, em tons de terra e com móveis antigos; algumas suítes têm lareira de pedra. La Casa soma 14, com vista para o campo."
+    ]
+   },
+   {
+    "h": "Cozinha da Maremma",
+    "t": [
+     "A Trattoria Toscana e o restaurante La Villa partem do produto local. Piqueniques entre as árvores podem fazer parte do dia."
+    ]
+   },
+   {
+    "h": "ESPA Spa",
+    "t": [
+     "São mais de 600 m² desenhados pelo arquiteto Ettore Mocchetti, com sauna, calidário, piscina de vitalidade, piscina coberta e duas piscinas externas."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "l-andana-1.webp",
+    "alt": "Vista aérea de L’Andana entre jardins, piscina e campos da Maremma"
+   },
+   {
+    "file": "l-andana-2.webp",
+    "alt": "Suíte de L’Andana com lareira de pedra e paredes em tom ocre"
+   }
+  ]
+ },
+ {
+  "slug": "royal-riviera",
+  "name": "Royal-Riviera",
+  "region": "Europa",
+  "country": "França",
+  "city": "Saint-Jean-Cap-Ferrat",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Um hotel de 1904 na entrada da península de Cap-Ferrat",
+  "intro": "Em novembro de 1904, quando os aristocratas disputavam qual villa seria mais extravagante, abria em Cap-Ferrat o Panorama Palace. Isadora Duncan e Prokofiev passaram por seus salões. Hoje, com outro nome, o hotel mantém o jardim provençal descendo até o mar.",
+  "lugar": [
+   "O endereço fica na península de Cap-Ferrat, na Riviera Francesa, com jardins em patamares e acesso à praia.",
+   "A Villa Ephrussi de Rothschild e a Villa Kérylos estão nas proximidades, entre Nice e Mônaco. A Create Travel organiza visitas, barcos e traslados pela costa."
+  ],
+  "propriedade": [
+   {
+    "h": "De palácio a casa mediterrânea",
+    "t": [
+     "O hotel serviu de escola para órfãos durante a Primeira Guerra, chamou-se Bedford nos anos 1920 e ganhou identidade própria após a renovação do fim do século XX, inspirada em villas do Mediterrâneo."
+    ]
+   },
+   {
+    "h": "96 quartos em duas construções",
+    "t": [
+     "O edifício principal reúne 78 quartos, a maioria com vista para o mar e o jardim. A Orangerie, villa separada, tem outros 18."
+    ]
+   },
+   {
+    "h": "À mesa",
+    "t": [
+     "La Table du Royal é o restaurante principal; o Jasmin Grill & Lounge serve ao ar livre, junto à piscina. Dois bares completam o dia."
+    ]
+   },
+   {
+    "h": "Jardim, piscina e bem-estar",
+    "t": [
+     "A piscina aquece o ritmo entre o jardim e a baía. O centro de bem-estar trabalha com produtos marinhos Thalgo, com hora marcada."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "royal-riviera-1.webp",
+    "alt": "Piscina do Royal-Riviera diante da fachada, com guarda-sóis brancos"
+   },
+   {
+    "file": "royal-riviera-2.webp",
+    "alt": "Quarto claro do Royal-Riviera com janela para o jardim"
+   }
+  ]
+ },
+ {
+  "slug": "les-sources-de-caudalie",
+  "name": "Les Sources de Caudalie",
+  "region": "Europa",
+  "country": "França",
+  "city": "Bordeaux",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Um hotel entre as vinhas de Château Smith Haut Lafitte",
+  "intro": "Foi aqui, entre fileiras de videiras, que a uva deixou de ser apenas vinho e virou tratamento. O primeiro spa de vinoterapia do mundo fica nesta propriedade, onde um lago reflete a casa de madeira e o jantar conversa com a safra.",
+  "lugar": [
+   "O hotel ocupa os vinhedos do Château Smith Haut Lafitte, Grand Cru Classé de Graves, ao sul de Bordeaux.",
+   "A estação Bordeaux Saint-Jean fica a cerca de 20 minutos de carro. A Create Travel combina a cidade, os châteaux e etapas em outras regiões de vinho."
+  ],
+  "propriedade": [
+   {
+    "h": "Seis casas, seis histórias",
+    "t": [
+     "A propriedade foi desenhada como um conjunto de casas inspiradas na Aquitânia, como La Bastide des Grands Crus, La Grange au Bateau e L’Île aux Oiseaux."
+    ]
+   },
+   {
+    "h": "62 quartos e suítes",
+    "t": [
+     "Cada acomodação tem nome e decoração próprios, com móveis antigos garimpados e peças de desenho atual. Algumas suítes acomodam famílias e têm varanda ou terraço."
+    ]
+   },
+   {
+    "h": "Quatro mesas",
+    "t": [
+     "La Grand’Vigne traz a cozinha do chef Nicolas Masse, apoiada em hortas orgânicas. La Table du Lavoir, Rouge e o bar French Paradox oferecem outros ritmos."
+    ]
+   },
+   {
+    "h": "Vinoterapia",
+    "t": [
+     "O spa usa extratos da videira e da uva em massagens, banhos e tratamentos faciais, sob uma estrutura de madeira voltada para as vinhas."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "les-sources-de-caudalie-1.webp",
+    "alt": "Les Sources de Caudalie refletido no lago, entre árvores"
+   },
+   {
+    "file": "les-sources-de-caudalie-2.webp",
+    "alt": "Sala de suíte em Les Sources de Caudalie com madeira clara e sofá branco"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-byblos-saint-tropez",
+  "name": "Hôtel Byblos Saint-Tropez",
+  "region": "Europa",
+  "country": "França",
+  "city": "Saint-Tropez",
+  "types": [
+   "praia",
+   "cidade"
+  ],
+  "subtitle": "Um vilarejo colorido no centro de Saint-Tropez, desde 1967",
+  "intro": "O Byblos nasceu em 1967, quando Saint-Tropez descobria que podia ser festa e vilarejo ao mesmo tempo. Fachadas em ocre, azul e terracota cercam a piscina, e a poucos passos estão a praça, os cafés e a noite que ajudou a inventar.",
+  "lugar": [
+   "O hotel fica no centro de Saint-Tropez, com o porto e a Place des Lices acessíveis a pé.",
+   "O verão é a alta estação na península, e praias e restaurantes pedem reserva antecipada. A Create Travel cuida desse calendário e dos traslados por terra ou mar."
+  ],
+  "propriedade": [
+   {
+    "h": "Sessenta anos em 2027",
+    "t": [
+     "O hotel celebra 60 anos junto com Les Caves du Roy, sua casa noturna, com programação especial anunciada para a temporada."
+    ]
+   },
+   {
+    "h": "Quartos com vista para o vilarejo",
+    "t": [
+     "As acomodações dão para o jardim, a piscina ou as ruas. As Junior Suites têm de 35 a 45 m², e há quartos e suítes assinados por Laura Gonzalez."
+    ]
+   },
+   {
+    "h": "B Restaurant e B Lounge",
+    "t": [
+     "O B serve cozinha mediterrânea; o B Lounge, ao lado da piscina, passa do almoço leve ao aperitivo sem mudar de lugar."
+    ]
+   },
+   {
+    "h": "Spa Sisley",
+    "t": [
+     "O spa foi redesenhado por Marine Ugo, com mármore e madeira. O percurso de águas inclui banho turco, sauna e quedas d’água."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-byblos-saint-tropez-1.webp",
+    "alt": "Piscina do Hôtel Byblos cercada por espreguiçadeiras vermelhas e casas coloridas"
+   },
+   {
+    "file": "hotel-byblos-saint-tropez-2.webp",
+    "alt": "Quarto do Hôtel Byblos com vigas no teto e detalhes em amarelo"
+   }
+  ],
+  "notice": "Funcionamento sazonal: o site oficial informa reabertura em 22 de abril de 2027."
+ },
+ {
+  "slug": "casadelmar",
+  "name": "Casadelmar",
+  "region": "Europa",
+  "country": "França",
+  "city": "Porto-Vecchio, Córsega",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Madeira, vidro e mar no golfo de Porto-Vecchio",
+  "intro": "Casadelmar parece um navio que escolheu não partir. A estrutura de madeira e vidro se apoia na colina, olha para o golfo e deixa que o dia seja feito de luz. Em volta, a Córsega: pinheiros, granito e praias que não precisam de adjetivo.",
+  "lugar": [
+   "O hotel ocupa um terreno de três hectares à beira do golfo, perto do centro de Porto-Vecchio e de algumas das praias mais bonitas da ilha.",
+   "A Córsega tem voos desde várias cidades francesas e ligações por ferry. A Create Travel define o melhor aeroporto e organiza o carro ou o barco."
+  ],
+  "propriedade": [
+   {
+    "h": "Arquitetura de Jean-François Bodin",
+    "t": [
+     "O projeto usa madeira clara, pedra de Bateig e grandes vãos. Os interiores são sóbrios para que o mar ocupe o primeiro plano."
+    ]
+   },
+   {
+    "h": "34 quartos e suítes",
+    "t": [
+     "Todos têm terraço amplo e vista para o golfo. Há acomodações comunicantes para famílias."
+    ]
+   },
+   {
+    "h": "Duas estrelas Michelin",
+    "t": [
+     "O restaurante gastronômico tem duas estrelas desde 2009, com produtos corsos e italianos. Il Pontile é a mesa mais solta, perto da água."
+    ]
+   },
+   {
+    "h": "Spa de 250 m²",
+    "t": [
+     "Hammam, sauna finlandesa, ducha sensorial e academia ficam em um espaço de madeira escura e mármore, com vista para o golfo."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "casadelmar-1.webp",
+    "alt": "Piscina de Casadelmar com guarda-sóis e vegetação da Córsega"
+   },
+   {
+    "file": "casadelmar-2.webp",
+    "alt": "Quarto de Casadelmar com painel de madeira clara e flores brancas"
+   }
+  ],
+  "notice": "Funcionamento sazonal. Confirme as datas de abertura antes da reserva."
+ },
+ {
+  "slug": "les-fermes-de-marie",
+  "name": "Les Fermes de Marie",
+  "region": "Europa",
+  "country": "França",
+  "city": "Megève",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Chalés de madeira antiga reunidos como um vilarejo em Megève",
+  "intro": "Em Megève, o luxo fala baixo e cheira a pinho. Les Fermes de Marie junta chalés de madeira como se fossem vizinhos de longa data, com neve no telhado, lareira acesa e uma fondue que ninguém tem pressa de terminar.",
+  "lugar": [
+   "O hotel fica no coração de Megève, estação alpina francesa conhecida pelo centro histórico e pelas pistas com vista para o Mont Blanc.",
+   "No verão, trilhas e mesas ao ar livre tomam o lugar dos esquis. A Create Travel organiza a chegada por Genebra, aulas de esqui e passeios."
+  ],
+  "propriedade": [
+   {
+    "h": "A família Sibuet",
+    "t": [
+     "A casa pertence à Maisons et Hôtels Sibuet, que reúne endereços de estilo próprio. Madeira, pedra e tecidos quentes dão o tom."
+    ]
+   },
+   {
+    "h": "Quartos e chalés",
+    "t": [
+     "As categorias vão de quartos aconchegantes a suítes de família, como a Mont Joly, com três quartos em dois níveis. Há chalés com serviço de hotel."
+    ]
+   },
+   {
+    "h": "Mesas de montanha",
+    "t": [
+     "O restaurante tradicional, o Carnotzet e L’Alpage des Fermes apresentam receitas da Savoia e pratos da estação."
+    ]
+   },
+   {
+    "h": "Spa Pure Altitude",
+    "t": [
+     "A Ferme de Beauté usa plantas alpinas em seus tratamentos. Piscina, jacuzzi, sauna e banho de vapor ajudam depois do frio."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "les-fermes-de-marie-1.webp",
+    "alt": "Telhados nevados de Megève e montanhas ao redor de Les Fermes de Marie"
+   },
+   {
+    "file": "les-fermes-de-marie-2.webp",
+    "alt": "Quarto de Les Fermes de Marie com madeira antiga, parede de pedra e manta de pele"
+   }
+  ]
+ },
+ {
+  "slug": "le-grand-mazarin",
+  "name": "Le Grand Mazarin",
+  "region": "Europa",
+  "country": "França",
+  "city": "Paris",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Fantasia e classicismo no coração do Marais",
+  "intro": "O Marais tem fachadas comportadas e interiores que contam outra história. Le Grand Mazarin segue essa tradição: por fora, Paris clássica; por dentro, tapeçarias sobre a cama, verdes e rosas inesperados e uma piscina de mosaico sob o piso de um edifício do século XIV.",
+  "lugar": [
+   "O hotel fica no Marais, bairro de galerias, ateliês, museus e cafés, a pé do Hôtel de Ville e das margens do Sena.",
+   "É um ponto de partida para uma Paris de caminhadas. A Create Travel reserva visitas, ateliês e mesas de acordo com os interesses de cada viajante."
+  ],
+  "propriedade": [
+   {
+    "h": "Martin Brudnizki em Paris",
+    "t": [
+     "O arquiteto partiu do classicismo do Grand Siècle e acrescentou cor, humor e artesanato. O hotel integra a Maisons Pariente."
+    ]
+   },
+   {
+    "h": "54 quartos e sete suítes",
+    "t": [
+     "Dosséis bordados, abajures plissados e móveis desenhados para a casa criam ambientes diferentes entre si, protegidos do movimento da rua."
+    ]
+   },
+   {
+    "h": "Boubalé",
+    "t": [
+     "O restaurante cruza o Leste Europeu e o Oriente Médio em pratos para dividir. O nome é um carinho em iídiche. O bar é o abrigo de fim de noite."
+    ]
+   },
+   {
+    "h": "Piscina e bem-estar",
+    "t": [
+     "Reservada aos hóspedes, a área tem piscina de mosaico, academia e sala de tratamentos, algo raro no bairro."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "le-grand-mazarin-1.webp",
+    "alt": "Fachada de pedra clara de Le Grand Mazarin, no Marais"
+   },
+   {
+    "file": "le-grand-mazarin-2.webp",
+    "alt": "Quarto de Le Grand Mazarin com dossel de tapeçaria e cortinas de seda"
+   }
+  ]
+ },
+ {
+  "slug": "puente-romano-marbella",
+  "name": "Puente Romano Marbella",
+  "region": "Europa",
+  "country": "Espanha",
+  "city": "Marbella",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Uma aldeia andaluza entre jardins e a Milha de Ouro",
+  "intro": "Puente Romano tem jeito de aldeia branca: muros caiados, água correndo e plantas que tomam conta dos caminhos. Caminha-se entre palmeiras até a praia e decide-se o jantar pelo cheiro que vem da praça.",
+  "lugar": [
+   "O resort fica na Milha de Ouro, entre o centro de Marbella e Puerto Banús, com a serra atrás e o Mediterrâneo à frente.",
+   "Ronda, Málaga e Granada podem entrar no roteiro. A Create Travel equilibra praia, cultura e deslocamentos pela Andaluzia."
+  ],
+  "propriedade": [
+   {
+    "h": "Uma aldeia em torno da praça",
+    "t": [
+     "Construções brancas se espalham por jardins tropicais. La Plaza, inspirada nas praças andaluzas, concentra a vida do resort do almoço à madrugada."
+    ]
+   },
+   {
+    "h": "Quartos e suítes entre jardins",
+    "t": [
+     "As acomodações têm tons claros, varandas e vistas para o jardim ou o mar. Há suítes para famílias e estadias mais longas."
+    ]
+   },
+   {
+    "h": "Mais de 20 restaurantes",
+    "t": [
+     "Nobu, GAIA, La Petite Maison, COYA e a steakhouse de Dani García estão entre as mesas. O Sea Grill serve pescados junto à praia."
+    ]
+   },
+   {
+    "h": "Six Senses Spa e tênis",
+    "t": [
+     "O spa Six Senses tem piscina coberta e programas de bem-estar. O tênis é parte da história da casa, e a praia fica à porta."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "puente-romano-marbella-1.webp",
+    "alt": "Construções brancas e jardins do Puente Romano, com a serra de Marbella ao fundo"
+   },
+   {
+    "file": "puente-romano-marbella-2.webp",
+    "alt": "Quarto do Puente Romano Marbella com varanda e luz natural"
+   }
+  ]
+ },
+ {
+  "slug": "mas-de-torrent",
+  "name": "Mas de Torrent",
+  "region": "Europa",
+  "country": "Espanha",
+  "city": "Torrent, Costa Brava",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Uma casa rural catalã do século XVIII no Empordà",
+  "intro": "Quem fala só das enseadas da Costa Brava deixa de fora o que há atrás delas. No Empordà, os vilarejos são de pedra e as estradas, de ciprestes. Mas de Torrent nasceu ali, em uma casa rural do século XVIII que aprendeu a receber sem perder o sotaque.",
+  "lugar": [
+   "A propriedade fica em Torrent, na província de Girona, entre o campo e as praias da Costa Brava.",
+   "Begur, Pals, Girona e o triângulo Dalí compõem bons passeios. A Create Travel prepara o percurso desde Barcelona e saídas de barco pela costa."
+  ],
+  "propriedade": [
+   {
+    "h": "A masía",
+    "t": [
+     "A construção de 1751 foi restaurada com discrição, preservando pedra, arcos e proporções. Os jardins se abrem para a planície."
+    ]
+   },
+   {
+    "h": "39 suítes",
+    "t": [
+     "Há suítes na casa principal e no jardim, algumas com piscina particular, além de uma villa de dois quartos. Os materiais são naturais e os móveis, artesanais."
+    ]
+   },
+   {
+    "h": "El Mas e Las Brasas",
+    "t": [
+     "El Mas reinterpreta a cozinha local em colaboração com Eugeni de Diego. Las Brasas trabalha com o fogo, e o bar Glicinias ocupa o jardim."
+    ]
+   },
+   {
+    "h": "Spa de 600 m²",
+    "t": [
+     "Piscina coberta aquecida, circuito de águas, sauna e salas de tratamento ficam entre jardins mediterrâneos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "mas-de-torrent-1.webp",
+    "alt": "Casa de pedra do Mas de Torrent entre ciprestes ao entardecer"
+   },
+   {
+    "file": "mas-de-torrent-2.webp",
+    "alt": "Suíte do Mas de Torrent com linho claro e porta para o jardim"
+   }
+  ],
+  "notice": "O site oficial informa fechamento em 6 de janeiro e reabertura em 5 de fevereiro. Confirme as datas antes da reserva."
+ },
+ {
+  "slug": "hotel-orfila",
+  "name": "Hotel Orfila",
+  "region": "Europa",
+  "country": "Espanha",
+  "city": "Madri",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um palacete do século XIX em uma rua tranquila de Madri",
+  "intro": "Nos anos 1920, encenavam-se peças de teatro dentro deste palacete. Hoje o Hotel Orfila guarda o gosto pela cena íntima: um pátio florido, chá servido em porcelana, papéis de parede e o silêncio raro de uma rua residencial no centro de Madri.",
+  "lugar": [
+   "O hotel fica em Almagro, bairro de palacetes e embaixadas, perto do Paseo de la Castellana e a poucos minutos do Museu do Prado.",
+   "O entorno favorece galerias, compras em Salamanca e noites a pé. A Create Travel inclui visitas guiadas aos museus e saídas para Toledo ou Segóvia."
+  ],
+  "propriedade": [
+   {
+    "h": "Uma casa de 1886",
+    "t": [
+     "A mansão manteve escala e atmosfera de residência. Mobiliário de época, mármore, obras de arte e pinturas em trompe-l’œil decoram os salões."
+    ]
+   },
+   {
+    "h": "32 quartos, 12 deles suítes",
+    "t": [
+     "Cada acomodação tem tecidos, cores e antiguidades próprias, com a sensação de quarto de hóspedes de uma casa madrilenha."
+    ]
+   },
+   {
+    "h": "El Jardín de Orfila",
+    "t": [
+     "O restaurante tem supervisão do chef Mario Sandoval e, no tempo bom, ocupa o pátio. O salão de chá mantém o ritual da tarde."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para casais e viajantes que preferem um endereço reservado a um grande hotel. O site informa que o edifício não tem adaptação adequada para mobilidade reduzida."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-orfila-1.webp",
+    "alt": "Salão envidraçado do Hotel Orfila com mesas postas e lustre"
+   },
+   {
+    "file": "hotel-orfila-2.webp",
+    "alt": "Quarto do Hotel Orfila com papel de parede azul e tecidos clássicos"
+   }
+  ]
+ },
+ {
+  "slug": "vila-vita-parc",
+  "name": "Vila Vita Parc",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Porches, Algarve",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Vinte e dois hectares de jardim sobre as falésias do Algarve",
+  "intro": "No Algarve, a falésia dourada faz metade do trabalho. O Vila Vita Parc cuida da outra metade: jardins que descem até a areia, casas de inspiração mourisca e uma mesa que justifica a viagem por si só.",
+  "lugar": [
+   "O resort fica em Porches, no centro do Algarve, com 22 hectares de jardins subtropicais e acesso à praia entre as falésias.",
+   "A região reúne grutas, vilarejos de pescadores e campos de golfe. A Create Travel combina o Algarve com Lisboa e o Alentejo."
+  ],
+  "propriedade": [
+   {
+    "h": "Arquitetura mourisca",
+    "t": [
+     "As construções brancas, com arcos e chaminés trabalhadas, se distribuem entre lagos, palmeiras e gramados."
+    ]
+   },
+   {
+    "h": "203 quartos, suítes e apartamentos",
+    "t": [
+     "As acomodações atendem casais e famílias, com opções que vão de quartos sobre o jardim a villas reservadas."
+    ]
+   },
+   {
+    "h": "12 restaurantes e sete bares",
+    "t": [
+     "Do tasco português à alta gastronomia, há uma mesa para cada noite. A adega e os vinhos do Alentejo têm papel importante."
+    ]
+   },
+   {
+    "h": "Spa, mar e ioga",
+    "t": [
+     "O spa une tratamentos avançados, meditação e movimento. Piscinas, tênis e esportes de água preenchem os dias."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "vila-vita-parc-1.webp",
+    "alt": "Vista aérea do Vila Vita Parc com piscina, jardins e praia entre falésias"
+   },
+   {
+    "file": "vila-vita-parc-2.webp",
+    "alt": "Restaurante do Vila Vita Parc com janelas para o oceano ao anoitecer"
+   }
+  ]
+ },
+ {
+  "slug": "reids-palace-madeira",
+  "name": "Reid’s Palace, A Belmond Hotel, Madeira",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Funchal",
+  "types": [
+   "praia",
+   "ilha",
+   "historico"
+  ],
+  "subtitle": "O grande hotel da Madeira, sobre as falésias do Funchal",
+  "intro": "A Madeira floresce como se não soubesse o mês. No alto da falésia, o Reid’s Palace acompanha essa primavera contínua com jardins que descem até o mar, chá à tarde e quartos cuja varanda é, sem exagero, o melhor cômodo.",
+  "lugar": [
+   "O hotel fica no Funchal, entre jardins subtropicais e o Atlântico.",
+   "A ilha oferece levadas, miradouros, adegas de vinho Madeira e saídas de barco. A Create Travel organiza caminhadas com guia e a combinação com Lisboa ou Porto."
+  ],
+  "propriedade": [
+   {
+    "h": "O sonho de William Reid",
+    "t": [
+     "O hotel abriu em 1º de novembro de 1891, sob a direção dos filhos de seu idealizador, William Reid. O chá da tarde no terraço vem desde os primeiros tempos."
+    ]
+   },
+   {
+    "h": "126 quartos e suítes",
+    "t": [
+     "As acomodações têm varanda ou pátio; a maioria das Junior Suites olha para o mar. Tecidos claros e móveis clássicos mantêm o clima de casa inglesa ao sol."
+    ]
+   },
+   {
+    "h": "William, estrela Michelin",
+    "t": [
+     "O restaurante William tem uma estrela e parte dos produtos da ilha. O Brisa do Mar e o Ristorante Villa Cipriani completam as mesas."
+    ]
+   },
+   {
+    "h": "Maré Spa",
+    "t": [
+     "O spa usa plantas nativas e referências do oceano, com vista para o Atlântico. Piscinas e jardins ocupam o resto do dia."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "reids-palace-madeira-1.webp",
+    "alt": "Quarto do Reid’s Palace com varanda florida voltada para o mar"
+   },
+   {
+    "file": "reids-palace-madeira-2.webp",
+    "alt": "Terraço do Reid’s Palace com mesas sobre a costa do Funchal"
+   }
+  ]
+ },
+ {
+  "slug": "valverde-lisboa",
+  "name": "Valverde Lisboa",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Lisboa",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Uma casa cheia de arte, com jardim escondido na Avenida da Liberdade",
+  "intro": "A fachada é discreta de propósito. Do lado de dentro, o Valverde Lisboa tem corredores teatrais, objetos colecionados e um jardim onde a avenida deixa de existir. É Lisboa contada em voz baixa.",
+  "lugar": [
+   "O hotel fica na Avenida da Liberdade, entre o centro histórico e o Parque Eduardo VII, com lojas, teatros e restaurantes por perto.",
+   "Chiado e Bairro Alto estão a uma caminhada. A Create Travel organiza percursos por bairro, azulejos e saídas para Sintra."
+  ],
+  "propriedade": [
+   {
+    "h": "Casa, antes de hotel",
+    "t": [
+     "Arte, peças garimpadas e cores profundas dão a cada ambiente uma personalidade. O serviço acompanha a escala íntima."
+    ]
+   },
+   {
+    "h": "Quartos e suítes com caráter",
+    "t": [
+     "Os interiores são individuais. No sexto andar, a Suite Valverde olha sobre os telhados até o Castelo de São Jorge."
+    ]
+   },
+   {
+    "h": "O jardim",
+    "t": [
+     "Fechado para a rua e aberto para o céu, o pátio verde é o lugar do café demorado e da conversa ao fim do dia."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para quem quer conhecer Lisboa a pé, voltar para um lugar calmo e ser recebido pelo nome."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "valverde-lisboa-1.webp",
+    "alt": "Quarto em mansarda do Valverde Lisboa com cabeceira clara e luz baixa"
+   },
+   {
+    "file": "valverde-lisboa-2.webp",
+    "alt": "Suíte do Valverde Lisboa em tons de verde, com sala ao fundo"
+   }
+  ]
+ },
+ {
+  "slug": "herdade-da-malhadinha-nova",
+  "name": "Herdade da Malhadinha Nova",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Albernoa, Beja",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Vinhas, cavalos e casas isoladas na planície do Baixo Alentejo",
+  "intro": "No Alentejo, a linha do horizonte é a decoração. A família da Malhadinha plantou vinhas, criou cavalos e espalhou casas pela propriedade com tanta distância entre elas que a noite volta a ser escura e o céu, enorme.",
+  "lugar": [
+   "A herdade fica em Albernoa, perto de Beja, com 744 hectares de produção orgânica.",
+   "É uma parada natural entre Lisboa e o Algarve. A Create Travel inclui Évora, Monsaraz e adegas da região no mesmo percurso."
+  ],
+  "propriedade": [
+   {
+    "h": "Um projeto de família",
+    "t": [
+     "A propriedade nasceu em torno do vinho. As casas contam capítulos diferentes dessa história, da sede rural às construções contemporâneas."
+    ]
+   },
+   {
+    "h": "Seis casas",
+    "t": [
+     "O Monte da Peceguina tem dez acomodações e piscinas. A Casa das Pedras reúne quatro suítes de cerca de 100 m² com piscina aquecida própria; a Casa do Ancoradouro, sete. As demais podem receber famílias."
+    ]
+   },
+   {
+    "h": "Da terra para a mesa",
+    "t": [
+     "O chef Joachim Koerper e a chef confeiteira Cintia Koerper usam sobretudo produtos orgânicos da herdade e de vizinhos, harmonizados com os vinhos da casa."
+    ]
+   },
+   {
+    "h": "M Wellness Spa",
+    "t": [
+     "O espaço foi desenhado pelo ateliê Aires Mateus, minimalista e aberto para a paisagem. Cavalos, bicicletas e vindimas completam a estadia."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "herdade-da-malhadinha-nova-1.webp",
+    "alt": "Vinhas e oliveiras da Herdade da Malhadinha Nova em torno da casa branca"
+   },
+   {
+    "file": "herdade-da-malhadinha-nova-2.webp",
+    "alt": "Casa contemporânea da Malhadinha Nova à noite, com piscina e varanda"
+   }
+  ]
+ },
+ {
+  "slug": "les-trois-rois",
+  "name": "Grand Hotel Les Trois Rois",
+  "region": "Europa",
+  "country": "Suíça",
+  "city": "Basileia",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Mais de três séculos à beira do Reno, no centro antigo de Basileia",
+  "intro": "James Joyce, Picasso e a imperatriz Michiko assinaram o livro de hóspedes. O Reno passa sob as janelas como sempre passou, e Basileia, cidade de museus e feiras de arte, continua marcando encontro neste endereço.",
+  "lugar": [
+   "O hotel fica à beira do Reno, no centro antigo de Basileia, perto da catedral, do Kunstmuseum e das pontes.",
+   "A cidade faz fronteira com a França e a Alemanha e abriga a Fondation Beyeler. A Create Travel combina museus, Alsácia e outras cidades suíças de trem."
+  ],
+  "propriedade": [
+   {
+    "h": "O clássico e o contemporâneo",
+    "t": [
+     "Ao edifício histórico da Blumenrain 8 somou-se o prédio vizinho, com projeto do escritório Herzog & de Meuron."
+    ]
+   },
+   {
+    "h": "Quartos de duas épocas",
+    "t": [
+     "No prédio histórico, há papéis de parede, pinturas e móveis de época. No novo, sete quartos e suítes têm desenho atual e cores intensas."
+    ]
+   },
+   {
+    "h": "Brasserie, bar e chá",
+    "t": [
+     "A Brasserie serve de frente para o Reno. O bar, o Council e o chá da tarde mantêm o hotel presente na vida da cidade."
+    ]
+   },
+   {
+    "h": "Seijaku",
+    "t": [
+     "No alto do edifício de Herzog & de Meuron, a área de bem-estar segue a cultura japonesa da atenção plena, com sauna, lareira e massagens. O uso é exclusivo dos hóspedes."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "les-trois-rois-1.webp",
+    "alt": "Salão do Grand Hotel Les Trois Rois com poltronas vermelhas e grandes janelas"
+   },
+   {
+    "file": "les-trois-rois-2.webp",
+    "alt": "Quarto histórico do Les Trois Rois com paredes verdes e pinturas"
+   }
+  ]
+ },
+ {
+  "slug": "the-alpina-gstaad",
+  "name": "The Alpina Gstaad",
+  "region": "Europa",
+  "country": "Suíça",
+  "city": "Gstaad",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Artesanato alpino e arte contemporânea no alto de Gstaad",
+  "intro": "Em Gstaad, a discrição é um idioma. The Alpina Gstaad fala com sotaque local: madeira antiga, pedra da região, armários pintados à mão. Do terraço, as montanhas fazem o resto, no branco do inverno e no verde do verão.",
+  "lugar": [
+   "O hotel fica em posição elevada em Gstaad, no Oberland Bernês.",
+   "A estação combina esqui, trilhas, queijarias e concertos de verão. A Create Travel organiza trens panorâmicos, aulas e conexões com Genebra ou Zurique."
+  ],
+  "propriedade": [
+   {
+    "h": "Ofícios do Saanenland",
+    "t": [
+     "Entalhes, lareiras de pedra e móveis pintados de época foram integrados por artesãos da região. A coleção de arte percorre os espaços comuns."
+    ]
+   },
+   {
+    "h": "55 quartos e suítes",
+    "t": [
+     "Todos têm terraço particular e vista aberta. Nas suítes, a lareira vira o centro da sala."
+    ]
+   },
+   {
+    "h": "Do Japão à fondue",
+    "t": [
+     "Megu serve cozinha japonesa; Monti propõe pratos para dividir; a Stübli guarda as receitas suíças. O chef executivo é Francesco De Bartolomeis."
+    ]
+   },
+   {
+    "h": "O primeiro Six Senses Spa da Suíça",
+    "t": [
+     "Com piscina interna e externa, o spa aproxima tradições asiáticas e o ambiente alpino."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-alpina-gstaad-1.webp",
+    "alt": "Suíte do The Alpina Gstaad com lareira de pedra e madeira antiga"
+   },
+   {
+    "file": "the-alpina-gstaad-2.webp",
+    "alt": "Terraço do The Alpina Gstaad diante de montanhas nevadas"
+   }
+  ],
+  "notice": "Funcionamento por temporadas de inverno e verão. Confirme as datas de abertura antes da reserva."
+ },
+ {
+  "slug": "grace-hotel-santorini",
+  "name": "Grace Hotel, Auberge Collection",
+  "region": "Europa",
+  "country": "Grécia",
+  "city": "Imerovigli, Santorini",
+  "types": [
+   "ilha",
+   "praia"
+  ],
+  "subtitle": "Uma sequência de terraços brancos sobre a caldeira",
+  "intro": "Em Imerovigli, a caldeira de Santorini se mostra inteira, com a rocha de Skaros no centro do quadro. O Grace Hotel desce a encosta em degraus brancos, cada um com seu espelho d’água, e o pôr do sol dispensa anúncio.",
+  "lugar": [
+   "O hotel fica no alto da falésia em Imerovigli, a cerca de 20 minutos do aeroporto de Santorini por traslado privado.",
+   "A caminhada até Oia pela borda da caldeira passa por ali. A Create Travel combina Santorini com Atenas e outras ilhas, por voo ou barco."
+  ],
+  "propriedade": [
+   {
+    "h": "Desenho limpo, matéria natural",
+    "t": [
+     "Paredes caiadas, pedra e linhas simples fazem a passagem entre o quarto e o terraço."
+    ]
+   },
+   {
+    "h": "Quartos, suítes e uma villa",
+    "t": [
+     "As acomodações têm de 50 a 400 m² e piscina de imersão aquecida. Algumas suítes incluem hammam."
+    ]
+   },
+   {
+    "h": "Varoulko Santorini",
+    "t": [
+     "O chef Lefteris Lazarou apresenta cozinha grega contemporânea, centrada em peixes e frutos do mar."
+    ]
+   },
+   {
+    "h": "Bem-estar no terraço",
+    "t": [
+     "Os tratamentos acontecem na própria acomodação, de frente para a caldeira. Há academia e estúdio de ioga e pilates."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "grace-hotel-santorini-1.webp",
+    "alt": "Terraços iluminados do Grace Hotel sobre a caldeira ao anoitecer"
+   },
+   {
+    "file": "grace-hotel-santorini-2.webp",
+    "alt": "Quarto do Grace Hotel com janelas abertas para a piscina e o mar"
+   }
+  ],
+  "notice": "O acesso ao hotel é feito por vários lances de escada; o próprio site avisa que pode não ser adequado a quem tem mobilidade reduzida. Funcionamento sazonal: confirme as datas."
+ },
+ {
+  "slug": "grand-hotel-stockholm",
+  "name": "Grand Hôtel",
+  "region": "Europa",
+  "country": "Suécia",
+  "city": "Estocolmo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Diante do Palácio Real de Estocolmo desde 1874",
+  "intro": "Estocolmo é uma cidade de água, e o Grand Hôtel ficou com o melhor lugar da plateia. Da janela se vê o Palácio Real, os barcos que saem para o arquipélago e a luz do Norte, que no verão quase não vai embora.",
+  "lugar": [
+   "O hotel fica no cais de Blasieholmen, em frente ao Palácio Real e a Gamla Stan, a cidade antiga.",
+   "O Museu Nacional é vizinho, e o Vasa fica a um trajeto curto. A Create Travel organiza o arquipélago de barco e a combinação com Copenhague, Oslo ou a Lapônia."
+  ],
+  "propriedade": [
+   {
+    "h": "Um clássico sueco",
+    "t": [
+     "Aberto em 1874, o hotel acompanhou celebrações, visitas de Estado e a vida cotidiana da cidade."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações variam entre o clássico e o contemporâneo. As Junior Suites têm 45 m² ou mais, e suítes como a Bernadotte e a Ingrid Bergman trazem nomes ligados à história sueca."
+    ]
+   },
+   {
+    "h": "Mesas conhecidas na cidade",
+    "t": [
+     "O Matbaren, de Mathias Dahlgren, a Seafood Gastro e The Veranda, com o tradicional smörgåsbord, convivem com o Cadier Bar."
+    ]
+   },
+   {
+    "h": "Grand Spa & Fitness",
+    "t": [
+     "A área de bem-estar reúne tratamentos e academia, para equilibrar dias de museus e caminhadas junto à água."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "grand-hotel-stockholm-1.webp",
+    "alt": "Fachada iluminada do Grand Hôtel de Estocolmo à noite"
+   },
+   {
+    "file": "grand-hotel-stockholm-2.webp",
+    "alt": "Quarto claro do Grand Hôtel com cabeceira clássica e janelas altas"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-dangleterre-copenhague",
+  "name": "Hotel d’Angleterre",
+  "region": "Europa",
+  "country": "Dinamarca",
+  "city": "Copenhague",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Mais de 270 anos de história em Kongens Nytorv",
+  "intro": "Copenhague gosta de bicicletas, pão bom e luz de velas. No meio dela, o d’Angleterre mantém há mais de 270 anos a arte de receber com cerimônia na medida certa, em salões claros voltados para a praça.",
+  "lugar": [
+   "O hotel fica em Kongens Nytorv, a praça do Teatro Real, a poucos passos de Nyhavn e da rua de pedestres Strøget.",
+   "Museus, design e canais estão próximos. A Create Travel inclui passeios de barco, castelos da Zelândia e reservas de restaurantes."
+  ],
+  "propriedade": [
+   {
+    "h": "Memória da cidade",
+    "t": [
+     "Desde o século XVIII, o hotel participa da vida de Copenhague e segue como ponto de encontro de moradores e viajantes."
+    ]
+   },
+   {
+    "h": "92 acomodações, 55 delas suítes",
+    "t": [
+     "Os quartos têm desenho individual, tons suaves e texturas ricas. As suítes oferecem salas separadas e banheiros amplos."
+    ]
+   },
+   {
+    "h": "Marchal",
+    "t": [
+     "O restaurante, com estrela Michelin, une técnica francesa e cozinha nórdica. O Balthazar é o bar de champanhe da casa."
+    ]
+   },
+   {
+    "h": "Piscina e spa",
+    "t": [
+     "A piscina coberta aquecida tem 12 metros. Sauna, banho turco, acupuntura e tratamentos faciais completam a área."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-dangleterre-copenhague-1.webp",
+    "alt": "Sala de suíte do Hotel d’Angleterre com sofás claros e cortinas altas"
+   },
+   {
+    "file": "hotel-dangleterre-copenhague-2.webp",
+    "alt": "Piscina coberta do Hotel d’Angleterre em tom turquesa"
+   }
+  ]
+ },
+ {
+  "slug": "the-merrion-dublin",
+  "name": "The Merrion Hotel",
+  "region": "Europa",
+  "country": "Irlanda",
+  "city": "Dublin",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Quatro casas georgianas e um jardim no centro de Dublin",
+  "intro": "Dublin é uma cidade de portas coloridas, e atrás de quatro delas está o Merrion. Lareiras acesas, uma coleção de arte irlandesa e um jardim silencioso formam o tipo de casa em que a chuva é um bom motivo para ficar.",
+  "lugar": [
+   "O hotel fica na Upper Merrion Street, na Dublin georgiana, perto da National Gallery e do Trinity College.",
+   "O aeroporto está a pouco mais de 20 minutos, conforme o trânsito. A Create Travel estende a viagem para Galway, Connemara e a costa sul."
+  ],
+  "propriedade": [
+   {
+    "h": "Quatro casas reunidas",
+    "t": [
+     "Os edifícios do século XVIII passaram por restauração cuidadosa, com estuques, lareiras e proporções preservados. A Garden Wing oferece uma leitura mais contemporânea."
+    ]
+   },
+   {
+    "h": "142 quartos e suítes",
+    "t": [
+     "As acomodações da casa principal são clássicas; as do jardim, mais leves. Muitas olham para o verde."
+    ]
+   },
+   {
+    "h": "Patrick Guilbaud, duas estrelas Michelin",
+    "t": [
+     "O restaurante divide o endereço com The Garden Room, The Cellar Bar e o reservado No. 23. O chá da tarde se inspira na coleção de arte da casa."
+    ]
+   },
+   {
+    "h": "Spa e piscina",
+    "t": [
+     "A piscina tem 18 metros e fica sob um mural. O spa oferece tratamentos faciais e corporais todos os dias."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-merrion-dublin-1.webp",
+    "alt": "Jardim do Merrion com espelho d’água, flores brancas e fachada clara"
+   },
+   {
+    "file": "the-merrion-dublin-2.webp",
+    "alt": "Quarto do Merrion com poltronas, flores e janela para o jardim"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-sacher-salzburg",
+  "name": "Hotel Sacher Salzburg",
+  "region": "Europa",
+  "country": "Áustria",
+  "city": "Salzburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "O grande hotel histórico de Salzburgo, à beira do Salzach",
+  "intro": "Salzburgo tem Mozart no ar e uma fortaleza no alto. O Hotel Sacher ficou entre os dois, na margem do rio, com janelas para a cidade antiga e uma fatia de torta que carrega quase dois séculos de história.",
+  "lugar": [
+   "O hotel fica à beira do Salzach, diante da cidade antiga e da fortaleza de Hohensalzburg, alcançada por uma ponte de pedestres.",
+   "O Festival de Salzburgo ocupa o verão e pede planejamento antecipado. A Create Travel cuida de ingressos quando disponíveis e do trem para Viena."
+  ],
+  "propriedade": [
+   {
+    "h": "Do Österreichischer Hof ao Sacher",
+    "t": [
+     "Aberto em 1866 como Österreichischer Hof, o hotel recebeu o nome atual em 2000 e segue em mãos familiares."
+    ]
+   },
+   {
+    "h": "110 quartos e suítes",
+    "t": [
+     "As acomodações têm de 25 a 150 m² e decoração individual. Algumas têm varanda com vista para a cidade antiga e a fortaleza."
+    ]
+   },
+   {
+    "h": "A torta e outras tradições",
+    "t": [
+     "O Café Sacher serve a Original Sacher-Torte, criada por Franz Sacher em 1832. O Zirbelzimmer, o Sacher Grill e o bar completam as opções."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para quem viaja por música e história e quer percorrer o centro a pé, com o rio como referência."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-sacher-salzburg-1.webp",
+    "alt": "Hotel Sacher Salzburg refletido no rio Salzach ao anoitecer"
+   },
+   {
+    "file": "hotel-sacher-salzburg-2.webp",
+    "alt": "Quarto do Hotel Sacher Salzburg com papel de parede floral e cabeceira escura"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-adlon-kempinski-berlin",
+  "name": "Hotel Adlon Kempinski Berlin",
+  "region": "Europa",
+  "country": "Alemanha",
+  "city": "Berlim",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "De frente para o Portão de Brandemburgo",
+  "intro": "Poucas janelas da Europa têm tanto século XX dentro delas. No Adlon, abre-se a cortina e o Portão de Brandemburgo está ali, iluminado, como testemunha. O hotel lendário de Berlim é um bom lugar para entender a cidade antes mesmo de sair.",
+  "lugar": [
+   "O hotel fica na Pariser Platz, junto ao Portão de Brandemburgo, no início da Unter den Linden e perto do Reichstag.",
+   "A Ilha dos Museus e o Tiergarten completam o entorno. A Create Travel organiza visitas com historiadores e a ligação de trem com Dresden ou Praga."
+  ],
+  "propriedade": [
+   {
+    "h": "Um nome da história de Berlim",
+    "t": [
+     "O primeiro Adlon foi inaugurado em 1907, e o edifício atual devolveu o hotel ao mesmo endereço em 1997."
+    ]
+   },
+   {
+    "h": "385 quartos e suítes",
+    "t": [
+     "As acomodações têm madeira, tons claros e poltronas confortáveis. Algumas olham diretamente para o Portão ou para a avenida."
+    ]
+   },
+   {
+    "h": "Lorenz Adlon Esszimmer",
+    "t": [
+     "O restaurante tem uma estrela Michelin e cozinha aromática contemporânea. A Brasserie Quarré serve pratos franceses e alemães no terraço."
+    ]
+   },
+   {
+    "h": "Adlon Spa by Resense",
+    "t": [
+     "Piscina coberta, hidromassagem, academia e suítes de spa reservadas ajudam a encerrar um dia de caminhada."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-adlon-kempinski-berlin-1.webp",
+    "alt": "Quarto do Hotel Adlon à noite, com o Portão de Brandemburgo pela janela"
+   },
+   {
+    "file": "hotel-adlon-kempinski-berlin-2.webp",
+    "alt": "Suíte do Hotel Adlon Kempinski com cama clara e sala de estar"
+   }
+  ]
+ },
+ {
+  "slug": "the-dylan-amsterdam",
+  "name": "The Dylan Amsterdam",
+  "region": "Europa",
+  "country": "Holanda",
+  "city": "Amsterdã",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um pátio silencioso no canal Keizersgracht",
+  "intro": "O portão de pedra na Keizersgracht dá para um pátio, e o pátio muda o volume da cidade. No Dylan, Amsterdã continua a dois passos, com suas bicicletas e pontes, mas aqui dentro há vigas antigas, luz baixa e tempo.",
+  "lugar": [
+   "O hotel fica no canal Keizersgracht, no bairro das Nove Ruas, cercado de galerias, livrarias e cafés.",
+   "O Museu Van Gogh, o Rijksmuseum e a Casa de Anne Frank entram com facilidade no roteiro. A Create Travel reserva horários de visita e passeios de barco."
+  ],
+  "propriedade": [
+   {
+    "h": "Edifícios com passado",
+    "t": [
+     "O conjunto reúne construções históricas em torno do pátio. Tijolos, vigas e um antigo forno fazem parte dos ambientes."
+    ]
+   },
+   {
+    "h": "Quartos diferentes entre si",
+    "t": [
+     "Os estilos variam do escuro e gráfico ao claro sob o telhado. Alguns quartos dão para o jardim, outros para o canal."
+    ]
+   },
+   {
+    "h": "Vinkeles, duas estrelas Michelin",
+    "t": [
+     "O restaurante ocupa um espaço de tijolo e vigas. O bar-brasserie OCCO, aberto o dia todo, é conhecido pelo High Wine, versão com vinhos do chá da tarde."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para casais e apreciadores de arte e boa mesa que preferem uma casa reservada no centro da cidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-dylan-amsterdam-1.webp",
+    "alt": "Pátio interno do The Dylan Amsterdam entre fachadas de tijolo escuro"
+   },
+   {
+    "file": "the-dylan-amsterdam-2.webp",
+    "alt": "Suíte do The Dylan com cama de dossel, vigas e tons de cinza"
+   }
+  ]
  }
 ]
