@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 336 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 346 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3503,6 +3503,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre abóbadas antigas e jardins, um refúgio em Praga
 - Contexto: Em um antigo mosteiro de Malá Strana, o Mandarin Oriental, Prague aproxima a memória arquitetônica da cidade de uma hospitalidade contemporânea. Abóbadas, vigas aparentes e pisos de madeira preservam o caráter dos edifícios, enquanto quartos de desenho individual convidam ao recolhimento. Entre o jardim do mosteiro, a cozinha de raízes tchecas e o spa instalado em uma antiga capela, a estadia…
 
+### Babylonstoren
+- URL: https://createtravel.tur.br/hoteis-de-luxo/babylonstoren
+- Localização: Cape Winelands, África do Sul · África e Ilhas
+- Perfil: Montanha e campo, Histórico · Uma fazenda de arquitetura Cape Dutch organizada em torno de um grande jardim cultivado
+- Contexto: Em Babylonstoren, o dia começa no jardim. Paredes caiadas, frontões elegantes e lareiras lembram a longa história da fazenda; o desenho contemporâneo dos interiores traz leveza. Entre árvores frutíferas, vinhedos e montanhas, os hóspedes podem colher, caminhar, provar vinhos e redescobrir o prazer das coisas feitas com tempo.
+
+### Ellerman House
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ellerman-house
+- Localização: Cidade do Cabo, África do Sul · África e Ilhas
+- Perfil: Cidade, Praia, Histórico · Uma residência de 1906 sobre o Atlântico, dedicada à arte e aos vinhos sul-africanos
+- Contexto: Do alto de Bantry Bay, Ellerman House observa o Atlântico como quem recebe em casa. A mansão guarda salas com lareira, uma biblioteca, vinhos raros e uma das coleções privadas de arte mais relevantes da África do Sul. Fora, jardins de espécies nativas descem em direção ao mar. É a Cidade do Cabo em tom de conversa, sem pressa.
+
 ### Mount Nelson, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mount-nelson-a-belmond-hotel
 - Localização: Cidade do Cabo, África do Sul · África e Ilhas
@@ -3521,6 +3533,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Um antigo silo de grãos transformado em lanterna de vidro sobre o porto do Cabo
 - Contexto: Do alto de um antigo silo de grãos, as janelas almofadadas do The Silo acendem-se à noite como uma lanterna sobre o porto da Cidade do Cabo. Por dentro, cores ousadas, lustres de cristal e uma coleção de arte africana contemporânea transformam cada suíte em galeria particular. Abaixo, o maior museu de arte contemporânea africana do mundo; ao fundo, a Table Mountain. Poucos hotéis dialogam tão…
 
+### La Residence
+- URL: https://createtravel.tur.br/hoteis-de-luxo/la-residence-franschhoek
+- Localização: Franschhoek, África do Sul · África e Ilhas
+- Perfil: Montanha e campo · Uma propriedade privada entre vinhedos e montanhas no vale de Franschhoek
+- Contexto: La Residence tem o espírito de uma casa de colecionador aberta para as montanhas. Lustres, antiguidades europeias e tecidos de cores intensas dividem o olhar com vinhedos, jardins e o silêncio do vale. É um endereço para viver Franschhoek com calma: uma taça à tarde, um jantar demorado, a manhã junto à piscina.
+
+### Royal Malewane
+- URL: https://createtravel.tur.br/hoteis-de-luxo/royal-malewane
+- Localização: Grande Kruger, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Quatro lodges de personalidades distintas em uma reserva sem cercas do Grande Kruger
+- Contexto: Em Royal Malewane, o safári clássico convive com cor, arte e boa mesa. Há a serenidade dos telhados de palha do Malewane Lodge, o desenho vibrante de Waterside, a intimidade de Farmstead e as tendas do Masiya’s Camp. Em comum, todos olham para a mesma savana, percorrida com guias e rastreadores que fizeram do conhecimento da natureza a marca da casa.
+
 ### Four Seasons Hotel the Westcliff, Johannesburg
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-the-westcliff-johannesburg
 - Localização: Joanesburgo, África do Sul · África e Ilhas
@@ -3532,6 +3556,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Joanesburgo, África do Sul · África e Ilhas
 - Perfil: Cidade · Um refúgio de jardins nativos e arte africana no coração da Cidade do Ouro
 - Contexto: Atrás dos portões de Sandhurst, o bairro residencial mais cobiçado de Joanesburgo, o ruído da metrópole se dissolve em jardins nativos, espelhos d'água e lareiras acesas. O Saxon é um esconderijo de poucas e amplas suítes, onde a arte africana conversa com influências asiáticas e o serviço tem a discrição das grandes casas. Aqui a suíte que leva o nome de Nelson Mandela é lenda, e a alta…
+
+### Loapi — Tswalu Kalahari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tswalu-loapi
+- Localização: Kalahari, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Seis casas de safári independentes no silêncio das savanas do Kalahari
+- Contexto: Loapi significa, em setswana, “o espaço abaixo das nuvens”. É uma boa definição para este conjunto de casas de lona, vidro e aço, pousadas entre capim dourado e montanhas distantes. Não há recepção nem salão coletivo: cada grupo tem sua cozinha, seu fogo e seu horizonte. O camp inteiro cabe em uma só casa.
+
+### Motse — Tswalu Kalahari
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tswalu-motse
+- Localização: Kalahari, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · O camp original de Tswalu, diante das montanhas Korannaberg
+- Contexto: Pedra, barro, madeira e palha dão a Motse a cor da terra que o cerca. O nome do camp e o de suas suítes, legae, “casa” em setswana, anunciam o modo de receber: fogo aceso, jardins de plantas nativas e um ponto de água onde a vida do Kalahari se revela aos poucos. O espaço, aqui, é o maior luxo.
 
 ### Lelapa Camp — Madikwe Safari Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lelapa-lodge
@@ -3568,6 +3604,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Parque Nacional Kruger, África do Sul · África e Ilhas
 - Perfil: Natureza e safári · Sete suítes sob a copa das árvores, à beira do rio Sweni
 - Contexto: Sweni se esconde na mata ciliar e vive do que acontece à beira d’água. A luz filtrada pelas folhas desenha os ambientes, e uma paleta viva, inspirada em besouros, camaleões e asas de pássaros, dá ao lodge um humor próprio. É uma casa de escala contida, em que o som dos hipopótamos e das aves faz parte da estada.
+
+### Cheetah Plains
+- URL: https://createtravel.tur.br/hoteis-de-luxo/cheetah-plains
+- Localização: Sabi Sand, África do Sul · África e Ilhas
+- Perfil: Natureza e safári · Três villas de uso exclusivo, arquitetura contemporânea e safáris silenciosos
+- Contexto: Concreto, madeira e água desenham o horizonte de Cheetah Plains. Aqui o safári acontece em escala de casa: cada villa recebe apenas um grupo, com sua própria equipe, sua mesa e seu veículo elétrico. Sem o ruído do motor, a savana se aproxima pelo som, e o dia segue o ritmo de quem viaja.
 
 ### Lion Sands Ivory Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/lion-sands-ivory-lodge
@@ -3629,17 +3671,35 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Natureza e safári · Pedra, vidro e estrelas na imensidão do deserto do Namibe
 - Contexto: O Sossusvlei Desert Lodge se desenha com as mesmas linhas da paisagem que o cerca. Pedra, vidro e aço aproximam os ambientes das montanhas e das planícies do Namibe, enquanto a luz atravessa os quartos e muda a cor do horizonte. À noite, o olhar deixa as dunas e encontra o céu: a arquitetura também foi pensada para esse encontro silencioso.
 
+### Angama Amboseli
+- URL: https://createtravel.tur.br/hoteis-de-luxo/angama-amboseli
+- Localização: Amboseli, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Dez suítes entre acácias amarelas, elefantes e a silhueta do Kilimanjaro
+- Contexto: Em Kimana, os elefantes fazem parte do caminho. Eles atravessam a floresta de acácias, bebem junto à piscina e inspiram até a textura das paredes. Ao fundo, quando as nuvens se abrem, aparece o Kilimanjaro. Angama Amboseli é um lodge pequeno para começar ou encerrar com serenidade uma viagem pela África Oriental.
+
 ### &Beyond Bateleur Camp
 - URL: https://createtravel.tur.br/hoteis-de-luxo/andbeyond-bateleur-camp
 - Localização: Masai Mara, Quênia · África e Ilhas
 - Perfil: Natureza e safári · O horizonte do Mara, entre tendas clássicas e a sombra da floresta
 - Contexto: Na borda ocidental do Masai Mara, o Bateleur Camp aproxima o safári de uma casa cheia de histórias. Antiguidades, madeira e objetos produzidos por artesãos Maasai compõem ambientes que se abrem para as planícies. A paisagem acompanha o café, o descanso na varanda e as conversas junto ao fogo: uma maneira de viver o Mara sem separar a natureza da elegância.
 
+### Angama Mara
+- URL: https://createtravel.tur.br/hoteis-de-luxo/angama-mara
+- Localização: Masai Mara, Quênia · África e Ilhas
+- Perfil: Natureza e safári · Suítes suspensas na borda da escarpa Oloololo, sobre as planícies do Mara
+- Contexto: O nome vem de uma expressão suaíli para algo “suspenso no ar”. A imagem se cumpre ao amanhecer, quando a planície surge cerca de 300 metros abaixo e os balões começam a cruzar o Mara. Neste lugar onde foram filmadas cenas de Entre Dois Amores, cada suíte tem o vale inteiro como janela.
+
 ### Singita Kwitonda Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/singita-kwitonda
 - Localização: Parque Nacional dos Vulcões, Ruanda · África e Ilhas
 - Perfil: Natureza e safári · Pedra vulcânica, jardins e silêncio junto às florestas de Ruanda
 - Contexto: Em Kwitonda, o verde não é apenas uma vista: aproxima-se das paredes de pedra, percorre os caminhos e envolve as varandas. A arquitetura de materiais locais foi pensada para se integrar ao crescimento da vegetação. Lareiras e piscinas aquecidas oferecem uma pausa acolhedora antes e depois das caminhadas nas florestas dos vulcões, em uma viagem marcada pela natureza e pela conservação.
+
+### Wilderness Bisate Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bisate-lodge
+- Localização: Parque Nacional dos Vulcões, Ruanda · África e Ilhas
+- Perfil: Natureza e safári, Montanha e campo · Seis villas em forma de ninho na floresta, junto ao território dos gorilas-das-montanhas
+- Contexto: As villas de Bisate parecem ter crescido na encosta. Redondas, cobertas de palha e aquecidas pela lareira, elas olham para os vulcões Bisoke, Karisimbi e Mikeno. Pela manhã, a névoa se levanta e começa a caminhada em busca dos gorilas. À tarde, uma muda de árvore plantada pelo hóspede ajuda a floresta a voltar.
 
 ### Six Senses Zil Pasyon
 - URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-zil-pasyon

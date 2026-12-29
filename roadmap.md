@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] 29/12: etapa 16 África — lote de dez: Royal Malewane, Cheetah Plains, La Residence, Babylonstoren, Ellerman House, Motse e Loapi (Tswalu), Angama Mara, Angama Amboseli e Bisate. Vinte fotos oficiais. Catálogo 336→346; África e Ilhas 32→42. Teto de páginas estáticas ampliado de 350 para 2.000. Fontes em africa-etapa-16-fontes-conferencia.json. Sem publicar nem comprar créditos.
+- [ ] África: seguir em lotes de 8 a 10. Lista reconciliada em africa-reconciliacao-2026-12-29.json (usar esta, não a de 159): 120 pendentes, 27 no portfólio, 7 nomes genéricos, 5 repetidos. Giraffe Manor aguarda fotos (site oficial bloqueou o acesso); Tarkuni pendente.
+
 - [x] 29/12: etapa 15 África — The Highlands, Ngorongoro, Tanzânia; duas fotos oficiais conferidas, sem duplicata. Catálogo 335→336; África e Ilhas 31→32. Tanzânia 5→6; Ngorongoro 0→1. Ficha, fotos e filtros conferidos no computador/celular; 362 testes e build OK. 337 páginas estáticas abaixo do teto de 350; sitemap 1253 URLs e llms-full atualizados. Fontes em africa-etapa-15-fontes-conferencia.json. Sem publicar nem comprar créditos.
 
 - [x] 29/12: etapa 14 África — Molori Safari, Madikwe; ficha sem duplicatas, duas fotos oficiais conferidas. Catálogo 334→335; África e Ilhas 30→31; África do Sul 19→20; Madikwe 1→2. Ficha, duas fotos, filtros e navegação conferidos no computador/celular; 361 testes e build OK. 336 páginas estáticas abaixo do teto de 350; sitemap 1252 URLs e llms-full regenerados. Fontes oficiais e pendências em africa-etapa-14-fontes-conferencia.json. Sem publicar nem comprar créditos.

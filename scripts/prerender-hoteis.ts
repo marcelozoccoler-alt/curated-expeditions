@@ -7,7 +7,8 @@ import {
 } from "../src/lib/hoteisLuxoContent";
 
 const SITE = "https://createtravel.tur.br";
-const MAX_HOTEL_PAGES = 350;
+/** Comporta o diretório completo (até 1.568 hotéis além das fichas existentes); a publicação aceita 50 mil arquivos. */
+export const MAX_HOTEL_PAGES = 2000;
 const esc = (s: string) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const p = (s: string) => `<p>${esc(s)}</p>`;
 const link = (path: string, name: string) => `<a href="${esc(path)}">${esc(name)}</a>`;

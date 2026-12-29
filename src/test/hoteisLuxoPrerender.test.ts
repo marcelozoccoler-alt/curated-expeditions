@@ -1,12 +1,12 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
-import { hotelStaticPages, renderHotelHtml } from "../../scripts/prerender-hoteis";
+import { hotelStaticPages, MAX_HOTEL_PAGES, renderHotelHtml } from "../../scripts/prerender-hoteis";
 import { LUXURY_HOTELS, hotelPath, relatedHotels } from "../lib/hoteisLuxoContent";
 
 describe("Descoberta do portfólio de hotéis", () => {
   it("publica uma página por hotel com o contexto verificado e links internos no HTML sem JavaScript", () => {
     const pages = hotelStaticPages();
-    expect(pages).toHaveLength(337);
+    expect(pages).toHaveLength(347);
     const index = pages.find(p => p.path === "/hoteis-de-luxo")!;
     for (const hotel of LUXURY_HOTELS) {
       expect(index.body).toContain(`href="${hotelPath(hotel.slug)}"`);
@@ -17,6 +17,11 @@ describe("Descoberta do portfólio de hotéis", () => {
       const html = renderHotelHtml('<html lang="pt"><head><title>Home</title><meta name="description" content="Home"></head><body><div id="root"></div></body></html>', page);
       expect(html).toContain(`rel="canonical" href="https://createtravel.tur.br${hotelPath(hotel.slug)}"`);
     }
+  });
+  it("comporta o diretório completo sem se aproximar do limite de arquivos da publicação", () => {
+    // 336 fichas anteriores à ampliação + 1.568 endereços de hotéis do diretório + índice.
+    expect(MAX_HOTEL_PAGES).toBeGreaterThanOrEqual(336 + 1568 + 1);
+    expect(MAX_HOTEL_PAGES).toBeLessThan(50_000 / 10);
   });
   it("recomenda somente outras propriedades do mesmo país ou região", () => {
     for (const h of LUXURY_HOTELS) {

@@ -1,17 +1,17 @@
 import { describe, expect, it } from "vitest";
 import data from "@/data/hoteisLuxo.json";
-import { filterHotels, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, type LuxuryHotel } from "@/lib/hoteisLuxo";
+import { filterHotels, hotelPhotoUrl, HOTEL_QUOTE_LINE, HOTEL_REGIONS, HOTEL_TYPES, type LuxuryHotel } from "@/lib/hoteisLuxo";
 
 const hotels = data as unknown as LuxuryHotel[];
 const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 336 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(336);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(336);
+  it("tem 346 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(346);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(346);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 32,
+      "Brasil": 19, "Europa": 161, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 42,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -112,6 +112,26 @@ describe("Portfólio de hotéis de luxo", () => {
     expect([matches[0].region, matches[0].country, matches[0].city]).toEqual(["África e Ilhas", "África do Sul", "Madikwe"]);
     expect(matches[0].photos.map(p => p.file)).toEqual(["lelapa-lodge-1.webp", "lelapa-lodge-2.webp"]);
     expect(hotels.filter(h => /lelapa/i.test(h.name))).toHaveLength(1);
+  });
+  it("acrescenta as dez propriedades do lote africano uma única vez, no país e na região corretos", () => {
+    for (const [slug, country, city] of [
+      ["royal-malewane", "África do Sul", "Grande Kruger"], ["cheetah-plains", "África do Sul", "Sabi Sand"],
+      ["la-residence-franschhoek", "África do Sul", "Franschhoek"], ["babylonstoren", "África do Sul", "Cape Winelands"],
+      ["ellerman-house", "África do Sul", "Cidade do Cabo"], ["tswalu-motse", "África do Sul", "Kalahari"],
+      ["tswalu-loapi", "África do Sul", "Kalahari"], ["angama-mara", "Quênia", "Masai Mara"],
+      ["angama-amboseli", "Quênia", "Amboseli"], ["bisate-lodge", "Ruanda", "Parque Nacional dos Vulcões"],
+    ]) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].region, matches[0].country, matches[0].city], slug).toEqual(["África e Ilhas", country, city]);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+      expect(matches[0].photos, slug).toHaveLength(2);
+    }
+    expect(hotels.filter(h => /tswalu/i.test(h.name))).toHaveLength(2);
+  });
+  it("não repete nomes de propriedades na mesma cidade", () => {
+    const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);
+    expect(new Set(keys).size).toBe(keys.length);
   });
   it("inclui Earth e Ivory uma única vez em Sabi Sand com duas fotos oficiais", () => {
     for (const slug of ["sabi-sabi-earth-lodge", "lion-sands-ivory-lodge"]) {
