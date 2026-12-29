@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 555 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 565 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Hotel Fasano Angra dos Reis
@@ -3290,6 +3290,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Quatro casas georgianas e um jardim no centro de Dublin
 - Contexto: Dublin é uma cidade de portas coloridas, e atrás de quatro delas está o Merrion. Lareiras acesas, uma coleção de arte irlandesa e um jardim silencioso formam o tipo de casa em que a chuva é um bom motivo para ficar.
 
+### Hotel Borg
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-borg
+- Localização: Reykjavík, Islândia · Europa
+- Perfil: Cidade, Histórico · Art déco e história no centro de Reykjavík
+- Contexto: A fachada elegante encontra as ruas da capital, e o art déco acompanha a chegada. No Hotel Borg, a história de Reykjavík vive em uma casa de 1930, com quartos confortáveis e um spa para repousar entre descobertas urbanas e paisagens islandesas.
+
+### Hotel Rangá
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-ranga
+- Localização: Sul da Islândia, Islândia · Europa
+- Perfil: Montanha e campo, Natureza e safári · Madeira, rio e céu aberto no sul da Islândia
+- Contexto: O rio corre ao lado da casa de madeira, e o céu ganha o papel principal quando anoitece. O Hotel Rangá reúne o aconchego de um refúgio de campo e a vastidão do sul da Islândia, entre arte local, cozinha nórdica e dias de exploração.
+
 ### Anantara Convento di Amalfi Grand Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/anantara-convento-di-amalfi
 - Localização: Amalfi, Itália · Europa
@@ -3776,6 +3788,13 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · A Belle Époque em diálogo com o Mediterrâneo
 - Contexto: No Hôtel Hermitage Monte-Carlo, a elegância da Belle Époque convive com uma hospitalidade de tom íntimo e discreto. A cúpula Eiffel e as vistas para o mar dão identidade a esse endereço de Mônaco, onde arte e cultura permanecem presentes. Entre as mesas de Yannick Alléno e o recolhimento dos Thermes Marins, a estadia alterna descobertas gastronômicas e tempo para si.
 
+### Hotel Continental
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-continental-oslo
+- Localização: Oslo, Noruega · Europa
+- Perfil: Cidade, Histórico · Arte e elegância no coração cultural de Oslo
+- Contexto: Uma cidade pode ser conhecida também pelos seus lugares de encontro. No Hotel Continental, a história de Oslo passa pelos interiores, pela arte dos quartos e pelo Theatercaféen, criando uma hospedagem que participa da vida cultural da capital.
+- Informação importante: O site oficial anuncia fechamento de fim de ano de 23 de dezembro, às 15h, até 4 de janeiro, às 8h. Confirme com nossa equipe o funcionamento nas suas datas.
+
 ### Areias do Seixo
 - URL: https://createtravel.tur.br/hoteis-de-luxo/areias-do-seixo
 - Localização: A-dos-Cunhados, Torres Vedras, Portugal · Europa
@@ -3892,11 +3911,24 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Vinhas velhas, casa senhorial e silêncio no Alentejo
 - Contexto: No Alentejo, a distância entre uma vinha e outra parece maior porque o horizonte é largo. Na Quinta do Paral, a casa senhorial, a piscina e as vinhas formam um lugar para desacelerar.
 
+### Coworth Park
+- URL: https://createtravel.tur.br/hoteis-de-luxo/coworth-park
+- Localização: Ascot, Reino Unido · Europa
+- Perfil: Montanha e campo · Campos, cavalos e uma casa de campo em Berkshire
+- Contexto: Os campos abrem espaço para caminhar, respirar e desacelerar. Em Ascot, Coworth Park reúne uma casa de campo, acomodações independentes e a tradição equestre de Berkshire, com cozinha de autor e um spa em sintonia com a paisagem.
+- Informação importante: O site oficial informa obras leves na Mansion House de janeiro a 15 de março de 2027: bar, Drawing Room e recepção serão temporariamente realocados e o terraço ficará fechado. Confirme as condições para suas datas.
+
 ### Gleneagles
 - URL: https://createtravel.tur.br/hoteis-de-luxo/gleneagles
 - Localização: Auchterarder, Reino Unido · Europa
 - Perfil: Montanha e campo, Histórico · Um século de vida de campo escocesa em 850 acres de Perthshire
 - Contexto: Quando abriu, em 1924, Gleneagles foi apresentado como uma Riviera nas Highlands. A comparação ficou pequena: aqui o programa é tacos de golfe, cavalos, colinas de urze e uma lareira acesa no fim do dia. O hotel tem a escala de um grande palácio e o humor de uma casa de campo em fim de semana.
+
+### The Balmoral
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-balmoral
+- Localização: Edimburgo, Reino Unido · Europa
+- Perfil: Cidade, Histórico · A torre do relógio entre a cidade antiga e a nova
+- Contexto: A torre do relógio marca o horizonte de Edimburgo, e The Balmoral transforma esse encontro com a cidade em hospedagem. Tons de urze, referências escocesas e salas de chá compõem uma casa onde a capital se apresenta por suas vistas e seus sabores.
 
 ### Inverlochy Castle Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/inverlochy-castle
@@ -3934,6 +3966,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Entre o verde de Hyde Park e os traços elegantes de Mayfair
 - Contexto: No Four Seasons Hotel London at Park Lane, Londres se revela entre o verde de Hyde Park e a elegância urbana de Mayfair. Os interiores aproximam referências Art Déco de uma linguagem contemporânea, em um ambiente de luxo contido. A cozinha francesa do Pavyllon London e o spa na cobertura dão à estadia dois ritmos complementares: o encontro à mesa e a pausa diante da cidade.
 
+### Hotel Café Royal
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-cafe-royal
+- Localização: Londres, Reino Unido · Europa
+- Perfil: Cidade, Histórico · História londrina no encontro de Regent Street e Soho
+- Contexto: Regent Street coloca Londres em movimento diante da porta. No Hotel Café Royal, mais de um século e meio de história convive com quartos contemporâneos e espaços de bem-estar: uma base para viver a cidade sem perder o prazer de voltar.
+
 ### Mandarin Oriental Hyde Park, London
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-hyde-park
 - Localização: Londres, Reino Unido · Europa
@@ -3945,6 +3983,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Londres, Reino Unido · Europa
 - Perfil: Cidade · Entre a luz de Mayfair e o silêncio de um refúgio urbano
 - Contexto: Em Hanover Square, o Mandarin Oriental Mayfair, London traduz a energia artística e cultural do bairro em um refúgio de escala boutique. Interiores de texturas ricas, mobiliário sob medida e luz natural compõem uma atmosfera de elegância contida. Entre a gastronomia contemporânea, o bar no terraço e o spa subterrâneo, a vida londrina encontra espaço para desacelerar.
+
+### Rosewood London
+- URL: https://createtravel.tur.br/hoteis-de-luxo/rosewood-london
+- Localização: Londres, Reino Unido · Europa
+- Perfil: Cidade, Histórico · Uma casa londrina entre arte, pátio e sabores britânicos
+- Contexto: Um pátio recolhido e a escadaria de mármore mudam o ritmo da capital. O Rosewood London traduz a ideia de uma casa inglesa em escala urbana, entre a vida cultural de Holborn, quartos de atmosfera residencial e encontros à mesa.
+
+### Taj 51 Buckingham Gate Suites & Residences, London
+- URL: https://createtravel.tur.br/hoteis-de-luxo/taj-51-buckingham-gate
+- Localização: Londres, Reino Unido · Europa
+- Perfil: Cidade, Histórico · Herança inglesa e hospitalidade indiana perto do palácio
+- Contexto: A herança de antigas residências se encontra com a hospitalidade indiana em Buckingham Gate. As suítes do Taj permitem viver Londres em ritmo residencial, entre uma cozinha própria, o chá da tarde e sabores que atravessam continentes.
 
 ### The Berkeley
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-berkeley
@@ -3976,11 +4026,23 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · O espírito da Regência junto ao verde de Hyde Park
 - Contexto: Em uma mansão histórica no coração de Londres, o The Lanesborough aproxima a elegância da Regência do conforto contemporâneo. Interiores de personalidade própria e serviço de mordomo em todas as acomodações dão à hospitalidade uma escala pessoal. Entre a cozinha britânica, o ritual do chá e os cuidados do spa, a vida londrina encontra aqui um contraponto de serenidade.
 
+### The Marylebone
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-marylebone
+- Localização: Londres, Reino Unido · Europa
+- Perfil: Cidade · Arte e vida de bairro em Marylebone Village
+- Contexto: Londres também se revela nas ruas de bairro, entre cafés, vitrines e encontros sem pressa. The Marylebone acompanha esse lado da cidade com quartos de desenho contemporâneo, suítes abertas às vistas dos telhados e uma mesa que participa da vida local.
+
 ### The Peninsula London
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-peninsula-london
 - Localização: Londres, Reino Unido · Europa
 - Perfil: Cidade · Entre o verde dos parques e a elegância de Belgravia
 - Contexto: O The Peninsula London aproxima a tradição britânica de uma expressão contemporânea de hospitalidade. Em Belgravia, o edifício novo dialoga com a arquitetura histórica ao redor, enquanto os interiores de Peter Marino dão o tom da estadia. Entre pátios ajardinados, chá da tarde com música ao vivo e espaços dedicados ao bem-estar, a vida londrina encontra um contraponto sereno.
+
+### Old Course Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/old-course-hotel
+- Localização: St Andrews, Reino Unido · Europa
+- Perfil: Montanha e campo · Golfe, costa e bem-estar em St Andrews
+- Contexto: A paisagem de St Andrews une a tradição do golfe ao vento da costa de Fife. O Old Course Hotel observa esse encontro com quartos voltados para o campo em parte da coleção, um spa dedicado à água e a cidade histórica a uma caminhada.
 
 ### Grand Hôtel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-stockholm

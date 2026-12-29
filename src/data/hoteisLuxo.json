@@ -33035,6 +33035,493 @@
    }
   ],
   "notice": "Confirme com nossa equipe as datas de abertura da temporada antes da reserva."
+ },
+
+ {
+  "slug": "rosewood-london",
+  "name": "Rosewood London",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Uma casa londrina entre arte, pátio e sabores britânicos",
+  "intro": "Um pátio recolhido e a escadaria de mármore mudam o ritmo da capital. O Rosewood London traduz a ideia de uma casa inglesa em escala urbana, entre a vida cultural de Holborn, quartos de atmosfera residencial e encontros à mesa.",
+  "lugar": [
+   "Em Holborn, o hotel oferece uma base para explorar a vida cultural de Londres, com a cidade do lado de fora e espaços de descanso no interior.",
+   "A Create Travel pode combinar a estada com visitas culturais e outras regiões britânicas, organizando passeios e traslados conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Arquitetura e atmosfera",
+    "t": [
+     "O pátio, a fachada e a grande escadaria de mármore compõem a identidade do hotel; a Living Gallery acrescenta exposições de arte aos espaços da casa."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Quartos de desenho residencial se somam a suítes e casas assinadas por Tony Chi and Associates, com diferentes configurações para viagens a dois ou em família."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Holborn Dining Room apresenta cozinha britânica; The Pie Room é dedicado às tradicionais tortas, enquanto Mirror Room recebe o chá da tarde e Scarfes Bar reúne coquetéis junto à lareira."
+    ]
+   },
+   {
+    "h": "Bem-estar e experiências",
+    "t": [
+     "Sense, a Rosewood Spa oferece tratamentos personalizados. Experiências gastronômicas e passeios culturais podem ser escolhidos conforme o interesse do viajante."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "rosewood-london-1.webp",
+    "alt": "Fachada e entrada do Rosewood London"
+   },
+   {
+    "file": "rosewood-london-2.webp",
+    "alt": "Escadaria de mármore do Rosewood London"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-cafe-royal",
+  "name": "Hotel Café Royal",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "História londrina no encontro de Regent Street e Soho",
+  "intro": "Regent Street coloca Londres em movimento diante da porta. No Hotel Café Royal, mais de um século e meio de história convive com quartos contemporâneos e espaços de bem-estar: uma base para viver a cidade sem perder o prazer de voltar.",
+  "lugar": [
+   "O hotel fica em Regent Street, onde St. James’s, Mayfair e Soho se encontram, próximo às lojas e aos endereços culturais do centro.",
+   "A Create Travel pode organizar a estada com museus, teatros, caminhadas e traslados, combinando Londres com outros destinos europeus."
+  ],
+  "propriedade": [
+   {
+    "h": "História e localização",
+    "t": [
+     "O Café Royal recebe visitantes há mais de 160 anos; sua trajetória inclui nomes da literatura, da política e da música, em um endereço ligado à vida social de Londres."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A coleção reúne quartos, suítes e configurações familiares, incluindo acomodações com dois ou três dormitórios e as Signature Suites."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Akasha reúne spa, piscina e espaços de cuidado para uma pausa entre os programas pela capital."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "É uma escolha para quem deseja estar próximo de diferentes bairros centrais e valoriza uma propriedade de história marcante com conforto contemporâneo."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-cafe-royal-1.webp",
+    "alt": "Entrada do Hotel Café Royal em Regent Street"
+   },
+   {
+    "file": "hotel-cafe-royal-2.webp",
+    "alt": "Sala de uma acomodação do Hotel Café Royal"
+   }
+  ]
+ },
+ {
+  "slug": "the-marylebone",
+  "name": "The Marylebone",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Arte e vida de bairro em Marylebone Village",
+  "intro": "Londres também se revela nas ruas de bairro, entre cafés, vitrines e encontros sem pressa. The Marylebone acompanha esse lado da cidade com quartos de desenho contemporâneo, suítes abertas às vistas dos telhados e uma mesa que participa da vida local.",
+  "lugar": [
+   "O hotel está em Marylebone Village, entre boutiques e cafés; seu endereço é 47 Welbeck Street.",
+   "A Create Travel pode organizar passeios, reservas culturais e traslados, usando Marylebone como base para uma viagem personalizada por Londres."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações combinam desenho contemporâneo, texturas e arte. As suítes oferecem ambientes de estar mais amplos e vistas sobre os telhados."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A 108 Brasserie abre-se para Marylebone Lane e trabalha com ingredientes sazonais; The Cocktail Bar apresenta uma atmosfera de inspiração art déco."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Uma opção para quem prefere a intimidade de um bairro londrino à agitação de grandes avenidas e gosta de alternar passeios com tempo nos espaços do hotel."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-marylebone-1.webp",
+    "alt": "Quarto do The Marylebone com desenho contemporâneo"
+   },
+   {
+    "file": "the-marylebone-2.webp",
+    "alt": "Acomodação do The Marylebone com cabeceira verde"
+   }
+  ]
+ },
+ {
+  "slug": "the-balmoral",
+  "name": "The Balmoral",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Edimburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "A torre do relógio entre a cidade antiga e a nova",
+  "intro": "A torre do relógio marca o horizonte de Edimburgo, e The Balmoral transforma esse encontro com a cidade em hospedagem. Tons de urze, referências escocesas e salas de chá compõem uma casa onde a capital se apresenta por suas vistas e seus sabores.",
+  "lugar": [
+   "Em 1 Princes Street, o hotel fica no encontro da Old Town com a New Town, com vistas para o Castelo de Edimburgo em parte das acomodações.",
+   "A Create Travel pode combinar a estada com passeios pela capital, paisagens das Highlands e experiências ligadas à cultura escocesa."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "O desenho de Olga Polizzi se inspira na paisagem da Escócia, com azuis, tons de urze e arte escocesa. A coleção inclui suítes, junior suites e configurações familiares."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Number One apresenta cozinha escocesa; Brasserie Prince combina referências francesas com produtos locais. Palm Court recebe o chá da tarde e SCOTCH é dedicado aos whiskies escoceses."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Irene Forte Spa oferece tratamentos e uma atmosfera de tranquilidade no centro de Edimburgo."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para viajantes que desejam uma base urbana emblemática, com gastronomia e história, antes de seguir pelas paisagens escocesas."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "coworth-park",
+  "name": "Coworth Park",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Ascot",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Campos, cavalos e uma casa de campo em Berkshire",
+  "intro": "Os campos abrem espaço para caminhar, respirar e desacelerar. Em Ascot, Coworth Park reúne uma casa de campo, acomodações independentes e a tradição equestre de Berkshire, com cozinha de autor e um spa em sintonia com a paisagem.",
+  "lugar": [
+   "A propriedade fica em Blacknest Road, Ascot, perto de Windsor Great Park, Virginia Water e Sunningdale.",
+   "O hotel informa cerca de 20 minutos de carro desde Heathrow e aproximadamente 45 minutos desde o centro de Londres, sujeitos ao trânsito. A Create Travel organiza os traslados e a combinação com a capital."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos, suítes e cottages",
+    "t": [
+     "As acomodações se distribuem pela Mansion House, pelos Stables e por cottages, com diferentes graus de privacidade e vistas para os bosques ou campos da propriedade."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Woven by Adam Smith apresenta menus de degustação com produtos sazonais. The Barn oferece cozinha britânica em ambiente descontraído, e Drawing Room é dedicado ao chá da tarde e refeições leves."
+    ]
+   },
+   {
+    "h": "Spa e vida ao ar livre",
+    "t": [
+     "A propriedade tem spa com piscina coberta e academia, centro equestre e campos de polo. Caminhadas e passeios a cavalo aproximam a estada da paisagem de Berkshire."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "coworth-park-1.webp",
+    "alt": "Mansion House do Coworth Park em Ascot"
+   },
+   {
+    "file": "coworth-park-2.webp",
+    "alt": "Quarto do Coworth Park em Berkshire"
+   }
+  ],
+  "notice": "O site oficial informa obras leves na Mansion House de janeiro a 15 de março de 2027: bar, Drawing Room e recepção serão temporariamente realocados e o terraço ficará fechado. Confirme as condições para suas datas."
+ },
+ {
+  "slug": "hotel-continental-oslo",
+  "name": "Hotel Continental",
+  "region": "Europa",
+  "country": "Noruega",
+  "city": "Oslo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Arte e elegância no coração cultural de Oslo",
+  "intro": "Uma cidade pode ser conhecida também pelos seus lugares de encontro. No Hotel Continental, a história de Oslo passa pelos interiores, pela arte dos quartos e pelo Theatercaféen, criando uma hospedagem que participa da vida cultural da capital.",
+  "lugar": [
+   "No centro de Oslo, o hotel oferece vistas para o Teatro Nacional em algumas acomodações; outras suítes se voltam para o fiorde ou para o palácio e seu parque.",
+   "A Create Travel pode combinar a estada com passeios culturais pela capital e uma continuação pelos fiordes noruegueses."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As 151 acomodações têm caráter individual, com arte selecionada, tecidos e equilíbrio entre referências clássicas e conforto atual. Há suítes de esquina e opções com varanda."
+    ]
+   },
+   {
+    "h": "História e arte",
+    "t": [
+     "Mais de um século de história integra a identidade do hotel, que mantém a arte e a decoração como parte central da experiência."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O hotel reúne cinco restaurantes e bares. Theatercaféen, um endereço de Oslo desde 1900, e BAR BOMAN são parte dessa vida social."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-continental-oslo-1.webp",
+    "alt": "Fachada do Hotel Continental no centro de Oslo"
+   },
+   {
+    "file": "hotel-continental-oslo-2.webp",
+    "alt": "Quarto do Hotel Continental com arte e espaço de estar"
+   }
+  ],
+  "notice": "O site oficial anuncia fechamento de fim de ano de 23 de dezembro, às 15h, até 4 de janeiro, às 8h. Confirme com nossa equipe o funcionamento nas suas datas."
+ },
+ {
+  "slug": "hotel-ranga",
+  "name": "Hotel Rangá",
+  "region": "Europa",
+  "country": "Islândia",
+  "city": "Sul da Islândia",
+  "types": [
+   "montanha-campo",
+   "natureza-safari"
+  ],
+  "subtitle": "Madeira, rio e céu aberto no sul da Islândia",
+  "intro": "O rio corre ao lado da casa de madeira, e o céu ganha o papel principal quando anoitece. O Hotel Rangá reúne o aconchego de um refúgio de campo e a vastidão do sul da Islândia, entre arte local, cozinha nórdica e dias de exploração.",
+  "lugar": [
+   "A propriedade está às margens do rio Rangá, no sul da Islândia, como base para explorar cachoeiras, geleiras e praias de areia negra.",
+   "A Create Travel pode combinar a estada com Reykjavík e organizar deslocamentos e passeios de acordo com o clima e as condições das estradas."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "Construído em 1999 como refúgio rural, o hotel usa cedro importado do Canadá. As paredes de madeira e as referências islandesas acompanham a atmosfera acolhedora."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A coleção inclui quartos Standard, Deluxe, Deluxe Superior e suítes com temas ligados a continentes. Murais pintados por artistas locais e móveis artesanais aparecem em diferentes acomodações."
+    ]
+   },
+   {
+    "h": "Gastronomia e descanso",
+    "t": [
+     "Rangá Restaurant apresenta cozinha nórdica com ingredientes islandeses sazonais e vista para o rio. Banheiras quentes ao ar livre oferecem uma pausa após os passeios."
+    ]
+   },
+   {
+    "h": "Céu e experiências",
+    "t": [
+     "O hotel tem observatório com telescópios e orientações para explorar o céu. A observação da aurora boreal depende das condições meteorológicas e naturais, sem garantia de avistamento."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-ranga-1.webp",
+    "alt": "Junior Suite do Hotel Rangá com interiores em madeira"
+   },
+   {
+    "file": "hotel-ranga-2.webp",
+    "alt": "Quarto Deluxe do Hotel Rangá com mural artístico"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-borg",
+  "name": "Hotel Borg",
+  "region": "Europa",
+  "country": "Islândia",
+  "city": "Reykjavík",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Art déco e história no centro de Reykjavík",
+  "intro": "A fachada elegante encontra as ruas da capital, e o art déco acompanha a chegada. No Hotel Borg, a história de Reykjavík vive em uma casa de 1930, com quartos confortáveis e um spa para repousar entre descobertas urbanas e paisagens islandesas.",
+  "lugar": [
+   "O hotel fica no centro de Reykjavík, próximo a Austurvöllur, ao Parlamento, ao lago Tjörnin e à igreja Hallgrímskirkja. Cafés, restaurantes e áreas comerciais fazem parte dos arredores.",
+   "A Create Travel pode organizar a estada com passeios pela capital e combinações com outras regiões islandesas."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "Inaugurado em 1930 por iniciativa de Jóhannes Jósefsson, o hotel mantém o art déco como referência de sua identidade."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As 99 acomodações vão de quartos individuais à Tower Suite, com vistas sobre o centro, diferentes configurações e equipamentos para o conforto da estada."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Borg Spa apresenta tratamentos, banheiras quentes, banhos de vapor e áreas de relaxamento, além da academia do hotel."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-borg-1.webp",
+    "alt": "Quarto Superior do Hotel Borg em Reykjavík"
+   },
+   {
+    "file": "hotel-borg-2.webp",
+    "alt": "Suíte do Hotel Borg com espaço de estar"
+   }
+  ]
+ },
+ {
+  "slug": "old-course-hotel",
+  "name": "Old Course Hotel",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "St Andrews",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Golfe, costa e bem-estar em St Andrews",
+  "intro": "A paisagem de St Andrews une a tradição do golfe ao vento da costa de Fife. O Old Course Hotel observa esse encontro com quartos voltados para o campo em parte da coleção, um spa dedicado à água e a cidade histórica a uma caminhada.",
+  "lugar": [
+   "O hotel fica em St Andrews, com vista para o Old Course e a costa de Fife, próximo à praia de West Sands e às ruas históricas da cidade.",
+   "A Create Travel pode combinar a hospedagem com Edimburgo e outros destinos escoceses, organizando traslados e atividades conforme o interesse pelo golfe, pela cultura ou pela natureza."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações combinam conforto clássico com desenho atual, tecidos e ambientes de descanso; muitas oferecem vistas para o Old Course e West Sands."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Kohler Waters Spa oferece hidroterapia, tratamentos e experiências de bem-estar, acompanhado de academia."
+    ]
+   },
+   {
+    "h": "Gastronomia e experiências",
+    "t": [
+     "Restaurantes e bares trabalham com ingredientes locais. O golfe, a praia e os passeios pelas ruas de St Andrews permitem alternar atividade e descanso."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "old-course-hotel-1.webp",
+    "alt": "Old Course Hotel ao entardecer em St Andrews"
+   },
+   {
+    "file": "old-course-hotel-2.webp",
+    "alt": "Piscina coberta do Kohler Waters Spa no Old Course Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "taj-51-buckingham-gate",
+  "name": "Taj 51 Buckingham Gate Suites & Residences, London",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Herança inglesa e hospitalidade indiana perto do palácio",
+  "intro": "A herança de antigas residências se encontra com a hospitalidade indiana em Buckingham Gate. As suítes do Taj permitem viver Londres em ritmo residencial, entre uma cozinha própria, o chá da tarde e sabores que atravessam continentes.",
+  "lugar": [
+   "O endereço é 51 Buckingham Gate, próximo ao Palácio de Buckingham e a St. James’s Park, com acesso aos programas culturais da capital.",
+   "O hotel estima cerca de 45 minutos de carro desde Heathrow, dependendo do trânsito. A Create Travel organiza traslados e passeios e ajuda a escolher a configuração da suíte."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e residências",
+    "t": [
+     "O hotel apresenta 86 suítes com cozinha ou kitchenette, além de configurações interligadas sujeitas à disponibilidade, para viagens a dois ou em família."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Quilon destaca a cozinha do sudoeste costeiro da Índia; Kona apresenta chás da tarde temáticos, e a coleção gastronômica inclui outras referências internacionais."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "J Wellness Circle Spa combina terapias indianas tradicionais com abordagens contemporâneas de bem-estar, incluindo experiências de yoga e meditação."
+    ]
+   },
+   {
+    "h": "História e perfil",
+    "t": [
+     "A propriedade ocupa antigas residências associadas aos cortesãos do palácio. É uma escolha para quem valoriza espaço residencial e a combinação de tradições inglesas e indianas."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "taj-51-buckingham-gate-1.webp",
+    "alt": "Entrada do Taj 51 Buckingham Gate Suites & Residences, London"
+   }
+  ]
  }
 
 ]

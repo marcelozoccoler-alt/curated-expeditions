@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 555 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(555);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(555);
+  it("tem 565 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(565);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(565);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 262, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 272, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -316,6 +316,18 @@ describe("Portfólio de hotéis de luxo", () => {
       expect(matches[0].photos, slug).toHaveLength(2);
       for (const photo of matches[0].photos) expect(hotelPhotoUrl(photo.file), photo.file).toBeTruthy();
     }
+  });
+  it("inclui o lote europeu 23 uma única vez com os nomes vigentes e fotos disponíveis", () => {
+    const lote = [["rosewood-london", "Rosewood London", "Reino Unido", 2], ["hotel-cafe-royal", "Hotel Café Royal", "Reino Unido", 2], ["the-marylebone", "The Marylebone", "Reino Unido", 2], ["the-balmoral", "The Balmoral", "Reino Unido", 0], ["coworth-park", "Coworth Park", "Reino Unido", 2], ["hotel-continental-oslo", "Hotel Continental", "Noruega", 2], ["hotel-ranga", "Hotel Rangá", "Islândia", 2], ["hotel-borg", "Hotel Borg", "Islândia", 2], ["old-course-hotel", "Old Course Hotel", "Reino Unido", 2], ["taj-51-buckingham-gate", "Taj 51 Buckingham Gate Suites & Residences, London", "Reino Unido", 1]] as const;
+    for (const [slug, name, country, photos] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, "Europa"]);
+      expect(matches[0].photos, slug).toHaveLength(photos);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    }
+    expect(hotels.find(h => h.slug === "coworth-park")!.notice).toContain("15 de março de 2027");
+    expect(hotels.find(h => h.slug === "hotel-continental-oslo")!.notice).toContain("4 de janeiro");
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);

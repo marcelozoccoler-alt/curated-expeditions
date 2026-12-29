@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 29/12: etapa 23 Europa — dez hotéis, nomes vigentes conferidos, sem duplicatas, 17 fotos oficiais. Catálogo 555→565; Europa 262→272. Reino Unido, Noruega e Islândia. Balmoral sem foto (download oficial bloqueado); Taj com uma foto de entrada (quartos aguardam foto aprovada). Coworth Park com aviso de obras até 15/03/2027 e Hotel Continental com fechamento de fim de ano. Dez fichas, fotos, filtros e celular conferidos sem erros; 377 testes aprovados; sitemap e catálogo para IAs atualizados. Fontes em europa-etapa-23-fontes-conferencia.json. Adiados Four Seasons Hampshire (fotos bloqueadas) e London EDITION (consulta oficial falhou). Sem publicar nem comprar créditos.
+
 - [x] 29/12: etapa 22 Europa — 30 propriedades, 60 fotos oficiais, nomes vigentes conferidos nos sites oficiais. Catálogo 525→555; Europa 232→262. Países: Itália, França, Espanha, Portugal, Suíça, Grécia, Alemanha e Turquia. Amanruya incluído com aviso de fechamento temporário sem data de reabertura. Adiadas: Terre Blanche e Farol Hotel (fotos oficiais de baixa resolução); Château de Bagnols (site oficial o apresenta como espaço exclusivo para eventos). Fontes em europa-etapa-22-fontes-conferencia.json. Sem publicar nem comprar créditos.
 
 - [x] 29/12: etapa 21 Europa — 20 propriedades, 40 fotos oficiais, nomes vigentes. Catálogo 505→525; Europa 212→232. Adiadas: Bad Ragaz, Borgo Pignano, Vier Jahreszeiten (fotos ou textos insuficientes). Fontes em europa-etapa-21-fontes-conferencia.json. Sem publicar nem comprar créditos.
