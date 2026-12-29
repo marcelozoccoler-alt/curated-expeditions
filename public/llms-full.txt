@@ -2148,7 +2148,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Um palácio de 1934 na Avenida Alvear, com jardim secreto no coração da Recoleta
 - Contexto: Atrás da fachada neoclássica da Avenida Alvear, Buenos Aires baixa a voz. O Palacio Duhau guarda a memória dos anos dourados da cidade em salões de boiserie, lustres de cristal e lareiras originais, e desce em terraços até um jardim de árvores antigas, onde o som da cascata substitui o do trânsito. Do outro lado do verde, um edifício contemporâneo completa o diálogo entre aristocracia portenha e…
 
-### Susana Balbo Winemaker's House & Spa Suites
+### SB Winemaker's House & Spa Suites
 - URL: https://createtravel.tur.br/hoteis-de-luxo/susana-balbo-winemaker-s-house-and-spa-suites
 - Localização: Chacras de Coria, Luján de Cuyo, Argentina · América do Sul
 - Perfil: Montanha e campo, Natureza e safári · A intimidade de uma residência entre vinho, fogo e bem-estar
@@ -2351,7 +2351,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · A memória de Manhattan entre cristais e rituais
 - Contexto: No encontro da Quinta Avenida com a 55th Street, o The St. Regis New York preserva uma ideia de hospitalidade em que o detalhe tem peso de tradição. Fundado por John Jacob Astor IV em 1904, reúne arquitetura Beaux-Arts, interiores ornamentados e acomodações renovadas. O serviço de mordomo e os rituais à mesa aproximam sua herança nova-iorquina de uma forma contemporânea de receber.
 
-### Four Seasons Resort Orlando At Walt Disney World Resort
+### Four Seasons Resort Orlando at Walt Disney World® Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-orlando
 - Localização: Orlando, Estados Unidos · América do Norte e Central
 - Perfil: Cidade · Entre lagos e fogos, um outro ritmo para os dias de Disney
@@ -2394,11 +2394,11 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Reflexos azuis e rituais urbanos sobre o Paseo de la Reforma
 - Contexto: Na paisagem vertical da Cidade do México, o The St. Regis Mexico City combina a presença de sua fachada espelhada em azul com interiores marcados por arte e design. O Paseo de la Reforma é o fio condutor da estadia: aparece nas vistas, orienta os passeios e dá contexto a uma rotina que alterna gastronomia, cuidados no spa e rituais à mesa.
 
-### Four Seasons Resort Cabo San Lucas at Cabo Del Sol
+### Four Seasons Resort Cabo Del Sol
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-cabo-san-lucas
 - Localização: Los Cabos, México · América do Norte e Central
 - Perfil: Praia · Uma hacienda entre o azul de Cortez e os contornos do deserto
-- Contexto: No Four Seasons Resort Cabo San Lucas at Cabo Del Sol, o encontro entre mar e deserto ganha a escala de uma vila. A arquitetura de inspiração mexicana, os jardins e as varandas voltadas para a água desenham um cotidiano aberto à paisagem. Entre banhos de mar, arte local e mesas de diferentes repertórios, a identidade de Baja permanece como fio condutor.
+- Contexto: No Four Seasons Resort Cabo Del Sol, o encontro entre mar e deserto ganha a escala de uma vila. A arquitetura de inspiração mexicana, os jardins e as varandas voltadas para a água desenham um cotidiano aberto à paisagem. Entre banhos de mar, arte local e mesas de diferentes repertórios, a identidade de Baja permanece como fio condutor.
 
 ### Las Ventanas Al Paraiso, A Rosewood Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/las-ventanas-al-paraiso
@@ -2540,7 +2540,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre o barroco e o jazz, uma nova cadência para a velha Munique
 - Contexto: No Rosewood Munich, a memória bávara não fica confinada à arquitetura: atravessa a mesa, a arte e o modo de habitar o centro histórico. Instalado em dois edifícios restaurados, o hotel aproxima a solenidade de um antigo banco e de uma residência aristocrática da intimidade dos pátios, do chá à tarde e do jazz que acompanha as noites na Bar Montez.
 
-### The Charles, A Rocco Forte Hotel
+### The Charles Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-charles
 - Localização: Munique, Alemanha · Europa
 - Perfil: Cidade · Entre copas verdes e os telhados de Munique
@@ -2564,11 +2564,11 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre cristais e telhados, Viena encontra seu tempo presente
 - Contexto: Na Petersplatz, o Rosewood Vienna aproxima duas expressões da capital austríaca: a solenidade de suas fachadas históricas e a inventividade de sua cultura contemporânea. Dentro de um edifício do século 19, arte local, tecidos e cristais dão textura à estadia. Nos andares superiores, a cozinha austríaca e os coquetéis encontram uma cidade que também se revela pelo alto.
 
-### Hotel Amigo, A Rocco Forte Hotel
+### Hotel Amigo
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-amigo
 - Localização: Bruxelas, Bélgica · Europa
 - Perfil: Cidade, Histórico · Tijolos, telas e o imaginário belga junto à Grand-Place
-- Contexto: No Hotel Amigo, A Rocco Forte Hotel, Bruxelas se revela tanto pelas janelas quanto pela arte que acompanha a estadia. A fachada de tijolos vermelhos guarda interiores de Olga Polizzi, onde a tradição flamenga encontra uma linguagem contemporânea. Entre referências a Magritte, ao universo de Hergé e à moda belga, o endereço aproxima patrimônio e vida urbana sem transformar a história em cenário…
+- Contexto: No Hotel Amigo, Bruxelas se revela tanto pelas janelas quanto pela arte que acompanha a estadia. A fachada de tijolos vermelhos guarda interiores de Olga Polizzi, onde a tradição flamenga encontra uma linguagem contemporânea. Entre referências a Magritte, ao universo de Hergé e à moda belga, o endereço aproxima patrimônio e vida urbana sem transformar a história em cenário imóvel.
 
 ### Villa Dubrovnik
 - URL: https://createtravel.tur.br/hoteis-de-luxo/villa-dubrovnik
@@ -2764,11 +2764,11 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Histórico · Entre vinhedos e pedras antigas, o tempo encontra a Provença
 - Contexto: No Coquillade Provence, a vida de vilarejo dá o tom à hospitalidade, entre construções de pedra, vinhedos e oliveiras. O antigo povoado do século XI preserva sua presença na paisagem, agora acompanhado por quartos de desenho contemporâneo, gastronomia sazonal e um spa. É um refúgio para alternar descobertas pelo Luberon com momentos de quietude, sem perder o vínculo com a terra.
 
-### Airelles Gordes, La Bastide
+### La Bastide de Gordes
 - URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-gordes
 - Localização: Gordes, França · Europa
 - Perfil: Histórico, Montanha e campo · Entre jardins suspensos e a luz do Luberon
-- Contexto: Em Gordes, o Airelles Gordes, La Bastide aproxima a intimidade de uma residência provençal da elegância de um palácio. O edifício do século XVI acolhe interiores de inspiração setecentista, enquanto terraços e jardins suspensos se abrem para o Luberon. Entre antiguidades, sabores mediterrâneos e rituais de bem-estar, a paisagem acompanha o ritmo da estadia.
+- Contexto: Em Gordes, o La Bastide de Gordes aproxima a intimidade de uma residência provençal da elegância de um palácio. O edifício do século XVI acolhe interiores de inspiração setecentista, enquanto terraços e jardins suspensos se abrem para o Luberon. Entre antiguidades, sabores mediterrâneos e rituais de bem-estar, a paisagem acompanha o ritmo da estadia.
 - Informação importante: Reabertura em 22 de abril de 2027.
 
 ### Villa La Coste
@@ -2783,11 +2783,11 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Histórico · Entre rochas e oliveiras, a Provença encontra sua mesa
 - Contexto: No Baumanière les Baux-de-Provence, a paisagem mineral dos Alpilles divide a atenção com uma longa história à mesa. Espalhado por jardins, o hotel combina arquitetura provençal, interiores de caráter individual e uma hospitalidade conduzida pela família Charial. É um endereço em que a cozinha ocupa o centro da experiência, sem tirar espaço do silêncio, da água e da presença das oliveiras.
 
-### Four Seasons Hotel Megève
+### Four Seasons Resort Megève
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-megeve
 - Localização: Megève, França · Europa
 - Perfil: Montanha e campo · Entre o desenho dos Alpes e o aconchego contemporâneo
-- Contexto: Nas encostas do Mont d’Arbois, o Four Seasons Hotel Megève aproxima a tradição alpina de uma linguagem contemporânea, em sintonia com o legado da família Edmond de Rothschild. Seus 55 quartos e suítes compõem um refúgio voltado à montanha e às mudanças das estações. Entre o acesso direto às pistas, a gastronomia e os espaços de bem-estar, a estadia encontra seu ritmo no equilíbrio entre…
+- Contexto: Nas encostas do Mont d’Arbois, o Four Seasons Resort Megève aproxima a tradição alpina de uma linguagem contemporânea, em sintonia com o legado da família Edmond de Rothschild. Seus 55 quartos e suítes compõem um refúgio voltado à montanha e às mudanças das estações. Entre o acesso direto às pistas, a gastronomia e os espaços de bem-estar, a estadia encontra seu ritmo no equilíbrio entre…
 
 ### Bvlgari Hotel Paris
 - URL: https://createtravel.tur.br/hoteis-de-luxo/bulgari-paris
@@ -2894,18 +2894,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Histórico · Entre pinheiros e o azul, um século de elegância sobre o Mediterrâneo
 - Contexto: No Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel, a Riviera Francesa se revela entre a fachada branca, a luz que atravessa os quartos e o Mediterrâneo ao fundo. Há mais de um século, o endereço cultiva uma relação íntima com essa paisagem. Jardins, terraços e uma piscina de água do mar dão ao cotidiano uma cadência voltada à contemplação.
 
-### Airelles Saint-Tropez, Château de la Messardière
-- URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-saint-tropez-chateau-de-la-messardiere
-- Localização: Saint-Tropez, França · Europa
-- Perfil: Histórico, Praia · Um castelo entre os pinheiros e a luz de Pampelonne
-- Contexto: No alto das colinas de Saint-Tropez, o Château de La Messardière aproxima a memória aristocrática da Riviera de uma hospitalidade contemporânea e serena. O palácio do século 19 se abre para jardins extensos e para o azul distante de Pampelonne. Entre terraços, mesas de diferentes sotaques e espaços dedicados ao bem-estar, a paisagem conduz o ritmo da estadia.
-- Informação importante: Reabertura em 28 de abril de 2027.
-
 ### Arev St. Tropez
 - URL: https://createtravel.tur.br/hoteis-de-luxo/arev-st-tropez
 - Localização: Saint-Tropez, França · Europa
 - Perfil: Cidade · Entre jardins e encontros, o compasso elegante da Riviera
 - Contexto: O Arev St. Tropez combina a intimidade de uma residência com o gosto de Saint-Tropez pela celebração. Jardins floridos, terraços ao sol e interiores desenhados por Luis Bustamante compõem um cenário de elegância descontraída. Entre a pausa no spa e os encontros à mesa, a proposta aproxima o glamour de outros tempos de uma hospitalidade calorosa, feita para reunir pessoas.
+
+### Château de La Messardière
+- URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-saint-tropez-chateau-de-la-messardiere
+- Localização: Saint-Tropez, França · Europa
+- Perfil: Histórico, Praia · Um castelo entre os pinheiros e a luz de Pampelonne
+- Contexto: No alto das colinas de Saint-Tropez, o Château de La Messardière aproxima a memória aristocrática da Riviera de uma hospitalidade contemporânea e serena. O palácio do século 19, hoje da coleção Airelles, se abre para jardins extensos e para o azul distante de Pampelonne. Entre terraços, mesas de diferentes sotaques e espaços dedicados ao bem-estar, a paisagem conduz o ritmo da estadia.
+- Informação importante: Reabertura em 28 de abril de 2027.
 
 ### Cheval Blanc St-Tropez
 - URL: https://createtravel.tur.br/hoteis-de-luxo/cheval-blanc-st-tropez
@@ -2927,17 +2927,17 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: No alto de uma colina em Vence, o Château Saint-Martin & Spa aproxima a herança de um castelo da leveza mediterrânea. Jardins, oliveiras centenárias e vistas para a Riviera dão o tom de um refúgio ligado à paisagem. A gastronomia, a arte e os cuidados do spa compõem uma estadia em que a elegância francesa se expressa sem afastar a natureza.
 - Informação importante: A temporada de 2026 encerrou-se em 11 de outubro; as datas da próxima temporada devem ser confirmadas com nossa equipe.
 
-### Airelles Château de Versailles, Le Grand Contrôle
+### Airelles Le Grand Contrôle, Château de Versailles
 - URL: https://createtravel.tur.br/hoteis-de-luxo/airelles-chateau-de-versailles
 - Localização: Versailles, França · Europa
 - Perfil: Histórico · Entre jardins e dourados, a intimidade de Versalhes
-- Contexto: No Airelles Château de Versailles, Le Grand Contrôle, a história francesa ganha escala doméstica: tecidos, móveis de época e luzes que evocam velas aproximam o universo da corte. Único hotel dentro dos domínios do palácio, a residência reúne vistas dos jardins, cozinha de Alain Ducasse e acesso ao castelo fora do horário de visitação. A monumentalidade de Versalhes encontra aqui uma dimensão…
+- Contexto: No Airelles Le Grand Contrôle, Château de Versailles, a história francesa ganha escala doméstica: tecidos, móveis de época e luzes que evocam velas aproximam o universo da corte. Único hotel dentro dos domínios do palácio, a residência reúne vistas dos jardins, cozinha de Alain Ducasse e acesso ao castelo fora do horário de visitação. A monumentalidade de Versalhes encontra aqui uma dimensão…
 
-### Four Seasons Hotel Astir Palace
+### Four Seasons Astir Palace Hotel Athens
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-astir-palace
 - Localização: Atenas, Grécia · Europa
 - Perfil: Praia · Entre pinheiros e o Egeu, a memória luminosa da Riviera Ateniense
-- Contexto: No Four Seasons Hotel Astir Palace, Atenas encontra outro ritmo: o das praias, dos terraços abertos ao azul e da luz que atravessa amplas janelas. Cercado por pinheiros, o hotel combina a herança dos bangalôs dos anos 1960 com diferentes maneiras de habitar a Riviera Ateniense. A cidade antiga permanece próxima, mas o mar conduz a experiência.
+- Contexto: No Four Seasons Astir Palace Hotel Athens, Atenas encontra outro ritmo: o das praias, dos terraços abertos ao azul e da luz que atravessa amplas janelas. Cercado por pinheiros, o hotel combina a herança dos bangalôs dos anos 1960 com diferentes maneiras de habitar a Riviera Ateniense. A cidade antiga permanece próxima, mas o mar conduz a experiência.
 - Informação importante: As três praias privativas e o passeio à beira-mar funcionam sazonalmente, de abril a outubro. As duas piscinas externas operam de março a outubro.
 
 ### Hotel Grande Bretagne, a Luxury Collection Hotel, Athens
@@ -3084,7 +3084,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: No Four Seasons Hotel Firenze, a arte não termina quando se deixam os museus: ela acompanha o descanso em tetos pintados, afrescos e interiores históricos. Entre palácios e o maior jardim particular da cidade, a experiência alterna a densidade cultural de Florença com o tempo mais lento das fontes, das árvores antigas e da mesa italiana.
 - Informação importante: O restaurante Onde consta como temporariamente fechado pelo hotel. A piscina privativa da Suíte Garden tem funcionamento sazonal.
 
-### Hotel Savoy, A Rocco Forte Hotel
+### Hotel Savoy
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-savoy
 - Localização: Florença, Itália · Europa
 - Perfil: Cidade · Entre a vida da praça e a intimidade da arte florentina
@@ -3151,7 +3151,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Um palácio milanês para habitar a cidade em outro ritmo
 - Contexto: Na Rocco Forte House, Milan, a intimidade de uma residência encontra os cuidados de uma hospedagem de luxo. São 11 apartamentos em um palácio do século XIX, restaurado para preservar sua expressão milanesa. Entre ambientes amplos, cozinhas equipadas e um pátio com plantas, a vida ganha uma escala doméstica, enquanto o concierge cuida dos detalhes que aproximam o viajante da cidade.
 
-### The Carlton Milan, A Rocco Forte Hotel
+### The Carlton Milan
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-carlton-milan-a-rocco-forte-hotel
 - Localização: Milão, Itália · Europa
 - Perfil: Cidade · A elegância milanesa em chave íntima
@@ -3188,7 +3188,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Histórico · Entre pedras medievais e colinas que guardam o tempo
 - Contexto: Em Montalcino, Castiglion del Bosco reúne a intimidade de uma casa toscana à escala de uma antiga propriedade rural. O borgo medieval é seu centro afetivo, cercado por vinhedos, bosques e colinas. Restaurado pela família Ferragamo, o conjunto aproxima arquitetura histórica, hospitalidade contemporânea e uma cultura do vinho que atravessa gerações.
 
-### Villa Igiea, A Rocco Forte Hotel
+### Villa Igiea
 - URL: https://createtravel.tur.br/hoteis-de-luxo/villa-igiea
 - Localização: Palermo, Itália · Europa
 - Perfil: Cidade, Histórico, Ilha · A memória da Belle Époque entre jardins e o mar siciliano
@@ -3231,13 +3231,13 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Um olhar sereno sobre os telhados de Roma
 - Contexto: No alto da Escadaria da Piazza di Spagna, o Hassler Roma aproxima a vida da cidade de uma atmosfera de elegância reservada. Terraços panorâmicos e interiores de inspiração clássica dão o tom de uma hospedagem voltada tanto à contemplação quanto à descoberta. Entre quartos desenhados individualmente e mesas que se abrem para o horizonte romano, o endereço faz da paisagem parte de seu cotidiano.
 
-### Hotel De La Ville, A Rocco Forte Hotel
+### Hotel de la Ville
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-de-la-ville
 - Localização: Roma, Itália · Europa
 - Perfil: Cidade, Histórico · Entre o céu de Roma e a intimidade de um palácio
 - Contexto: No alto da Escadaria da Praça de Espanha, o Hotel de la Ville reúne a memória de um palácio do século XVIII e uma expressão contemporânea do estilo romano. Tecidos generosos, objetos de arte e terraços abertos à cidade compõem sua atmosfera. Entre o pátio interno, os encontros no rooftop e o recolhimento do spa, a vida de Roma ganha diferentes ritmos.
 
-### Hotel de Russie, a Rocco Forte Hotel
+### Hotel de Russie
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-de-russie
 - Localização: Roma, Itália · Europa
 - Perfil: Cidade, Histórico · Um jardim secreto aos pés do Pincio, entre a Piazza del Popolo e a Spagna
@@ -3267,11 +3267,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre cúpulas romanas e o tempo sereno das águas
 - Contexto: No Six Senses Rome, a história de um palácio encontra uma maneira contemporânea de cuidar do corpo e habitar a cidade. Os ambientes aproximam materiais tradicionais, arte e luz natural, enquanto os banhos romanos dão outro ritmo à permanência. Entre descobertas culturais e uma mesa de inspiração mediterrânea, Roma se revela tanto nas ruas quanto nos espaços de pausa.
 
-### The First Roma Arte
+### The First Arte, Rome by The Pavilions
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-first-roma-arte
 - Localização: Roma, Itália · Europa
 - Perfil: Cidade, Histórico · Arte contemporânea entre a memória e os terraços de Roma
-- Contexto: Em um palácio aristocrático do século XIX, o The First Roma Arte aproxima a memória romana da criação contemporânea italiana. Com 26 quartos e suítes, o hotel preserva uma escala intimista em pleno centro da cidade. Obras de arte, interiores de linhas atuais e uma gastronomia voltada ao Mediterrâneo compõem uma estadia que alterna recolhimento e descobertas urbanas.
+- Contexto: Em um palácio aristocrático do século XIX, o The First Arte, Rome by The Pavilions aproxima a memória romana da criação contemporânea italiana. Com 26 quartos e suítes, o hotel preserva uma escala intimista em pleno centro da cidade. Obras de arte, interiores de linhas atuais e uma gastronomia voltada ao Mediterrâneo compõem uma estadia que alterna recolhimento e descobertas urbanas.
+
+### Cheval Blanc Pitrizza
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-pitrizza
+- Localização: Sardenha, Itália · Europa
+- Perfil: Praia, Ilha · Entre pinheiros e o azul, a delicadeza do viver sardo
+- Contexto: Na Costa Esmeralda, o Cheval Blanc Pitrizza encontra seu ritmo entre jardins, pinheiros e o Mediterrâneo. A identidade sarda aparece nos materiais, nos bordados e na relação próxima com a paisagem, enquanto o acolhimento carrega a assinatura Cheval Blanc. Entre a praia, a mesa italiana e os passeios pelo mar, a estadia combina recolhimento e descoberta, com Porto Cervo a poucos quilômetros.
+- Informação importante: Anteriormente chamado Hotel Pitrizza. O site oficial já apresenta o hotel como Cheval Blanc Pitrizza.
 
 ### Hotel Cala Di Volpe, A Luxury Collection Hotel, Costa Smeralda
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-cala-di-volpe
@@ -3280,13 +3287,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Na Costa Smeralda, o Hotel Cala di Volpe faz da arquitetura uma extensão da paisagem. Concebido por Jacques Couëlle, seu conjunto lembra uma pequena aldeia à beira da baía, onde paredes brancas e trabalho artesanal encontram os tons do Mediterrâneo. É um endereço em que a memória dos anos 1960 convive com quartos redesenhados e uma mesa de repertório cosmopolita.
 - Informação importante: A piscina olímpica de água salgada tem funcionamento sazonal. A fachada original do hotel foi restaurada.
 
-### Hotel Pitrizza
-- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-pitrizza
-- Localização: Sardenha, Itália · Europa
-- Perfil: Praia, Ilha · Entre pinheiros e o azul, a delicadeza do viver sardo
-- Contexto: Na Costa Esmeralda, o Hotel Pitrizza encontra seu ritmo entre jardins, pinheiros e o Mediterrâneo. A identidade sarda aparece nos materiais, nos bordados e na relação próxima com a paisagem, enquanto o acolhimento carrega a assinatura Cheval Blanc. Entre a praia, a mesa italiana e os passeios pelo mar, a estadia combina recolhimento e descoberta, com Porto Cervo a poucos quilômetros.
-
-### Romazzino, A Belmond Hotel, Costa Smeralda
+### Romazzino, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/romazzino
 - Localização: Sardenha, Itália · Europa
 - Perfil: Praia, Ilha · Entre jardins em flor e o horizonte esmeralda da Sardenha
@@ -3298,17 +3299,17 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Montanha e campo · Entre a pedra e o Adriático, uma aldeia em diálogo com a Puglia
 - Contexto: Em Savelletri di Fasano, o Borgo Egnazia traduz a paisagem da Puglia em uma composição de pedra, vielas e espaços de encontro. Inspirado nas aldeias locais, reúne a intimidade de uma praça, a cozinha vinculada ao território e uma abordagem de bem-estar que também se expressa pela arte. Entre oliveiras e mar, a experiência encontra seu fio condutor nos costumes da região.
 
-### Masseria Torre Maizza, A Rocco Forte Hotel
+### Masseria Torre Maizza
 - URL: https://createtravel.tur.br/hoteis-de-luxo/masseria-torre-maizza
 - Localização: Savelletri Di Fasano, Itália · Europa
 - Perfil: Histórico, Montanha e campo, Praia · Entre olivais antigos e o azul do Adriático
 - Contexto: Na Puglia, a Masseria Torre Maizza aproxima a quietude do campo da presença luminosa do Adriático. A antiga fazenda fortificada do século XVI conserva sua identidade rural em espaços que acolhem o desenho contemporâneo. Entre jardins, olivais e abóbadas, a hospitalidade encontra uma expressão discreta, com tempo para a mesa italiana, o mar e os cuidados do spa.
 
-### Verdura Resort, A Rocco Forte Hotel
+### Verdura Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/verdura-resort
 - Localização: Sciacca, Itália · Europa
 - Perfil: Praia, Ilha · Entre olivais e o horizonte do Mediterrâneo
-- Contexto: No Verdura Resort, A Rocco Forte Hotel, a Sicília se revela no encontro entre o campo e o Mediterrâneo. Quartos voltados para o mar, jardins e campos de golfe compõem uma paisagem de horizontes abertos. À mesa, os ingredientes da ilha conduzem uma hospitalidade que alterna o convívio italiano e o recolhimento à beira-mar.
+- Contexto: No Verdura Resort, a Sicília se revela no encontro entre o campo e o Mediterrâneo. Quartos voltados para o mar, jardins e campos de golfe compõem uma paisagem de horizontes abertos. À mesa, os ingredientes da ilha conduzem uma hospitalidade que alterna o convívio italiano e o recolhimento à beira-mar.
 
 ### Borgo San Felice Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/borgo-san-felice
@@ -3334,12 +3335,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Histórico, Ilha · Uma casa siciliana entre jardins e o azul de Mazzarò
 - Contexto: Na Baía de Mazzarò, o Villa Sant’Andrea preserva o espírito de uma residência siciliana à beira-mar. Os jardins subtropicais e a presença constante da água compõem uma atmosfera de intimidade, cultivada desde que a casa passou a receber hóspedes nos anos 1950. Entre a praia, a mesa e os passeios pela costa, o tempo encontra um ritmo mais sereno.
 
-### Il Sereno Lago di Como
+### Jumeirah Lake Como
 - URL: https://createtravel.tur.br/hoteis-de-luxo/il-sereno
 - Localização: Torno, Itália · Europa
 - Perfil: Montanha e campo · Entre montanhas e água, um outro ritmo italiano
-- Contexto: Às margens do Lago de Como, em Torno, o Il Sereno traduz o prazer italiano de desacelerar em uma linguagem contemporânea. O desenho de Patricia Urquiola aproxima interiores luminosos da água e das montanhas, deixando a paisagem conduzir o olhar. Entre passeios de barco, sabores sazonais e rituais de bem-estar, a estadia encontra seu compasso na quietude do lago.
-- Informação importante: O Il Sereno Lago di Como passa a se chamar Jumeirah Lake Como, com reabertura anunciada para a primavera europeia de 2027.
+- Contexto: Às margens do Lago de Como, em Torno, o Jumeirah Lake Como traduz o prazer italiano de desacelerar em uma linguagem contemporânea. O desenho de Patricia Urquiola aproxima interiores luminosos da água e das montanhas, deixando a paisagem conduzir o olhar. Entre passeios de barco, sabores sazonais e rituais de bem-estar, a estadia encontra seu compasso na quietude do lago.
+- Informação importante: Anteriormente chamado Il Sereno Lago di Como. A reabertura como Jumeirah Lake Como foi anunciada para a primavera europeia de 2027.
 
 ### Grand Hotel Tremezzo
 - URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-tremezzo
@@ -3463,7 +3464,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Arte e intimidade diante do verde de Hyde Park
 - Contexto: No 45 Park Lane, a escala de um hotel de 45 acomodações encontra o caráter de uma residência londrina. O desenho de Thierry Despont aproxima linhas Art Déco, espaços generosos e uma presença marcante da arte contemporânea. Diante de Hyde Park, a vida de Mayfair ganha um contraponto tranquilo, entre a gastronomia de personalidade e o recolhimento do spa.
 
-### Brown's, A Rocco Forte Hotel
+### Brown's Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/browns
 - Localização: Londres, Reino Unido · Europa
 - Perfil: Cidade, Histórico · Memória inglesa e espírito cosmopolita no coração de Mayfair
@@ -3754,7 +3755,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Jardins, suítes e ritmo de residência em Sandton
 - Contexto: O trânsito fica do outro lado das árvores. Em Fairlawns, a chegada a Joanesburgo se faz em voz baixa, com jardins desenhados, um chá e a sensação de que a viagem pode começar amanhã.
 
-### Four Seasons Hotel the Westcliff, Johannesburg
+### Four Seasons Hotel The Westcliff, Johannesburg
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-the-westcliff-johannesburg
 - Localização: Joanesburgo, África do Sul · África e Ilhas
 - Perfil: Cidade · Uma vila entre colinas e copas, sob a luz de Johanesburgo
@@ -4669,7 +4670,7 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Um palácio otomano entre a luz do Bósforo e a memória de Istambul
 - Contexto: À margem do Bósforo, o Four Seasons Hotel Istanbul at the Bosphorus faz da água uma presença constante, sem perder o vínculo com a cidade. Instalado em um palácio otomano do século XIX, combina a expressão histórica da fachada com interiores contemporâneos de inspiração turca. Entre jardins, piscinas e janelas abertas à paisagem, a estadia alterna a escala urbana de Istambul e a intimidade de um…
 
-### Mandarin Oriental Bosphurus, Istanbul
+### Mandarin Oriental Bosphorus, Istanbul
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-bosphurus-istanbul
 - Localização: Istambul, Turquia · Norte da África e Oriente Médio
 - Perfil: Cidade · Entre jardins e correntes, um olhar contemporâneo sobre o Bósforo
@@ -4724,11 +4725,11 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Entre a memória Art Déco e o horizonte de Pudong
 - Contexto: No The Peninsula Shanghai, a cidade se revela em duas escalas: nos detalhes de inspiração Art Déco e na amplitude do horizonte sobre o Huangpu. Inaugurado em 2009 no Bund, o hotel combina referências históricas com conforto contemporâneo. Entre quartos de proporções generosas, cozinha cantonesa e uma piscina aquecida, a experiência alterna a intensidade visual de Shanghai com pausas mais…
 
-### Four Seasons Seoul
+### Four Seasons Hotel Seoul
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-seoul
 - Localização: Seul, Coreia do Sul · Ásia
 - Perfil: Cidade · Entre palácios e vidro, um olhar contemporâneo sobre Seul
-- Contexto: No Four Seasons Seoul, a capital sul-coreana se revela pelo encontro entre memória e movimento. Janelas do chão ao teto enquadram a paisagem urbana, enquanto referências tradicionais coreanas atravessam interiores contemporâneos. Perto de Gyeongbokgung, o hotel articula uma estadia de contrastes: passeios entre marcos históricos, cozinha cantonesa, coquetelaria e pausas em um spa iluminado pela…
+- Contexto: No Four Seasons Hotel Seoul, a capital sul-coreana se revela pelo encontro entre memória e movimento. Janelas do chão ao teto enquadram a paisagem urbana, enquanto referências tradicionais coreanas atravessam interiores contemporâneos. Perto de Gyeongbokgung, o hotel articula uma estadia de contrastes: passeios entre marcos históricos, cozinha cantonesa, coquetelaria e pausas em um spa iluminado…
 - Informação importante: O lounge ao ar livre The Garden Terrace tem funcionamento sazonal.
 
 ### Amanpulo

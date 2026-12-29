@@ -242,11 +242,14 @@ describe("Portfólio de hotéis de luxo", () => {
     expect(matches[0].photos.map(p => p.file)).toEqual(["singita-castleton-2.webp", "singita-castleton-3.webp"]);
     expect(hotels.filter(h => h.slug.startsWith("singita-castleton"))).toHaveLength(1);
   });
-  it("preserva a localização oficial e informa a mudança de nome do Il Sereno", () => {
+  it("preserva a localização oficial e usa o nome vigente dos hotéis que mudaram", () => {
     const address = hotels.find(h => h.slug === "address-downtown")!;
     expect([address.city, address.country, address.region]).toEqual(["Dubai", "Emirados Árabes Unidos", "Norte da África e Oriente Médio"]);
     const sereno = hotels.find(h => h.slug === "il-sereno")!;
-    expect(sereno.notice).toContain("Jumeirah Lake Como");
+    expect(sereno.name).toBe("Jumeirah Lake Como");
+    expect(sereno.notice).toContain("Il Sereno");
+    expect(hotels.find(h => h.slug === "hotel-pitrizza")!.name).toBe("Cheval Blanc Pitrizza");
+    expect(hotels.filter(h => /^(Il Sereno|Hotel Pitrizza)|Bosphurus/.test(h.name))).toEqual([]);
     expect(sereno.notice).toContain("2027");
   });
   it("não inventa fotos nas quatro propriedades sem imagem aprovada deste lote", () => {
