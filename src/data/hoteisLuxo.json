@@ -6772,7 +6772,7 @@
   "name": "Four Seasons Hotel Istanbul at the Bosphorus",
   "city": "Istambul",
   "country": "Turquia",
-  "region": "Norte da África e Oriente Médio",
+  "region": "Europa",
   "subtitle": "Um palácio otomano entre a luz do Bósforo e a memória de Istambul",
   "intro": "À margem do Bósforo, o Four Seasons Hotel Istanbul at the Bosphorus faz da água uma presença constante, sem perder o vínculo com a cidade. Instalado em um palácio otomano do século XIX, combina a expressão histórica da fachada com interiores contemporâneos de inspiração turca. Entre jardins, piscinas e janelas abertas à paisagem, a estadia alterna a escala urbana de Istambul e a intimidade de um refúgio.",
   "lugar": [
@@ -8898,7 +8898,7 @@
   "name": "Mandarin Oriental Bosphorus, Istanbul",
   "city": "Istambul",
   "country": "Turquia",
-  "region": "Norte da África e Oriente Médio",
+  "region": "Europa",
   "subtitle": "Entre jardins e correntes, um olhar contemporâneo sobre o Bósforo",
   "intro": "No Mandarin Oriental Bosphorus, Istanbul, a água orienta o olhar, enquanto jardins e interiores de tons quentes oferecem uma pausa no movimento de Istambul. Este resort urbano traduz referências das mansões e dos palácios à beira do estreito em linguagem contemporânea. Entre a mesa, o hammam e as vistas, a experiência aproxima a vida cosmopolita de um ritmo mais contemplativo.",
   "lugar": [
@@ -9078,7 +9078,7 @@
   "name": "Mandarin Oriental, Bodrum",
   "city": "Bodrum",
   "country": "Turquia",
-  "region": "Norte da África e Oriente Médio",
+  "region": "Europa",
   "subtitle": "Entre o mármore e o Egeu, um refúgio nas colinas de Bodrum",
   "intro": "Na costa turca do Egeu, o Mandarin Oriental, Bodrum encontra na Baía Paradise o eixo de sua identidade: mar aberto ao olhar, jardins nas encostas e uma arquitetura que conversa com a paisagem. Duas praias privativas de areia, acomodações generosas e uma mesa de múltiplas referências compõem uma estadia que alterna recolhimento, movimento e descobertas à beira-mar.",
   "lugar": [
@@ -11938,7 +11938,7 @@
   "name": "The Peninsula Istanbul",
   "city": "Istambul",
   "country": "Turquia",
-  "region": "Norte da África e Oriente Médio",
+  "region": "Europa",
   "subtitle": "Entre a memória de Karaköy e a luz do Bósforo",
   "intro": "À beira do Bósforo, o The Peninsula Istanbul aproxima duas leituras da cidade: a herança preservada em edifícios históricos e a expressão contemporânea do design turco. Jardins, terraços e interiores de mármore e madrepérola compõem uma hospitalidade voltada para a paisagem. Na mesa, o diálogo entre Turquia e Ásia acrescenta outra camada a essa experiência de Istambul.",
   "lugar": [
@@ -44792,5 +44792,2894 @@
    }
   ],
   "photos": []
+ },
+ {
+  "slug": "anavilhanas-jungle-lodge",
+  "name": "Anavilhanas Jungle Lodge",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Novo Airão, AM",
+  "types": [
+   "natureza-safari"
+  ],
+  "subtitle": "Às margens do Rio Negro, diante do arquipélago de Anavilhanas",
+  "intro": "A floresta chega à varanda e o Rio Negro muda de cor ao longo do dia. O Anavilhanas Jungle Lodge oferece uma imersão amazônica com arquitetura inspirada nas casas da região e vista para um dos grandes arquipélagos fluviais do mundo.",
+  "lugar": [
+   "O lodge fica em Novo Airão, no Amazonas, diante do Parque Nacional de Anavilhanas. Floresta, ilhas e canais formam o cenário dos passeios.",
+   "A Create Travel combina a hospedagem com Manaus e organiza os deslocamentos, respeitando o tempo necessário para viver a floresta."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 24 acomodações cercadas de verde, com madeira, varandas e uma linguagem inspirada na arquitetura cabocla."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "A programação de passeios varia conforme a duração da estada e permite conhecer diferentes paisagens e a diversidade da Amazônia."
+    ]
+   },
+   {
+    "h": "Descanso",
+    "t": [
+     "Piscinas com vista para o arquipélago, bar flutuante, mirante e sala de massagem oferecem pausas entre as atividades."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja conhecer a Amazônia com conforto e acompanhamento, sem transformar a viagem em uma corrida de visitas."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "anavilhanas-jungle-lodge-1.webp",
+    "alt": "Chalé entre a vegetação do Anavilhanas Jungle Lodge"
+   },
+   {
+    "file": "anavilhanas-jungle-lodge-2.webp",
+    "alt": "Interior de chalé do Anavilhanas Jungle Lodge"
+   }
+  ]
+ },
+ {
+  "slug": "b-hotel-brasilia",
+  "name": "B Hotel Brasília",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Brasília, DF",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Arquitetura e horizonte no Eixo Monumental",
+  "intro": "Brasília se revela por linhas, luz e grandes distâncias. No B Hotel Brasília, a experiência urbana ganha um ponto de observação no Eixo Monumental, entre a arquitetura da capital e o horizonte do Planalto.",
+  "lugar": [
+   "A localização permite organizar visitas aos principais monumentos e espaços culturais da cidade.",
+   "A Create Travel planeja os percursos por Brasília e combina arquitetura, arte e gastronomia em uma estada personalizada."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Os interiores apresentam uma linguagem contemporânea, adequada tanto a uma visita cultural quanto a uma viagem de trabalho."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante Térreo trabalha a cozinha brasileira contemporânea e ingredientes orgânicos do sítio do hotel."
+    ]
+   },
+   {
+    "h": "Lazer e bem-estar",
+    "t": [
+     "O rooftop oferece uma vista ampla da cidade. A academia permite manter a rotina de exercícios durante a viagem."
+    ]
+   },
+   {
+    "h": "Vida urbana",
+    "t": [
+     "O Lobby Bar recebe apresentações de jazz e piano conforme a programação, acrescentando música à experiência da capital."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "b-hotel-brasilia-1.webp",
+    "alt": "Lobby do B Hotel Brasília"
+   },
+   {
+    "file": "b-hotel-brasilia-2.webp",
+    "alt": "Quarto do B Hotel Brasília"
+   }
+  ]
+ },
+ {
+  "slug": "barracuda-hotel-villas",
+  "name": "Barracuda Hotel & Villas",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Itacaré, BA",
+  "types": [
+   "praia",
+   "natureza-safari"
+  ],
+  "subtitle": "Design brasileiro e casas privativas na Costa do Resende",
+  "intro": "A mata recorta o horizonte antes de alcançar o oceano. O Barracuda Hotel & Villas nasce desse encontro em Itacaré, com materiais naturais, artesanato brasileiro e a influência essencialista escandinava.",
+  "lugar": [
+   "A propriedade ocupa a Costa do Resende, no litoral sul da Bahia, entre vegetação nativa e vistas para o mar.",
+   "A Create Travel combina os dias de praia com experiências locais e organiza a chegada ao hotel ou à villa escolhida."
+  ],
+  "propriedade": [
+   {
+    "h": "Hotel e villas",
+    "t": [
+     "O hotel tem 17 suítes. A coleção também oferece villas de quatro a oito suítes, uma alternativa para reservar uma casa por inteiro com família ou amigos."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Luz natural, ventilação e texturas simples orientam os ambientes, com desenho contemporâneo e referências ao artesanato da região."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Serviços de massagem e experiências personalizadas integram as possibilidades da hospedagem, sujeitos a organização prévia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que preferem uma suíte com vista e para famílias ou amigos que valorizam o uso exclusivo de uma villa."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "barracuda-hotel-villas-1.webp",
+    "alt": "Vista da Costa do Resende com o Barracuda Hotel"
+   },
+   {
+    "file": "barracuda-hotel-villas-2.webp",
+    "alt": "Quarto com varanda no Barracuda Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "botanique",
+  "name": "Botanique Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Campos do Jordão, SP",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Um refúgio entre os vales da Serra da Mantiqueira",
+  "intro": "A montanha muda de desenho com a luz, e o verde acompanha cada janela. O Botanique Hotel ocupa uma área privativa na Serra da Mantiqueira, onde arquitetura, bem-estar e gastronomia brasileira se encontram.",
+  "lugar": [
+   "O hotel fica no Triângulo das Serras, próximo à Vila dos Mellos, entre Campos do Jordão, São Bento do Sapucaí e Santo Antônio do Pinhal.",
+   "A Create Travel organiza a chegada e combina o descanso com os diferentes caminhos da Mantiqueira."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e villas",
+    "t": [
+     "As categorias incluem Suíte, Panorama, Villa Standard, Villa Deluxe e Villa Suíte. Há também villas com jardim e opção de piscina privativa."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Madeira de demolição, pedra e luz natural aproximam os ambientes da paisagem, com varandas e amplas áreas de banho."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante Mina e a adega valorizam a experiência à mesa. O Jazz Bar oferece outro ritmo para o fim do dia."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Spa Botanique propõe tratamentos e áreas de relaxamento; algumas experiências podem ser realizadas na própria acomodação."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "botanique-1.webp",
+    "alt": "Vista aérea do Botanique Hotel na Mantiqueira"
+   },
+   {
+    "file": "botanique-2.webp",
+    "alt": "Acomodação com vista para as montanhas no Botanique Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "caiman-pantanal",
+  "name": "Caiman, Pantanal",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Miranda, MS",
+  "types": [
+   "natureza-safari"
+  ],
+  "subtitle": "Hospitalidade e conservação no coração do Pantanal",
+  "intro": "O céu ocupa metade da paisagem, e a outra metade está sempre em movimento. A Caiman reúne hospedagem e conservação em uma propriedade de 53 mil hectares, onde conhecer a vida pantaneira é parte essencial da viagem.",
+  "lugar": [
+   "Situada na região de Miranda, no Mato Grosso do Sul, a propriedade integra pecuária, ecoturismo e iniciativas de conhecimento e preservação do bioma.",
+   "A Create Travel organiza o acesso e dimensiona a estada para os passeios, sem prometer avistamentos de animais."
+  ],
+  "propriedade": [
+   {
+    "h": "Hospedagens",
+    "t": [
+     "A Casa Caiman reúne 18 suítes em uma estrutura de fazenda restaurada. A Cordilheira, inaugurada em 2026, oferece sete bangalôs com varandas voltadas para a mata."
+    ]
+   },
+   {
+    "h": "Uso exclusivo",
+    "t": [
+     "Em determinados períodos, a Cordilheira pode ser reservada como villa privativa. A modalidade deve ser confirmada conforme a época e a disponibilidade."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Trilhas, saídas em veículos abertos, canoa e cavalgadas aproximam os hóspedes das paisagens e da cultura pantaneira."
+    ]
+   },
+   {
+    "h": "Descanso",
+    "t": [
+     "Piscinas, jardins, redes e terraços permitem contemplar o Pantanal entre os passeios. A conservação é parte da identidade da propriedade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "caiman-pantanal-1.webp",
+    "alt": "Paisagem da propriedade Caiman no Pantanal"
+   }
+  ]
+ },
+ {
+  "slug": "campo-bahia",
+  "name": "Campo Bahia Hotel Villas Spa",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Santo André, Santa Cruz Cabrália, BA",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Villas entre o rio e o mar no sul da Bahia",
+  "intro": "A travessia do rio já anuncia outra cadência. No vilarejo de Santo André, o Campo Bahia Hotel Villas Spa reúne casas privativas e uma atmosfera de praia cercada pela natureza do sul da Bahia.",
+  "lugar": [
+   "Santo André pertence a Santa Cruz Cabrália. O encontro do Rio João de Tiba com o mar, os manguezais e as praias orientam a experiência do destino.",
+   "A Create Travel organiza a chegada e combina a hospedagem com passeios pela região, preservando tempo livre para o descanso."
+  ],
+  "propriedade": [
+   {
+    "h": "Villas",
+    "t": [
+     "As categorias incluem Villa Ocara e Villa Maloca. A proposta de casas privativas favorece viagens de família e encontros entre amigos."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Flor de Caju Restaurante apresenta uma cozinha ligada aos ingredientes e sabores do território."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa integra a proposta de desacelerar junto à natureza, entre a praia e os espaços de convivência."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem procura uma hospedagem de praia com privacidade, ambientes compartilhados e espaço para permanecer sem pressa."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "campo-bahia-1.webp",
+    "alt": "Área de piscina do Campo Bahia Hotel Villas Spa"
+   }
+  ]
+ },
+ {
+  "slug": "carmel-charme",
+  "name": "Carmel Charme Resort",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Aquiraz, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Um refúgio diante do mar de Barro Preto",
+  "intro": "Coqueiros, areia fina e mar quente desenham o cenário do Carmel Charme Resort. A antiga casa de veraneio da família Carneiro de Melo deu lugar, em 2011, a uma hospedagem de escala acolhedora no litoral cearense.",
+  "lugar": [
+   "O resort fica na Praia do Barro Preto, em Aquiraz, a cerca de 40 quilômetros de Fortaleza.",
+   "A Create Travel combina a estada com outras praias do Ceará e organiza os deslocamentos conforme o ritmo da viagem."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 35 acomodações voltadas para o mar, em categorias como Superior, Luxo, Premium e Loft. Varandas, hidromassagem e acesso ao jardim variam conforme a escolha."
+    ]
+   },
+   {
+    "h": "Vida à beira-mar",
+    "t": [
+     "Piscinas e serviço de bar na praia e na piscina permitem alternar o descanso com o oceano."
+    ]
+   },
+   {
+    "h": "Bem-estar e esporte",
+    "t": [
+     "O Spa Carmel by Caudalie, sauna, jacuzzis, academia e quadra coberta de tênis de saibro ampliam as possibilidades da estada."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que valorizam praia tranquila e uma estrutura de lazer sem perder a sensação de proximidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "carmel-charme-1.webp",
+    "alt": "Piscina e coqueiros do Carmel Charme Resort"
+   },
+   {
+    "file": "carmel-charme-2.webp",
+    "alt": "Suíte Superior do Carmel Charme Resort"
+   }
+  ]
+ },
+ {
+  "slug": "carmel-taiba",
+  "name": "Carmel Taíba Exclusive Resort",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Taíba, São Gonçalo do Amarante, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Vilas contemporâneas sobre o litoral da Taíba",
+  "intro": "A arquitetura acompanha o rochedo e projeta o olhar sobre o mar. O Carmel Taíba Exclusive Resort combina linhas contemporâneas com referências cearenses em uma vila de pescadores a oeste de Fortaleza.",
+  "lugar": [
+   "A propriedade fica na Praia da Taíba, em São Gonçalo do Amarante, a cerca de 75 quilômetros da capital.",
+   "A Create Travel organiza a chegada e combina a Taíba com outros trechos do litoral, sem comprometer os dias de descanso."
+  ],
+  "propriedade": [
+   {
+    "h": "Vilas",
+    "t": [
+     "São 36 acomodações em dez categorias. As opções incluem espaços em dois níveis, varandas e, em categorias específicas, piscinas privativas."
+    ]
+   },
+   {
+    "h": "Design",
+    "t": [
+     "Banheiras de pedra, ambientes abertos e materiais ligados à região aproximam os interiores da paisagem."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Spa Carmel by Caudalie e as experiências propostas pelo resort permitem organizar uma agenda de cuidados e atividades no próprio ritmo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja mar, privacidade e uma hospedagem de desenho marcante, com categorias adequadas a casais ou famílias."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "carmel-taiba-1.webp",
+    "alt": "Piscina e arquitetura do Carmel Taíba Exclusive Resort"
+   },
+   {
+    "file": "carmel-taiba-2.webp",
+    "alt": "Vila do Carmel Taíba Exclusive Resort"
+   }
+  ]
+ },
+ {
+  "slug": "casa-brasileira",
+  "name": "Casa Brasileira Hotel Galeria",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Porto de Pedras, AL",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Arquitetura e jardim tropical na Praia do Patacho",
+  "intro": "O jardim chega antes do mar, e a casa se revela em camadas. A Casa Brasileira Hotel Galeria propõe uma hospedagem em que arquitetura e natureza acompanham os dias na Praia do Patacho.",
+  "lugar": [
+   "A propriedade fica em Porto de Pedras, na Costa dos Corais de Alagoas, cercada por um jardim tropical com palmeiras, diferentes espécies e dois lagos.",
+   "A Create Travel organiza a chegada e combina o descanso com os passeios da região, considerando as marés."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "As opções incluem Suíte Master Villa Nandie, Suíte Pôr do Sol e Bangalô Palmeira Triangular, com atmosferas e configurações distintas."
+    ]
+   },
+   {
+    "h": "Identidade",
+    "t": [
+     "A casa trabalha referências brasileiras e uma releitura acolhedora da arquitetura, em ambientes que convidam à descoberta sem pressa."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Passeios de jangada, piscinas naturais e visitas ligadas à conservação do peixe-boi estão entre as possibilidades do destino."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem valoriza design, jardim e praia em uma hospedagem de personalidade, longe da rotina de grandes resorts."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "casa-siara",
+  "name": "Casa Siará Hotel & Vilas",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Preá, Cruz, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Curvas brasileiras e casas privativas diante do mar do Preá",
+  "intro": "A linha do mar acompanha as curvas da casa. A Casa Siará reúne arquitetura brasileira contemporânea e a vida à beira-mar no Preá, com projeto de Miguel Pinto Guimarães inspirado nas escamas de peixe.",
+  "lugar": [
+   "O hotel fica no litoral do Ceará, na Praia do Preá, com acesso às paisagens da região de Jericoacoara.",
+   "A Create Travel organiza a chegada e combina dias de praia, atividades e descanso conforme o perfil dos viajantes."
+  ],
+  "propriedade": [
+   {
+    "h": "Hotel",
+    "t": [
+     "São oito suítes com varanda e vista para o mar, em ambientes de luz suave e materiais naturais."
+    ]
+   },
+   {
+    "h": "Vilas privativas",
+    "t": [
+     "As vilas oferecem suítes climatizadas, cozinha equipada, salas integradas, jardim e piscina privativa. São uma alternativa de casa de uso exclusivo para família ou amigos."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Academia, práticas orientadas e rituais de cuidado fazem parte das possibilidades, sujeitos a agendamento."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem prefere uma suíte com serviço de hotel ou a autonomia de uma vila inteira, sem abrir mão do litoral cearense."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "casa-siara-1.webp",
+    "alt": "Casa Siará Hotel diante do mar do Preá"
+   },
+   {
+    "file": "casa-siara-2.webp",
+    "alt": "Vila com piscina da Casa Siará"
+   }
+  ]
+ },
+ {
+  "slug": "casa-turquesa",
+  "name": "Casa Turquesa Maison D'Hôtes",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Paraty, RJ",
+  "types": [
+   "historico",
+   "cidade"
+  ],
+  "subtitle": "Uma casa de hóspedes diante do cais de Paraty",
+  "intro": "Telhados antigos, mar e a Igreja de Santa Rita entram pela janela. A Casa Turquesa ocupa a parte tranquila do centro histórico de Paraty, em frente ao cais, com a escala acolhedora de uma verdadeira casa de hóspedes.",
+  "lugar": [
+   "Inaugurada em 2008, a propriedade recria a fachada de um sobrado do século XVIII em um casarão restaurado.",
+   "A Create Travel combina a estada com passeios de barco e visitas pela Costa Verde, cuidando dos deslocamentos."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "São nove suítes, com amplas janelas e diferentes perspectivas dos telhados, das montanhas e da baía de Paraty."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Madeira, pedra e cores quentes compõem os ambientes, equilibrando a memória colonial e o conforto contemporâneo."
+    ]
+   },
+   {
+    "h": "Convivência",
+    "t": [
+     "Sala de estar, biblioteca e espaços comuns mantêm o caráter de casa, com atenção aos detalhes da hospedagem."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja caminhar pelo centro histórico e voltar a um ambiente intimista depois de explorar a cidade ou a baía."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "casa-turquesa-1.webp",
+    "alt": "Fachada azul da Casa Turquesa em Paraty"
+   },
+   {
+    "file": "casa-turquesa-2.webp",
+    "alt": "Suíte da Casa Turquesa"
+   }
+  ]
+ },
+ {
+  "slug": "cristalino-lodge",
+  "name": "Cristalino Lodge",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Alta Floresta, MT",
+  "types": [
+   "natureza-safari"
+  ],
+  "subtitle": "Arquitetura integrada a uma reserva na Amazônia meridional",
+  "intro": "O rio embala a noite, e a floresta dá o primeiro sinal da manhã. O Cristalino Lodge fica em uma reserva privada na Amazônia meridional, às margens do Rio Cristalino, com arquitetura pensada para acompanhar o ambiente.",
+  "lugar": [
+   "O acesso se organiza pela região de Alta Floresta, no Mato Grosso, em uma paisagem de florestas protegidas.",
+   "A Create Travel coordena os deslocamentos e a duração da hospedagem para uma experiência de natureza com tempo de observação."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Madeira, pisos cerâmicos, janelas amplas e ventilação natural aproximam os quartos da floresta. Algumas categorias têm banheira externa ou ducha em jardim privativo."
+    ]
+   },
+   {
+    "h": "Áreas sociais",
+    "t": [
+     "Espaços de convivência e refeições permitem alternar os passeios com o descanso junto ao rio e à mata."
+    ]
+   },
+   {
+    "h": "Conservação",
+    "t": [
+     "A hospedagem apoia a Fundação Cristalino e sua atuação em educação ambiental, pesquisa e redução de impactos na região."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para observadores da natureza e viajantes que desejam uma Amazônia de silêncio, arquitetura essencial e paisagem preservada."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "cristalino-lodge-1.webp",
+    "alt": "Deque flutuante do Cristalino Lodge ao anoitecer"
+   },
+   {
+    "file": "cristalino-lodge-2.webp",
+    "alt": "Quarto do Cristalino Lodge"
+   }
+  ]
+ },
+ {
+  "slug": "fairmont-rio",
+  "name": "Fairmont Rio de Janeiro Copacabana",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Rio de Janeiro, RJ",
+  "types": [
+   "praia",
+   "cidade"
+  ],
+  "subtitle": "O glamour carioca diante da orla de Copacabana",
+  "intro": "A curva da praia ocupa o horizonte e a cidade acontece logo abaixo. O Fairmont Rio de Janeiro Copacabana retoma a atmosfera dos anos 1950 em uma hospedagem voltada para uma das paisagens mais reconhecidas do Rio.",
+  "lugar": [
+   "Na orla de Copacabana, a localização permite combinar o mar com a vida cultural e gastronômica da Zona Sul.",
+   "A Create Travel organiza visitas, experiências e deslocamentos pela cidade, mantendo espaço para viver a praia."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 375 acomodações. As categorias oferecem diferentes vistas e configurações, incluindo opções com varanda e vista para o oceano."
+    ]
+   },
+   {
+    "h": "Estilo",
+    "t": [
+     "Interiores contemporâneos e referências aos anos 1950 traduzem o lado boêmio e elegante da cidade."
+    ]
+   },
+   {
+    "h": "Experiência urbana",
+    "t": [
+     "O hotel funciona como uma base para alternar passeios culturais com a praia e as mesas da região."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais, famílias e viajantes que desejam a orla como cenário cotidiano sem se afastar da vida urbana do Rio."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "fairmont-rio-1.webp",
+    "alt": "Sala de suíte do Fairmont Rio de Janeiro Copacabana"
+   }
+  ]
+ },
+ {
+  "slug": "fazenda-santa-vitoria",
+  "name": "Fazenda Santa Vitória",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Queluz, SP",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Casas e memória do café no Vale do Paraíba",
+  "intro": "O casarão, a mata e a água da cascata contam histórias diferentes do mesmo lugar. A Fazenda Santa Vitória reúne núcleos de hospedagem em Queluz, com a memória rural do Vale do Paraíba e conforto contemporâneo.",
+  "lugar": [
+   "A propriedade fica na região de Queluz, em São Paulo, entre paisagens de campo, mata nativa e antigas fazendas de café.",
+   "A Create Travel organiza a chegada e ajuda a escolher o núcleo e a acomodação de acordo com a experiência desejada."
+  ],
+  "propriedade": [
+   {
+    "h": "Vila Prosperidade",
+    "t": [
+     "O primeiro núcleo reúne acomodações próximas à sede, um casarão do século XIX ligado à produção de café."
+    ]
+   },
+   {
+    "h": "Vila da Cascata",
+    "t": [
+     "O segundo núcleo ocupa a antiga Fazenda São Francisco da Cascata, a sete quilômetros da Vila Prosperidade, junto à queda d'água."
+    ]
+   },
+   {
+    "h": "Acomodações",
+    "t": [
+     "As configurações variam entre os núcleos, permitindo escolher a hospedagem pela localização e pelo contato com a natureza."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem busca descanso no campo, arquitetura histórica e uma viagem com tempo para apreciar a paisagem rural."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "fazenda-santa-vitoria-1.webp",
+    "alt": "Casarão da Fazenda Santa Vitória"
+   },
+   {
+    "file": "fazenda-santa-vitoria-2.webp",
+    "alt": "Varanda de hospedagem da Fazenda Santa Vitória"
+   }
+  ]
+ },
+ {
+  "slug": "felissimo",
+  "name": "Felissimo Exclusive Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Balneário Camboriú, SC",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Um jardim em uma colina do litoral catarinense",
+  "intro": "O litoral permanece perto, mas o jardim muda o ritmo da viagem. O Felissimo Exclusive Hotel ocupa uma colina entre Balneário Camboriú e Itajaí, com a hospitalidade de uma casa e atenção aos detalhes.",
+  "lugar": [
+   "A localização permite combinar as praias e a vida urbana com a tranquilidade da propriedade.",
+   "A Create Travel organiza a chegada e os passeios pela região, deixando espaço para aproveitar o hotel."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "As suítes e opções privativas se distribuem em uma propriedade cercada de verde, com ambientes amplos e desenho voltado ao descanso."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Bistrô Felissimo trabalha uma cozinha internacional contemporânea com referências e ingredientes regionais."
+    ]
+   },
+   {
+    "h": "Atmosfera",
+    "t": [
+     "A história familiar e as referências reunidas em viagens orientam uma hospedagem de escala acolhedora."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para adultos e casais que procuram uma base tranquila, boa gastronomia e proximidade com o litoral de Santa Catarina."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "felissimo-1.webp",
+    "alt": "Jardim do Felissimo Exclusive Hotel"
+   },
+   {
+    "file": "felissimo-2.webp",
+    "alt": "Suíte do Felissimo Exclusive Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "fuso-concept-hotel",
+  "name": "Fuso Concept Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Florianópolis, SC",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Arte e bem-estar entre a Praia do Forte e Jurerê",
+  "intro": "A ilha aparece em verde, luz e brisa. O Fuso Concept Hotel se instala no Morro do Forte, entre a Praia do Forte e Jurerê Internacional, com uma proposta que combina natureza, arte brasileira e tempo presente.",
+  "lugar": [
+   "O norte de Florianópolis permite alternar praias tradicionais, paisagens costeiras e a vida de Jurerê.",
+   "A Create Travel organiza os deslocamentos e compõe dias de praia e passeios sem perder o descanso."
+  ],
+  "propriedade": [
+   {
+    "h": "Ambientes",
+    "t": [
+     "A arte brasileira participa dos interiores, enquanto as instalações procuram dialogar com o verde e a paisagem da ilha."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A experiência à mesa faz parte da identidade do Fuso, com escolhas de ingredientes e apresentação ligadas à proposta do hotel."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Gaya Spa oferece terapias e rituais de cuidado em um ambiente pensado para desacelerar."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja conhecer o norte da ilha com uma hospedagem de desenho contemporâneo e atmosfera contemplativa."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "hamares",
+  "name": "Hamares Boutique Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Fernando de Noronha, PE",
+  "types": [
+   "ilha",
+   "praia"
+  ],
+  "subtitle": "Uma pausa de conforto na ilha de Fernando de Noronha",
+  "intro": "O dia em Noronha se divide entre mar, trilhas e contemplação. O Hamares Boutique Hotel oferece uma base de conforto na ilha, com ambientes voltados ao descanso e uma proposta de bem-estar.",
+  "lugar": [
+   "Fernando de Noronha reúne praias, paisagens vulcânicas e áreas naturais que exigem planejamento para serem visitadas no ritmo certo.",
+   "A Create Travel organiza a chegada e os passeios, considerando as condições do mar e as regras de visitação."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "As categorias incluem Apartamento Luxo e Villa Master Mar. Vistas e áreas externas privativas variam conforme a escolha."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A proposta do hotel valoriza ingredientes frescos e uma experiência à mesa ligada à estada."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O hotel apresenta espaços de exercício e cuidados voltados à recuperação depois das atividades na ilha."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que desejam alternar passeios por Noronha com momentos de descanso em uma hospedagem boutique."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hamares-1.webp",
+    "alt": "Acomodação do Hamares Boutique Hotel"
+   },
+   {
+    "file": "hamares-2.webp",
+    "alt": "Academia do Hamares Boutique Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "casana",
+  "name": "Casana Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Preá, Cruz, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Sete bangalôs entre dunas e mar no Preá",
+  "intro": "O vento atravessa o jardim e segue até o oceano. O Casana Hotel reúne sete bangalôs na Praia do Preá, com privacidade, espaço e uma ligação especial com os esportes de vento.",
+  "lugar": [
+   "A propriedade ocupa um trecho do litoral cearense cercado por dunas e palmeiras, na região de Jericoacoara.",
+   "A Create Travel organiza a chegada e combina atividades ou descanso conforme a época e o perfil dos viajantes."
+  ],
+  "propriedade": [
+   {
+    "h": "Bangalôs",
+    "t": [
+     "Os sete bangalôs têm ambientes amplos e vistas para o mar, cercados por um jardim natural."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante é reservado aos hóspedes e trabalha peixes, frutos do mar e ingredientes locais, com atenção a restrições alimentares informadas previamente."
+    ]
+   },
+   {
+    "h": "Esporte e bem-estar",
+    "t": [
+     "Kitesurf, spa e academia permitem compor uma estada ativa ou contemplativa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem aprecia o vento do Preá, a escala de um hotel intimista e uma praia vivida sem pressa."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "casana-1.webp",
+    "alt": "Piscina e arquitetura do Casana Hotel"
+   },
+   {
+    "file": "casana-2.webp",
+    "alt": "Interior de bangalô do Casana Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "fasano-belo-horizonte",
+  "name": "Hotel Fasano Belo Horizonte",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Belo Horizonte, MG",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Gastronomia e desenho contemporâneo no bairro de Lourdes",
+  "intro": "Belo Horizonte se revela nas mesas e nas conversas. No bairro de Lourdes, o Hotel Fasano Belo Horizonte leva à capital mineira uma combinação de desenho contemporâneo e tradição gastronômica.",
+  "lugar": [
+   "Lourdes reúne restaurantes e pontos de interesse da cidade, permitindo combinar a hospedagem com visitas culturais.",
+   "A Create Travel organiza os percursos por Belo Horizonte e as extensões por Minas Gerais conforme o tempo disponível."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "O hotel apresenta 77 acomodações em dez categorias, com diferentes dimensões e opções de varanda ou vista panorâmica."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Gero BH trabalha clássicos da culinária italiana, mantendo a identidade gastronômica do Fasano."
+    ]
+   },
+   {
+    "h": "Bares",
+    "t": [
+     "O Baretto Belo Horizonte recebe jazz e MPB ao vivo conforme a programação. O Bar do Lobby tem decoração de Bernardes Arquitetura."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja uma base urbana confortável e reconhece na gastronomia uma parte essencial da viagem."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "fasano-belo-horizonte-1.webp",
+    "alt": "Fachada e piscina do Hotel Fasano Belo Horizonte"
+   },
+   {
+    "file": "fasano-belo-horizonte-2.webp",
+    "alt": "Quarto do Hotel Fasano Belo Horizonte"
+   }
+  ]
+ },
+ {
+  "slug": "jaguarindia-village",
+  "name": "Jaguaríndia Village",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Fortim, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Villas e bangalôs no encontro do rio com o oceano",
+  "intro": "Dunas, coqueiros e água compõem uma paisagem de poucos excessos. O Jaguaríndia Village, em Fortim, segue a ideia de viajar devagar, com arquitetura natural e ambientes abertos no litoral do Ceará.",
+  "lugar": [
+   "A região se caracteriza pelo encontro do rio com o oceano e pelas praias do litoral leste cearense.",
+   "A Create Travel organiza a chegada e os passeios, mantendo o tempo de permanência adequado ao descanso."
+  ],
+  "propriedade": [
+   {
+    "h": "Villas e bangalôs",
+    "t": [
+     "Há opções com uma ou mais suítes, ambientes de convivência, varandas e, em categorias específicas, piscina privativa."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Elementos naturais, jardins e espaços amplos aproximam a hospedagem da paisagem e da proposta de privacidade."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa e os rituais de cuidado complementam as vivências ao ar livre e os dias de praia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais, famílias e amigos que preferem compartilhar ambientes sem abrir mão de espaço e tranquilidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "jaguarindia-village-1.webp",
+    "alt": "Arquitetura do Jaguaríndia Village ao entardecer"
+   },
+   {
+    "file": "jaguarindia-village-2.webp",
+    "alt": "Acomodação com madeira no Jaguaríndia Village"
+   }
+  ]
+ },
+ {
+  "slug": "santa-teresa-mgallery",
+  "name": "Santa Teresa Hotel RJ - MGallery",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Rio de Janeiro, RJ",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Arte brasileira em uma antiga fazenda de café",
+  "intro": "O Rio visto do alto ganha jardins, telhados e outro silêncio. O Santa Teresa Hotel RJ - MGallery ocupa uma antiga fazenda de café de 1850, onde a memória do edifício convive com a arte brasileira.",
+  "lugar": [
+   "A propriedade fica no bairro de Santa Teresa, com vistas para os jardins, a cidade ou a Baía de Guanabara, conforme o ambiente.",
+   "A Create Travel organiza visitas pelos bairros e museus do Rio, combinando o hotel com a diversidade da cidade."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As categorias incluem Superior, Deluxe Serenity e Junior Suite. Varanda, banheira e área de estar variam entre as opções."
+    ]
+   },
+   {
+    "h": "Identidade",
+    "t": [
+     "Decoração artística brasileira e materiais de atmosfera rústica dialogam com a história da propriedade."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Le Spa reúne tratamentos em uma proposta ligada ao descanso e ao cenário de Santa Teresa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem prefere um Rio de arte, história e jardins, em vez de uma hospedagem diretamente na orla."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "santa-teresa-mgallery-1.webp",
+    "alt": "Piscina e jardim do Santa Teresa Hotel RJ - MGallery"
+   },
+   {
+    "file": "santa-teresa-mgallery-2.webp",
+    "alt": "Quarto do Santa Teresa Hotel RJ - MGallery"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-unique",
+  "name": "Hotel Unique",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "São Paulo, SP",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Arquitetura de Ruy Ohtake e a cidade nas janelas redondas",
+  "intro": "As curvas não deixam dúvida: este é um hotel que participa da arquitetura de São Paulo. O Hotel Unique, desenhado por Ruy Ohtake, reúne arte, design e gastronomia em uma proposta de vanguarda.",
+  "lugar": [
+   "Na região dos Jardins, as vistas alcançam o verde da cidade e, em categorias específicas, o Parque Ibirapuera.",
+   "A Create Travel combina a estada com museus, arquitetura, restaurantes e os diferentes bairros de São Paulo."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 68 quartos e 18 suítes, com as célebres janelas redondas, ambientes de desenho contemporâneo e diferentes configurações."
+    ]
+   },
+   {
+    "h": "Arquitetura e arte",
+    "t": [
+     "João Armentano assina os interiores, e Gilberto Elkis, o paisagismo, em um conjunto que explora curvas, contrastes e materiais."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Skye Bar & Restaurante ocupa o rooftop, com a cozinha de Emmanuel Bassoleil e vista para a cidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem aprecia arquitetura marcante, boa gastronomia e uma hospedagem que faz parte da experiência urbana."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-unique-1.webp",
+    "alt": "Fachada curva do Hotel Unique em São Paulo"
+   },
+   {
+    "file": "hotel-unique-2.webp",
+    "alt": "Quarto Deluxe com janela redonda do Hotel Unique"
+   }
+  ]
+ },
+ {
+  "slug": "villas-de-trancoso",
+  "name": "Villas de Trancoso",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Trancoso, Porto Seguro, BA",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Dez acomodações em um jardim à beira dos Nativos",
+  "intro": "O jardim conduz o caminho até a areia. O Villas de Trancoso reúne dez acomodações entre palmeiras e orquídeas, com uma arquitetura tropical que acompanha o ritmo da Praia dos Nativos.",
+  "lugar": [
+   "A propriedade ocupa 13 mil metros quadrados em Trancoso, com acesso direto à praia e a paisagem do sul da Bahia.",
+   "A Create Travel combina a hospedagem com o Quadrado, passeios e outros trechos da costa, organizando a chegada."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e villas",
+    "t": [
+     "São dez acomodações com configurações distintas. A escolha permite adequar espaço e privacidade ao perfil da viagem."
+    ]
+   },
+   {
+    "h": "Jardim e arquitetura",
+    "t": [
+     "Madeiras, fibras naturais e tecidos claros acompanham o paisagismo, permitindo que luz e brisa participem dos ambientes."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha de Rosy trabalha os sabores da região e aproxima a experiência à mesa da identidade baiana."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem procura uma hospedagem de praia de escala acolhedora, com jardim e atenção ao ritmo de cada hóspede."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "villas-de-trancoso-1.webp",
+    "alt": "Vista aérea do Villas de Trancoso e Praia dos Nativos"
+   },
+   {
+    "file": "villas-de-trancoso-2.webp",
+    "alt": "Quarto do Villas de Trancoso"
+   }
+  ]
+ },
+ {
+  "slug": "ibiti-projeto",
+  "name": "Ibiti Projeto",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Lima Duarte, Ibitipoca, MG",
+  "types": [
+   "montanha-campo",
+   "natureza-safari"
+  ],
+  "subtitle": "Hospitalidade e regeneração junto às montanhas de Ibitipoca",
+  "intro": "A montanha não é apenas cenário: é parte de um projeto de futuro. O Ibiti Projeto reúne hospedagens e iniciativas socioambientais junto à região de Ibitipoca, em uma área em processo de regeneração da natureza.",
+  "lugar": [
+   "O projeto fica próximo a Lima Duarte, em Minas Gerais, e margeia o Parque Estadual do Ibitipoca. A história começou com a compra da Fazenda do Engenho, em 1982.",
+   "A Create Travel organiza a chegada e ajuda a escolher o conceito de hospedagem, respeitando a proposta de cada lugar."
+  ],
+  "propriedade": [
+   {
+    "h": "Hospedagens",
+    "t": [
+     "Ibiti Engenho oferece a atmosfera de uma casa de fazenda; Ibiti Village aproxima os hóspedes da vida de vila. Casas e lofts têm configurações e identidades distintas."
+    ]
+   },
+   {
+    "h": "Natureza",
+    "t": [
+     "O território reúne trilhas, cachoeiras e projetos de recuperação de flora e fauna nativas. As atividades devem ser organizadas conforme as condições locais."
+    ]
+   },
+   {
+    "h": "Identidade",
+    "t": [
+     "Turismo, preservação e compromisso social se articulam na proposta, com produção orgânica e valorização das tradições da região."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja conhecer uma iniciativa de regeneração e alternar natureza, conforto e experiências com sentido."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ibiti-projeto-1.webp",
+    "alt": "Hospedagem entre montanhas do Ibiti Projeto"
+   },
+   {
+    "file": "ibiti-projeto-2.webp",
+    "alt": "Ambiente de refeições do Ibiti Projeto"
+   }
+  ]
+ },
+ {
+  "slug": "insolito",
+  "name": "Insólito Boutique Hotel & Spa",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Búzios, RJ",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Arte e cultura brasileira com o mar de Búzios como horizonte",
+  "intro": "A arte acompanha os quartos e o mar completa a composição. O Insólito Boutique Hotel & Spa aproxima a hospedagem da cultura brasileira, em ambientes com vistas para a paisagem de Búzios.",
+  "lugar": [
+   "O destino permite combinar praias, passeios de barco e a vida da vila, mantendo o hotel como espaço de descanso.",
+   "A Create Travel organiza as experiências e os deslocamentos, considerando o perfil de cada viajante."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "Classic, Superior, Deluxe e Master apresentam referências à literatura, fotografia, modernismo e música. Varandas, banheiras e vistas variam por categoria."
+    ]
+   },
+   {
+    "h": "Arte",
+    "t": [
+     "Obras, mobiliário e intervenções criativas participam da propriedade, fazendo da cultura um elemento cotidiano da estada."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Massagens, terapias e práticas de bem-estar complementam as piscinas e os espaços de contemplação do mar."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem valoriza uma hospedagem com personalidade e deseja alternar a praia com arte e descanso."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "insolito-1.webp",
+    "alt": "Terraço com vista para o mar no Insólito Boutique Hotel & Spa"
+   },
+   {
+    "file": "insolito-2.webp",
+    "alt": "Suíte do Insólito Boutique Hotel & Spa"
+   }
+  ]
+ },
+ {
+  "slug": "janeiro-hotel",
+  "name": "JANEIRO Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Rio de Janeiro, RJ",
+  "types": [
+   "praia",
+   "cidade"
+  ],
+  "subtitle": "O Rio do Leblon sob a curadoria de Oskar Metsavaht",
+  "intro": "O mar entra pela janela sem pedir licença. O JANEIRO Hotel reúne a praia do Leblon e a vida urbana carioca em uma proposta de luxo simples, com curadoria de Oskar Metsavaht.",
+  "lugar": [
+   "Na orla do Leblon, o hotel oferece diferentes perspectivas de Ipanema, Arpoador, Ilhas Cagarras e Morro Dois Irmãos, conforme a acomodação e o ambiente.",
+   "A Create Travel combina a estada com passeios culturais e gastronômicos, deixando tempo para viver o bairro."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 51 quartos iluminados pela luz natural. As vistas e configurações devem ser escolhidas de acordo com a categoria."
+    ]
+   },
+   {
+    "h": "Estilo",
+    "t": [
+     "A proposta se inspira na maneira de morar no Rio, com ambientes integrados à paisagem e atenção ao desenho contemporâneo."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Cedilha, Restaurante JANEIRO e The Little Pool Bar & Varanda compõem a experiência à mesa, com ingredientes frescos e referências de diferentes cozinhas."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja estar no Leblon e valoriza a proximidade entre praia, restaurantes e vida cotidiana da cidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "janeiro-hotel-1.webp",
+    "alt": "Restaurante com vista para o mar do JANEIRO Hotel"
+   },
+   {
+    "file": "janeiro-hotel-2.webp",
+    "alt": "Quarto do JANEIRO Hotel diante do Leblon"
+   }
+  ]
+ },
+ {
+  "slug": "juma-amazon-lodge",
+  "name": "Juma Amazon Lodge",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Autazes, AM",
+  "types": [
+   "natureza-safari"
+  ],
+  "subtitle": "Bangalôs sobre palafitas na floresta amazônica",
+  "intro": "Passarelas suspensas conduzem a um outro tempo. O Juma Amazon Lodge reúne bangalôs em uma península de floresta preservada, com estruturas inspiradas na cultura local e integradas à paisagem amazônica.",
+  "lugar": [
+   "O lodge fica na região de Autazes, no Amazonas, em um cenário de rios e mata nativa que exige planejamento dos deslocamentos.",
+   "A Create Travel coordena a chegada e combina a hospedagem com Manaus, ajustando o programa à duração da viagem."
+  ],
+  "propriedade": [
+   {
+    "h": "Bangalôs",
+    "t": [
+     "São 20 bangalôs construídos sobre palafitas, com diferentes vistas e configurações, voltados ao descanso junto à natureza."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Passeios guiados aproximam os hóspedes da fauna, da flora e da vida na região. A observação depende das condições naturais."
+    ]
+   },
+   {
+    "h": "Rio e conservação",
+    "t": [
+     "A piscina de rio permite contato com a água em área preparada. A operação utiliza energia solar e apresenta iniciativas de redução de impacto."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem busca uma experiência amazônica de arquitetura leve e atividades de natureza com acompanhamento."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "juma-opera",
+  "name": "Juma Ópera Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Manaus, AM",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Casarões restaurados diante do Teatro Amazonas",
+  "intro": "O teatro ocupa a vista e a história aparece nas paredes. O Juma Ópera Hotel reúne casarões restaurados e desenho contemporâneo no centro histórico de Manaus, em uma base para conhecer a cidade com tempo.",
+  "lugar": [
+   "A propriedade fica em frente ao Teatro Amazonas, cercada pela arquitetura e pela memória do período de prosperidade amazônica.",
+   "A Create Travel combina a estada urbana com experiências na floresta e organiza os deslocamentos entre os hotéis."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações apresentam isolamento acústico e decoração própria. Há suítes amplas e quartos comunicantes, sujeitos à confirmação da configuração."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "O restauro dos casarões preserva o caráter histórico, enquanto os espaços contemporâneos acrescentam conforto à hospedagem."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Restaurante Ópera combina técnica contemporânea com ingredientes e sabores amazônicos."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Ópera Spa utiliza referências à floresta e aos rios em tratamentos voltados ao relaxamento."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "juma-opera-1.webp",
+    "alt": "Piscina do Juma Ópera diante do Teatro Amazonas"
+   },
+   {
+    "file": "juma-opera-2.webp",
+    "alt": "Arquitetura do Juma Ópera Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "kuara-hotel",
+  "name": "Kûara Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Arraial d'Ajuda, Porto Seguro, BA",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Arquitetura e artesanato entre o rio, o mar e as falésias",
+  "intro": "Sol em tupi, Kûara traduz a energia do litoral baiano em hospitalidade. O Kûara Hotel combina arquitetura de David Guerra, vegetação preservada e artesanato brasileiro em Arraial d'Ajuda.",
+  "lugar": [
+   "O cenário reúne Mata Atlântica, rio, mar e falésias na Costa do Descobrimento.",
+   "A Create Travel organiza a chegada e combina a hospedagem com passeios por Arraial d'Ajuda e outros trechos do sul da Bahia."
+  ],
+  "propriedade": [
+   {
+    "h": "Arquitetura",
+    "t": [
+     "O projeto valoriza a vegetação existente e a conexão dos ambientes com as paisagens naturais."
+    ]
+   },
+   {
+    "h": "Artesanato",
+    "t": [
+     "Luminárias de fibra, louças artesanais e tecidos com referências brasileiras participam da decoração e da identidade do hotel."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante e o bar de praia trabalham ingredientes regionais, pescados e frutos do mar. A panificação própria integra a experiência."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa e os espaços de descanso complementam os dias de praia, em uma proposta de conforto ligado à natureza."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "kuara-hotel-1.webp",
+    "alt": "Piscina e coqueiros do Kûara Hotel"
+   },
+   {
+    "file": "kuara-hotel-2.webp",
+    "alt": "Quarto do Kûara Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "lk-design-hotel",
+  "name": "LK Design Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Florianópolis, SC",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Interiores brasileiros e pôr do sol na Baía Norte",
+  "intro": "A baía acompanha o dia, e o rooftop guarda o entardecer. O LK Design Hotel ocupa a Beira-Mar Norte de Florianópolis, com interiores de Roberto Migotto e peças de Jader Almeida.",
+  "lugar": [
+   "No centro da cidade, a localização permite combinar caminhadas pela orla, gastronomia e passeios pelas diferentes regiões da ilha.",
+   "A Create Travel organiza os percursos e adapta a estada ao interesse por praias, cultura ou trabalho."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há quartos com vista para jardim ou mar e opções conjugadas para famílias. Aqua, Spa, Joy e Soul estão entre as categorias de suíte."
+    ]
+   },
+   {
+    "h": "Arquitetura e design",
+    "t": [
+     "A fachada é assinada por Mittmann Arquitetura by Methafora Arquitetos. Tons neutros, luz natural e paisagismo acompanham os interiores."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Osli Restaurante, do chef Felipe Silva, trabalha ingredientes da estação em parceria com produtores catarinenses."
+    ]
+   },
+   {
+    "h": "Lazer",
+    "t": [
+     "A piscina climatizada do rooftop oferece vista para a Baía Norte e para o pôr do sol."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "lk-design-hotel-1.webp",
+    "alt": "Quarto com vista para a Baía Norte no LK Design Hotel"
+   },
+   {
+    "file": "lk-design-hotel-2.webp",
+    "alt": "Interior de quarto do LK Design Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "nannai-muro-alto",
+  "name": "NANNAI Muro Alto",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Muro Alto, Ipojuca, PE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Bangalôs e piscinas diante dos arrecifes de Pernambuco",
+  "intro": "Os arrecifes acalmam o mar e os coqueiros completam a paisagem. O NANNAI Muro Alto reúne arquitetura tropical e acomodações de diferentes escalas diante da praia pernambucana.",
+  "lugar": [
+   "Muro Alto fica na região de Ipojuca, próximo a Porto de Galinhas, com piscinas naturais e uma paisagem que muda conforme a maré.",
+   "A Create Travel organiza o acesso e combina a hospedagem com experiências pelo litoral e por Recife."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Apartamentos, bangalôs e Suíte Villa apresentam configurações distintas, permitindo escolher espaço e privacidade conforme a viagem."
+    ]
+   },
+   {
+    "h": "Bangalôs",
+    "t": [
+     "As opções individuais com piscina privativa são parte da identidade do hotel, com varandas e ambientes de arquitetura tropical."
+    ]
+   },
+   {
+    "h": "Vida à beira-mar",
+    "t": [
+     "O cenário de arrecifes favorece dias de praia e contemplação. Atividades aquáticas dependem das condições naturais."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que valorizam uma hospedagem de praia com diferentes possibilidades de acomodação e descanso."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "nannai-muro-alto-1.webp",
+    "alt": "Vista aérea do NANNAI Muro Alto"
+   },
+   {
+    "file": "nannai-muro-alto-2.webp",
+    "alt": "Interior de Suíte Villa do NANNAI Muro Alto"
+   }
+  ]
+ },
+ {
+  "slug": "nannai-noronha",
+  "name": "NANNAI Noronha",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Fernando de Noronha, PE",
+  "types": [
+   "ilha",
+   "praia"
+  ],
+  "subtitle": "Dez acomodações voltadas para a Baía do Sueste",
+  "intro": "A vista do Sueste acompanha o descanso. O NANNAI Noronha traduz a atmosfera de uma casa de praia em uma hospedagem boutique, cercada por jardim e paisagens da ilha.",
+  "lugar": [
+   "Em Fernando de Noronha, a propriedade permite combinar os passeios pelo arquipélago com uma base de privacidade e conforto.",
+   "A Create Travel organiza a chegada e as visitas, considerando as condições do mar e as regras das áreas protegidas."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São dez acomodações com diferentes configurações, varandas e vistas para a Baía do Sueste."
+    ]
+   },
+   {
+    "h": "Bangalôs",
+    "t": [
+     "As opções apresentam ambientes amplos, áreas externas de descanso e, em algumas categorias, ducha ao ar livre."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A experiência à mesa integra a proposta de hospedagem, com referências regionais e atenção ao serviço."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja viver Noronha com conforto e voltar a um ambiente de escala acolhedora depois dos passeios."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "nannai-noronha-1.webp",
+    "alt": "Vista aérea das acomodações do NANNAI Noronha"
+   },
+   {
+    "file": "nannai-noronha-2.webp",
+    "alt": "Quarto do NANNAI Noronha"
+   }
+  ]
+ },
+ {
+  "slug": "oiti-by-barracuda",
+  "name": "OITI by Barracuda",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Itacaré, BA",
+  "types": [
+   "cidade",
+   "praia"
+  ],
+  "subtitle": "Uma guest house ligada ao ritmo de Itacaré",
+  "intro": "A cidade acontece na varanda e a praia está no espírito da casa. O OITI by Barracuda propõe uma hospedagem ligada ao cotidiano de Itacaré, com design brasileiro e referências à cultura do surfe.",
+  "lugar": [
+   "A localização aproxima os hóspedes da vida do centro, dos encontros e dos sabores do litoral sul da Bahia.",
+   "A Create Travel combina a hospedagem com praias e experiências locais, organizando os deslocamentos."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "As acomodações apresentam varandas e configurações distintas, incluindo opções com vista para o centro histórico ou ambientes no térreo."
+    ]
+   },
+   {
+    "h": "Identidade",
+    "t": [
+     "Elementos de origem sueco-brasileira, materiais naturais e uma atmosfera informal compõem a proposta da guest house."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Bar & Restaurante trabalha ingredientes locais e a biodiversidade do sul da Bahia em uma cozinha casual e criativa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de participar da vida do destino, com uma hospedagem acolhedora e sem a atmosfera de isolamento de um resort."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "oiti-by-barracuda-1.webp",
+    "alt": "Varanda do OITI by Barracuda"
+   },
+   {
+    "file": "oiti-by-barracuda-2.webp",
+    "alt": "Suíte do OITI by Barracuda"
+   }
+  ]
+ },
+ {
+  "slug": "pedras-do-patacho",
+  "name": "Pedras do Patacho Hotel Boutique",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Porto de Pedras, AL",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Bangalôs e suítes junto ao mar de Alagoas",
+  "intro": "Coqueiros, água clara e poucos ruídos orientam o dia. O Pedras do Patacho Hotel Boutique reúne acomodações voltadas ao descanso em um dos trechos mais contemplativos do litoral alagoano.",
+  "lugar": [
+   "A Praia do Patacho fica em Porto de Pedras, na Costa Ecológica dos Milagres, com paisagens que mudam de acordo com a maré.",
+   "A Create Travel organiza a chegada e os passeios, combinando o hotel com outras experiências da Costa dos Corais."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São sete categorias, entre suítes e bangalôs. Piscinas privativas, banheiras e duchas ao ar livre variam conforme a escolha."
+    ]
+   },
+   {
+    "h": "Bangalôs",
+    "t": [
+     "Os bangalôs têm vista para o mar e piscina privativa, em uma proposta de espaço e exclusividade."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha trabalha referências nikkei e influências peruanas e japonesas, com atenção aos ingredientes e à apresentação."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem busca praia, privacidade e dias de descanso em uma hospedagem de escala boutique."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "pedras-do-patacho-1.webp",
+    "alt": "Piscina e coqueiros no Pedras do Patacho Hotel Boutique"
+   },
+   {
+    "file": "pedras-do-patacho-2.webp",
+    "alt": "Caminho entre muros de pedra no Pedras do Patacho"
+   }
+  ]
+ },
+ {
+  "slug": "pontal-dos-carneiros",
+  "name": "Pontal dos Carneiros Bungalows",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Tamandaré, PE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Bangalôs em um coqueiral diante da Praia dos Carneiros",
+  "intro": "O coqueiral filtra a luz e abre caminho até o mar. O Pontal dos Carneiros Bungalows reúne acomodações privativas em Tamandaré, em uma proposta de convivência e descanso à beira da praia.",
+  "lugar": [
+   "A propriedade fica na Praia dos Carneiros, a poucos passos das piscinas naturais, cuja experiência depende da maré.",
+   "A Create Travel organiza os deslocamentos e combina dias de praia com passeios pelo litoral pernambucano."
+  ],
+  "propriedade": [
+   {
+    "h": "Bangalôs",
+    "t": [
+     "Há opções para casais e famílias, com varandas, redes e vistas para o mar. Piscina privativa ou ofurô dependem da categoria."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha de Armando Pugliesi valoriza sabores regionais em um ambiente cercado pelo coqueiral."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Passeios, massagens e jantares especiais podem compor a estada, sujeitos a agendamento e confirmação."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que preferem a privacidade de um bangalô e o ritmo tranquilo de Carneiros."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "pontal-dos-carneiros-1.webp",
+    "alt": "Vista aérea do Pontal dos Carneiros Bungalows"
+   },
+   {
+    "file": "pontal-dos-carneiros-2.webp",
+    "alt": "Bangalô entre coqueiros no Pontal dos Carneiros"
+   }
+  ]
+ },
+ {
+  "slug": "estrela-dagua",
+  "name": "Pousada Estrela D'Água",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Trancoso, Porto Seguro, BA",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Jardins e mar na Praia dos Nativos",
+  "intro": "A praia começa logo depois do jardim. A Pousada Estrela D'Água ocupa uma antiga casa de veraneio na Praia dos Nativos, em Trancoso, com decoração de cores tropicais e referências à região.",
+  "lugar": [
+   "O Quadrado fica a cerca de 1.200 metros da pousada, permitindo combinar o mar com o centro histórico da vila.",
+   "A Create Travel organiza a chegada e os passeios, mantendo espaço para desfrutar a hospedagem."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e bangalôs",
+    "t": [
+     "São 28 acomodações em seis categorias, com diferentes vistas e configurações. Jardins, decks, piscina privativa e hidromassagem variam conforme a escolha."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Spa e academia integram a estrutura. Aulas de treino funcional na praia podem ser organizadas previamente."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Passeios de barco e atividades esportivas são possibilidades do destino, sujeitos a disponibilidade e condições naturais."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja praia com acesso direto, conforto e proximidade com a vida do Quadrado."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "estrela-dagua-1.webp",
+    "alt": "Piscina e jardim da Pousada Estrela D’Água"
+   },
+   {
+    "file": "estrela-dagua-2.webp",
+    "alt": "Quarto da Pousada Estrela D’Água"
+   }
+  ]
+ },
+ {
+  "slug": "pousada-literaria",
+  "name": "Pousada Literária",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Paraty, RJ",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Casarões, livros e um jardim no centro histórico",
+  "intro": "Do lado de fora, Paraty vive suas ruas de pedra; do lado de dentro, o jardim desacelera a cidade. A Pousada Literária reúne casarões coloniais e ambientes ligados à leitura no centro histórico.",
+  "lugar": [
+   "A localização aproxima restaurantes, ateliês e lojas, enquanto a baía e a Mata Atlântica completam os caminhos da Costa Verde.",
+   "A Create Travel organiza passeios de barco e visitas, combinando a hospedagem com as paisagens da região."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e villas",
+    "t": [
+     "As acomodações têm configurações distintas, incluindo opções de maior espaço e uma villa no Saco do Mamanguá. As casas privativas permitem uma experiência de uso exclusivo conforme a escolha."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Piscina climatizada, sauna, espaço fitness e Spa Poesia formam uma base de descanso entre os passeios."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Quintal das Letras integra a experiência à mesa, com ligação à identidade e aos ingredientes de Paraty."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer caminhar pelo centro histórico e retornar a uma atmosfera de jardim, livros e tranquilidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "pousada-literaria-1.webp",
+    "alt": "Fachada da Pousada Literária em Paraty"
+   },
+   {
+    "file": "pousada-literaria-2.webp",
+    "alt": "Suíte da Pousada Literária"
+   }
+  ]
+ },
+ {
+  "slug": "maria-flor",
+  "name": "Pousada Maria Flor",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Fernando de Noronha, PE",
+  "types": [
+   "ilha",
+   "praia"
+  ],
+  "subtitle": "Arquitetura leve e jardim na ilha de Noronha",
+  "intro": "Luz, madeira e verde acompanham a vista da ilha. A Pousada Maria Flor reúne arquitetura contemporânea e um jardim de plantas nativas em Fernando de Noronha, em uma proposta de descanso de escala intimista.",
+  "lugar": [
+   "As vistas incluem, conforme o ambiente, o Forte dos Remédios, o Morro do Pico e o oceano.",
+   "A Create Travel organiza a chegada e os passeios por Noronha, adequando a programação ao mar e às regras de visitação."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "São 12 suítes de 25 metros quadrados para duas pessoas, com opções voltadas para o jardim ou para o mar."
+    ]
+   },
+   {
+    "h": "Arquitetura e jardim",
+    "t": [
+     "Brises de madeira e grandes janelas aproximam os ambientes da natureza. O paisagismo é de Alexandre Furcolin."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A chef Gabriela Freire trabalha ingredientes brasileiros e referências nordestinas, com parte da produção local."
+    ]
+   },
+   {
+    "h": "Descanso",
+    "t": [
+     "A piscina de borda infinita e os espaços de convivência permitem uma pausa entre as atividades na ilha."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "maria-flor-1.webp",
+    "alt": "Ambiente de arquitetura contemporânea da Pousada Maria Flor"
+   },
+   {
+    "file": "maria-flor-2.webp",
+    "alt": "Jardim da Pousada Maria Flor diante do Morro do Pico"
+   }
+  ]
+ },
+ {
+  "slug": "ronco-do-bugio",
+  "name": "Pousada Ronco do Bugio",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Piedade, SP",
+  "types": [
+   "montanha-campo",
+   "natureza-safari"
+  ],
+  "subtitle": "Casas de identidade própria na Mata Atlântica",
+  "intro": "Cada casa tem uma maneira de contar a paisagem. A Pousada Ronco do Bugio reúne vilas em uma área de floresta nativa preservada em Piedade, entre pedra, madeira e referências à vida do interior.",
+  "lugar": [
+   "A propriedade fica a pouco mais de cem quilômetros de São Paulo, em uma região de nascentes e cachoeiras ligada à Serra de Paranapiacaba.",
+   "A Create Travel organiza o deslocamento e ajuda a escolher a casa de acordo com o espaço e a experiência desejados."
+  ],
+  "propriedade": [
+   {
+    "h": "Casas",
+    "t": [
+     "As vilas apresentam configurações e estilos distintos, com opções de quintal, varanda, terraço e ofurô. A acomodação escolhida é de uso exclusivo dos hóspedes."
+    ]
+   },
+   {
+    "h": "Natureza",
+    "t": [
+     "Trilhas e caminhos pelo verde permitem apreciar a Mata Atlântica. Passeios de bicicleta dependem de organização prévia."
+    ]
+   },
+   {
+    "h": "Lazer",
+    "t": [
+     "Piscina de água corrente, deque, espaços de jogos e ambientes de convivência ampliam as possibilidades de descanso."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que valorizam a privacidade de uma casa com o serviço e o acolhimento de uma pousada."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ronco-do-bugio-1.webp",
+    "alt": "Casa entre o jardim da Pousada Ronco do Bugio"
+   },
+   {
+    "file": "ronco-do-bugio-2.webp",
+    "alt": "Caminho em meio à mata na Pousada Ronco do Bugio"
+   }
+  ]
+ },
+ {
+  "slug": "pousada-trijuncao",
+  "name": "Pousada Trijunção",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Jaborandi, BA",
+  "types": [
+   "natureza-safari",
+   "montanha-campo"
+  ],
+  "subtitle": "Uma imersão no Cerrado na divisa de três estados",
+  "intro": "Veredas, chapadões e tons de terra desenham outro Brasil. A Pousada Trijunção une hospedagem e conservação na divisa entre Bahia, Goiás e Minas Gerais, com arquitetura aberta para a paisagem do Cerrado.",
+  "lugar": [
+   "A localização permite conhecer o bioma por experiências de observação e percursos pela natureza.",
+   "A Create Travel organiza a chegada e adapta o programa à duração da estada, sem prometer avistamentos de animais."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Suítes e uma villa de dois quartos apresentam ambientes amplos, varandas e decoração ligada ao território. A villa é uma opção de uso exclusivo."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Trilhas, travessias e observação de espécies do Cerrado fazem parte das possibilidades, sempre conforme as condições locais."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha aproxima referências dos três estados, valorizando os sabores e a cultura do território."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Piscina, sauna, ofurô e sala de massagem oferecem pausas entre as atividades na natureza."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "pousada-trijuncao-1.webp",
+    "alt": "Vista aérea da Pousada Trijunção no Cerrado"
+   },
+   {
+    "file": "pousada-trijuncao-2.webp",
+    "alt": "Suíte da Pousada Trijunção"
+   }
+  ]
+ },
+ {
+  "slug": "tutabel",
+  "name": "Pousada Tutabel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Trancoso, Porto Seguro, BA",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Uma casa de praia entre a restinga e a Mata Atlântica",
+  "intro": "O mar ocupa um lado; a floresta, o outro. A Pousada Tutabel se instala na Praia de Itapororoca, em Trancoso, com a atmosfera de casa de praia e arquitetura que deixa a brisa atravessar os ambientes.",
+  "lugar": [
+   "A propriedade permite combinar o litoral com o Quadrado, os ateliês e as experiências da Costa do Descobrimento.",
+   "A Create Travel organiza a chegada e os passeios, preservando tempo para os dias de descanso."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "As acomodações se integram ao casarão principal e a outros espaços da pousada, com configurações adequadas a diferentes perfis de viagem."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Madeira, áreas abertas e vegetação aproximam a hospedagem da restinga e da paisagem de Itapororoca."
+    ]
+   },
+   {
+    "h": "Lazer e bem-estar",
+    "t": [
+     "Piscina climatizada, sauna, sala de massagem, academia, jogos, beach tennis e espaços para crianças ampliam as possibilidades da estada."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que desejam praia, privacidade e uma estrutura de descanso ligada à natureza."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "tutabel-1.webp",
+    "alt": "Piscina e casarão da Pousada Tutabel"
+   },
+   {
+    "file": "tutabel-2.webp",
+    "alt": "Suíte da Pousada Tutabel"
+   }
+  ]
+ },
+ {
+  "slug": "rancho-do-peixe",
+  "name": "Rancho do Peixe",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Preá, Cruz, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Palha de carnaúba, vento e mar no Preá",
+  "intro": "O vento faz parte da arquitetura e da experiência. O Rancho do Peixe reúne bangalôs suspensos na Praia do Preá, entre coqueiros, dunas e uma proposta ligada aos esportes de mar e vento.",
+  "lugar": [
+   "O hotel fica na região de Jericoacoara, no Ceará, permitindo combinar praias e diferentes paisagens do litoral.",
+   "A Create Travel organiza a chegada e os passeios, considerando a época e as condições para as atividades."
+  ],
+  "propriedade": [
+   {
+    "h": "Bangalôs",
+    "t": [
+     "São 26 bangalôs com decks, cobertura de palha de carnaúba, varandas e redes. Há opções com vista para a praia ou para o coqueiral."
+    ]
+   },
+   {
+    "h": "Ventilação natural",
+    "t": [
+     "As acomodações não têm ar-condicionado nem televisão. O desenho utiliza a circulação do vento e ventiladores, uma característica importante para a escolha."
+    ]
+   },
+   {
+    "h": "Esportes",
+    "t": [
+     "O Water Sports Center oferece aulas de kitesurf, wingfoil e outras modalidades, sujeitas às condições e ao nível de cada praticante."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem aprecia uma hospedagem tropical de materiais naturais e prefere o vento e a praia ao isolamento dos ambientes climatizados."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "rancho-do-peixe-1.webp",
+    "alt": "Vista aérea do Rancho do Peixe na Praia do Preá"
+   },
+   {
+    "file": "rancho-do-peixe-2.webp",
+    "alt": "Interior de bangalô do Rancho do Peixe"
+   }
+  ]
+ },
+ {
+  "slug": "saline-taiba",
+  "name": "Saline Taíba Boutique Beach Hotel",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Taíba, São Gonçalo do Amarante, CE",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Suítes com piscina na vila de pescadores da Taíba",
+  "intro": "O sabor francês encontra a hospitalidade cearense. O Saline Taíba Boutique Beach Hotel apresenta uma arquitetura minimalista à beira-mar, com ambientes orientados ao descanso e à paisagem da vila.",
+  "lugar": [
+   "Taíba fica a cerca de 75 quilômetros de Fortaleza, entre dunas, coqueiros e praias ligadas aos esportes de vento.",
+   "A Create Travel organiza o deslocamento e adapta a estada ao interesse por esporte ou tranquilidade."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 22 acomodações em cinco categorias, das quais 15 têm piscina privativa. Espaço, vista, banheira e terraço variam conforme a escolha."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Restaurante Korali combina sabores cearenses e vista para o mar. O Wine Lounge acrescenta uma proposta de vinhos à experiência."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Spa, academia e piscina de borda infinita complementam os dias de praia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja a privacidade de uma suíte e uma base para conhecer a Taíba ou praticar esportes náuticos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "saline-taiba-1.webp",
+    "alt": "Arquitetura e coqueiros do Saline Taíba"
+   },
+   {
+    "file": "saline-taiba-2.webp",
+    "alt": "Piscina do Saline Taíba ao entardecer"
+   }
+  ]
+ },
+ {
+  "slug": "toca-da-coruja",
+  "name": "Toca da Coruja",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Pipa, Tibau do Sul, RN",
+  "types": [
+   "praia",
+   "natureza-safari"
+  ],
+  "subtitle": "Uma reserva de Mata Atlântica na rua principal de Pipa",
+  "intro": "O jardim protege um outro ritmo dentro da vila. A Toca da Coruja reúne arquitetura de referências coloniais e vegetação de Mata Atlântica na rua principal de Pipa.",
+  "lugar": [
+   "Em Tibau do Sul, no Rio Grande do Norte, a localização permite combinar os dias de praia com restaurantes e a vida do destino.",
+   "A Create Travel organiza os deslocamentos e os passeios, mantendo tempo para aproveitar o hotel."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Bangalôs Luxo e Apartamentos Especiais apresentam configurações distintas, com banheira de hidromassagem e ambientes de descanso."
+    ]
+   },
+   {
+    "h": "Bangalôs",
+    "t": [
+     "Os Bangalôs Luxo, construídos sobre palafitas, têm 130 metros quadrados e decoração inspirada em antigas fazendas da região."
+    ]
+   },
+   {
+    "h": "Jardins",
+    "t": [
+     "A vegetação preservada e os ambientes abertos formam uma pausa verde no cotidiano de Pipa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem procura a proximidade com a vila e as praias, mas deseja retornar a uma atmosfera de jardim e privacidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "toca-da-coruja-1.webp",
+    "alt": "Piscina e jardim da Toca da Coruja"
+   },
+   {
+    "file": "toca-da-coruja-2.webp",
+    "alt": "Interior de bangalô da Toca da Coruja"
+   }
+  ]
+ },
+ {
+  "slug": "unique-garden",
+  "name": "Unique Garden",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Mairiporã, SP",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Casas e chalés de Ruy Ohtake em um grande jardim",
+  "intro": "A casa muda de forma, mas o jardim permanece como fio condutor. O Unique Garden reúne arquitetura de Ruy Ohtake e diferentes conceitos de hospedagem em Mairiporã, com uma história ligada ao refúgio da família fundadora.",
+  "lugar": [
+   "A propriedade é vizinha de uma área de proteção ambiental de Mata Atlântica, em uma paisagem de verde próxima a São Paulo.",
+   "A Create Travel organiza a chegada e ajuda a escolher a acomodação conforme o espaço e a experiência desejados."
+  ],
+  "propriedade": [
+   {
+    "h": "Casas e chalés",
+    "t": [
+     "Chalé Cristal, Casa de Shiraz, Casa Flor e Chalé do Lago estão entre as opções. As casas de uso exclusivo têm configurações distintas e, em categorias específicas, piscinas privativas."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Vidro, cores e volumes marcantes dialogam com a vegetação, criando ambientes voltados a uma experiência sensorial."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Spa Pandora, piscinas, espaço fitness e áreas de contemplação ampliam as possibilidades de descanso."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja uma escapada de campo com desenho arquitetônico e privacidade, sem se afastar muito de São Paulo."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "unique-garden-1.webp",
+    "alt": "Terraço do Chalé Cristal no Unique Garden"
+   },
+   {
+    "file": "unique-garden-2.webp",
+    "alt": "Quarto do Chalé Cristal no Unique Garden"
+   }
+  ]
+ },
+ {
+  "slug": "uxua",
+  "name": "UXUA Casa Hotel & Spa",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Trancoso, Porto Seguro, BA",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Casas restauradas e artesanato no Quadrado de Trancoso",
+  "intro": "Cada casa guarda uma história da vila. O UXUA Casa Hotel & Spa reúne casas restauradas por Wilbert Das com artesãos locais, utilizando técnicas tradicionais e materiais reaproveitados no Quadrado de Trancoso.",
+  "lugar": [
+   "A localização aproxima os hóspedes da vida do centro histórico, enquanto o lounge de praia amplia a experiência junto ao mar.",
+   "A Create Travel organiza a chegada e combina a hospedagem com praias e passeios pelo sul da Bahia."
+  ],
+  "propriedade": [
+   {
+    "h": "Casas",
+    "t": [
+     "Há casas de uma, duas ou três suítes, com configurações próprias. A escolha permite reservar uma casa inteira de uso exclusivo conforme o grupo de viajantes."
+    ]
+   },
+   {
+    "h": "Design",
+    "t": [
+     "Materiais reaproveitados, artesanato e elementos históricos preservam a identidade de cada ambiente, sem uniformizar as casas."
+    ]
+   },
+   {
+    "h": "Bem-estar e gastronomia",
+    "t": [
+     "O UXUA Vida Spa & Lab, o restaurante no Quadrado e o lounge de praia compõem a experiência da hospedagem."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem valoriza a história do lugar, o trabalho artesanal e a vida do Quadrado em uma hospedagem de identidade própria."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "uxua-1.webp",
+    "alt": "Interior colorido de casa do UXUA em Trancoso"
+   },
+   {
+    "file": "uxua-2.webp",
+    "alt": "Quarto de casa do UXUA Casa Hotel & Spa"
+   }
+  ]
+ },
+ {
+  "slug": "vila-da-santa",
+  "name": "Vila da Santa Hotel Boutique & Spa",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Búzios, RJ",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Hospitalidade entre a Praça e a Praia dos Ossos",
+  "intro": "A praça e a praia fazem parte do mesmo cotidiano. O Vila da Santa Hotel Boutique & Spa se instala no entorno da Praia dos Ossos, em Búzios, com a história da vila e a vida à beira-mar próximas da hospedagem.",
+  "lugar": [
+   "A Igreja de Sant'Ana, de 1743, compõe o cenário histórico, enquanto restaurantes, lojas e praias ampliam as possibilidades do destino.",
+   "A Create Travel organiza a chegada e os passeios, combinando descanso com a descoberta de Búzios."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Quartos e suítes apresentam configurações diferentes, adequadas a uma estada de casal ou a outros perfis de viagem."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante trabalha ingredientes da região em uma proposta de cozinha criativa ligada ao litoral."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa reúne tratamentos voltados ao descanso, complementando os dias de praia e as caminhadas pela vila."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja estar perto da vida de Búzios e retornar a uma hospedagem boutique com referências históricas."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "vila-da-santa-1.webp",
+    "alt": "Entrada do Vila da Santa Hotel em Búzios"
+   },
+   {
+    "file": "vila-da-santa-2.webp",
+    "alt": "Vista do mar a partir do Vila da Santa"
+   }
+  ]
+ },
+ {
+  "slug": "vila-santa-teresa",
+  "name": "Vila Santa Teresa",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Rio de Janeiro, RJ",
+  "types": [
+   "cidade",
+   "montanha-campo"
+  ],
+  "subtitle": "Uma casa de família com vistas para a Baía de Guanabara",
+  "intro": "A cidade aparece entre os jardins, e a casa recebe como quem acolhe amigos. A Vila Santa Teresa transformou uma residência familiar da década de 1970 em um hotel boutique de sete suítes no alto do Rio.",
+  "lugar": [
+   "A propriedade fica em um terreno de 80 mil metros quadrados em Santa Teresa, com vistas para a Baía de Guanabara, a cidade e a vegetação.",
+   "A Create Travel organiza os deslocamentos e combina a estada com arte, bairros históricos e experiências no Rio."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "São sete suítes, com vistas para o mar, a cidade ou o jardim. Varanda, ante-sala e banheira variam conforme a categoria."
+    ]
+   },
+   {
+    "h": "Identidade",
+    "t": [
+     "Parte do desenho original e do mobiliário foi preservada, com tecidos naturais e cores claras que reforçam a atmosfera de casa."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O cardápio se inspira nos hábitos da família e utiliza ingredientes da horta da propriedade e fornecedores locais."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Massagens, práticas de exercício e experiências personalizadas podem compor a estada, mediante organização prévia."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "vila-santa-teresa-1.webp",
+    "alt": "Piscina e arquitetura da Vila Santa Teresa"
+   },
+   {
+    "file": "vila-santa-teresa-2.webp",
+    "alt": "Suíte da Vila Santa Teresa"
+   }
+  ]
+ },
+ {
+  "slug": "villa-amazonia",
+  "name": "Hotel Villa Amazônia",
+  "region": "Brasil",
+  "country": "Brasil",
+  "city": "Manaus, AM",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um casarão de 1907 e um jardim tropical no centro de Manaus",
+  "intro": "A fachada conta o passado, e o jardim oferece uma pausa no presente. O Hotel Villa Amazônia revitaliza um casarão tombado de 1907, conectado a um bloco de arquitetura modernista no centro histórico de Manaus.",
+  "lugar": [
+   "A localização permite organizar visitas ao Teatro Amazonas e aos espaços culturais da cidade, antes ou depois de uma experiência na floresta.",
+   "A Create Travel combina a hospedagem com lodges amazônicos e coordena os deslocamentos entre cidade e natureza."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 29 apartamentos voltados para um jardim tropical e uma piscina de pedra natural, com diferentes configurações."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "O restauro do casarão preserva sua história, enquanto o bloco contemporâneo organiza os espaços de hospedagem."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O bistrô Fitz Carraldo integra a proposta de hospitalidade e a experiência à mesa em Manaus."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Sala de massagem, academia e bar complementam os momentos de descanso na cidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "villa-amazonia-1.webp",
+    "alt": "Jardim tropical do Hotel Villa Amazônia"
+   },
+   {
+    "file": "villa-amazonia-2.webp",
+    "alt": "Quarto Premium do Hotel Villa Amazônia"
+   }
+  ]
+ },
+ {
+  "slug": "ru-lion-palace",
+  "name": "Four Seasons Hotel Lion Palace St. Petersburg",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "São Petersburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um palácio do século XIX diante de Santo Isaac",
+  "intro": "Dois leões de mármore guardam a entrada e anunciam o caráter do lugar. O Four Seasons Hotel Lion Palace St. Petersburg ocupa um palácio do século XIX no bairro Admiralteysky, junto à Catedral de Santo Isaac.",
+  "lugar": [
+   "A localização permite organizar visitas pelo centro histórico e pelos espaços de arte de São Petersburgo.",
+   "A Create Travel planeja a hospedagem e os percursos culturais, com confirmação das condições de viagem e dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As categorias apresentam pé-direito alto e janelas amplas. Há opções com terraço, sala separada e vistas para a cidade ou para os monumentos."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "O palácio preserva referências à Rússia imperial em ambientes de atmosfera neoclássica."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Percorso, Sintoho, Tea Lounge e Xander oferecem diferentes experiências à mesa dentro do hotel."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Luceo Spa integra os espaços de descanso e cuidados da hospedagem."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-lion-palace-1.webp",
+    "alt": "Quarto do Four Seasons Hotel Lion Palace St. Petersburg"
+   }
+  ]
+ },
+ {
+  "slug": "ru-grand-hotel-europe",
+  "name": "Grand Hotel Europe",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "São Petersburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um clássico entre a Praça das Artes e a Nevsky Prospekt",
+  "intro": "Pisos de mármore, vitrais e tetos altos guardam a memória da cidade. O Grand Hotel Europe mantém uma tradição histórica de hospitalidade no centro de São Petersburgo.",
+  "lugar": [
+   "As vistas e a localização aproximam Praça das Artes, Filarmônica e Nevsky Prospekt, em uma base para conhecer a vida cultural.",
+   "A Create Travel organiza a estada e os percursos, com confirmação das condições de viagem e dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As categorias combinam decoração clássica e conforto contemporâneo. As Historic Suites ocupam o piso histórico, com antiguidades preservadas e ambientes próprios."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Mármore, estuques e vitrais compõem a identidade dos salões e áreas comuns."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A experiência à mesa trabalha referências clássicas e contemporâneas, em uma atmosfera ligada à história do hotel."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem visita São Petersburgo pela arte e pela arquitetura e valoriza uma hospedagem de tradição."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-grand-hotel-europe-1.webp",
+    "alt": "Entrada histórica do Grand Hotel Europe"
+   }
+  ]
+ },
+ {
+  "slug": "ru-astoria",
+  "name": "Hotel Astoria",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "São Petersburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "História e chá da tarde diante de Santo Isaac",
+  "intro": "A catedral acompanha a vista e a cidade conta suas histórias na esquina. O Hotel Astoria reúne uma fachada marcante e ambientes de atmosfera intimista junto à Praça de Santo Isaac, em São Petersburgo.",
+  "lugar": [
+   "A localização permite organizar visitas ao Hermitage e ao Teatro Mariinsky, além dos caminhos do centro histórico.",
+   "A Create Travel planeja a hospedagem e os percursos, confirmando as condições de viagem e de funcionamento dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há categorias voltadas para a cidade, o pátio ou a catedral. As suítes oferecem diferentes dimensões, com opções de sala separada e terraço."
+    ]
+   },
+   {
+    "h": "Interiores",
+    "t": [
+     "Ambientes claros, decoração clássica e vistas para os monumentos preservam o caráter histórico do hotel."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O chá da tarde no Rotonda Lounge integra a tradição da casa e oferece uma pausa entre as visitas."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja conhecer São Petersburgo em uma localização histórica e valoriza a escala acolhedora dos ambientes."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-astoria-1.webp",
+    "alt": "Sala de suíte do Hotel Astoria"
+   },
+   {
+    "file": "ru-astoria-2.webp",
+    "alt": "Quarto do Hotel Astoria"
+   }
+  ]
+ },
+ {
+  "slug": "ru-ararat-park",
+  "name": "Ararat Park Hyatt Moscow",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "Moscou",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Design de Tony Chi junto ao Teatro Bolshoi",
+  "intro": "A cidade aparece nas janelas e no horizonte do terraço. O Ararat Park Hyatt Moscow oferece uma base contemporânea no centro de Moscou, junto ao Teatro Bolshoi e próximo aos grandes marcos históricos.",
+  "lugar": [
+   "A localização permite organizar visitas à Praça Vermelha, ao Kremlin e à Catedral de São Basílio.",
+   "A Create Travel planeja a hospedagem e os percursos, confirmando as condições de viagem e dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 202 acomodações com interiores de Tony Chi. As categorias apresentam configurações e vistas distintas, incluindo suítes de maior espaço."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Café Ararat trabalha a cozinha armênia. O Conservatory Lounge & Bar oferece vistas para o Bolshoi e o Kremlin."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O centro fitness permite manter a rotina de exercícios durante a estada urbana."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja uma hospedagem de desenho contemporâneo e uma localização ligada à cultura de Moscou."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-ararat-park-1.webp",
+    "alt": "Terraço do Ararat Park Hyatt Moscow com vista para a cidade"
+   },
+   {
+    "file": "ru-ararat-park-2.webp",
+    "alt": "Quarto do Ararat Park Hyatt Moscow"
+   }
+  ]
+ },
+ {
+  "slug": "ru-carlton-moscow",
+  "name": "The Carlton, Moscow",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "Moscou",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Um rooftop voltado para o coração histórico de Moscou",
+  "intro": "A cidade se organiza em torres, praças e fachadas vistas do alto. O The Carlton, Moscow, anteriormente conhecido como Ritz-Carlton Moscow, apresenta uma hospedagem urbana junto aos marcos do centro histórico.",
+  "lugar": [
+   "As categorias e áreas comuns oferecem diferentes perspectivas de Tverskaya, das torres do Kremlin e de outros pontos da cidade.",
+   "A Create Travel organiza a estada e os percursos, com confirmação das condições de viagem e dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há opções com vista para a cidade ou para o Kremlin, além de quartos com terraço e suítes com ambientes separados."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O O2 Restaurant ocupa o rooftop e aproxima a experiência à mesa das vistas de Moscou."
+    ]
+   },
+   {
+    "h": "Bem-estar e arte",
+    "t": [
+     "O Carlton Spa oferece cuidados e descanso. O Cube Moscow acrescenta arte contemporânea à experiência do hotel."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja uma base urbana com vistas marcantes e valoriza gastronomia, arte e bem-estar na própria hospedagem."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-carlton-moscow-1.webp",
+    "alt": "Entrada do The Carlton, Moscow"
+   },
+   {
+    "file": "ru-carlton-moscow-2.webp",
+    "alt": "Quarto do The Carlton, Moscow"
+   }
+  ]
+ },
+ {
+  "slug": "ru-legend-of-moscow",
+  "name": "Four Seasons Hotel Moscow",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "Moscou",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Quartos e suítes diante do centro histórico de Moscou",
+  "intro": "A escala da cidade chega às janelas e aos salões. O Four Seasons Hotel Moscow apresenta uma hospedagem de desenho contemporâneo voltada para o coração histórico da capital russa.",
+  "lugar": [
+   "As vistas e a localização aproximam os hóspedes dos marcos culturais e arquitetônicos do centro.",
+   "A Create Travel organiza a hospedagem e os percursos, confirmando as condições de viagem e dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 180 acomodações, incluindo 40 suítes de um ou dois quartos e duas Royal Suites de três quartos."
+    ]
+   },
+   {
+    "h": "Configurações",
+    "t": [
+     "As categorias apresentam dimensões e ambientes distintos, permitindo adequar a escolha a uma viagem de casal, família ou trabalho."
+    ]
+   },
+   {
+    "h": "Interiores",
+    "t": [
+     "Salas de estar, materiais contemporâneos e janelas amplas participam da proposta de conforto urbano."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja espaço e uma localização central, com a categoria de acomodação escolhida conforme a experiência da viagem."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-legend-of-moscow-1.webp",
+    "alt": "Lobby do Four Seasons Hotel Moscow"
+   },
+   {
+    "file": "ru-legend-of-moscow-2.webp",
+    "alt": "Sala de suíte do Four Seasons Hotel Moscow"
+   }
+  ]
+ },
+ {
+  "slug": "ru-lotte-spb",
+  "name": "LOTTE HOTEL ST. PETERSBURG",
+  "region": "Europa",
+  "country": "Rússia",
+  "city": "São Petersburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Uma mansão histórica na Praça de Santo Isaac",
+  "intro": "A história do edifício encontra dois estilos de morar. O LOTTE HOTEL ST. PETERSBURG ocupa uma mansão próxima ao Palácio Mariinsky, no entorno da Praça de Santo Isaac, em São Petersburgo.",
+  "lugar": [
+   "A localização aproxima a hospedagem do centro histórico e dos percursos de arte e arquitetura da cidade.",
+   "A Create Travel organiza a estada e as visitas, com confirmação das condições de viagem e dos serviços antes da reserva."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 150 acomodações com opções de interiores clássicos ou contemporâneos. Há quartos comunicantes e suítes de maior espaço."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O The Lounge reúne uma atmosfera clássica sob uma cúpula de vitral, com diferentes propostas de refeições e encontros."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Mandara Spa apresenta tratamentos inspirados em Bali, em um espaço dedicado ao descanso."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem procura uma hospedagem histórica com diferentes estilos de acomodação e valoriza bem-estar junto à vida cultural."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ru-lotte-spb-1.webp",
+    "alt": "Sala de suíte do LOTTE HOTEL ST. PETERSBURG"
+   },
+   {
+    "file": "ru-lotte-spb-2.webp",
+    "alt": "Quarto do LOTTE HOTEL ST. PETERSBURG"
+   }
+  ]
  }
 ]

@@ -2012,14 +2012,32 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 782 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 838 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
+
+### Cristalino Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/cristalino-lodge
+- Localização: Alta Floresta, MT, Brasil · Brasil
+- Perfil: Natureza e safári · Arquitetura integrada a uma reserva na Amazônia meridional
+- Contexto: O rio embala a noite, e a floresta dá o primeiro sinal da manhã. O Cristalino Lodge fica em uma reserva privada na Amazônia meridional, às margens do Rio Cristalino, com arquitetura pensada para acompanhar o ambiente.
 
 ### Hotel Fasano Angra dos Reis
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fasano-angra-dos-reis
 - Localização: Angra dos Reis, Brasil · Brasil
 - Perfil: Praia, Natureza e safári · Entre o Pico do Frade e a baía de 365 ilhas, a Costa Verde em tom Fasano
 - Contexto: Há lugares em que a montanha desce até o mar, e Angra dos Reis é um deles. Aos pés do Pico do Frade, entre a Mata Atlântica e uma baía de águas protegidas, o Fasano ergue linhas contemporâneas de madeira e vidro voltadas para a marina e para as ilhas. O dia oscila entre o barco, a trilha, o campo de golfe e a areia, e a noite termina com frutos do mar à italiana, sob o céu tropical.
+
+### Carmel Charme Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/carmel-charme
+- Localização: Aquiraz, CE, Brasil · Brasil
+- Perfil: Praia · Um refúgio diante do mar de Barro Preto
+- Contexto: Coqueiros, areia fina e mar quente desenham o cenário do Carmel Charme Resort. A antiga casa de veraneio da família Carneiro de Melo deu lugar, em 2011, a uma hospedagem de escala acolhedora no litoral cearense.
+
+### Kûara Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kuara-hotel
+- Localização: Arraial d'Ajuda, Porto Seguro, BA, Brasil · Brasil
+- Perfil: Praia · Arquitetura e artesanato entre o rio, o mar e as falésias
+- Contexto: Sol em tupi, Kûara traduz a energia do litoral baiano em hospitalidade. O Kûara Hotel combina arquitetura de David Guerra, vegetação preservada e artesanato brasileiro em Arraial d'Ajuda.
 
 ### OIÁ Atins
 - URL: https://createtravel.tur.br/hoteis-de-luxo/oia-pop-up-atins
@@ -2028,11 +2046,89 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Contexto: Entre o vilarejo de pescadores e as paisagens móveis dos Lençóis Maranhenses, a OIÁ Atins propõe uma experiência de escala delicada. Seis bangalôs, varandas privativas e materiais ligados ao território criam uma hospedaria temporária em diálogo com a Casa Gota d’Áya. Os dias seguem o ritmo das lagoas, do mar e dos passeios; à noite, a vila e sua mesa regional completam a descoberta.
 - Informação importante: Hospedaria sazonal: o site oficial informa a temporada de 15 de maio a 30 de outubro de 2026. Consulte nossa equipe sobre as próximas datas.
 
+### Juma Amazon Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/juma-amazon-lodge
+- Localização: Autazes, AM, Brasil · Brasil
+- Perfil: Natureza e safári · Bangalôs sobre palafitas na floresta amazônica
+- Contexto: Passarelas suspensas conduzem a um outro tempo. O Juma Amazon Lodge reúne bangalôs em uma península de floresta preservada, com estruturas inspiradas na cultura local e integradas à paisagem amazônica.
+
+### Felissimo Exclusive Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/felissimo
+- Localização: Balneário Camboriú, SC, Brasil · Brasil
+- Perfil: Montanha e campo · Um jardim em uma colina do litoral catarinense
+- Contexto: O litoral permanece perto, mas o jardim muda o ritmo da viagem. O Felissimo Exclusive Hotel ocupa uma colina entre Balneário Camboriú e Itajaí, com a hospitalidade de uma casa e atenção aos detalhes.
+
 ### Kenoa – Exclusive Beach Spa & Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/kenoa-resort
 - Localização: Barra de São Miguel, Brasil · Brasil
 - Perfil: Praia, Natureza e safári · Pedra, palha e mar turquesa num refúgio eco-chic da costa alagoana
 - Contexto: Entre a Mata Atlântica e um mar morno, de turquesa improvável, o Kenoa parece ter brotado do próprio terreno. Pedra rústica, madeira e palha desenham villas abertas para o horizonte, e o serviço acontece quase sem ser notado, como se a equipe adivinhasse cada desejo. É um lugar de pés descalços e silêncio, onde o luxo não se anuncia: está na luz, na brisa e na sensação rara de estar longe de tudo.
+
+### Hotel Fasano Belo Horizonte
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fasano-belo-horizonte
+- Localização: Belo Horizonte, MG, Brasil · Brasil
+- Perfil: Cidade · Gastronomia e desenho contemporâneo no bairro de Lourdes
+- Contexto: Belo Horizonte se revela nas mesas e nas conversas. No bairro de Lourdes, o Hotel Fasano Belo Horizonte leva à capital mineira uma combinação de desenho contemporâneo e tradição gastronômica.
+
+### B Hotel Brasília
+- URL: https://createtravel.tur.br/hoteis-de-luxo/b-hotel-brasilia
+- Localização: Brasília, DF, Brasil · Brasil
+- Perfil: Cidade · Arquitetura e horizonte no Eixo Monumental
+- Contexto: Brasília se revela por linhas, luz e grandes distâncias. No B Hotel Brasília, a experiência urbana ganha um ponto de observação no Eixo Monumental, entre a arquitetura da capital e o horizonte do Planalto.
+
+### Insólito Boutique Hotel & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/insolito
+- Localização: Búzios, RJ, Brasil · Brasil
+- Perfil: Praia · Arte e cultura brasileira com o mar de Búzios como horizonte
+- Contexto: A arte acompanha os quartos e o mar completa a composição. O Insólito Boutique Hotel & Spa aproxima a hospedagem da cultura brasileira, em ambientes com vistas para a paisagem de Búzios.
+
+### Vila da Santa Hotel Boutique & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/vila-da-santa
+- Localização: Búzios, RJ, Brasil · Brasil
+- Perfil: Praia, Histórico · Hospitalidade entre a Praça e a Praia dos Ossos
+- Contexto: A praça e a praia fazem parte do mesmo cotidiano. O Vila da Santa Hotel Boutique & Spa se instala no entorno da Praia dos Ossos, em Búzios, com a história da vila e a vida à beira-mar próximas da hospedagem.
+
+### Botanique Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/botanique
+- Localização: Campos do Jordão, SP, Brasil · Brasil
+- Perfil: Montanha e campo · Um refúgio entre os vales da Serra da Mantiqueira
+- Contexto: A montanha muda de desenho com a luz, e o verde acompanha cada janela. O Botanique Hotel ocupa uma área privativa na Serra da Mantiqueira, onde arquitetura, bem-estar e gastronomia brasileira se encontram.
+
+### Hamares Boutique Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hamares
+- Localização: Fernando de Noronha, PE, Brasil · Brasil
+- Perfil: Ilha, Praia · Uma pausa de conforto na ilha de Fernando de Noronha
+- Contexto: O dia em Noronha se divide entre mar, trilhas e contemplação. O Hamares Boutique Hotel oferece uma base de conforto na ilha, com ambientes voltados ao descanso e uma proposta de bem-estar.
+
+### NANNAI Noronha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nannai-noronha
+- Localização: Fernando de Noronha, PE, Brasil · Brasil
+- Perfil: Ilha, Praia · Dez acomodações voltadas para a Baía do Sueste
+- Contexto: A vista do Sueste acompanha o descanso. O NANNAI Noronha traduz a atmosfera de uma casa de praia em uma hospedagem boutique, cercada por jardim e paisagens da ilha.
+
+### Pousada Maria Flor
+- URL: https://createtravel.tur.br/hoteis-de-luxo/maria-flor
+- Localização: Fernando de Noronha, PE, Brasil · Brasil
+- Perfil: Ilha, Praia · Arquitetura leve e jardim na ilha de Noronha
+- Contexto: Luz, madeira e verde acompanham a vista da ilha. A Pousada Maria Flor reúne arquitetura contemporânea e um jardim de plantas nativas em Fernando de Noronha, em uma proposta de descanso de escala intimista.
+
+### Fuso Concept Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fuso-concept-hotel
+- Localização: Florianópolis, SC, Brasil · Brasil
+- Perfil: Praia · Arte e bem-estar entre a Praia do Forte e Jurerê
+- Contexto: A ilha aparece em verde, luz e brisa. O Fuso Concept Hotel se instala no Morro do Forte, entre a Praia do Forte e Jurerê Internacional, com uma proposta que combina natureza, arte brasileira e tempo presente.
+
+### LK Design Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lk-design-hotel
+- Localização: Florianópolis, SC, Brasil · Brasil
+- Perfil: Cidade · Interiores brasileiros e pôr do sol na Baía Norte
+- Contexto: A baía acompanha o dia, e o rooftop guarda o entardecer. O LK Design Hotel ocupa a Beira-Mar Norte de Florianópolis, com interiores de Roberto Migotto e peças de Jader Almeida.
+
+### Jaguaríndia Village
+- URL: https://createtravel.tur.br/hoteis-de-luxo/jaguarindia-village
+- Localização: Fortim, CE, Brasil · Brasil
+- Perfil: Praia · Villas e bangalôs no encontro do rio com o oceano
+- Contexto: Dunas, coqueiros e água compõem uma paisagem de poucos excessos. O Jaguaríndia Village, em Fortim, segue a ideia de viajar devagar, com arquitetura natural e ambientes abertos no litoral do Ceará.
 
 ### Hotel das Cataratas, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-das-cataratas
@@ -2052,6 +2148,102 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Natureza e safári · Coqueiral, mata e mar na Costa do Cacau, ao ritmo sereno da Bahia
 - Contexto: Na língua kaxinawá, txai quer dizer companheiro, e é assim que o resort de Itacarezinho trata quem chega: pelo nome, com água de coco e a calma que só a Bahia ensina. Entre um coqueiral extenso e a Mata Atlântica, bangalôs de piaçava se escondem na paisagem, e o dia se organiza em torno do mar, da mesa baiana e de um silêncio raro, quebrado apenas pelas ondas e pelos pássaros.
 
+### Barracuda Hotel & Villas
+- URL: https://createtravel.tur.br/hoteis-de-luxo/barracuda-hotel-villas
+- Localização: Itacaré, BA, Brasil · Brasil
+- Perfil: Praia, Natureza e safári · Design brasileiro e casas privativas na Costa do Resende
+- Contexto: A mata recorta o horizonte antes de alcançar o oceano. O Barracuda Hotel & Villas nasce desse encontro em Itacaré, com materiais naturais, artesanato brasileiro e a influência essencialista escandinava.
+
+### OITI by Barracuda
+- URL: https://createtravel.tur.br/hoteis-de-luxo/oiti-by-barracuda
+- Localização: Itacaré, BA, Brasil · Brasil
+- Perfil: Cidade, Praia · Uma guest house ligada ao ritmo de Itacaré
+- Contexto: A cidade acontece na varanda e a praia está no espírito da casa. O OITI by Barracuda propõe uma hospedagem ligada ao cotidiano de Itacaré, com design brasileiro e referências à cultura do surfe.
+
+### Pousada Trijunção
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pousada-trijuncao
+- Localização: Jaborandi, BA, Brasil · Brasil
+- Perfil: Natureza e safári, Montanha e campo · Uma imersão no Cerrado na divisa de três estados
+- Contexto: Veredas, chapadões e tons de terra desenham outro Brasil. A Pousada Trijunção une hospedagem e conservação na divisa entre Bahia, Goiás e Minas Gerais, com arquitetura aberta para a paisagem do Cerrado.
+
+### Ibiti Projeto
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ibiti-projeto
+- Localização: Lima Duarte, Ibitipoca, MG, Brasil · Brasil
+- Perfil: Montanha e campo, Natureza e safári · Hospitalidade e regeneração junto às montanhas de Ibitipoca
+- Contexto: A montanha não é apenas cenário: é parte de um projeto de futuro. O Ibiti Projeto reúne hospedagens e iniciativas socioambientais junto à região de Ibitipoca, em uma área em processo de regeneração da natureza.
+
+### Unique Garden
+- URL: https://createtravel.tur.br/hoteis-de-luxo/unique-garden
+- Localização: Mairiporã, SP, Brasil · Brasil
+- Perfil: Montanha e campo · Casas e chalés de Ruy Ohtake em um grande jardim
+- Contexto: A casa muda de forma, mas o jardim permanece como fio condutor. O Unique Garden reúne arquitetura de Ruy Ohtake e diferentes conceitos de hospedagem em Mairiporã, com uma história ligada ao refúgio da família fundadora.
+
+### Hotel Villa Amazônia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/villa-amazonia
+- Localização: Manaus, AM, Brasil · Brasil
+- Perfil: Cidade, Histórico · Um casarão de 1907 e um jardim tropical no centro de Manaus
+- Contexto: A fachada conta o passado, e o jardim oferece uma pausa no presente. O Hotel Villa Amazônia revitaliza um casarão tombado de 1907, conectado a um bloco de arquitetura modernista no centro histórico de Manaus.
+
+### Juma Ópera Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/juma-opera
+- Localização: Manaus, AM, Brasil · Brasil
+- Perfil: Cidade, Histórico · Casarões restaurados diante do Teatro Amazonas
+- Contexto: O teatro ocupa a vista e a história aparece nas paredes. O Juma Ópera Hotel reúne casarões restaurados e desenho contemporâneo no centro histórico de Manaus, em uma base para conhecer a cidade com tempo.
+
+### Caiman, Pantanal
+- URL: https://createtravel.tur.br/hoteis-de-luxo/caiman-pantanal
+- Localização: Miranda, MS, Brasil · Brasil
+- Perfil: Natureza e safári · Hospitalidade e conservação no coração do Pantanal
+- Contexto: O céu ocupa metade da paisagem, e a outra metade está sempre em movimento. A Caiman reúne hospedagem e conservação em uma propriedade de 53 mil hectares, onde conhecer a vida pantaneira é parte essencial da viagem.
+
+### NANNAI Muro Alto
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nannai-muro-alto
+- Localização: Muro Alto, Ipojuca, PE, Brasil · Brasil
+- Perfil: Praia · Bangalôs e piscinas diante dos arrecifes de Pernambuco
+- Contexto: Os arrecifes acalmam o mar e os coqueiros completam a paisagem. O NANNAI Muro Alto reúne arquitetura tropical e acomodações de diferentes escalas diante da praia pernambucana.
+
+### Anavilhanas Jungle Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/anavilhanas-jungle-lodge
+- Localização: Novo Airão, AM, Brasil · Brasil
+- Perfil: Natureza e safári · Às margens do Rio Negro, diante do arquipélago de Anavilhanas
+- Contexto: A floresta chega à varanda e o Rio Negro muda de cor ao longo do dia. O Anavilhanas Jungle Lodge oferece uma imersão amazônica com arquitetura inspirada nas casas da região e vista para um dos grandes arquipélagos fluviais do mundo.
+
+### Casa Turquesa Maison D'Hôtes
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-turquesa
+- Localização: Paraty, RJ, Brasil · Brasil
+- Perfil: Histórico, Cidade · Uma casa de hóspedes diante do cais de Paraty
+- Contexto: Telhados antigos, mar e a Igreja de Santa Rita entram pela janela. A Casa Turquesa ocupa a parte tranquila do centro histórico de Paraty, em frente ao cais, com a escala acolhedora de uma verdadeira casa de hóspedes.
+
+### Pousada Literária
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pousada-literaria
+- Localização: Paraty, RJ, Brasil · Brasil
+- Perfil: Cidade, Histórico · Casarões, livros e um jardim no centro histórico
+- Contexto: Do lado de fora, Paraty vive suas ruas de pedra; do lado de dentro, o jardim desacelera a cidade. A Pousada Literária reúne casarões coloniais e ambientes ligados à leitura no centro histórico.
+
+### Pousada Ronco do Bugio
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ronco-do-bugio
+- Localização: Piedade, SP, Brasil · Brasil
+- Perfil: Montanha e campo, Natureza e safári · Casas de identidade própria na Mata Atlântica
+- Contexto: Cada casa tem uma maneira de contar a paisagem. A Pousada Ronco do Bugio reúne vilas em uma área de floresta nativa preservada em Piedade, entre pedra, madeira e referências à vida do interior.
+
+### Toca da Coruja
+- URL: https://createtravel.tur.br/hoteis-de-luxo/toca-da-coruja
+- Localização: Pipa, Tibau do Sul, RN, Brasil · Brasil
+- Perfil: Praia, Natureza e safári · Uma reserva de Mata Atlântica na rua principal de Pipa
+- Contexto: O jardim protege um outro ritmo dentro da vila. A Toca da Coruja reúne arquitetura de referências coloniais e vegetação de Mata Atlântica na rua principal de Pipa.
+
+### Casa Brasileira Hotel Galeria
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-brasileira
+- Localização: Porto de Pedras, AL, Brasil · Brasil
+- Perfil: Praia · Arquitetura e jardim tropical na Praia do Patacho
+- Contexto: O jardim chega antes do mar, e a casa se revela em camadas. A Casa Brasileira Hotel Galeria propõe uma hospedagem em que arquitetura e natureza acompanham os dias na Praia do Patacho.
+
+### Pedras do Patacho Hotel Boutique
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pedras-do-patacho
+- Localização: Porto de Pedras, AL, Brasil · Brasil
+- Perfil: Praia · Bangalôs e suítes junto ao mar de Alagoas
+- Contexto: Coqueiros, água clara e poucos ruídos orientam o dia. O Pedras do Patacho Hotel Boutique reúne acomodações voltadas ao descanso em um dos trechos mais contemplativos do litoral alagoano.
+
 ### Boa Vista Surf Lodge
 - URL: https://createtravel.tur.br/hoteis-de-luxo/boa-vista-surf-lodge
 - Localização: Porto Feliz, Brasil · Brasil
@@ -2063,6 +2255,30 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Porto Feliz, Brasil · Brasil
 - Perfil: Montanha e campo, Natureza e safári · O campo paulista sob o olhar de Isay Weinfeld, entre lagos, bosques e silêncio
 - Contexto: A uma hora de São Paulo, a paisagem muda de escala: campos ondulados, bosques, lagos espelhados e um céu largo que pede pausa. No coração da Fazenda Boa Vista, o Fasano traduz o requinte da casa para a vida no campo, com uma arquitetura de madeira e vidro que parece pousada sobre a água. Aqui o tempo é medido por passeios de bicicleta, mergulhos no lago e noites junto à lareira da varanda.
+
+### Casa Siará Hotel & Vilas
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-siara
+- Localização: Preá, Cruz, CE, Brasil · Brasil
+- Perfil: Praia · Curvas brasileiras e casas privativas diante do mar do Preá
+- Contexto: A linha do mar acompanha as curvas da casa. A Casa Siará reúne arquitetura brasileira contemporânea e a vida à beira-mar no Preá, com projeto de Miguel Pinto Guimarães inspirado nas escamas de peixe.
+
+### Casana Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casana
+- Localização: Preá, Cruz, CE, Brasil · Brasil
+- Perfil: Praia · Sete bangalôs entre dunas e mar no Preá
+- Contexto: O vento atravessa o jardim e segue até o oceano. O Casana Hotel reúne sete bangalôs na Praia do Preá, com privacidade, espaço e uma ligação especial com os esportes de vento.
+
+### Rancho do Peixe
+- URL: https://createtravel.tur.br/hoteis-de-luxo/rancho-do-peixe
+- Localização: Preá, Cruz, CE, Brasil · Brasil
+- Perfil: Praia · Palha de carnaúba, vento e mar no Preá
+- Contexto: O vento faz parte da arquitetura e da experiência. O Rancho do Peixe reúne bangalôs suspensos na Praia do Preá, entre coqueiros, dunas e uma proposta ligada aos esportes de mar e vento.
+
+### Fazenda Santa Vitória
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fazenda-santa-vitoria
+- Localização: Queluz, SP, Brasil · Brasil
+- Perfil: Montanha e campo, Histórico · Casas e memória do café no Vale do Paraíba
+- Contexto: O casarão, a mata e a água da cascata contam histórias diferentes do mesmo lugar. A Fazenda Santa Vitória reúne núcleos de hospedagem em Queluz, com a memória rural do Vale do Paraíba e conforto contemporâneo.
 
 ### Copacabana Palace, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/copacabana-palace
@@ -2082,6 +2298,30 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Cidade · Bossa nova, desenho brasileiro e o horizonte de Ipanema
 - Contexto: Na orla de Ipanema, o Fasano Rio de Janeiro combina a elegância de outra época a uma cidade sempre em movimento. O primeiro projeto hoteleiro de Philippe Starck no Brasil recupera referências dos anos 1950 e 1960, quando a bossa nova transformou o Rio em linguagem universal. Do mobiliário aos espelhos que multiplicam os azuis da piscina e do mar, cada detalhe prolonga essa conversa entre…
 
+### Fairmont Rio de Janeiro Copacabana
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fairmont-rio
+- Localização: Rio de Janeiro, RJ, Brasil · Brasil
+- Perfil: Praia, Cidade · O glamour carioca diante da orla de Copacabana
+- Contexto: A curva da praia ocupa o horizonte e a cidade acontece logo abaixo. O Fairmont Rio de Janeiro Copacabana retoma a atmosfera dos anos 1950 em uma hospedagem voltada para uma das paisagens mais reconhecidas do Rio.
+
+### JANEIRO Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/janeiro-hotel
+- Localização: Rio de Janeiro, RJ, Brasil · Brasil
+- Perfil: Praia, Cidade · O Rio do Leblon sob a curadoria de Oskar Metsavaht
+- Contexto: O mar entra pela janela sem pedir licença. O JANEIRO Hotel reúne a praia do Leblon e a vida urbana carioca em uma proposta de luxo simples, com curadoria de Oskar Metsavaht.
+
+### Santa Teresa Hotel RJ - MGallery
+- URL: https://createtravel.tur.br/hoteis-de-luxo/santa-teresa-mgallery
+- Localização: Rio de Janeiro, RJ, Brasil · Brasil
+- Perfil: Cidade, Histórico · Arte brasileira em uma antiga fazenda de café
+- Contexto: O Rio visto do alto ganha jardins, telhados e outro silêncio. O Santa Teresa Hotel RJ - MGallery ocupa uma antiga fazenda de café de 1850, onde a memória do edifício convive com a arte brasileira.
+
+### Vila Santa Teresa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/vila-santa-teresa
+- Localização: Rio de Janeiro, RJ, Brasil · Brasil
+- Perfil: Cidade, Montanha e campo · Uma casa de família com vistas para a Baía de Guanabara
+- Contexto: A cidade aparece entre os jardins, e a casa recebe como quem acolhe amigos. A Vila Santa Teresa transformou uma residência familiar da década de 1970 em um hotel boutique de sete suítes no alto do Rio.
+
 ### Hotel Fasano Salvador
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fasano-salvador
 - Localização: Salvador, Brasil · Brasil
@@ -2093,6 +2333,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Santo Amaro do Maranhão, Brasil · Brasil
 - Perfil: Natureza e safári · Uma casa de fazenda à beira das dunas, onde o vento dita o ritmo dos dias
 - Contexto: Na borda mais remota dos Lençóis Maranhenses, onde a areia branca se curva em ondas e as lagoas devolvem o céu, uma antiga fazenda virou abrigo para poucos. A OIÁ Casa Lençóis pratica um luxo silencioso, feito de palha, madeira, arte nordestina e tempo livre. Não há televisão nos quartos nem pressa nos horários: o espetáculo é a luz mudando sobre as dunas, do café ao último pôr do sol.
+
+### Campo Bahia Hotel Villas Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/campo-bahia
+- Localização: Santo André, Santa Cruz Cabrália, BA, Brasil · Brasil
+- Perfil: Praia · Villas entre o rio e o mar no sul da Bahia
+- Contexto: A travessia do rio já anuncia outra cadência. No vilarejo de Santo André, o Campo Bahia Hotel Villas Spa reúne casas privativas e uma atmosfera de praia cercada pela natureza do sul da Bahia.
 
 ### Emiliano São Paulo
 - URL: https://createtravel.tur.br/hoteis-de-luxo/emiliano-sao-paulo
@@ -2124,11 +2370,59 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Uma floresta vertical e um patrimônio restaurado no coração de São Paulo
 - Contexto: No meio da metrópole mais intensa do país, o Rosewood São Paulo cultiva um silêncio improvável. Edifícios do início do século 20 renascem ao lado de uma torre coberta de verde, e cada corredor se comporta como galeria de um Brasil inventivo, mestiço e contemporâneo. É um hotel que se visita como quem percorre um museu vivo, e onde se dorme embalado pelo murmúrio das árvores, não pelo trânsito.
 
+### Hotel Unique
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-unique
+- Localização: São Paulo, SP, Brasil · Brasil
+- Perfil: Cidade · Arquitetura de Ruy Ohtake e a cidade nas janelas redondas
+- Contexto: As curvas não deixam dúvida: este é um hotel que participa da arquitetura de São Paulo. O Hotel Unique, desenhado por Ruy Ohtake, reúne arte, design e gastronomia em uma proposta de vanguarda.
+
+### Carmel Taíba Exclusive Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/carmel-taiba
+- Localização: Taíba, São Gonçalo do Amarante, CE, Brasil · Brasil
+- Perfil: Praia · Vilas contemporâneas sobre o litoral da Taíba
+- Contexto: A arquitetura acompanha o rochedo e projeta o olhar sobre o mar. O Carmel Taíba Exclusive Resort combina linhas contemporâneas com referências cearenses em uma vila de pescadores a oeste de Fortaleza.
+
+### Saline Taíba Boutique Beach Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/saline-taiba
+- Localização: Taíba, São Gonçalo do Amarante, CE, Brasil · Brasil
+- Perfil: Praia · Suítes com piscina na vila de pescadores da Taíba
+- Contexto: O sabor francês encontra a hospitalidade cearense. O Saline Taíba Boutique Beach Hotel apresenta uma arquitetura minimalista à beira-mar, com ambientes orientados ao descanso e à paisagem da vila.
+
+### Pontal dos Carneiros Bungalows
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pontal-dos-carneiros
+- Localização: Tamandaré, PE, Brasil · Brasil
+- Perfil: Praia · Bangalôs em um coqueiral diante da Praia dos Carneiros
+- Contexto: O coqueiral filtra a luz e abre caminho até o mar. O Pontal dos Carneiros Bungalows reúne acomodações privativas em Tamandaré, em uma proposta de convivência e descanso à beira da praia.
+
 ### Hotel Fasano Trancoso
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fasano-trancoso
 - Localização: Trancoso, Porto Seguro, Brasil · Brasil
 - Perfil: Praia, Natureza e safári · Bangalôs de piaçava entre a mata nativa e as águas mornas de Itapororoca
 - Contexto: Trancoso consagrou o encanto do rústico sofisticado, e o Fasano traduz essa vocação com rara precisão. Na Praia de Itapororoca, bangalôs cobertos de piaçava se dispersam pela mata nativa, um deque longo acompanha o mar morno e quase sempre calmo, e a maré baixa revela piscinas naturais. A assinatura italiana da casa encontra o tempero baiano, e o resultado é uma elegância descalça, discreta e…
+
+### Pousada Estrela D'Água
+- URL: https://createtravel.tur.br/hoteis-de-luxo/estrela-dagua
+- Localização: Trancoso, Porto Seguro, BA, Brasil · Brasil
+- Perfil: Praia · Jardins e mar na Praia dos Nativos
+- Contexto: A praia começa logo depois do jardim. A Pousada Estrela D'Água ocupa uma antiga casa de veraneio na Praia dos Nativos, em Trancoso, com decoração de cores tropicais e referências à região.
+
+### Pousada Tutabel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tutabel
+- Localização: Trancoso, Porto Seguro, BA, Brasil · Brasil
+- Perfil: Praia · Uma casa de praia entre a restinga e a Mata Atlântica
+- Contexto: O mar ocupa um lado; a floresta, o outro. A Pousada Tutabel se instala na Praia de Itapororoca, em Trancoso, com a atmosfera de casa de praia e arquitetura que deixa a brisa atravessar os ambientes.
+
+### UXUA Casa Hotel & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/uxua
+- Localização: Trancoso, Porto Seguro, BA, Brasil · Brasil
+- Perfil: Praia, Histórico · Casas restauradas e artesanato no Quadrado de Trancoso
+- Contexto: Cada casa guarda uma história da vila. O UXUA Casa Hotel & Spa reúne casas restauradas por Wilbert Das com artesãos locais, utilizando técnicas tradicionais e materiais reaproveitados no Quadrado de Trancoso.
+
+### Villas de Trancoso
+- URL: https://createtravel.tur.br/hoteis-de-luxo/villas-de-trancoso
+- Localização: Trancoso, Porto Seguro, BA, Brasil · Brasil
+- Perfil: Praia · Dez acomodações em um jardim à beira dos Nativos
+- Contexto: O jardim conduz o caminho até a areia. O Villas de Trancoso reúne dez acomodações entre palmeiras e orquídeas, com uma arquitetura tropical que acompanha o ritmo da Praia dos Nativos.
 
 ### Alvear Palace Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/alvear-palace-hotel
@@ -5198,6 +5492,48 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Golfe, costa e bem-estar em St Andrews
 - Contexto: A paisagem de St Andrews une a tradição do golfe ao vento da costa de Fife. O Old Course Hotel observa esse encontro com quartos voltados para o campo em parte da coleção, um spa dedicado à água e a cidade histórica a uma caminhada.
 
+### Ararat Park Hyatt Moscow
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-ararat-park
+- Localização: Moscou, Rússia · Europa
+- Perfil: Cidade · Design de Tony Chi junto ao Teatro Bolshoi
+- Contexto: A cidade aparece nas janelas e no horizonte do terraço. O Ararat Park Hyatt Moscow oferece uma base contemporânea no centro de Moscou, junto ao Teatro Bolshoi e próximo aos grandes marcos históricos.
+
+### Four Seasons Hotel Moscow
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-legend-of-moscow
+- Localização: Moscou, Rússia · Europa
+- Perfil: Cidade · Quartos e suítes diante do centro histórico de Moscou
+- Contexto: A escala da cidade chega às janelas e aos salões. O Four Seasons Hotel Moscow apresenta uma hospedagem de desenho contemporâneo voltada para o coração histórico da capital russa.
+
+### The Carlton, Moscow
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-carlton-moscow
+- Localização: Moscou, Rússia · Europa
+- Perfil: Cidade · Um rooftop voltado para o coração histórico de Moscou
+- Contexto: A cidade se organiza em torres, praças e fachadas vistas do alto. O The Carlton, Moscow, anteriormente conhecido como Ritz-Carlton Moscow, apresenta uma hospedagem urbana junto aos marcos do centro histórico.
+
+### Four Seasons Hotel Lion Palace St. Petersburg
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-lion-palace
+- Localização: São Petersburgo, Rússia · Europa
+- Perfil: Cidade, Histórico · Um palácio do século XIX diante de Santo Isaac
+- Contexto: Dois leões de mármore guardam a entrada e anunciam o caráter do lugar. O Four Seasons Hotel Lion Palace St. Petersburg ocupa um palácio do século XIX no bairro Admiralteysky, junto à Catedral de Santo Isaac.
+
+### Grand Hotel Europe
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-grand-hotel-europe
+- Localização: São Petersburgo, Rússia · Europa
+- Perfil: Cidade, Histórico · Um clássico entre a Praça das Artes e a Nevsky Prospekt
+- Contexto: Pisos de mármore, vitrais e tetos altos guardam a memória da cidade. O Grand Hotel Europe mantém uma tradição histórica de hospitalidade no centro de São Petersburgo.
+
+### Hotel Astoria
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-astoria
+- Localização: São Petersburgo, Rússia · Europa
+- Perfil: Cidade, Histórico · História e chá da tarde diante de Santo Isaac
+- Contexto: A catedral acompanha a vista e a cidade conta suas histórias na esquina. O Hotel Astoria reúne uma fachada marcante e ambientes de atmosfera intimista junto à Praça de Santo Isaac, em São Petersburgo.
+
+### LOTTE HOTEL ST. PETERSBURG
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ru-lotte-spb
+- Localização: São Petersburgo, Rússia · Europa
+- Perfil: Cidade, Histórico · Uma mansão histórica na Praça de Santo Isaac
+- Contexto: A história do edifício encontra dois estilos de morar. O LOTTE HOTEL ST. PETERSBURG ocupa uma mansão próxima ao Palácio Mariinsky, no entorno da Praça de Santo Isaac, em São Petersburgo.
+
 ### Grand Hôtel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hotel-stockholm
 - Localização: Estocolmo, Suécia · Europa
@@ -5473,6 +5809,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia · O verão turco sobre um deque no Egeu
 - Contexto: Um deque de madeira, a água turquesa e nenhuma pressa. O Maçakızı Hotel traduz o verão de Bodrum em jardins floridos e longas horas à beira do Egeu.
 
+### Mandarin Oriental, Bodrum
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-bodrum
+- Localização: Bodrum, Turquia · Europa
+- Perfil: Praia · Entre o mármore e o Egeu, um refúgio nas colinas de Bodrum
+- Contexto: Na costa turca do Egeu, o Mandarin Oriental, Bodrum encontra na Baía Paradise o eixo de sua identidade: mar aberto ao olhar, jardins nas encostas e uma arquitetura que conversa com a paisagem. Duas praias privativas de areia, acomodações generosas e uma mesa de múltiplas referências compõem uma estadia que alterna recolhimento, movimento e descobertas à beira-mar.
+
 ### Çırağan Palace Kempinski Istanbul
 - URL: https://createtravel.tur.br/hoteis-de-luxo/ciragan-palace
 - Localização: Istambul, Turquia · Europa
@@ -5486,6 +5828,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Um edifício neoclássico no coração da cidade antiga
 - Contexto: As cúpulas aparecem primeiro na janela, depois na esquina. O Four Seasons Hotel Istanbul at Sultanahmet ocupa um edifício neoclássico centenário a poucos passos da Mesquita Azul e de Santa Sofia.
 
+### Four Seasons Hotel Istanbul at the Bosphorus
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-istanbul
+- Localização: Istambul, Turquia · Europa
+- Perfil: Cidade, Histórico · Um palácio otomano entre a luz do Bósforo e a memória de Istambul
+- Contexto: À margem do Bósforo, o Four Seasons Hotel Istanbul at the Bosphorus faz da água uma presença constante, sem perder o vínculo com a cidade. Instalado em um palácio otomano do século XIX, combina a expressão histórica da fachada com interiores contemporâneos de inspiração turca. Entre jardins, piscinas e janelas abertas à paisagem, a estadia alterna a escala urbana de Istambul e a intimidade de um…
+
+### Mandarin Oriental Bosphorus, Istanbul
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-bosphurus-istanbul
+- Localização: Istambul, Turquia · Europa
+- Perfil: Cidade · Entre jardins e correntes, um olhar contemporâneo sobre o Bósforo
+- Contexto: No Mandarin Oriental Bosphorus, Istanbul, a água orienta o olhar, enquanto jardins e interiores de tons quentes oferecem uma pausa no movimento de Istambul. Este resort urbano traduz referências das mansões e dos palácios à beira do estreito em linguagem contemporânea. Entre a mesa, o hammam e as vistas, a experiência aproxima a vida cosmopolita de um ritmo mais contemplativo.
+
 ### Park Hyatt Istanbul – Maçka Palas
 - URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-istanbul
 - Localização: Istambul, Turquia · Europa
@@ -5497,6 +5851,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Istambul, Turquia · Europa
 - Perfil: Cidade, Histórico · Um palácio junto ao Bósforo, em Beşiktaş
 - Contexto: Em Istambul, o Bósforo não separa apenas continentes: organiza o dia. O Shangri-La fica em Beşiktaş, junto à água, com os barcos passando diante da fachada e a cidade se movendo dos dois lados.
+
+### The Peninsula Istanbul
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-peninsula-istanbul
+- Localização: Istambul, Turquia · Europa
+- Perfil: Cidade, Histórico · Entre a memória de Karaköy e a luz do Bósforo
+- Contexto: À beira do Bósforo, o The Peninsula Istanbul aproxima duas leituras da cidade: a herança preservada em edifícios históricos e a expressão contemporânea do design turco. Jardins, terraços e interiores de mármore e madrepérola compõem uma hospitalidade voltada para a paisagem. Na mesa, o diálogo entre Turquia e Ásia acrescenta outra camada a essa experiência de Istambul.
 
 ### The Ritz-Carlton, Istanbul
 - URL: https://createtravel.tur.br/hoteis-de-luxo/ritz-carlton-istanbul
@@ -6557,30 +6917,6 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
 - Perfil: Cidade, Histórico · A Grande Dame de Marrakech, entre jardins centenários e a magia art déco do Oriente
 - Contexto: Porteiros de capa vermelha recebem os hóspedes diante de portas entalhadas, e lá dentro o ar tem perfume de tâmaras. Há um século La Mamounia encanta quem cruza seus pátios de zellige e mármore, seus salões em penumbra e seus jardins de rosas, laranjeiras, oliveiras e palmeiras. Churchill pintou aqui suas aquarelas, Hitchcock rodou cenas no hotel e Yves Saint Laurent buscou refúgio. A Grande…
-
-### Mandarin Oriental, Bodrum
-- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-bodrum
-- Localização: Bodrum, Turquia · Norte da África e Oriente Médio
-- Perfil: Praia · Entre o mármore e o Egeu, um refúgio nas colinas de Bodrum
-- Contexto: Na costa turca do Egeu, o Mandarin Oriental, Bodrum encontra na Baía Paradise o eixo de sua identidade: mar aberto ao olhar, jardins nas encostas e uma arquitetura que conversa com a paisagem. Duas praias privativas de areia, acomodações generosas e uma mesa de múltiplas referências compõem uma estadia que alterna recolhimento, movimento e descobertas à beira-mar.
-
-### Four Seasons Hotel Istanbul at the Bosphorus
-- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-istanbul
-- Localização: Istambul, Turquia · Norte da África e Oriente Médio
-- Perfil: Cidade, Histórico · Um palácio otomano entre a luz do Bósforo e a memória de Istambul
-- Contexto: À margem do Bósforo, o Four Seasons Hotel Istanbul at the Bosphorus faz da água uma presença constante, sem perder o vínculo com a cidade. Instalado em um palácio otomano do século XIX, combina a expressão histórica da fachada com interiores contemporâneos de inspiração turca. Entre jardins, piscinas e janelas abertas à paisagem, a estadia alterna a escala urbana de Istambul e a intimidade de um…
-
-### Mandarin Oriental Bosphorus, Istanbul
-- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-bosphurus-istanbul
-- Localização: Istambul, Turquia · Norte da África e Oriente Médio
-- Perfil: Cidade · Entre jardins e correntes, um olhar contemporâneo sobre o Bósforo
-- Contexto: No Mandarin Oriental Bosphorus, Istanbul, a água orienta o olhar, enquanto jardins e interiores de tons quentes oferecem uma pausa no movimento de Istambul. Este resort urbano traduz referências das mansões e dos palácios à beira do estreito em linguagem contemporânea. Entre a mesa, o hammam e as vistas, a experiência aproxima a vida cosmopolita de um ritmo mais contemplativo.
-
-### The Peninsula Istanbul
-- URL: https://createtravel.tur.br/hoteis-de-luxo/the-peninsula-istanbul
-- Localização: Istambul, Turquia · Norte da África e Oriente Médio
-- Perfil: Cidade, Histórico · Entre a memória de Karaköy e a luz do Bósforo
-- Contexto: À beira do Bósforo, o The Peninsula Istanbul aproxima duas leituras da cidade: a herança preservada em edifícios históricos e a expressão contemporânea do design turco. Jardins, terraços e interiores de mármore e madrepérola compõem uma hospitalidade voltada para a paisagem. Na mesa, o diálogo entre Turquia e Ásia acrescenta outra camada a essa experiência de Istambul.
 
 ### Amansara
 - URL: https://createtravel.tur.br/hoteis-de-luxo/amansara

@@ -8,12 +8,12 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 782 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(782);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(782);
+  it("tem 838 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(838);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(838);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 489, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
-      "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
+      "Brasil": 68, "Europa": 500, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 19, "Oceania": 1,
     });
   });
   it("nunca mostra preço, plano de pagamento, benefícios, operadora, diretório de origem nem links", () => {
@@ -33,7 +33,7 @@ describe("Portfólio de hotéis de luxo", () => {
     }
   });
   it("filtra por região, país, cidade e tipo", () => {
-    expect(filterHotels(hotels, { regiao: "Brasil" })).toHaveLength(19);
+    expect(filterHotels(hotels, { regiao: "Brasil" })).toHaveLength(68);
     expect(filterHotels(hotels, { regiao: "Oceania", pais: "Austrália", cidade: "Sydney" })).toHaveLength(1);
     for (const h of filterHotels(hotels, { tipo: "praia" })) expect(h.types).toContain("praia");
   });
@@ -597,6 +597,81 @@ describe("Portfólio de hotéis de luxo", () => {
       expect(hotels.filter(h => h.name === name), name).toHaveLength(1);
       for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
     }
+  });
+  it("inclui os 49 brasileiros pedidos e os sete russos aprovados sem duplicatas", () => {
+    const lote = [
+      ["anavilhanas-jungle-lodge", "Anavilhanas Jungle Lodge", "Brasil", 2],
+      ["b-hotel-brasilia", "B Hotel Brasília", "Brasil", 2],
+      ["barracuda-hotel-villas", "Barracuda Hotel & Villas", "Brasil", 2],
+      ["botanique", "Botanique Hotel", "Brasil", 2],
+      ["caiman-pantanal", "Caiman, Pantanal", "Brasil", 1],
+      ["campo-bahia", "Campo Bahia Hotel Villas Spa", "Brasil", 1],
+      ["carmel-charme", "Carmel Charme Resort", "Brasil", 2],
+      ["carmel-taiba", "Carmel Taíba Exclusive Resort", "Brasil", 2],
+      ["casa-brasileira", "Casa Brasileira Hotel Galeria", "Brasil", 0],
+      ["casa-siara", "Casa Siará Hotel & Vilas", "Brasil", 2],
+      ["casa-turquesa", "Casa Turquesa Maison D'Hôtes", "Brasil", 2],
+      ["cristalino-lodge", "Cristalino Lodge", "Brasil", 2],
+      ["fairmont-rio", "Fairmont Rio de Janeiro Copacabana", "Brasil", 1],
+      ["fazenda-santa-vitoria", "Fazenda Santa Vitória", "Brasil", 2],
+      ["felissimo", "Felissimo Exclusive Hotel", "Brasil", 2],
+      ["fuso-concept-hotel", "Fuso Concept Hotel", "Brasil", 0],
+      ["hamares", "Hamares Boutique Hotel", "Brasil", 2],
+      ["casana", "Casana Hotel", "Brasil", 2],
+      ["fasano-belo-horizonte", "Hotel Fasano Belo Horizonte", "Brasil", 2],
+      ["jaguarindia-village", "Jaguaríndia Village", "Brasil", 2],
+      ["santa-teresa-mgallery", "Santa Teresa Hotel RJ - MGallery", "Brasil", 2],
+      ["hotel-unique", "Hotel Unique", "Brasil", 2],
+      ["villas-de-trancoso", "Villas de Trancoso", "Brasil", 2],
+      ["ibiti-projeto", "Ibiti Projeto", "Brasil", 2],
+      ["insolito", "Insólito Boutique Hotel & Spa", "Brasil", 2],
+      ["janeiro-hotel", "JANEIRO Hotel", "Brasil", 2],
+      ["juma-amazon-lodge", "Juma Amazon Lodge", "Brasil", 0],
+      ["juma-opera", "Juma Ópera Hotel", "Brasil", 2],
+      ["kuara-hotel", "Kûara Hotel", "Brasil", 2],
+      ["lk-design-hotel", "LK Design Hotel", "Brasil", 2],
+      ["nannai-muro-alto", "NANNAI Muro Alto", "Brasil", 2],
+      ["nannai-noronha", "NANNAI Noronha", "Brasil", 2],
+      ["oiti-by-barracuda", "OITI by Barracuda", "Brasil", 2],
+      ["pedras-do-patacho", "Pedras do Patacho Hotel Boutique", "Brasil", 2],
+      ["pontal-dos-carneiros", "Pontal dos Carneiros Bungalows", "Brasil", 2],
+      ["estrela-dagua", "Pousada Estrela D'Água", "Brasil", 2],
+      ["pousada-literaria", "Pousada Literária", "Brasil", 2],
+      ["maria-flor", "Pousada Maria Flor", "Brasil", 2],
+      ["ronco-do-bugio", "Pousada Ronco do Bugio", "Brasil", 2],
+      ["pousada-trijuncao", "Pousada Trijunção", "Brasil", 2],
+      ["tutabel", "Pousada Tutabel", "Brasil", 2],
+      ["rancho-do-peixe", "Rancho do Peixe", "Brasil", 2],
+      ["saline-taiba", "Saline Taíba Boutique Beach Hotel", "Brasil", 2],
+      ["toca-da-coruja", "Toca da Coruja", "Brasil", 2],
+      ["unique-garden", "Unique Garden", "Brasil", 2],
+      ["uxua", "UXUA Casa Hotel & Spa", "Brasil", 2],
+      ["vila-da-santa", "Vila da Santa Hotel Boutique & Spa", "Brasil", 2],
+      ["vila-santa-teresa", "Vila Santa Teresa", "Brasil", 2],
+      ["villa-amazonia", "Hotel Villa Amazônia", "Brasil", 2],
+      ["ru-lion-palace", "Four Seasons Hotel Lion Palace St. Petersburg", "Rússia", 1],
+      ["ru-grand-hotel-europe", "Grand Hotel Europe", "Rússia", 1],
+      ["ru-astoria", "Hotel Astoria", "Rússia", 2],
+      ["ru-ararat-park", "Ararat Park Hyatt Moscow", "Rússia", 2],
+      ["ru-carlton-moscow", "The Carlton, Moscow", "Rússia", 2],
+      ["ru-legend-of-moscow", "Four Seasons Hotel Moscow", "Rússia", 2],
+      ["ru-lotte-spb", "LOTTE HOTEL ST. PETERSBURG", "Rússia", 2],
+    ] as const;
+    for (const [slug, name, country, photos] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, country === "Brasil" ? "Brasil" : "Europa"]);
+      expect(matches[0].photos, slug).toHaveLength(photos);
+      expect(hotels.filter(h => h.name === name), name).toHaveLength(1);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    }
+  });
+  it("mantém todos os hotéis da Turquia sempre em Europa, inclusive os quatro anteriores", () => {
+    const turkey = hotels.filter(h => h.country === "Turquia");
+    expect(turkey).toHaveLength(16);
+    for (const h of turkey) expect(h.region, h.slug).toBe("Europa");
+    expect(filterHotels(hotels, { regiao: "Europa", pais: "Turquia" })).toHaveLength(16);
+    expect(filterHotels(hotels, { regiao: "Norte da África e Oriente Médio", pais: "Turquia" })).toHaveLength(0);
   });
   it("não repete nomes de propriedades na mesma cidade", () => {
     const keys = hotels.map(h => `${h.name.toLowerCase()}|${h.city}`);
