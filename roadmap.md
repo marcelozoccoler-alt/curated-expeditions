@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] 30/12: etapa 30 — 30 hotéis na América do Norte e Central, em cinco países; nomes vigentes e duplicatas conferidos, 48 fotos oficiais. Catálogo 838→868; região 36→66. Sem foto: Four Seasons Chicago, Las Vegas, Napa Valley e Hotel Esencia. Fairmont Waterfront com aviso de reformas; Las Alcobas e Viceroy Riviera Maya com idade mínima informada. Trinta fichas, fotos, filtros por país e celular conferidos; 384 testes aprovados. Sitemap e catálogo para IAs regenerados; fontes em america-norte-central-etapa-30-fontes-conferencia.json. Sem publicar nem comprar créditos.
+
 - [x] 30/12: etapa 29 — 49 propriedades do Brasil e sete da Rússia; 101 fotos oficiais. Catálogo 782→838, Brasil 19→68, Europa 489→500; 16 hotéis turcos reunidos em Europa, endereços preservados. Sem foto: Casa Brasileira, Fuso Concept Hotel e Juma Amazon Lodge. Fontes em brasil-russia-etapa-29-fontes-conferencia.json. Hospedagens existentes preservadas. Sem publicar nem comprar créditos.
 
 - [x] 30/12: após o lote Brasil, incluir os sete hotéis russos aprovados por Marcelo e reunir todos os hotéis da Turquia em Europa, com fontes e fotos oficiais.
