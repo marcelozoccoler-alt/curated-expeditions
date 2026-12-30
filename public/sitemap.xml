@@ -5621,6 +5621,66 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/the-greenwich-hotel</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/the-mark</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/lotte-new-york-palace</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/the-jefferson</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/the-boca-raton</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/halekulani</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/post-ranch-inn</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/san-ysidro-ranch</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/fairmont-le-chateau-frontenac</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/imanta-resort</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/turtle-inn</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/nayara-gardens</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://createtravel.tur.br/guias</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

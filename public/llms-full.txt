@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 868 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 880 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Cristalino Lodge
@@ -2520,6 +2520,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia · Uma estada residencial entre o Caribe e a floresta de Belize
 - Contexto: O Caribe encontra uma atmosfera de casa de praia. O Itz’ana Belize Resort & Residences fica na costa de Placencia, com quartos, suítes e villas voltados ao descanso e à descoberta.
 
+### Turtle Inn
+- URL: https://createtravel.tur.br/hoteis-de-luxo/turtle-inn
+- Localização: Placencia, Belize · América do Norte e Central
+- Perfil: Praia · Chalés de palha na praia dos Coppola
+- Contexto: O teto é de palha, a areia começa na varanda. O Turtle Inn, em Placencia, é o refúgio de praia da família do cineasta Francis Ford Coppola em Belize.
+
 ### Fairmont The Queen Elizabeth
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fairmont-queen-elizabeth
 - Localização: Montreal, Canadá · América do Norte e Central
@@ -2537,6 +2543,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Quebec, Canadá · América do Norte e Central
 - Perfil: Cidade, Histórico · Um hotel-museu no coração do Vieux-Québec
 - Contexto: A história participa da hospedagem. A Auberge Saint-Antoine se apresenta como hotel-museu no coração do Vieux-Québec, onde hospitalidade e gastronomia encontram a memória do lugar.
+
+### Fairmont Le Château Frontenac
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fairmont-le-chateau-frontenac
+- Localização: Quebec, Canadá · América do Norte e Central
+- Perfil: Cidade, Histórico · A silhueta que define a Velha Quebec
+- Contexto: Antes de ver as ruas, vê-se o castelo. O Fairmont Le Château Frontenac domina o alto da Velha Quebec, com telhados e torres voltados para o rio São Lourenço.
 
 ### Fairmont Royal York
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fairmont-royal-york
@@ -2557,6 +2569,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Memórias da era do jazz sob o céu de Vancouver
 - Contexto: Na West Georgia Street, o Rosewood Hotel Georgia aproxima duas cadências de Vancouver: a energia do centro e a elegância de um endereço de 1927. A fachada histórica guarda interiores onde veludo, arte canadense e referências à era do jazz convivem com o desenho contemporâneo. Entre terraços, mesas dedicadas aos sabores regionais e música ao vivo, a cidade permanece como fio condutor.
 - Informação importante: O edifício histórico de 1927 passou por restauração, com preservação da fachada.
+
+### Nayara Gardens
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nayara-gardens
+- Localização: La Fortuna, Arenal, Costa Rica · América do Norte e Central
+- Perfil: Natureza e safári, Montanha e campo · Um jardim tropical aos pés do vulcão Arenal
+- Contexto: A passarela entra no verde e a floresta faz o resto. O Nayara Gardens foi construído em torno da mata, com espaço preservado para a vida selvagem do Arenal.
 
 ### Nayara Tented Camp
 - URL: https://createtravel.tur.br/hoteis-de-luxo/nayara-tented-camp
@@ -2588,6 +2606,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · O Pink Palace da Sunset Boulevard, onde Hollywood ainda se encontra à beira da piscina
 - Contexto: Um tapete vermelho sob o toldo listrado de verde e branco, paredes cor-de-rosa, folhas de bananeira desenhadas nas paredes e palmeiras recortando o céu: o Pink Palace é a própria imagem da Califórnia dourada. Desde 1912, gerações de estrelas e negociadores de Hollywood fizeram do hotel seu salão de estar. A lenda segue viva nas cabines do Polo Lounge, nos bangalôs escondidos entre hibiscos e na…
 
+### Post Ranch Inn
+- URL: https://createtravel.tur.br/hoteis-de-luxo/post-ranch-inn
+- Localização: Big Sur, Estados Unidos · América do Norte e Central
+- Perfil: Natureza e safári, Montanha e campo · Quartos entre as árvores e o precipício do Pacífico
+- Contexto: A neblina sobe do mar e o tempo desacelera. No alto das falésias de Big Sur, o Post Ranch Inn tem quartos sem televisão nem despertador, voltados para o oceano ou para a floresta.
+
+### The Boca Raton
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-boca-raton
+- Localização: Boca Raton, Estados Unidos · América do Norte e Central
+- Perfil: Praia, Cidade · Cinco hotéis em um mesmo endereço na costa da Flórida
+- Contexto: Entre as palmeiras e o mar, um resort com escala de pequena cidade. O The Boca Raton distribui cinco hotéis de personalidades distintas por 200 acres, cerca de 80 hectares, na costa da Flórida.
+
 ### Four Seasons Hotel Boston
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-boston
 - Localização: Boston, Estados Unidos · América do Norte e Central
@@ -2617,6 +2647,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Chicago, Estados Unidos · América do Norte e Central
 - Perfil: Cidade · O lago e a arquitetura de Chicago vistos do alto
 - Contexto: Chicago se revela entre a água e os arranha-céus. O Four Seasons Hotel Chicago reúne vistas do lago e do horizonte urbano no entorno da Magnificent Mile.
+
+### Halekulani
+- URL: https://createtravel.tur.br/hoteis-de-luxo/halekulani
+- Localização: Honolulu, Oahu, Estados Unidos · América do Norte e Central
+- Perfil: Praia, Histórico · Mais de um século de hospitalidade diante de Waikiki
+- Contexto: O nome significa casa digna do céu. Há mais de cem anos o Halekulani recebe viajantes à beira-mar em Waikiki, com o Diamond Head desenhado no horizonte.
 
 ### Four Seasons Hotel Las Vegas
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-las-vegas
@@ -2691,6 +2727,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Cidade · Serenidade de inspiração asiática em Miami Beach
 - Contexto: A serenidade encontra o movimento da cidade. O The Setai, Miami Beach combina serviço de inspiração asiática, acomodações Art Déco e suítes com horizonte aberto para o oceano.
 
+### San Ysidro Ranch
+- URL: https://createtravel.tur.br/hoteis-de-luxo/san-ysidro-ranch
+- Localização: Montecito, Santa Bárbara, Estados Unidos · América do Norte e Central
+- Perfil: Montanha e campo, Histórico · Chalés floridos onde os Kennedy passaram a lua de mel
+- Contexto: O caminho de pedra atravessa a lavanda até a porta do chalé. Há mais de um século, o San Ysidro Ranch guarda histórias de escritores, estadistas e casais, entre eles John e Jackie Kennedy, em lua de mel.
+
 ### Aman New York
 - URL: https://createtravel.tur.br/hoteis-de-luxo/aman-new-york
 - Localização: Nova York, Estados Unidos · América do Norte e Central
@@ -2702,6 +2744,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Nova York, Estados Unidos · América do Norte e Central
 - Perfil: Cidade · Cristal francês, cadência nova-iorquina
 - Contexto: No Baccarat Hotel & Residences New York, a luz é matéria de projeto: atravessa cristais, encontra o mármore branco e contrasta com a textura da madeira nobre. A assinatura francesa ganha uma leitura urbana nos interiores de Gilles & Boissier, onde referências ao século 18 convivem com uma atmosfera residencial contemporânea. Lá fora, Manhattan; dentro, uma composição de arte, brilho e acolhimento.
+
+### Lotte New York Palace
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lotte-new-york-palace
+- Localização: Nova York, Estados Unidos · América do Norte e Central
+- Perfil: Cidade, Histórico · Um pátio histórico na Madison Avenue e uma torre sobre Midtown
+- Contexto: A cidade corre lá fora, mas o pátio muda o ritmo. O Lotte New York Palace une as antigas residências Villard, de fachada em pedra, a uma torre contemporânea no centro de Manhattan.
 
 ### Mandarin Oriental, New York
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-new-york
@@ -2721,6 +2769,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Entre o vidro e a memória, um gabinete de cores em Manhattan
 - Contexto: No The Fifth Avenue Hotel, Manhattan se revela pelo contraste: um palazzo de 1907 encontra uma torre de vidro, enquanto interiores de cores densas e objetos colecionados aproximam a escala urbana da intimidade doméstica. Reimaginado pelo fundador Alex Ohebshalom, o endereço em NoMad tem no desenho de Martin Brudnizki e na cozinha de Andrew Carmellini duas expressões de sua personalidade.
 - Informação importante: O palazzo histórico passou por uma restauração de dez anos, já concluída.
+
+### The Greenwich Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-greenwich-hotel
+- Localização: Nova York, Estados Unidos · América do Norte e Central
+- Perfil: Cidade · Oitenta e seis quartos em Tribeca, nenhum igual ao outro
+- Contexto: Há hotéis que se parecem com uma casa bem vivida. No The Greenwich Hotel, em Tribeca, cada quarto tem desenho próprio, com pisos de carvalho siberiano, tapetes feitos à mão e janelas que se abrem para o pátio ou para o bairro.
+
+### The Mark
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-mark
+- Localização: Nova York, Estados Unidos · América do Norte e Central
+- Perfil: Cidade, Histórico · O preto e branco de Jacques Grange no Upper East Side
+- Contexto: O piso listrado do saguão já anuncia o espírito da casa. No The Mark, o desenho do francês Jacques Grange dá um toque ousado a um dos endereços mais elegantes de Manhattan.
 
 ### The Peninsula New York
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-peninsula-new-york
@@ -2796,6 +2856,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Vail, Estados Unidos · América do Norte e Central
 - Perfil: Montanha e campo · Entre o fogo e a neve, um refúgio de alma alpina no Colorado
 - Contexto: No Four Seasons Resort Vail, a montanha marca o ritmo: dias de esqui ou caminhadas encontram seu contraponto nas lareiras de pedra, na piscina aquecida ao ar livre e à mesa de inspiração italiana. Em Vail Village, o resort combina arquitetura de referência alpina com acomodações pensadas tanto para dois quanto para famílias que viajam entre gerações.
+
+### The Jefferson, Washington, DC
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-jefferson
+- Localização: Washington, DC, Estados Unidos · América do Norte e Central
+- Perfil: Cidade, Histórico · Uma claraboia, um piano e a capital a poucos passos
+- Contexto: A luz entra pela claraboia e o piano toca no fim da tarde. O The Jefferson, Washington, DC reúne a elegância clássica da capital em uma escala íntima.
 
 ### Montage Los Cabos
 - URL: https://createtravel.tur.br/hoteis-de-luxo/montage-los-cabos
@@ -2894,6 +2960,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Puerto Vallarta, México · América do Norte e Central
 - Perfil: Praia, Natureza e safári · Entre parotas e Pacífico, um desenho guiado pela terra
 - Contexto: No Rosewood Mandarina, a paisagem participa da experiência: a floresta encontra o Pacífico, enquanto montanhas e planícies ampliam o horizonte. Na Riviera Nayarit, o hotel aproxima design, gastronomia e bem-estar das referências culturais da região. As tradições dos povos Wixárika e Cora orientam essa leitura do território, que se estende dos espaços de convivência aos rituais de cuidado.
+
+### Imanta Resorts Punta de Mita
+- URL: https://createtravel.tur.br/hoteis-de-luxo/imanta-resort
+- Localização: Punta de Mita, México · América do Norte e Central
+- Perfil: Praia, Natureza e safári · Pedra, selva e mar em doze construções isoladas
+- Contexto: A estrada serpenteia pela selva e desvia das árvores antigas. No fim dela, o Imanta Resorts Punta de Mita ergue doze construções de pedra que lembram templos e palácios pré-hispânicos.
 
 ### Chablé Maroma
 - URL: https://createtravel.tur.br/hoteis-de-luxo/chable-maroma

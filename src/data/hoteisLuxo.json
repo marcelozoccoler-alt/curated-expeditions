@@ -49209,5 +49209,631 @@
     "alt": "Acomodação de Andaz Peninsula Papagayo Resort, Costa Rica — vista 2"
    }
   ]
+ },
+ {
+  "slug": "the-greenwich-hotel",
+  "name": "The Greenwich Hotel",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Nova York",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Oitenta e seis quartos em Tribeca, nenhum igual ao outro",
+  "intro": "Há hotéis que se parecem com uma casa bem vivida. No The Greenwich Hotel, em Tribeca, cada quarto tem desenho próprio, com pisos de carvalho siberiano, tapetes feitos à mão e janelas que se abrem para o pátio ou para o bairro.",
+  "lugar": [
+   "Tribeca reúne ruas de antigos armazéns, galerias e restaurantes no sul de Manhattan, perto do SoHo e do rio Hudson. É uma Nova York de quarteirões mais calmos, boa para percorrer a pé.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 86 quartos e suítes, todos diferentes entre si. Alguns têm portas francesas com balcão voltado para o pátio interno; suítes de canto acrescentam sala de estar, lareira ou vista para o Hudson, conforme a categoria."
+    ]
+   },
+   {
+    "h": "Arquitetura e ambientes",
+    "t": [
+     "Mobiliário sob medida, madeira e tecidos dão aos quartos um caráter residencial, e o pátio interno guarda o silêncio no meio da cidade."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Shibui Spa integra a propriedade e oferece uma pausa entre os passeios por Manhattan."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem já conhece Nova York e quer viver a cidade com o bairro como ponto de partida, com discrição e personalidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-greenwich-hotel-1.webp",
+    "alt": "Quarto com portas francesas — The Greenwich Hotel"
+   },
+   {
+    "file": "the-greenwich-hotel-2.webp",
+    "alt": "Quarto com escrivaninha e estante — The Greenwich Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "the-mark",
+  "name": "The Mark",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Nova York",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "O preto e branco de Jacques Grange no Upper East Side",
+  "intro": "O piso listrado do saguão já anuncia o espírito da casa. No The Mark, o desenho do francês Jacques Grange dá um toque ousado a um dos endereços mais elegantes de Manhattan.",
+  "lugar": [
+   "O hotel fica no coração do Upper East Side, a poucos passos do Central Park, do Metropolitan Museum of Art e das vitrines da Madison Avenue.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Quartos e suítes seguem a linguagem de Jacques Grange, com linhas precisas e banheiros de mármore em preto e branco."
+    ]
+   },
+   {
+    "h": "Arquitetura e ambientes",
+    "t": [
+     "O saguão gráfico, as poltronas esculturais e as ilustrações que acompanham a identidade do hotel fazem do design parte da estada."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "A localização favorece dias inteiros a pé entre o parque, os museus e as butiques do bairro."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de arte, moda e design e deseja ficar perto da Museum Mile."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-mark-1.webp",
+    "alt": "Saguão com piso listrado em preto e branco — The Mark"
+   },
+   {
+    "file": "the-mark-2.webp",
+    "alt": "Fachada e marquise de entrada — The Mark"
+   }
+  ]
+ },
+ {
+  "slug": "lotte-new-york-palace",
+  "name": "Lotte New York Palace",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Nova York",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um pátio histórico na Madison Avenue e uma torre sobre Midtown",
+  "intro": "A cidade corre lá fora, mas o pátio muda o ritmo. O Lotte New York Palace une as antigas residências Villard, de fachada em pedra, a uma torre contemporânea no centro de Manhattan.",
+  "lugar": [
+   "Em Midtown, o hotel está próximo do Rockefeller Center e do MoMA, com o coração de Manhattan ao alcance de uma caminhada.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Quartos e suítes combinam conforto contemporâneo e linhas clássicas, em diferentes categorias e configurações."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Villard serve o café da manhã, enquanto o Rarities se dedica a vinhos e destilados raros."
+    ]
+   },
+   {
+    "h": "Arquitetura e ambientes",
+    "t": [
+     "O pátio recebe quem chega pela Madison Avenue, e os salões históricos conservam tetos dourados, colunas e lustres."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem visita Nova York pela primeira vez ou deseja reunir localização central e arquitetura histórica."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "lotte-new-york-palace-1.webp",
+    "alt": "Pátio histórico e torre — Lotte New York Palace"
+   },
+   {
+    "file": "lotte-new-york-palace-2.webp",
+    "alt": "Quarto com duas camas — Lotte New York Palace"
+   }
+  ]
+ },
+ {
+  "slug": "the-jefferson",
+  "name": "The Jefferson, Washington, DC",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Washington, DC",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Uma claraboia, um piano e a capital a poucos passos",
+  "intro": "A luz entra pela claraboia e o piano toca no fim da tarde. O The Jefferson, Washington, DC reúne a elegância clássica da capital em uma escala íntima.",
+  "lugar": [
+   "No centro de Washington, a uma caminhada curta da Casa Branca, o hotel aproxima monumentos, museus e bairros históricos.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Quartos e suítes têm paleta suave e mobiliário clássico. Algumas suítes acrescentam lareira a gás, sala de jantar ou balcões com vista para o Monumento a Washington, conforme a categoria."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O The Greenhouse serve sob a claraboia, e o Quill recebe os hóspedes com piano ao vivo; a programação deve ser confirmada para a data da viagem."
+    ]
+   },
+   {
+    "h": "Arquitetura e ambientes",
+    "t": [
+     "A claraboia em abóbada e os portões ornamentados do saguão compõem a cena de chegada."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem viaja pela história e pelos museus e prefere um hotel urbano de atmosfera residencial."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-jefferson-1.webp",
+    "alt": "Saguão sob a claraboia — The Jefferson, Washington, DC"
+   },
+   {
+    "file": "the-jefferson-2.webp",
+    "alt": "Quarto clássico com janelas amplas — The Jefferson, Washington, DC"
+   }
+  ]
+ },
+ {
+  "slug": "the-boca-raton",
+  "name": "The Boca Raton",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Boca Raton",
+  "types": [
+   "praia",
+   "cidade"
+  ],
+  "subtitle": "Cinco hotéis em um mesmo endereço na costa da Flórida",
+  "intro": "Entre as palmeiras e o mar, um resort com escala de pequena cidade. O The Boca Raton distribui cinco hotéis de personalidades distintas por 200 acres, cerca de 80 hectares, na costa da Flórida.",
+  "lugar": [
+   "Boca Raton fica no sul da Flórida, entre Miami e Palm Beach, com praias amplas e canais navegáveis.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Os cinco hotéis do complexo atendem a perfis diferentes: o Beach Club fica junto à areia, e a Tower tem quartos voltados a famílias e viagens de várias gerações. Yacht Club e Bungalows completam as opções ao lado do hotel histórico."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Spa Palmera, oito piscinas e cerca de 800 metros de praia privativa organizam os dias de descanso."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Golfe, esportes e uma coleção de restaurantes e lounges fazem parte da vida do resort; acessos variam conforme o hotel escolhido e devem ser confirmados."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e grupos de amigos que querem variedade sem sair do resort, e para quem combina Miami com dias de praia."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-boca-raton-1.webp",
+    "alt": "Fachada histórica entre palmeiras — The Boca Raton"
+   },
+   {
+    "file": "the-boca-raton-2.webp",
+    "alt": "Ambiente envidraçado com vista para os canais — The Boca Raton"
+   }
+  ]
+ },
+ {
+  "slug": "halekulani",
+  "name": "Halekulani",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Honolulu, Oahu",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Mais de um século de hospitalidade diante de Waikiki",
+  "intro": "O nome significa casa digna do céu. Há mais de cem anos o Halekulani recebe viajantes à beira-mar em Waikiki, com o Diamond Head desenhado no horizonte.",
+  "lugar": [
+   "Waikiki é a praia mais conhecida de Honolulu, na ilha de Oahu. Do hotel, a vista alcança o Pacífico e a cratera do Diamond Head.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Os quartos seguem a decoração em sete tons de branco, assinatura da casa. Seis suítes Premier, cada uma com desenho próprio, têm vista para a praia de Waikiki."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A mesa valoriza ingredientes e tradições do Havaí em diferentes ambientes; a programação das noites especiais deve ser confirmada."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O SpaHalekulani incorpora tradições de cura do Pacífico aos tratamentos e reabriu renovado, com novas suítes de spa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem busca o Havaí com serenidade, tradição e o mar à frente do quarto."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "halekulani-1.webp",
+    "alt": "Pavilhão de entrada com jardim — Halekulani"
+   },
+   {
+    "file": "halekulani-2.webp",
+    "alt": "Quarto com vista para o Diamond Head — Halekulani"
+   }
+  ]
+ },
+ {
+  "slug": "post-ranch-inn",
+  "name": "Post Ranch Inn",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Big Sur",
+  "types": [
+   "natureza-safari",
+   "montanha-campo"
+  ],
+  "subtitle": "Quartos entre as árvores e o precipício do Pacífico",
+  "intro": "A neblina sobe do mar e o tempo desacelera. No alto das falésias de Big Sur, o Post Ranch Inn tem quartos sem televisão nem despertador, voltados para o oceano ou para a floresta.",
+  "lugar": [
+   "Big Sur é um trecho de montanhas e falésias na costa central da Califórnia, percorrido pela Highway 1. As condições da estrada variam e precisam ser verificadas antes da viagem.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Casas suspensas entre as árvores, com claraboia sobre a cama, casas circulares inspiradas nas sequoias e acomodações voltadas para o oceano compõem a propriedade."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante Sierra Mar acompanha a paisagem do Pacífico; o café da manhã integra a experiência divulgada pelo hotel."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Ioga, meditação ao ar livre, caminhadas guiadas na natureza e visitas ao jardim fazem parte das atividades, ao lado das piscinas e dos tratamentos de spa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e viajantes que desejam silêncio, natureza e uma pausa dentro de um roteiro pela Califórnia."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "post-ranch-inn-1.webp",
+    "alt": "Banheira ao ar livre diante do Pacífico — Post Ranch Inn"
+   },
+   {
+    "file": "post-ranch-inn-2.webp",
+    "alt": "Pôr do sol sobre as falésias — Post Ranch Inn"
+   }
+  ]
+ },
+ {
+  "slug": "san-ysidro-ranch",
+  "name": "San Ysidro Ranch",
+  "region": "América do Norte e Central",
+  "country": "Estados Unidos",
+  "city": "Montecito, Santa Bárbara",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Chalés floridos onde os Kennedy passaram a lua de mel",
+  "intro": "O caminho de pedra atravessa a lavanda até a porta do chalé. Há mais de um século, o San Ysidro Ranch guarda histórias de escritores, estadistas e casais, entre eles John e Jackie Kennedy, em lua de mel.",
+  "lugar": [
+   "A propriedade fica em Montecito, junto a Santa Bárbara, entre as montanhas e o litoral da Califórnia.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Os chalés, decorados um a um, têm jardim fechado, antiguidades, tapetes persas e lareira de pedra. As comodidades externas variam conforme a acomodação."
+    ]
+   },
+   {
+    "h": "História",
+    "t": [
+     "Winston Churchill, Groucho Marx e Sinclair Lewis estão entre os hóspedes lembrados pela casa. Foi também o cenário do casamento de Vivien Leigh e Laurence Olivier."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Os jantares acontecem em ambientes à luz de lareira e em terraço aberto para os jardins."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais, celebrações íntimas e quem percorre a costa da Califórnia sem pressa."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "san-ysidro-ranch-1.webp",
+    "alt": "Chalé cercado de jardim — San Ysidro Ranch"
+   },
+   {
+    "file": "san-ysidro-ranch-2.webp",
+    "alt": "Sala de chalé com lareira de pedra — San Ysidro Ranch"
+   }
+  ]
+ },
+ {
+  "slug": "fairmont-le-chateau-frontenac",
+  "name": "Fairmont Le Château Frontenac",
+  "region": "América do Norte e Central",
+  "country": "Canadá",
+  "city": "Quebec",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "A silhueta que define a Velha Quebec",
+  "intro": "Antes de ver as ruas, vê-se o castelo. O Fairmont Le Château Frontenac domina o alto da Velha Quebec, com telhados e torres voltados para o rio São Lourenço.",
+  "lugar": [
+   "O hotel está na Velha Quebec, Patrimônio Mundial da UNESCO. Ruelas, muralhas e mirantes sobre o rio começam praticamente à porta.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "São 610 quartos e suítes, com vistas para o pátio, a cidade antiga ou o São Lourenço, conforme a categoria."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Champlain é a mesa principal; o Bistro Le Sam, o Place Dufferin e o Bar 1608 completam os ambientes, com ingredientes locais e vista para a cidade e o rio."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa oferece tratamentos para o fim de um dia de caminhada pela cidade histórica."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem se encanta com história, cultura francófona e as quatro estações do Canadá."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "fairmont-le-chateau-frontenac-1.webp",
+    "alt": "Castelo visto do pé da colina — Fairmont Le Château Frontenac"
+   }
+  ]
+ },
+ {
+  "slug": "imanta-resort",
+  "name": "Imanta Resorts Punta de Mita",
+  "region": "América do Norte e Central",
+  "country": "México",
+  "city": "Punta de Mita",
+  "types": [
+   "praia",
+   "natureza-safari"
+  ],
+  "subtitle": "Pedra, selva e mar em doze construções isoladas",
+  "intro": "A estrada serpenteia pela selva e desvia das árvores antigas. No fim dela, o Imanta Resorts Punta de Mita ergue doze construções de pedra que lembram templos e palácios pré-hispânicos.",
+  "lugar": [
+   "A propriedade ocupa 250 acres, cerca de 100 hectares, na costa do Pacífico, em Nayarit, com vista para o oceano e a Sierra de Vallejo e acesso a uma praia de areia fina.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "As acomodações se distribuem pelas construções de pedra, cada uma isolada em um trecho da selva e com vista panorâmica."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Peixes dos pescadores da região vão à grelha a lenha, como no pescado zarandeado, e as tortillas são feitas todos os dias com milho orgânico."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Caminhadas, jantares no penhasco e rituais de temazcal estão entre as experiências, com atendimento de mordomo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e viajantes que procuram isolamento, natureza e o México do Pacífico."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "imanta-resort-1.webp",
+    "alt": "Construções de pedra sobre a baía ao anoitecer — Imanta Resorts Punta de Mita"
+   },
+   {
+    "file": "imanta-resort-2.webp",
+    "alt": "Construção de pedra diante do mar — Imanta Resorts Punta de Mita"
+   }
+  ]
+ },
+ {
+  "slug": "turtle-inn",
+  "name": "Turtle Inn",
+  "region": "América do Norte e Central",
+  "country": "Belize",
+  "city": "Placencia",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "Chalés de palha na praia dos Coppola",
+  "intro": "O teto é de palha, a areia começa na varanda. O Turtle Inn, em Placencia, é o refúgio de praia da família do cineasta Francis Ford Coppola em Belize.",
+  "lugar": [
+   "Placencia é uma península estreita no sul de Belize, entre o mar do Caribe e uma lagoa. Dali partem passeios para as ilhas e a barreira de corais, conforme o mar e a temporada.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Chalés e bangalôs de telhado de palha ficam entre o jardim, a piscina e a praia; há também casas maiores, conforme a disponibilidade."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O bar Laughing Fish fica junto ao mar, e a horta orgânica faz parte da propriedade."
+    ]
+   },
+   {
+    "h": "Atmosfera",
+    "t": [
+     "Palmeiras, madeira e palha dão o tom de uma estada simples na forma e cuidadosa nos detalhes."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que querem praia, mergulho e uma combinação com a selva de Belize."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "turtle-inn-1.webp",
+    "alt": "Piscina e pavilhão de palha — Turtle Inn"
+   },
+   {
+    "file": "turtle-inn-2.webp",
+    "alt": "Chalés de palha à beira da praia — Turtle Inn"
+   }
+  ]
+ },
+ {
+  "slug": "nayara-gardens",
+  "name": "Nayara Gardens",
+  "region": "América do Norte e Central",
+  "country": "Costa Rica",
+  "city": "La Fortuna, Arenal",
+  "types": [
+   "natureza-safari",
+   "montanha-campo"
+  ],
+  "subtitle": "Um jardim tropical aos pés do vulcão Arenal",
+  "intro": "A passarela entra no verde e a floresta faz o resto. O Nayara Gardens foi construído em torno da mata, com espaço preservado para a vida selvagem do Arenal.",
+  "lugar": [
+   "O hotel fica na região do Parque Nacional Vulcão Arenal, no norte da Costa Rica, entre trilhas, águas termais e floresta tropical.",
+   "A Create Travel personaliza a estada e os deslocamentos, combinando esta propriedade com as experiências do destino conforme o seu ritmo."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "As acomodações se espalham entre os jardins, com varandas voltadas para a vegetação; algumas categorias têm piscina própria."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "A observação de animais e as caminhadas começam dentro da propriedade; passeios pela região dependem do clima e de confirmação."
+    ]
+   },
+   {
+    "h": "Atmosfera",
+    "t": [
+     "É a casa do grupo aberta a famílias, ao contrário do vizinho Nayara Springs, reservado a adultos."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e casais que desejam natureza com conforto, sem se afastar da floresta."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "nayara-gardens-1.webp",
+    "alt": "Piscina sinuosa entre jardins — Nayara Gardens"
+   }
+  ]
  }
 ]
