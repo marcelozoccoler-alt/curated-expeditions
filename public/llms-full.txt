@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 1007 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 1076 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Cristalino Lodge
@@ -2424,11 +2424,41 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia · Dez acomodações em um jardim à beira dos Nativos
 - Contexto: O jardim conduz o caminho até a areia. O Villas de Trancoso reúne dez acomodações entre palmeiras e orquídeas, com uma arquitetura tropical que acompanha o ritmo da Praia dos Nativos.
 
+### El Casco Art Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/el-casco-art-hotel
+- Localização: Bariloche, Argentina · América do Sul
+- Perfil: Montanha e campo, Cidade · Uma galeria de arte argentina debruçada sobre o Lago Nahuel Huapi
+- Contexto: Às margens do Lago Nahuel Huapi, o El Casco Art Hotel reúne uma expressiva coleção de pinturas e esculturas argentinas em uma casa elegante a poucos minutos de Bariloche e do Cerro Catedral.
+
+### Llao Llao Resort, Golf & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/llao-llao-hotel-resort-golf-spa
+- Localização: Bariloche, Argentina · América do Sul
+- Perfil: Montanha e campo, Histórico · O grande ícone da hotelaria patagônica entre os lagos Nahuel Huapi e Moreno
+- Contexto: Erguido em uma colina cercada por lagos cristalinos e picos nevados, o Llao Llao celebra mais de oito décadas como símbolo de Bariloche, combinando 205 quartos, campo de golfe de 18 buracos e o tradicional chá da tarde.
+
+### Villa Beluno Hotel & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/villa-beluno
+- Localização: Bariloche, Argentina · América do Sul
+- Perfil: Montanha e campo · Um refúgio boutique de pedra patagônica e arcos clássicos na península de San Pedro
+- Contexto: Voltado para o Lago Nahuel Huapi e a Cordilheira dos Andes, o Villa Beluno Hotel & Spa reúne arquitetura de inspiração europeia, jardins cuidados e hospitalidade familiar em escala intimista.
+
 ### Alvear Palace Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/alvear-palace-hotel
 - Localização: Buenos Aires, Argentina · América do Sul
 - Perfil: Cidade, Histórico · A elegância francesa e o espírito porteño em plena Recoleta
 - Contexto: Na Recoleta, o Alvear Palace Hotel pertence à paisagem cultural de Buenos Aires. A arquitetura de inspiração francesa, os cristais e os detalhes dourados evocam uma tradição de hospitalidade que atravessa gerações. Entre parques, museus e boutiques, o hotel mantém o compasso de uma grande casa clássica, enquanto a mesa argentina e a vista da cobertura devolvem a experiência ao ritmo…
+
+### Casa Lucia, Member of Meliá Collection
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-lucia
+- Localização: Buenos Aires, Argentina · América do Sul
+- Perfil: Cidade, Histórico · Elegância portenha em um marco arquitetônico de 1929 na Recoleta
+- Contexto: Instalada no histórico Edifício Mihanovich, inspirado na Paris de princípios do século XX, a Casa Lucia renova a Rua Arroyo com 19 andares de arquitetura clássica, arte argentina e hospitalidade cosmopolita.
+
+### Faena Hotel Buenos Aires
+- URL: https://createtravel.tur.br/hoteis-de-luxo/faena-hotel-buenos-aires
+- Localização: Buenos Aires, Argentina · América do Sul
+- Perfil: Cidade · Teatralidade, arte e vida noturna em um antigo moinho de Puerto Madero
+- Contexto: Criado em um edifício industrial de tijolos vermelhos de 1902, o Faena Hotel Buenos Aires transforma Puerto Madero em palco de design exuberante, gastronomia de fogo, cabaré e hospitalidade contemporânea.
 
 ### Four Seasons Hotel Buenos Aires
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-buenos-aires
@@ -2448,11 +2478,65 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Natureza e safári · A intimidade de uma residência entre vinho, fogo e bem-estar
 - Contexto: Em Chacras de Coria, a Winemaker’s House abre as portas do universo de Susana Balbo, pioneira na vitivinicultura argentina. A proposta combina a intimidade de uma residência, suítes com recursos privativos de spa e uma mesa guiada pelo fogo e pelos ingredientes locais. Cada ambiente traduz o trabalho da enóloga e de sua filha, Ana, em uma experiência que aproxima o viajante da família, do vinho…
 
+### EOLO – Patagonia's Spirit
+- URL: https://createtravel.tur.br/hoteis-de-luxo/eolo
+- Localização: El Calafate, Argentina · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Uma estância isolada de 4.000 hectares a caminho do Glaciar Perito Moreno
+- Contexto: No vale de La Anita, entre El Calafate e o Parque Nacional Los Glaciares, o EOLO evoca o espírito das antigas estâncias patagônicas com 17 suítes, silêncio absoluto e horizontes que se perdem na estepe.
+
+### Pristine El Calafate Luxury Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pristine-camps-el-calafate
+- Localização: El Calafate, Argentina · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Domos de luxo na Estancia Dos Lagos com vista para o Glaciar Perito Moreno
+- Contexto: Em uma estância privada na Patagônia argentina, o Pristine El Calafate Luxury Camp oferece domos sustentáveis voltados diretamente para a estepe e para o Glaciar Perito Moreno, em formato all-inclusive de imersão.
+
+### Explora El Chaltén
+- URL: https://createtravel.tur.br/hoteis-de-luxo/explora-el-chalten
+- Localização: El Chaltén, Argentina · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Base de expedição diante do vale do rio Eléctrico e do maciço Fitz Roy
+- Contexto: Em uma reserva particular de conservação próxima a El Chaltén, o Explora El Chaltén coloca os hóspedes diante de glaciares, bosques nativos e picos graníticos, com programa completo de trilhas guiadas na Patagônia argentina.
+
+### Awasi Mendoza
+- URL: https://createtravel.tur.br/hoteis-de-luxo/awasi-mendoza
+- Localização: Luján de Cuyo, Mendoza, Argentina · América do Sul
+- Perfil: Montanha e campo · Villas entre vinhedos aos pés dos Andes, no legado do antigo Cavas Wine Lodge
+- Contexto: Anteriormente conhecido como Cavas Wine Lodge, o Awasi Mendoza leva a hospitalidade sob medida da marca para o coração vitivinícola de Mendoza, com villas independentes cercadas por parreirais e vistas da Cordilheira.
+
+### Entre Cielos Wine & Wellness Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/entre-cielos-luxury-wine-hotel-spa
+- Localização: Luján de Cuyo, Mendoza, Argentina · América do Sul
+- Perfil: Montanha e campo · Vinhedos de Malbec e o tradicional circuito de hamam aos pés dos Andes
+- Contexto: Cercado por parreirais em Luján de Cuyo, o Entre Cielos combina arquitetura contemporânea, quartos elevados sobre as vinhas e o primeiro circuito autêntico de hamam da América Latina.
+
 ### Park Hyatt Mendoza
 - URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-mendoza
 - Localização: Mendoza, Argentina · América do Sul
 - Perfil: Cidade, Histórico, Montanha e campo · Arte, vinho e vida urbana diante da Plaza Independencia
 - Contexto: Diante da Plaza Independencia, o Park Hyatt Mendoza reúne a escala clássica de uma fachada neoclássica e o ritmo de uma capital do vinho. A localização coloca a cidade do lado de fora e os Andes no horizonte; dentro, obras de artistas locais, ambientes contemporâneos e o fogo da cozinha regional constroem uma experiência profundamente mendocina.
+
+### Awasi Iguazú
+- URL: https://createtravel.tur.br/hoteis-de-luxo/awasi-iguazu
+- Localização: Puerto Iguazú, Argentina · América do Sul
+- Perfil: Natureza e safári · Villas privativas em meio à Mata Atlântica, a minutos das Cataratas do Iguaçu
+- Contexto: Escondido sob a copa da floresta missioneira, o Awasi Iguazú oferece estada sob medida com guia e veículo dedicados a cada villa, levando o hóspede além das quedas rumo a rios, trilhas e ruínas jesuíticas.
+
+### Pristine Salinas Grandes Luxury Camp
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pristine-salinas-grandes-luxury-camp
+- Localização: Salinas Grandes, Jujuy, Argentina · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Domos sustentáveis instalados no coração branco das Salinas Grandes
+- Contexto: No altiplano de Jujuy, o Pristine Salinas Grandes Luxury Camp permite dormir diante do deserto de sal mais icônico da Argentina, unindo conforto contemporâneo, céu estrelado e vivências com comunidades locais.
+
+### Loi Suites Chapelco Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/loi-suites-chapelco
+- Localização: San Martín de los Andes, Argentina · América do Sul
+- Perfil: Montanha e campo · Um refúgio de montanha no complexo Chapelco Golf & Resort
+- Contexto: Integrado a uma propriedade de 226 hectares diante da Cordilheira dos Andes, o Loi Suites Chapelco é o principal hotel cinco estrelas de San Martín de los Andes, cercado pelo campo de golfe desenhado por Jack Nicklaus.
+
+### Río Hermoso Hotel de Montaña
+- URL: https://createtravel.tur.br/hoteis-de-luxo/rio-hermoso-hotel-de-montana
+- Localização: San Martín de los Andes, Argentina · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Um lodge intimista de pedra e madeira na Rota dos Sete Lagos
+- Contexto: Às margens do rio Hermoso, cercado por 4 hectares de parque natural entre os lagos Meliquina e Machónico, o Río Hermoso Hotel de Montaña oferece atmosfera acolhedora de casa patagônica no coração do Parque Nacional Lanín.
 
 ### Casa de Uco Vineyards and Wine Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/casa-de-uco-vineyards-and-wine-resort
@@ -2466,11 +2550,131 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo · Vinhedos, fogo e a muralha nevada dos Andes no coração do Vale de Uco
 - Contexto: No Vale de Uco, a luz da tarde tinge os Andes de rosa e as fileiras de vinhas parecem não ter fim. O The Vines Resort & Spa nasceu do prazer de fazer, beber e partilhar vinho, e é essa a sua gramática: vilas abertas para a cordilheira, uma cozinha de fogo assinada por Francis Mallmann e dias que correm entre a vindima, o cavalo e o silêncio. Um luxo descontraído, à argentina.
 
+### Arakur Ushuaia Resort & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/arakur-resort-spa
+- Localização: Ushuaia, Argentina · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Um mirante contemporâneo sobre o Canal de Beagle e os Andes fueguinos
+- Contexto: No alto da Reserva Natural Cerro Alarkén, o Arakur observa Ushuaia, a baía e o canal de cima, unindo arquitetura de montanha, piscinas aquecidas ao ar livre e acesso direto às trilhas do fim do mundo.
+
+### Castor Ski Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/castor-ski-lodge
+- Localização: Ushuaia, Argentina · América do Sul
+- Perfil: Montanha e campo · Cabanas de madeira de lenga e pedra na base do Cerro Castor
+- Contexto: Aos pés da estação de esqui mais austral do planeta, o Castor Ski Lodge reúne 15 cabanas independentes cercadas por bosques nevados, com acesso imediato às pistas do Cerro Castor.
+
+### Los Cauquenes Resort + Spa + Experiences
+- URL: https://createtravel.tur.br/hoteis-de-luxo/los-cauquenes-resort-spa
+- Localização: Ushuaia, Argentina · América do Sul
+- Perfil: Montanha e campo, Praia · Resort à beira da praia particular do Canal de Beagle, em Ushuaia
+- Contexto: Único resort de alto padrão situado diretamente na praia do Canal de Beagle, o Los Cauquenes combina 48 quartos e suítes com vistas frontais para a água e os picos nevados dos Andes fueguinos.
+
+### Correntoso Lake & River Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/correntoso-lake-river-hotel
+- Localização: Villa La Angostura, Argentina · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Um clássico patagônico fundado em 1917 onde o rio encontra o lago
+- Contexto: Na confluência do rio Correntoso com o lago Nahuel Huapi, o Correntoso Lake & River Hotel preserva o legado dos pioneiros patagônicos em uma casa de pedra e madeira com vistas abertas para a cordilheira.
+
+### Explora Uyuni
+- URL: https://createtravel.tur.br/hoteis-de-luxo/explora-uyuni
+- Localização: Salar de Uyuni, Bolívia · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Lodges remotos de baixo impacto ao longo da travessia do Salar de Uyuni
+- Contexto: Concebida para revelar o altiplano boliviano com conforto e cuidado ambiental, a operação do Explora em Uyuni combina lodges intimistas de madeira e arquitetura minimalista diante da imensidão branca do salar e das lagoas andinas.
+
+### Refugia Chiloé
+- URL: https://createtravel.tur.br/hoteis-de-luxo/refugia-chiloe
+- Localização: Ilha de Chiloé, Chile · América do Sul
+- Perfil: Ilha, Natureza e safári · Arquitetura de madeira sobre as águas do arquipélago de Chiloé
+- Contexto: Anteriormente conhecido como Tierra Chiloé, o Refugia Chiloé ergue-se sobre a península de Rilán onde termina a Região dos Lagos e começa a Patagônia, convidando a descobrir igrejas de madeira, fiordes e tradições chilotes.
+
+### Explora Rapa Nui
+- URL: https://createtravel.tur.br/hoteis-de-luxo/explora-rapa-nui
+- Localização: Ilha de Páscoa, Chile · América do Sul
+- Perfil: Ilha, Natureza e safári · Arquitetura sustentável e explorações guiadas no meio do Pacífico
+- Contexto: Sobre uma colina voltada para o mar na Ilha de Páscoa, o Explora Rapa Nui combina 30 acomodações em madeira natural com um programa diário de caminhadas, bicicleta e passeios culturais pelos sítios arqueológicos da ilha.
+
+### Nayara Hangaroa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nayara-hangaroa
+- Localização: Ilha de Páscoa, Chile · América do Sul
+- Perfil: Ilha, Natureza e safári · Arquitetura inspirada na aldeia cerimonial de Orongo diante do Pacífico
+- Contexto: Em Rapa Nui, o Nayara Hangaroa homenageia a cultura ancestral da ilha com pavilhões de teto verde, pedra vulcânica e madeira de cipreste voltados para o oceano, unindo bem-estar e expedições arqueológicas.
+
+### Futangue Hotel & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/futangue-hotel-spa
+- Localização: Lago Ranco, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · 26 quartos no interior de uma reserva particular de selva valdiviana
+- Contexto: À margem sul do Lago Ranco, o Futangue Hotel & Spa abre as portas da Patagônia Norte dentro de sua própria reserva privada, combinando madeira nativa, pedra vulcânica e trilhas por cachoeiras e campos de lava.
+
+### Corralco Resort de Montaña
+- URL: https://createtravel.tur.br/hoteis-de-luxo/corralco-resort-de-montana
+- Localização: Malalcahuello, Chile · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Um refúgio entre araucárias milenares aos pés do vulcão Lonquimay
+- Contexto: Dentro da Reserva Nacional Malalcahuello, o Corralco Resort de Montaña acompanha as quatro estações da Araucanía andina: esqui e snowboard no inverno, trilhas, bicicletas e lagunas de altitude nos meses mais secos.
+
+### Hotel Termas de Chillán
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-termas-chillan
+- Localização: Nevados de Chillán, Chile · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Águas termais vulcânicas, bosques nativos e neve nos Andes do sul chileno
+- Contexto: Cercado por florestas nativas e paisagens vulcânicas na Cordilheira de Chillán, o Hotel Termas de Chillán une piscinas termais naturais, trilhas para cachoeiras e ciclismo de montanha no verão a temporadas de esqui no inverno.
+
+### Explora Patagonia National Park
+- URL: https://createtravel.tur.br/hoteis-de-luxo/parque-nacional-patagonia-explora
+- Localização: Parque Nacional Patagônia, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Um lodge de conservação no coração remoto da Carretera Austral
+- Contexto: No vale Chacabuco, ao longo da cênica Carretera Austral, o Explora Patagonia National Park serve de porta de entrada para um território vasto e pouco habitado, onde guanacos e condores dominam a paisagem.
+
+### Hotel Portillo
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-portillo
+- Localização: Portillo, Chile · América do Sul
+- Perfil: Montanha e campo · O clássico centro de esqui de gestão familiar diante da Laguna del Inca
+- Contexto: Encravado nos Andes chilenos junto à Laguna del Inca, o Hotel Portillo preserva há gerações um clima de comunidade de montanha, com acesso direto às pistas, número controlado de esquiadores e atendimento acolhedor.
+
+### &Beyond Vira Vira
+- URL: https://createtravel.tur.br/hoteis-de-luxo/beyond-vira-vira
+- Localização: Pucón, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Uma fazenda particular diante do vulcão Villarrica na Região dos Lagos
+- Contexto: Entre o rio Liucura e o cone fumegante do vulcão Villarrica, o &Beyond Vira Vira ocupa uma propriedade rural de 22 hectares na Araucanía, combinando horta orgânica, queijaria própria e expedições pelos lagos e bosques chilenos.
+
+### Remota Patagonia Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-remota
+- Localização: Puerto Natales, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Arquitetura contemporânea debruçada sobre o fiorde Última Esperanza
+- Contexto: Nos arredores de Puerto Natales, o Remota Patagonia Lodge foi desenhado para dialogar com os ventos e a luz da Patagônia, oferecendo programas completos de exploração por Torres del Paine, glaciares e estâncias.
+
+### The Singular Patagonia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-singular-patagonia
+- Localização: Puerto Natales, Chile · América do Sul
+- Perfil: Histórico, Natureza e safári · Um frigorífico histórico de 1915 transformado em hotel sobre o fiorde Última Esperanza
+- Contexto: Instalado no antigo Frigorífico Puerto Bories, declarado Monumento Histórico Nacional, o The Singular Patagonia preserva máquinas centenárias e paredes de tijolo em um hotel de linhas amplas debruçado sobre as águas do fiorde.
+
+### Hotel AWA
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-awa
+- Localização: Puerto Varas, Chile · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Arquitetura autoral de vidro e concreto diante do Lago Llanquihue e do vulcão Osorno
+- Contexto: Na margem tranquila do Lago Llanquihue, o Hotel AWA combina design contemporâneo chileno, cozinha de origem e programas de exploração cotidiana pela Região dos Lagos e pelos fiordes próximos.
+
 ### Awasi Atacama
 - URL: https://createtravel.tur.br/hoteis-de-luxo/awasi-atacama
 - Localização: San Pedro de Atacama, Chile · América do Sul
 - Perfil: Natureza e safári · Adobe, palha e céu absoluto: um oásis íntimo no deserto mais seco do mundo
 - Contexto: A mais de 2.500 metros de altitude, San Pedro de Atacama parece outro planeta: salares que cintilam, vales de pedra cor de ferrugem, vulcões no horizonte e, à noite, um céu de nitidez rara. No meio do povoado, o Awasi Atacama guarda doze quartos de adobe e palha em torno de pátios silenciosos, e oferece ao hóspede algo raro no deserto: a liberdade de desenhar cada dia com guia e veículo próprios.
+
+### Explora Atacama
+- URL: https://createtravel.tur.br/hoteis-de-luxo/explora-atacama
+- Localização: San Pedro de Atacama, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Uma base de arquitetura essencial para explorar o deserto mais árido do mundo
+- Contexto: Nos arredores de San Pedro de Atacama, o Explora Atacama integra alojamento, gastronomia e um amplo menu de explorações guiadas por salares, gêiseres, vulcões e reservas de conservação no altiplano chileno.
+
+### Nayara Alto Atacama
+- URL: https://createtravel.tur.br/hoteis-de-luxo/nayara-alto-atacama
+- Localização: San Pedro de Atacama, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Um oásis de adobe e jardins andinos no vale de Catarpe
+- Contexto: A apenas 3 km de San Pedro de Atacama, o Nayara Alto Atacama molda sua arquitetura terrosa às paredes avermelhadas do cânion de Catarpe, cercado por hortas andinas, jardins de cactos, algarrobos e um parque de lhamas.
+
+### Tierra Atacama
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tierra-atacama-hotel-boutique-spa
+- Localização: San Pedro de Atacama, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Design chileno contemporâneo em um oásis diante do vulcão Licancabur
+- Contexto: Nos arredores de San Pedro de Atacama, o Tierra Atacama combina paredes antigas de adobe, jardins nativos e arquitetura contemporânea voltada para a silhueta perfeita do vulcão Licancabur.
 
 ### Mandarin Oriental, Santiago
 - URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-santiago
@@ -2484,11 +2688,132 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Montanha e campo · A nova cozinha chilena e os Andes vistos do alto de El Golf
 - Contexto: Entre o Pacífico e os Andes, The Ritz-Carlton, Santiago combina o serviço clássico da marca a referências profundamente chilenas. O pisco, os cafés de origem, os vinhos e a nova cozinha do país aparecem em espaços distintos, enquanto janelas do piso ao teto aproximam a montanha do centro de bem-estar. Em El Golf, a experiência é ao mesmo tempo urbana, contemplativa e conectada ao território.
 
+### The Singular Santiago
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-singular-santiago-lastarria-hotel
+- Localização: Santiago, Chile · América do Sul
+- Perfil: Cidade, Histórico · Elegância clássica e rooftop panorâmico no bairro cultural de Lastarria
+- Contexto: Nascido da tradição hoteleira da família Sahli em Santiago, o The Singular Santiago integra-se com naturalidade às ruas arborizadas de Lastarria, unindo arquitetura neoclássica, serviço discreto e vida cultural à porta.
+
 ### W Santiago
 - URL: https://createtravel.tur.br/hoteis-de-luxo/w-santiago
 - Localização: Santiago, Chile · América do Sul
 - Perfil: Cidade, Montanha e campo · Cor, música e sabores do mundo sob o olhar dos Andes
 - Contexto: No bairro El Golf, o W Santiago apresenta uma leitura vibrante da hospitalidade contemporânea. A arquitetura de vidro e geometria abre caminho para interiores de cores intensas, arte chilena e referências internacionais. Entre restaurantes, música e o rooftop no 21º andar, o hotel transforma a estada em uma experiência social sem perder a presença constante da cordilheira.
+
+### Awasi Patagonia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/awasi-patagonia
+- Localização: Torres del Paine, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Villas ovais privativas diante dos maciços de Torres del Paine
+- Contexto: Em uma reserva particular vizinha ao Parque Nacional Torres del Paine, o Awasi Patagonia desenhou villas independentes que preservam o silêncio da estepe e garantem exploração sob medida com guia e veículo próprios.
+- Informação importante: Segundo o site oficial, o Awasi Patagonia passa a abrir também na temporada de inverno de 2027, com explorações na neve.
+
+### EcoCamp Patagonia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ecocamp-patagonia
+- Localização: Torres del Paine, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Domos geodésicos sustentáveis no coração de Torres del Paine
+- Contexto: Pioneiro em hospedagem de baixo impacto ambiental na Patagônia, o EcoCamp Patagonia acomoda os viajantes em domos inspirados nas antigas tendas kawésqar, cercados por trilhas, fauna e picos de granito.
+
+### Explora Torres del Paine
+- URL: https://createtravel.tur.br/hoteis-de-luxo/explora-torres-del-paine
+- Localização: Torres del Paine, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Às margens do Lago Pehoé, dentro do Parque Nacional Torres del Paine
+- Contexto: Ancorado sobre a cachoeira Salto Chico, o Explora Torres del Paine ocupa um dos pontos mais fotogênicos da Patagônia chilena, abrindo acesso direto às trilhas, lagos e cavalgadas da Reserva da Biosfera.
+
+### Tierra Patagonia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tierra-patagonia-hotel-spa
+- Localização: Torres del Paine, Chile · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Arquitetura escultural em madeira de lenga às margens do Lago Sarmiento
+- Contexto: Na borda do Parque Nacional Torres del Paine, o Tierra Patagonia acompanha as curvas do terreno com fachada de madeira natural e janelas panorâmicas que mantêm o maciço do Paine sempre à vista.
+
+### Clos Apalta Residence
+- URL: https://createtravel.tur.br/hoteis-de-luxo/clos-apalta-residence
+- Localização: Vale de Colchagua, Chile · América do Sul
+- Perfil: Montanha e campo · A residência de uma das vinícolas mais celebradas do Chile
+- Contexto: Nas encostas do Vale de Apalta, a Clos Apalta Residence recebe poucos hóspedes em um refúgio cercado por vinhedos orgânicos e pela arquitetura icônica da adega da família Bournet Lapostolle.
+
+### VIK Chile
+- URL: https://createtravel.tur.br/hoteis-de-luxo/vik-chile
+- Localização: Vale de Millahue, Chile · América do Sul
+- Perfil: Montanha e campo · Teto escultural de titânio e arte contemporânea sobre os vinhedos de Millahue
+- Contexto: No alto de uma colina no Vale de Millahue, o VIK Chile impressiona pelo telhado flutuante de titânio e bronze, pelas vistas de 360 graus sobre os parreirais e pela vizinhança imediata da premiada vinícola VIK.
+
+### Hotel Valle Nevado
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-valle-nevado
+- Localização: Valle Nevado, Chile · América do Sul
+- Perfil: Montanha e campo · Hospedagem ski-in/ski-out em um dos maiores domínios esquiáveis dos Andes
+- Contexto: Instalado dentro do Santuário Natural Yerba Loca, no alto da Cordilheira dos Andes, o Hotel Valle Nevado oferece acesso direto às pistas em um complexo de montanha voltado para a temporada de neve sul-americana.
+
+### B.O.G Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bog-hotel
+- Localização: Bogotá, Colômbia · América do Sul
+- Perfil: Cidade · Design contemporâneo inspirado no ouro e nas esmeraldas da Colômbia
+- Contexto: No coração da Zona Rosa de Bogotá, o B.O.G Hotel traduz o patrimônio mineral e artístico colombiano em interiores marcantes, reunindo gastronomia de autor e fácil acesso aos melhores endereços culturais da capital.
+
+### Four Seasons Hotel Bogotá
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-bogota
+- Localização: Bogotá, Colômbia · América do Sul
+- Perfil: Cidade · Elegância contemporânea e serviço preciso no centro da Zona Rosa
+- Contexto: No endereço mais vibrante da Zona Rosa, o Four Seasons Hotel Bogotá oferece um refúgio urbano moderno, cercado por boutiques, cafés e restaurantes, com serviço atento e atmosfera intimista.
+
+### Four Seasons Hotel Casa Medina Bogotá
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-casa-medina
+- Localização: Bogotá, Colômbia · América do Sul
+- Perfil: Histórico, Cidade · Um casarão de 1946 com lareiras e vigas de madeira na Zona G
+- Contexto: Projetado em 1946 pelo arquiteto e artista colombiano Santiago Medina Mejía, o Four Seasons Hotel Casa Medina preserva paredes de tijolo, madeira entalhada à mão e atmosfera de residência histórica no polo gastronômico de Bogotá.
+
+### Sofitel Bogotá Victoria Regia
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sofitel-bogota-victoria-regia
+- Localização: Bogotá, Colômbia · América do Sul
+- Perfil: Cidade · Elegância francesa e acento colombiano no bairro El Retiro
+- Contexto: Por trás de seu arco coberto de heras, o Sofitel Bogotá Victoria Regia combina design contemporâneo em tons de ouro, azul e esmeralda com a arte de receber francesa em uma das regiões mais agradáveis de Bogotá.
+
+### Casa Pestagua
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-pestagua-relais-chateaux
+- Localização: Cartagena, Colômbia · América do Sul
+- Perfil: Histórico, Cidade · Um palacete do século XVIII restaurado dentro da cidade murada
+- Contexto: Construída no século XVIII e restaurada em 2022, a Casa Pestagua preserva três séculos de arquitetura colonial em Cartagena, com pátios sombreados, pé-direito elevado e hospitalidade intimista.
+
+### Hotel Casa San Agustín
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-san-agustin
+- Localização: Cartagena, Colômbia · América do Sul
+- Perfil: Histórico, Cidade · Três casarões coloniais integrados em torno de um aqueduto histórico
+- Contexto: No centro histórico de Cartagena, o Hotel Casa San Agustín reúne três residências coloniais restauradas em um ambiente de arcos brancos, vigas de madeira e pátio com piscina sob vestígios de um antigo aqueduto.
+
+### Sofitel Legend Santa Clara Cartagena
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sofitel-legend-santa-clara-cartagena
+- Localização: Cartagena, Colômbia · América do Sul
+- Perfil: Histórico, Cidade · Um convento do século XVII renovado no coração da cidade murada
+- Contexto: Com quase quatro séculos de história, o Sofitel Legend Santa Clara ocupa o antigo Convento de Santa Clara em Cartagena, unindo claustros coloniais, jardins tropicais e uma renovação recente que preserva seu caráter lendário.
+
+### Finch Bay Galápagos Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/finch-bay-galapagos-hotel
+- Localização: Ilha de Santa Cruz, Galápagos, Equador · América do Sul
+- Perfil: Ilha, Praia, Natureza e safári · O único hotel à beira-mar em Puerto Ayora, com iate próprio para explorar Galápagos
+- Contexto: A poucos passos da areia de Playa de los Alemanes, o Finch Bay Galápagos Hotel combina estada tranquila em terra firme com navegações cotidianas a bordo de seu iate privativo rumo às ilhas vizinhas do arquipélago.
+
+### Pikaia Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/pikaia-lodge
+- Localização: Ilha de Santa Cruz, Galápagos, Equador · América do Sul
+- Perfil: Ilha, Natureza e safári · 14 quartos no topo de uma cratera extinta com iate privativo em Galápagos
+- Contexto: Construído com foco em sustentabilidade no alto de uma cratera vulcânica em Santa Cruz, o Pikaia Lodge combina vistas de 360 graus sobre o parque nacional e o Pacífico com navegações cotidianas a bordo de seu iate de luxo.
+
+### Casa Gangotena
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-gangotena
+- Localização: Quito, Equador · América do Sul
+- Perfil: Histórico, Cidade · Mansão histórica na Plaza San Francisco, no centro patrimonial de Quito
+- Contexto: Antiga residência da família Gangotena e de presidentes da era republicana, a Casa Gangotena restaura o esplendor arquitetônico de Quito diante de uma das praças mais emblemáticas da América do Sul.
+
+### Mashpi Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mashpi-lodge
+- Localização: Reserva Privada Mashpi, Equador · América do Sul
+- Perfil: Natureza e safári · Um pavilhão de vidro e aço imerso na floresta nublada equatoriana
+- Contexto: A cerca de três horas de Quito, dentro de uma reserva privada de biodiversidade extraordinária, o Mashpi Lodge permite observar até 400 espécies de aves, cachoeiras e a copa das árvores desde sua arquitetura contemporânea.
+
+### Inkaterra La Casona
+- URL: https://createtravel.tur.br/hoteis-de-luxo/inkaterra-la-casona
+- Localização: Cusco, Peru · América do Sul
+- Perfil: Histórico, Cidade · Um casarão do século XVI restaurado na Plaza de las Nazarenas
+- Contexto: Com apenas 11 suítes distribuídas em torno de um pátio de pedra, o Inkaterra La Casona ocupa uma mansão colonial erguida sobre fundações incas, combinando memória histórica, arte sacra e serviço intimista em Cusco.
 
 ### Monasterio, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/monasterio-a-belmond-hotel
@@ -2496,17 +2821,107 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · Claustros, arte barroca e séculos de história no coração de Cusco
 - Contexto: Sobre as fundações do palácio inca de Amaru Qhata, o Monasterio preserva a memória de um mosteiro do século XVI e a serenidade de seus pátios. Arcos barrocos, obras da Escola de Cusco e um cedro andino centenário conduzem a experiência. Em uma cidade de altitude e pedras carregadas de história, o hotel oferece descanso, arte e uma relação singular com a música e a gastronomia.
 
+### Palacio del Inka, a Luxury Collection Hotel, Cusco
+- URL: https://createtravel.tur.br/hoteis-de-luxo/palacio-del-inka-a-luxury-collection-hotel
+- Localização: Cusco, Peru · América do Sul
+- Perfil: Histórico, Cidade · Um palácio de 500 anos erguido diante do templo Qorikancha
+- Contexto: No coração de Cusco, o Palacio del Inka ocupa uma mansão histórica de cinco séculos sobre muros incas originais, preservando pátios em arcada, obras coloniais e o único circuito termal da cidade.
+
 ### Palacio Nazarenas, Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/palacio-nazarenas-a-belmond-hotel
 - Localização: Cusco, Peru · América do Sul
 - Perfil: Cidade, Histórico · Pedra inca, claustro jesuíta e jardins andinos no centro histórico de Cusco
 - Contexto: Em Cusco, a história se lê em camadas, e poucas paredes a contam tão bem quanto as do Palacio Nazarenas. Sobre fundações de um templo inca ergueu-se um palácio colonial, depois um colégio jesuíta e um convento; hoje, os mesmos pátios floridos acolhem 55 suítes, uma capela do século XVII, um spa botânico e a cozinha andina de Pía León. O resultado é um refúgio silencioso a poucos passos da Plaza…
 
+### Titilaka
+- URL: https://createtravel.tur.br/hoteis-de-luxo/titilaka
+- Localização: Lago Titicaca, Peru · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Um lodge de design sobre península privativa a 3.810 metros de altitude
+- Contexto: Avançando sobre as águas azuis do Lago Titicaca em uma península de quatro acres, o Titilaka oferece praias privativas em dois lados, horizonte ininterrupto do altiplano e acesso a comunidades tradicionais do lago.
+
+### Hotel B
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-b
+- Localização: Lima, Peru · América do Sul
+- Perfil: Histórico, Cidade · Uma mansão Belle Époque de 1914 no bairro boêmio de Barranco
+- Contexto: Único hotel Relais & Châteaux de Lima, o Hotel B ocupa uma residência de verão de 1914 cuidadosamente restaurada em Barranco, cercada por galerias de arte, ateliês e vistas do Pacífico.
+
 ### Miraflores Park, Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/miraflores-park-a-belmond-hotel
 - Localização: Lima, Peru · América do Sul
 - Perfil: Cidade, Praia · Uma torre de vidro sobre as falésias de Miraflores, com o Pacífico por horizonte
 - Contexto: No alto das falésias de Miraflores, onde os jardins da Costa Verde se debruçam sobre o Pacífico, uma torre envidraçada reflete o céu cambiante de Lima. Aberto em 1996, o Miraflores Park tornou-se ponto de encontro da Lima cosmopolita: arte contemporânea peruana nos salões, cozinha limenha celebrada no Tragaluz e uma piscina na cobertura de onde o pôr do sol se derrama sobre a costa.
+
+### Inkaterra Machu Picchu Pueblo Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/inkaterra-machu-picchu-pueblo
+- Localização: Machu Picchu, Peru · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Casitas andinas espalhadas por cinco hectares de bosque nublado e orquídeas
+- Contexto: A poucos passos da estação de trem de Machu Picchu Pueblo, o Inkaterra Machu Picchu Pueblo Hotel cria um santuário botânico próprio, com trilhas privativas, coleção de orquídeas nativas e casitas de adobe cercadas por beija-flores.
+
+### Sanctuary Lodge, A Belmond Hotel, Machu Picchu
+- URL: https://createtravel.tur.br/hoteis-de-luxo/belmond-sanctuary-lodge
+- Localização: Machu Picchu, Peru · América do Sul
+- Perfil: Histórico, Montanha e campo · O único hotel situado exatamente junto aos portões de Machu Picchu
+- Contexto: A poucos passos da entrada da cidadela inca, o Sanctuary Lodge permite viver Machu Picchu nos momentos mais silenciosos do dia, cercado pela vegetação exuberante da montanha sagrada.
+
+### Sumaq Machu Picchu Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sumaq-machu-picchu-hotel
+- Localização: Machu Picchu, Peru · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Hospitalidade familiar e alta cozinha peruana às margens do rio Vilcanota
+- Contexto: Em Machu Picchu Pueblo, o Sumaq Machu Picchu Hotel une serviço caloroso de gestão familiar, design contemporâneo inspirado na herança andina e uma das mesas mais elogiadas da região.
+
+### Hotel Sol y Luna
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sol-y-luna
+- Localização: Urubamba, Vale Sagrado, Peru · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Casitas de pedra em meio a jardins floridos no Vale Sagrado dos Incas
+- Contexto: Rodeado pelas montanhas de Urubamba, o Hotel Sol y Luna acomoda os hóspedes em casitas independentes de pedra e arte peruana, destinando seus lucros ao projeto educacional da Associação Sol y Luna para crianças do vale.
+
+### Tambo del Inka, a Luxury Collection Resort & Spa, Valle Sagrado
+- URL: https://createtravel.tur.br/hoteis-de-luxo/tambo-del-inka-a-luxury-collection-resort-spa
+- Localização: Urubamba, Vale Sagrado, Peru · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Resort completo à beira do rio Urubamba, com estação de trem privativa para Machu Picchu
+- Contexto: Em Urubamba, o Tambo del Inka combina arquitetura em pedra e madeira, amplos jardins andinos, spa termal premiado e a conveniência de contar com estação própria de embarque para o trem rumo a Machu Picchu.
+
+### Explora Valle Sagrado
+- URL: https://createtravel.tur.br/hoteis-de-luxo/explora-valle-sagrado
+- Localização: Vale Sagrado dos Incas, Peru · América do Sul
+- Perfil: Montanha e campo, Histórico · Arquitetura contemporânea entre plantações de milho e sítios incas
+- Contexto: Em uma antiga fazenda em Urquillos, no Vale Sagrado dos Incas, o Explora Valle Sagrado une arquitetura linear de concreto e madeira a explorações guiadas por Maras, Moray, Ollantaytambo e Machu Picchu.
+
+### Rio Sagrado, A Belmond Hotel, Sacred Valley
+- URL: https://createtravel.tur.br/hoteis-de-luxo/belmond-hotel-rio-sagrado
+- Localização: Vale Sagrado dos Incas, Peru · América do Sul
+- Perfil: Montanha e campo, Natureza e safári · Jardins em terraços às margens do rio Urubamba, a caminho de Machu Picchu
+- Contexto: Cercado por montanhas andinas e pelo curso do rio Urubamba, o Rio Sagrado recria o clima de um vilarejo peruano com 21 quartos e 2 villas distribuídos entre gramados onde alpacas circulam livremente.
+
+### Mountain Lodges of Peru
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mountain-lodges-of-peru
+- Localização: Vale Sagrado dos Incas e Salkantay, Peru · América do Sul
+- Perfil: Natureza e safári, Montanha e campo · Uma rede de lodges de montanha conectando trilhas andinas até Machu Picchu
+- Contexto: Criada para transformar grandes travessias andinas em jornadas confortáveis, a Mountain Lodges of Peru combina caminhadas e cavalgadas guiadas pelas rotas de Salkantay e Lares com noites em lodges próprios de montanha.
+
+### Carmelo Resort & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/carmelo-resort-spa
+- Localização: Carmelo, Uruguai · América do Sul
+- Perfil: Montanha e campo, Praia · Bosque de eucaliptos, vinhedos e margem serena do Rio da Prata
+- Contexto: Imerso em 45 hectares de mata e vinhedos próprios, o Carmelo Resort & Spa convida a desacelerar à beira do Rio da Prata, entre piscina com cascatas, praia particular e atmosfera campestre.
+
+### Bahia Vik José Ignacio
+- URL: https://createtravel.tur.br/hoteis-de-luxo/bahia-vik-jose-ignacio
+- Localização: José Ignacio, Uruguai · América do Sul
+- Perfil: Praia · Arte contemporânea e bangalôs entre as dunas da Praia Mansa
+- Contexto: Na faixa de areia de José Ignacio, o Bahia Vik dilui a fronteira entre interiores e paisagem costeira, reunindo arquitetura autoral, obras de artistas uruguaios e piscinas voltadas para o pôr do sol atlântico.
+
+### Estancia Vik José Ignacio
+- URL: https://createtravel.tur.br/hoteis-de-luxo/estancia-vik-jose-ignacio
+- Localização: José Ignacio, Uruguai · América do Sul
+- Perfil: Montanha e campo, Praia · Uma estância colonial branca de arte contemporânea no campo uruguaio
+- Contexto: A poucos minutos das praias de José Ignacio, a Estancia Vik ocupa 1.600 hectares de colinas verdes e lagoas, reinterpretando a arquitetura colonial espanhola com paredes de adobe, telhado vermelho e suítes assinadas por artistas.
+
+### Playa Vik José Ignacio
+- URL: https://createtravel.tur.br/hoteis-de-luxo/playa-vik-jose-ignacio
+- Localização: José Ignacio, Uruguai · América do Sul
+- Perfil: Praia · Arquitetura escultural de vidro e titânio sobre a areia de José Ignacio
+- Contexto: Assinado em parceria com o arquiteto Carlos Ott, o Playa Vik marca o horizonte de José Ignacio com seu pavilhão central escultural, piscina em balanço sobre a praia e coleção de arte contemporânea.
 
 ### Fasano Las Piedras
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fasano-punta-del-este
