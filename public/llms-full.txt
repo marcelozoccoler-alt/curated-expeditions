@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 880 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 898 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Cristalino Lodge
@@ -2594,17 +2594,35 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Natureza e safári · A paisagem de Guanacaste em uma estada de praia
 - Contexto: A vegetação enquadra a baía. O Andaz Peninsula Papagayo Resort, Costa Rica combina uma hospedagem de praia com gastronomia e espaços residenciais na paisagem de Guanacaste.
 
+### Hotel Jerome
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-jerome
+- Localização: Aspen, Estados Unidos · América do Norte e Central
+- Perfil: Montanha e campo, Histórico · O coração social de Aspen desde 1889
+- Contexto: A história de Aspen passa por seus salões. Aberto em 1889, durante o ciclo da prata, o Hotel Jerome atravessou diferentes épocas da cidade e preserva uma atmosfera de encontro e elegância alpina.
+
 ### The Little Nell
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-little-nell
 - Localização: Aspen, Estados Unidos · América do Norte e Central
 - Perfil: Montanha e campo · A montanha de Aspen como endereço e horizonte
 - Contexto: A montanha começa à porta. O The Little Nell fica na base de Aspen Mountain e preserva, desde 1989, uma identidade de elegância alpina ligada à vida da cidade.
 
+### L’Ermitage Beverly Hills
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lermitage-beverly-hills
+- Localização: Beverly Hills, Estados Unidos · América do Norte e Central
+- Perfil: Cidade · 116 suítes em um endereço residencial de Beverly Hills
+- Contexto: A discrição de um endereço residencial encontra o conforto de um hotel de suítes. O L’Ermitage Beverly Hills oferece espaço, serviço personalizado e uma localização próxima à Rodeo Drive.
+
 ### The Beverly Hills Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-beverly-hills-hotel
 - Localização: Beverly Hills (Los Angeles), Estados Unidos · América do Norte e Central
 - Perfil: Cidade, Histórico · O Pink Palace da Sunset Boulevard, onde Hollywood ainda se encontra à beira da piscina
 - Contexto: Um tapete vermelho sob o toldo listrado de verde e branco, paredes cor-de-rosa, folhas de bananeira desenhadas nas paredes e palmeiras recortando o céu: o Pink Palace é a própria imagem da Califórnia dourada. Desde 1912, gerações de estrelas e negociadores de Hollywood fizeram do hotel seu salão de estar. A lenda segue viva nas cabines do Polo Lounge, nos bangalôs escondidos entre hibiscos e na…
+
+### Alila Ventana Big Sur
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ventana-big-sur
+- Localização: Big Sur, Estados Unidos · América do Norte e Central
+- Perfil: Natureza e safári, Montanha e campo · Redwoods, Pacífico e silêncio na Highway 1
+- Contexto: Onde a costa, as montanhas e as sequoias se encontram, o tempo muda de escala. O Alila Ventana Big Sur propõe uma estada de contato com a paisagem na lendária Highway 1 californiana.
 
 ### Post Ranch Inn
 - URL: https://createtravel.tur.br/hoteis-de-luxo/post-ranch-inn
@@ -2709,6 +2727,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Cidade · Materiais naturais e horizonte aberto em South Beach
 - Contexto: A natureza inspira a linguagem dos interiores. O 1 Hotel South Beach ocupa um trecho de praia em South Beach, com materiais reaproveitados e uma proposta de descanso conectada ao litoral.
 
+### Carillon Miami Wellness Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/carillon-miami
+- Localização: Miami Beach, Estados Unidos · América do Norte e Central
+- Perfil: Praia, Cidade · Apartamentos à beira-mar e bem-estar em Miami Beach
+- Contexto: O Atlântico entra pelas janelas e dita o ritmo da estada. O Carillon Miami Wellness Resort combina apartamentos espaçosos, praia e um centro de bem-estar integrado à experiência de hospedagem.
+
 ### Faena Miami Beach
 - URL: https://createtravel.tur.br/hoteis-de-luxo/faena-miami
 - Localização: Miami Beach, Estados Unidos · América do Norte e Central
@@ -2732,6 +2756,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Montecito, Santa Bárbara, Estados Unidos · América do Norte e Central
 - Perfil: Montanha e campo, Histórico · Chalés floridos onde os Kennedy passaram a lua de mel
 - Contexto: O caminho de pedra atravessa a lavanda até a porta do chalé. Há mais de um século, o San Ysidro Ranch guarda histórias de escritores, estadistas e casais, entre eles John e Jackie Kennedy, em lua de mel.
+
+### Carneros Resort and Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/carneros-resort
+- Localização: Napa, Carneros, Estados Unidos · América do Norte e Central
+- Perfil: Montanha e campo · Casas de campo entre vinhedos e jardins de Napa
+- Contexto: A luz atravessa os vinhedos e o ritmo desacelera. No Carneros Resort and Spa, cottages privados e caminhos entre jardins criam uma experiência de campo no coração da região vinícola californiana.
 
 ### Aman New York
 - URL: https://createtravel.tur.br/hoteis-de-luxo/aman-new-york
@@ -2762,6 +2792,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Nova York, Estados Unidos · América do Norte e Central
 - Perfil: Cidade · Entre o vidro de Manhattan e a pausa verde do Central Park
 - Contexto: No Park Hyatt New York, a intensidade de Manhattan encontra um contraponto de pedra natural, arte e água. Instalado nos primeiros 25 andares do One57, o hotel combina a linguagem contemporânea de Yabu Pushelberg com interiores de inspiração residencial. Janelas do piso ao teto aproximam a cidade; a piscina de água salgada e o Spa Nalai convidam a mudar de ritmo.
+
+### The Beekman, a Thompson Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-beekman
+- Localização: Nova York, Estados Unidos · América do Norte e Central
+- Perfil: Cidade, Histórico · Um átrio do século XIX no coração do Lower Manhattan
+- Contexto: O átrio histórico revela a escala da arquitetura e transforma a chegada em uma experiência. No The Beekman, o desenho do século XIX convive com uma hospitalidade contemporânea no Lower Manhattan.
+
+### The Dominick
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-dominick
+- Localização: Nova York, Estados Unidos · América do Norte e Central
+- Perfil: Cidade · SoHo, o Hudson e uma piscina no alto do hotel
+- Contexto: O horizonte de Manhattan acompanha os quartos e a piscina do rooftop. O The Dominick combina a localização de SoHo com acomodações amplas e vistas abertas para a cidade e o rio Hudson.
 
 ### The Fifth Avenue Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-fifth-avenue-hotel
@@ -2795,6 +2837,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade, Histórico · O glamour do Upper East Side em uma tradição nova-iorquina
 - Contexto: A elegância se expressa nos detalhes. O The Pierre, A Taj Hotel é um marco do Upper East Side, com ambientes clássicos e uma história ligada à vida social e cultural de Nova York.
 
+### The Plaza
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-plaza
+- Localização: Nova York, Estados Unidos · América do Norte e Central
+- Perfil: Cidade, Histórico · Um ícone de Nova York diante do Central Park desde 1907
+- Contexto: A fachada diante do Central Park é reconhecível à primeira vista. Desde 1907, o The Plaza acompanha a vida social e cultural de Nova York e preserva o glamour de um grande hotel urbano.
+
 ### The Ritz-Carlton New York Central Park
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-ritz-carlton-new-york-central-park
 - Localização: Nova York, Estados Unidos · América do Norte e Central
@@ -2807,6 +2855,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Nova York, Estados Unidos · América do Norte e Central
 - Perfil: Cidade, Histórico · A memória de Manhattan entre cristais e rituais
 - Contexto: No encontro da Quinta Avenida com a 55th Street, o The St. Regis New York preserva uma ideia de hospitalidade em que o detalhe tem peso de tradição. Fundado por John Jacob Astor IV em 1904, reúne arquitetura Beaux-Arts, interiores ornamentados e acomodações renovadas. O serviço de mordomo e os rituais à mesa aproximam sua herança nova-iorquina de uma forma contemporânea de receber.
+
+### Evermore Orlando Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/evermore-orlando
+- Localização: Orlando, Estados Unidos · América do Norte e Central
+- Perfil: Cidade · Casas de férias e uma lagoa de águas claras em Orlando
+- Contexto: Casas espaçosas e uma lagoa de águas claras reorganizam a viagem em família. O Evermore Orlando Resort combina a privacidade de uma casa de férias com a estrutura e os serviços de um resort.
 
 ### Four Seasons Resort Orlando at Walt Disney World® Resort
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-orlando
@@ -2827,6 +2881,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Montanha e campo, Natureza e safári · A herança do Oeste em um vale de Montana
 - Contexto: O luxo assume a forma de um rancho. O The Ranch at Rock Creek reúne uma propriedade de origem no século XIX, montanhas e campos em um vale de Montana.
 
+### Auberge du Soleil
+- URL: https://createtravel.tur.br/hoteis-de-luxo/auberge-du-soleil
+- Localização: Rutherford, Napa Valley, Estados Unidos · América do Norte e Central
+- Perfil: Montanha e campo · A Provença encontrada nos vinhedos de Napa Valley
+- Contexto: A luz do fim de tarde pousa sobre os vinhedos e os terraços. O Auberge du Soleil traduz a hospitalidade da Provença para a paisagem de Napa Valley, com a mesa como parte central da experiência.
+
 ### Fairmont Miramar Hotel & Bungalows
 - URL: https://createtravel.tur.br/hoteis-de-luxo/fairmont-miramar
 - Localização: Santa Monica, Estados Unidos · América do Norte e Central
@@ -2845,11 +2905,29 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia · Uma casa de praia californiana diante do Pacífico
 - Contexto: A luz do oceano atravessa a estada. O Shutters on the Beach combina atmosfera de casa de praia e hospedagem refinada à beira-mar em Santa Monica.
 
+### Viceroy Santa Monica
+- URL: https://createtravel.tur.br/hoteis-de-luxo/viceroy-santa-monica
+- Localização: Santa Monica, Estados Unidos · América do Norte e Central
+- Perfil: Praia, Cidade · Um refúgio residencial a poucos passos da praia de Santa Monica
+- Contexto: O jeito descontraído da costa californiana aparece nos jardins e nos espaços de convivência. O Viceroy Santa Monica combina quartos acolhedores, gastronomia e uma localização próxima à praia.
+
 ### Four Seasons Hotel San Francisco
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-san-francisco
 - Localização: São Francisco, Estados Unidos · América do Norte e Central
 - Perfil: Cidade · Entre a névoa e o desenho da cidade, um refúgio sobre Market Street
 - Contexto: No Four Seasons Hotel San Francisco, a cidade comparece tanto nas janelas quanto nos interiores: o horizonte urbano encontra cores e formas inspiradas na névoa, no oceano e nas florestas de sequoias da região. Sobre o movimento de Market Street, o hotel combina conforto residencial, arte e cozinha californiana, com espaço para alternar compromissos, descobertas culturais e pausas dedicadas ao…
+
+### Madeline Hotel & Residences
+- URL: https://createtravel.tur.br/hoteis-de-luxo/madeline-hotel
+- Localização: Telluride, Estados Unidos · América do Norte e Central
+- Perfil: Montanha e campo · Acesso à montanha e residências em Telluride
+- Contexto: As montanhas de Telluride emolduram a chegada. O Madeline Hotel & Residences combina a estrutura de um hotel de montanha com residências e experiências ligadas às paisagens do Colorado.
+
+### Caldera House
+- URL: https://createtravel.tur.br/hoteis-de-luxo/caldera-house
+- Localização: Teton Village, Jackson Hole, Estados Unidos · América do Norte e Central
+- Perfil: Montanha e campo · Uma casa alpina junto ao teleférico de Jackson Hole
+- Contexto: A montanha começa quase na porta. No Caldera House, em Teton Village, interiores acolhedores e uma atmosfera residencial acompanham os dias de esqui e as paisagens de Jackson Hole.
 
 ### Four Seasons Resort Vail
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-resort-vail
@@ -2874,6 +2952,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Cabo San Lucas, México · América do Norte e Central
 - Perfil: Praia · A linguagem japonesa encontra a costa do Pacífico
 - Contexto: A elegância contida encontra uma paisagem de força. O Nobu Hotel Los Cabos ocupa a costa do Pacífico na ponta sul da Baja California, afastado do movimento de Cabo San Lucas.
+
+### Kempinski Hotel Cancún
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kempinski-cancun
+- Localização: Cancún, México · América do Norte e Central
+- Perfil: Praia · Elegância clássica e o mar do Caribe em Cancún
+- Contexto: O Caribe aparece em diferentes tons de azul diante dos quartos. O Kempinski Hotel Cancún combina uma estrutura clássica de resort com gastronomia, spa e uma praia de águas claras.
 
 ### NIZUC Resort & Spa
 - URL: https://createtravel.tur.br/hoteis-de-luxo/nizuc-resort-and-spa
@@ -2930,6 +3014,18 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia · Entre a memória de Baja e o azul aberto do Mar de Cortez
 - Contexto: No One&Only Palmilla, o deserto e o mar desenham uma mesma paisagem, atravessada pela arquitetura de inspiração mexicana. À beira de uma praia própria para banho em Los Cabos, o hotel combina a intimidade de terraços voltados para a água com uma mesa de múltiplos sotaques. A hospitalidade mexicana dá o tom de uma estadia que alterna recolhimento e descoberta.
 
+### Banyan Tree Mayakoba
+- URL: https://createtravel.tur.br/hoteis-de-luxo/banyan-tree-mayakoba
+- Localização: Mayakoba, Riviera Maya, México · América do Norte e Central
+- Perfil: Praia, Natureza e safári · Villas com piscina entre manguezais, lagoas e o Caribe
+- Contexto: Canais de água doce atravessam os manguezais até encontrar o Caribe. No Banyan Tree Mayakoba, villas com piscinas privativas se integram a uma paisagem de lagoas, dunas e praia.
+
+### Grand Velas Riviera Nayarit
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-velas-riviera-nayarit
+- Localização: Nuevo Vallarta, Riviera Nayarit, México · América do Norte e Central
+- Perfil: Praia · Suítes com terraço e o Pacífico em Nuevo Vallarta
+- Contexto: O Pacífico acompanha os dias de sol e os jantares ao entardecer. O Grand Velas Riviera Nayarit reúne suítes amplas, jardins e uma estrutura de praia em Nuevo Vallarta.
+
 ### Maroma, A Belmond Hotel
 - URL: https://createtravel.tur.br/hoteis-de-luxo/belmond-maroma
 - Localização: Playa del Carmen, México · América do Norte e Central
@@ -2948,6 +3044,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: Playa del Carmen (Riviera Maya), México · América do Norte e Central
 - Perfil: Praia · Lagoas, manguezais e cenotes entre a selva maia e o Caribe da Riviera Maya
 - Contexto: Entre o mar do Caribe e a selva, o Rosewood Mayakoba se espalha por ilhas ligadas por pontes, num labirinto de lagoas cor de esmeralda, manguezais e cenotes. Suítes debruçadas sobre a água, piscinas privativas a poucos passos da areia e um spa escondido em sua própria ilha compõem um santuário que vive em equilíbrio silencioso com a natureza. Aqui, a hospitalidade mexicana aparece em cada…
+
+### Grand Velas Riviera Maya
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-velas-riviera-maya
+- Localização: Playa del Carmen, Riviera Maya, México · América do Norte e Central
+- Perfil: Praia, Natureza e safári · Suítes entre a selva e o Caribe, com gastronomia de autor
+- Contexto: A vegetação encontra o Caribe em uma sucessão de terraços, piscinas e suítes. O Grand Velas Riviera Maya organiza a estada em ambientes distintos, entre a selva maia e a faixa de praia.
 
 ### One&Only Mandarina
 - URL: https://createtravel.tur.br/hoteis-de-luxo/one-and-only-mandarina
@@ -2984,6 +3086,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Localização: San Miguel de Allende, México · América do Norte e Central
 - Perfil: Cidade, Histórico · Entre pátios e terraços, a alma artesanal de uma hacienda mexicana
 - Contexto: No Rosewood San Miguel de Allende, a linguagem da hacienda mexicana encontra o ritmo de uma cidade cosmopolita. Arcos de pedra, madeira entalhada e pátios internos desenham um ambiente de recolhimento, enquanto a arte e a cozinha mantêm o olhar voltado para a região. É um hotel em que o trabalho artesanal aproxima a experiência de hospedagem da identidade do México central.
+
+### Casa Malca
+- URL: https://createtravel.tur.br/hoteis-de-luxo/casa-malca
+- Localização: Tulum, México · América do Norte e Central
+- Perfil: Praia · Arte contemporânea e suítes diante do Caribe de Tulum
+- Contexto: Obras de arte, mobiliário eclético e o azul do Caribe constroem uma atmosfera própria. A Casa Malca convida a viver Tulum entre jardins, praia e espaços que surpreendem pela composição artística.
 
 ### Hotel Esencia
 - URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-esencia
