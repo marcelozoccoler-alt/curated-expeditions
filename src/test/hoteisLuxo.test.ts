@@ -8,11 +8,11 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 720 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(720);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(720);
+  it("tem 782 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(782);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(782);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
-      "Brasil": 19, "Europa": 427, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
+      "Brasil": 19, "Europa": 489, "América do Sul": 15, "Ásia": 37, "África e Ilhas": 150,
       "América do Norte e Central": 36, "Caribe": 12, "Norte da África e Oriente Médio": 23, "Oceania": 1,
     });
   });
@@ -199,8 +199,8 @@ describe("Portfólio de hotéis de luxo", () => {
     const repeated: string[] = [];
     for (const a of hotels) for (const b of hotels)
       if (a !== b && a.country === b.country && ` ${norm(a.name)} `.includes(` ${norm(b.name)} `)) repeated.push(`${a.name} | ${b.name}`);
-    // Mahé e Desroches são hotéis distintos, em ilhas diferentes.
-    expect(repeated).toEqual(["Four Seasons Resort Seychelles at Desroches Island | Four Seasons Resort Seychelles"]);
+    // Mahé e Desroches são hotéis distintos; Casadelmar e La Plage Casadelmar também, em praias diferentes de Porto-Vecchio.
+    expect(repeated).toEqual(["Four Seasons Resort Seychelles at Desroches Island | Four Seasons Resort Seychelles", "La Plage Casadelmar | Casadelmar"]);
     expect(hotels.filter(h => /messardi/i.test(h.slug)).map(h => h.slug)).toEqual(["airelles-saint-tropez-chateau-de-la-messardiere"]);
   });
   it("acrescenta o lote europeu 20 uma única vez, com nome vigente e duas fotos oficiais", () => {
@@ -521,6 +521,80 @@ describe("Portfólio de hotéis de luxo", () => {
       expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, "Europa"]);
       expect(matches[0].photos, slug).toHaveLength(photos);
       expect(JSON.stringify(matches[0].propriedade), slug).toMatch(/por inteiro|propriedade inteira|em conjunto|propriedade completa/);
+      for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
+    }
+  });
+  it("inclui os hotéis, casas e villas da etapa 28 na Europa, com nome vigente e sem duplicatas", () => {
+    const lote = [
+      ["ritz-carlton-istanbul", "The Ritz-Carlton, Istanbul", "Turquia", 2],
+      ["four-seasons-sultanahmet", "Four Seasons Hotel Istanbul at Sultanahmet", "Turquia", 0],
+      ["macakizi", "Maçakızı Hotel", "Turquia", 2],
+      ["museum-hotel", "Museum Hotel", "Turquia", 2],
+      ["anantara-new-york-palace-budapest", "Anantara New York Palace Budapest Hotel", "Hungria", 2],
+      ["anantara-palais-hansen-vienna", "Anantara Palais Hansen Vienna Hotel", "Áustria", 2],
+      ["the-florentin", "The Florentin", "Alemanha", 2],
+      ["grand-hyatt-berlin", "Grand Hyatt Berlin", "Alemanha", 2],
+      ["vier-jahreszeiten", "Hotel Vier Jahreszeiten Kempinski Munich", "Alemanha", 2],
+      ["aman-sveti-stefan", "Aman Sveti Stefan", "Montenegro", 2],
+      ["vestibul-palace", "Hotel Vestibul Palace", "Croácia", 2],
+      ["bellevue-dubrovnik", "Hotel Bellevue Dubrovnik", "Croácia", 0],
+      ["excelsior-dubrovnik", "Hotel Excelsior Dubrovnik", "Croácia", 0],
+      ["konsulat", "Reykjavik Konsulat Hotel, Curio Collection by Hilton", "Islândia", 2],
+      ["rocpool-reserve", "Rocpool Reserve", "Reino Unido", 2],
+      ["hotel-du-vin-edinburgh", "Hotel du Vin Edinburgh", "Reino Unido", 2],
+      ["six-senses-london", "Six Senses London", "Reino Unido", 2],
+      ["the-london-edition", "The London EDITION", "Reino Unido", 2],
+      ["four-seasons-hampshire", "Four Seasons Hotel Hampshire", "Reino Unido", 0],
+      ["hotel-angleterre-residence", "Hôtel Angleterre", "Suíça", 2],
+      ["six-senses-residences-courchevel", "Six Senses Residences Courchevel", "França", 2],
+      ["le-chabichou", "Le Chabichou", "França", 0],
+      ["suites-potiniere", "Les Suites de la Potinière", "França", 2],
+      ["koh-i-nor", "Koh-I Nor", "França", 0],
+      ["grand-hotel-des-alpes", "Grand Hôtel des Alpes", "França", 2],
+      ["fleur-de-loire", "Fleur de Loire", "França", 0],
+      ["intercontinental-bordeaux", "InterContinental Bordeaux – Le Grand Hotel", "França", 2],
+      ["sofitel-paris-le-faubourg", "Sofitel Paris Le Faubourg", "França", 2],
+      ["la-plage-casadelmar", "La Plage Casadelmar", "França", 2],
+      ["intercontinental-barcelona", "InterContinental Barcelona", "Espanha", 2],
+      ["el-palauet", "El Palauet", "Espanha", 0],
+      ["nomade-ibiza", "Nômade Temple Ibiza", "Espanha", 2],
+      ["quinta-da-pacheca", "Quinta da Pacheca – The Wine House Hotel", "Portugal", 2],
+      ["as-janelas-verdes", "Heritage As Janelas Verdes Inn", "Portugal", 2],
+      ["seteais", "Valverde Sintra Palácio de Seteais", "Portugal", 2],
+      ["intercontinental-porto", "InterContinental Porto – Palácio das Cardosas", "Portugal", 2],
+      ["palacio-estoril", "Palácio Estoril Hotel", "Portugal", 0],
+      ["hyatt-ziva-madeira", "Hyatt Ziva Madeira", "Portugal", 2],
+      ["canaves-ena", "Canaves Ena", "Grécia", 2],
+      ["myconian-villa-collection", "Myconian Villa Collection", "Grécia", 2],
+      ["myconian-ambassador", "Ambassador Mykonos", "Grécia", 2],
+      ["new-hotel", "NEW Hotel", "Grécia", 2],
+      ["grand-hotel-continental-siena", "Grand Hotel Continental Siena – Starhotels Collezione", "Itália", 2],
+      ["helvetia-bristol", "Helvetia & Bristol Firenze – Starhotels Collezione", "Itália", 2],
+      ["borgo-pignano", "Borgo Pignano Volterra", "Itália", 2],
+      ["borgo-pignano-florence", "Borgo Pignano Florence", "Itália", 2],
+      ["grand-hotel-portovenere", "Grand Hotel Portovenere", "Itália", 2],
+      ["lefay-lago-di-garda", "Lefay Lago di Garda", "Itália", 2],
+      ["due-torri", "Due Torri Hotel", "Itália", 2],
+      ["majestic-bologna", "Grand Hotel Majestic “già Baglioni”", "Itália", 2],
+      ["palazzina-grassi", "Palazzina Grassi", "Itália", 2],
+      ["baglioni-luna", "Baglioni Hotel Luna", "Itália", 2],
+      ["danieli", "Danieli, Venezia, A Four Seasons Hotel", "Itália", 0],
+      ["baglioni-regina", "Baglioni Hotel Regina", "Itália", 2],
+      ["intercontinental-rome", "InterContinental Rome Ambasciatori Palace", "Itália", 2],
+      ["palazzo-manfredi", "Palazzo Manfredi", "Itália", 0],
+      ["portrait-roma", "Portrait Roma", "Itália", 0],
+      ["punta-tragara", "Punta Tragara", "Itália", 0],
+      ["masseria-muzza", "Baglioni Masseria Muzza", "Itália", 2],
+      ["palazzo-bozzi-corso", "La Fiermontina Palazzo Bozzi Corso", "Itália", 2],
+      ["baglioni-sardinia", "Baglioni Resort Sardinia", "Itália", 2],
+      ["forte-village", "Forte Village Resort", "Itália", 0],
+    ] as const;
+    for (const [slug, name, country, photos] of lote) {
+      const matches = hotels.filter(h => h.slug === slug);
+      expect(matches, slug).toHaveLength(1);
+      expect([matches[0].name, matches[0].country, matches[0].region], slug).toEqual([name, country, "Europa"]);
+      expect(matches[0].photos, slug).toHaveLength(photos);
+      expect(hotels.filter(h => h.name === name), name).toHaveLength(1);
       for (const p of matches[0].photos) expect(hotelPhotoUrl(p.file), p.file).toBeTruthy();
     }
   });

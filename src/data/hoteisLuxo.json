@@ -41640,5 +41640,3157 @@
     "alt": "Quarto do Ultima Hotel Courchevel com vista para a montanha"
    }
   ]
+ },
+ {
+  "slug": "ritz-carlton-istanbul",
+  "name": "The Ritz-Carlton, Istanbul",
+  "region": "Europa",
+  "country": "Turquia",
+  "city": "Istambul",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Vista para o Bósforo ao lado de Dolmabahçe",
+  "intro": "Do alto, a cidade se resolve em minaretes, água e colinas. O The Ritz-Carlton, Istanbul olha para o Bósforo a partir da região de Dolmabahçe, no lado europeu de Istambul.",
+  "lugar": [
+   "A localização aproxima o palácio de Dolmabahçe e as margens do Bósforo, com a cidade antiga do outro lado do Corno de Ouro.",
+   "A Create Travel organiza a estada com visitas guiadas, passeio de barco e tempo livre para os bazares."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há opções voltadas para o Bósforo e suítes com sala separada, entre elas a Ritz-Carlton Suite e a Presidential Suite, que tem terraço."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Nobu Istanbul serve a cozinha nipo-peruana de Nobu Matsuhisa, e o Atölye trabalha sabores da Anatólia. O Bleu Lounge & Bar tem vista para o estreito."
+    ]
+   },
+   {
+    "h": "Lazer e bem-estar",
+    "t": [
+     "O hotel reúne spa, piscina e espaços ao ar livre no terraço."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja uma base confortável no lado europeu, com boas mesas dentro do próprio hotel."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "ritz-carlton-istanbul-1.webp",
+    "alt": "Terraço com piscina do The Ritz-Carlton, Istanbul"
+   },
+   {
+    "file": "ritz-carlton-istanbul-2.webp",
+    "alt": "Quarto da Ritz-Carlton Suite em Istambul"
+   }
+  ]
+ },
+ {
+  "slug": "four-seasons-sultanahmet",
+  "name": "Four Seasons Hotel Istanbul at Sultanahmet",
+  "region": "Europa",
+  "country": "Turquia",
+  "city": "Istambul",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um edifício neoclássico no coração da cidade antiga",
+  "intro": "As cúpulas aparecem primeiro na janela, depois na esquina. O Four Seasons Hotel Istanbul at Sultanahmet ocupa um edifício neoclássico centenário a poucos passos da Mesquita Azul e de Santa Sofia.",
+  "lugar": [
+   "Sultanahmet concentra os grandes monumentos bizantinos e otomanos de Istambul, que daqui se visitam a pé.",
+   "A Create Travel organiza visitas com guia nos melhores horários e deixa tempo para o Grande Bazar."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As vistas alternam jardins, pátio, Santa Sofia ou a Mesquita Azul, conforme a acomodação. Há suítes com sala separada."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Kurna Spa segue a tradição dos banhos otomanos, com rituais de hammam e massagem."
+    ]
+   },
+   {
+    "h": "Pátio interno",
+    "t": [
+     "O jardim no centro do edifício oferece uma pausa silenciosa no meio do bairro histórico."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem visita Istambul pela história e quer percorrer a cidade antiga a pé."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "macakizi",
+  "name": "Maçakızı Hotel",
+  "region": "Europa",
+  "country": "Turquia",
+  "city": "Bodrum",
+  "types": [
+   "praia"
+  ],
+  "subtitle": "O verão turco sobre um deque no Egeu",
+  "intro": "Um deque de madeira, a água turquesa e nenhuma pressa. O Maçakızı Hotel traduz o verão de Bodrum em jardins floridos e longas horas à beira do Egeu.",
+  "lugar": [
+   "Bodrum guarda a memória de Halicarnasso, cidade do Mausoléu que foi uma das sete maravilhas do mundo antigo.",
+   "A Create Travel combina a praia com passeios de barco, sítios arqueológicos e alguns dias em Istambul."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As opções vão de quartos com vista para o jardim ou para o mar a suítes e villas de dois quartos. Parte das acomodações foi renovada."
+    ]
+   },
+   {
+    "h": "À beira-mar",
+    "t": [
+     "O deque avança sobre a água e recebe também quem chega de barco."
+    ]
+   },
+   {
+    "h": "Jardins",
+    "t": [
+     "A vegetação mediterrânea separa os quartos e protege terraços e caminhos do sol."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e amigos que gostam de sol, mar e um clima descontraído."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "macakizi-1.webp",
+    "alt": "Deque do Maçakızı Hotel sobre o mar em Bodrum"
+   },
+   {
+    "file": "macakizi-2.webp",
+    "alt": "Quarto claro do Maçakızı Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "museum-hotel",
+  "name": "Museum Hotel",
+  "region": "Europa",
+  "country": "Turquia",
+  "city": "Uçhisar",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Dormir entre cavernas e antiguidades na Capadócia",
+  "intro": "A pedra guarda o frescor do dia e a história de quem passou. No Museum Hotel, peças hititas, romanas, seljúcidas e otomanas convivem com os hóspedes em quartos, túneis e salões.",
+  "lugar": [
+   "O hotel recebe hóspedes desde 2003 e olha para a paisagem vulcânica da Capadócia, onde os balões sobem ao amanhecer.",
+   "A Create Travel organiza voo de balão, vales, cidades subterrâneas e igrejas rupestres no ritmo do viajante."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 34 acomodações em cavernas ou em pedra tradicional, todas diferentes. Algumas suítes têm piscina privativa."
+    ]
+   },
+   {
+    "h": "Conceito de museu",
+    "t": [
+     "As antiguidades expostas são registradas no Museu de Nevşehir e fazem parte da decoração do hotel."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Lil’a serve cozinha turca à la carte. O hotel é membro da Relais & Châteaux."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem busca uma Capadócia de história, silêncio e identidade própria."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "museum-hotel-1.webp",
+    "alt": "Museum Hotel iluminado sobre a encosta da Capadócia"
+   },
+   {
+    "file": "museum-hotel-2.webp",
+    "alt": "Salão do Museum Hotel com madeira e tapetes"
+   }
+  ]
+ },
+ {
+  "slug": "anantara-new-york-palace-budapest",
+  "name": "Anantara New York Palace Budapest Hotel",
+  "region": "Europa",
+  "country": "Hungria",
+  "city": "Budapeste",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "O palácio do lendário New York Café",
+  "intro": "Mármore, afrescos e uma torre com relógio anunciam a Belle Époque antes mesmo da porta. O Anantara New York Palace Budapest Hotel abriga o célebre New York Café, um dos grandes salões históricos da cidade.",
+  "lugar": [
+   "O hotel fica no bulevar Erzsébet, em Peste, perto da Ópera, dos teatros e do bairro judeu.",
+   "A Create Travel combina a estada com Buda, os banhos termais e uma noite de música."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 185 acomodações em tons claros, com lustres de inspiração Belle Époque. Várias olham para as ruas da cidade."
+    ]
+   },
+   {
+    "h": "New York Café",
+    "t": [
+     "Colunas, dourados e afrescos cercam as mesas do café, uma visita por si só."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O hotel conta com spa e academia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem aprecia arquitetura, cafés históricos e uma localização central."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "anantara-new-york-palace-budapest-1.webp",
+    "alt": "Átrio com arcadas do Anantara New York Palace Budapest"
+   },
+   {
+    "file": "anantara-new-york-palace-budapest-2.webp",
+    "alt": "Quarto claro do Anantara New York Palace Budapest"
+   }
+  ]
+ },
+ {
+  "slug": "anantara-palais-hansen-vienna",
+  "name": "Anantara Palais Hansen Vienna Hotel",
+  "region": "Europa",
+  "country": "Áustria",
+  "city": "Viena",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um palácio neorrenascentista na Ringstrasse",
+  "intro": "A fachada avermelhada acende com o fim da tarde e devolve à avenida sua elegância imperial. O Anantara Palais Hansen Vienna Hotel leva o nome de Theophil von Hansen, um dos arquitetos que desenharam Viena.",
+  "lugar": [
+   "O edifício fica na Ringstrasse, com museus, teatros e cafés históricos a uma caminhada.",
+   "A Create Travel organiza concertos, museus e passeios guiados, com pausas nos cafés vienenses."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 152 acomodações renovadas, voltadas para três pátios internos ou para as árvores da Ringstrasse."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O EDVARD, com estrela Michelin, serve menus sazonais. O Theo’s Lounge & Bar recebe para o chá da tarde no lobby."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa de 800 m² reúne tratamentos de inspiração tailandesa, sauna, banho a vapor e piscina de hidromassagem."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem visita Viena pela música e pela arte e valoriza um hotel histórico renovado."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "anantara-palais-hansen-vienna-1.webp",
+    "alt": "Fachada do Anantara Palais Hansen na Ringstrasse"
+   },
+   {
+    "file": "anantara-palais-hansen-vienna-2.webp",
+    "alt": "Quarto renovado do Anantara Palais Hansen Vienna"
+   }
+  ]
+ },
+ {
+  "slug": "the-florentin",
+  "name": "The Florentin",
+  "region": "Europa",
+  "country": "Alemanha",
+  "city": "Frankfurt",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Uma villa de 1901 em torno de um jardim",
+  "intro": "Um jardim cresce no centro da casa e abafa o ruído da metrópole. O The Florentin, antigo Villa Kennedy, une uma villa histórica de 1901 a um edifício contemporâneo.",
+  "lugar": [
+   "O hotel fica no centro de Frankfurt, cidade às margens do rio Main com importantes museus e conexões aéreas.",
+   "A Create Travel inclui a parada como começo ou fim de roteiros pela Alemanha, com museus e gastronomia."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 98 quartos e 49 suítes em desenho discreto, com materiais naturais. Alguns se abrem para o jardim ou têm terraço."
+    ]
+   },
+   {
+    "h": "Pátio-jardim",
+    "t": [
+     "O pátio arborizado dá nome ao hotel, que remete a florescer, e organiza a vida da casa."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O dune apresenta a cozinha de Niclas Nußbaumer."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem passa por Frankfurt a negócios ou em conexão e quer uma estada com personalidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-florentin-1.webp",
+    "alt": "Pátio-jardim do The Florentin em Frankfurt"
+   },
+   {
+    "file": "the-florentin-2.webp",
+    "alt": "Quarto do The Florentin em tons claros"
+   }
+  ]
+ },
+ {
+  "slug": "grand-hyatt-berlin",
+  "name": "Grand Hyatt Berlin",
+  "region": "Europa",
+  "country": "Alemanha",
+  "city": "Berlim",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Linhas contemporâneas em Potsdamer Platz",
+  "intro": "Madeira quente, luz do alto e arte nas paredes: a Berlim contemporânea começa no lobby. O Grand Hyatt Berlin fica em Potsdamer Platz, símbolo da cidade reunificada.",
+  "lugar": [
+   "A localização em Mitte aproxima o Tiergarten, os museus e a Filarmônica.",
+   "A Create Travel monta roteiros de história, música e arquitetura pela capital alemã."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os quartos de 38 m² têm janelas amplas e banheiros de mármore com banheira. Há suítes de até dois quartos e opções conectadas para famílias."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O VOX, aberto desde 1998, tem terraço e leva o nome da Vox-Haus, que existia no local."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O clube de spa e fitness inclui piscina na cobertura."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer conhecer Berlim a pé e de transporte público, com conforto e boa localização."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "grand-hyatt-berlin-1.webp",
+    "alt": "Lobby em madeira do Grand Hyatt Berlin"
+   },
+   {
+    "file": "grand-hyatt-berlin-2.webp",
+    "alt": "Quarto do Grand Hyatt Berlin"
+   }
+  ]
+ },
+ {
+  "slug": "vier-jahreszeiten",
+  "name": "Hotel Vier Jahreszeiten Kempinski Munich",
+  "region": "Europa",
+  "country": "Alemanha",
+  "city": "Munique",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "O hotel do rei na Maximilianstraße desde 1858",
+  "intro": "Um rei desenhou a avenida e quis nela o hotel mais nobre da cidade. Desde 1858, o Hotel Vier Jahreszeiten Kempinski Munich recebe viajantes na Maximilianstraße.",
+  "lugar": [
+   "A avenida leva o nome de Maximiliano II da Baviera, que mandou construir o hotel perto da corte.",
+   "A Create Travel combina Munique com castelos, lagos e os Alpes bávaros."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "O desenho reúne tradição e elementos atuais. As acomodações olham para a Maximilianstraße, para a rua lateral ou para o pátio interno."
+    ]
+   },
+   {
+    "h": "Tradição da casa",
+    "t": [
+     "O lobby, coroado por uma cúpula de vitral, é um dos espaços mais reconhecíveis do hotel."
+    ]
+   },
+   {
+    "h": "Localização",
+    "t": [
+     "Lojas, teatros e o centro histórico de Munique estão ao redor."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de grandes hotéis clássicos e quer caminhar pelo centro de Munique."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "vier-jahreszeiten-1.webp",
+    "alt": "Fachada do Hotel Vier Jahreszeiten Kempinski Munich"
+   },
+   {
+    "file": "vier-jahreszeiten-2.webp",
+    "alt": "Quarto do Hotel Vier Jahreszeiten Kempinski Munich"
+   }
+  ]
+ },
+ {
+  "slug": "aman-sveti-stefan",
+  "name": "Aman Sveti Stefan",
+  "region": "Europa",
+  "country": "Montenegro",
+  "city": "Sveti Stefan",
+  "types": [
+   "ilha",
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Uma ilha fortificada no Adriático",
+  "intro": "Um fio de terra liga o continente à ilha de telhados vermelhos. O Aman Sveti Stefan ocupa casas de pedra do século XV em uma das paisagens mais conhecidas de Montenegro.",
+  "lugar": [
+   "A propriedade reúne a ilha de Sveti Stefan e a Villa Miločer, antiga residência real à beira-mar, no continente.",
+   "A Create Travel combina a estada com a Baía de Kotor, Budva e Dubrovnik."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A ilha tem quartos, chalés e suítes ligados por escadas e ruelas de pedra. A Villa Miločer tem oito suítes voltadas para a baía ou para o bosque."
+    ]
+   },
+   {
+    "h": "Villa de uso exclusivo",
+    "t": [
+     "A Villa Miločer pode receber um grupo de família e amigos com exclusividade."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Aman Spa fica no continente, entre cedros, pinheiros e oliveiras."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que buscam reserva, história e mar."
+    ]
+   }
+  ],
+  "notice": "A ilha funciona apenas em parte do ano e o site oficial informa reabertura em 2027, com datas que variam entre as páginas. Confirme o período com nossa equipe.",
+  "photos": [
+   {
+    "file": "aman-sveti-stefan-1.webp",
+    "alt": "Vista aérea da ilha de Sveti Stefan em Montenegro"
+   },
+   {
+    "file": "aman-sveti-stefan-2.webp",
+    "alt": "Villa Miločer e praia do Aman Sveti Stefan"
+   }
+  ]
+ },
+ {
+  "slug": "vestibul-palace",
+  "name": "Hotel Vestibul Palace",
+  "region": "Europa",
+  "country": "Croácia",
+  "city": "Split",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Dentro do palácio do imperador Diocleciano",
+  "intro": "As paredes contam dezessete séculos antes do café da manhã. O Hotel Vestibul Palace fica no interior do Palácio de Diocleciano, entre os antigos aposentos do imperador e o Peristilo.",
+  "lugar": [
+   "O centro histórico de Split cresceu dentro das muralhas romanas, e daqui se percorre a pé.",
+   "A Create Travel organiza Split com ilhas da Dalmácia, passeios de barco e visitas guiadas."
+  ],
+  "propriedade": [
+   {
+    "h": "Arquitetura",
+    "t": [
+     "Três palácios de épocas diferentes, românico, gótico e renascentista, foram reunidos no hotel. Nichos e muros romanos seguem visíveis."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há quartos superiores, suíte júnior e uma Luxury Suite com mezanino e sala separada."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Magnus trabalha ingredientes orgânicos das ilhas e do interior da Dalmácia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem prefere hotéis de poucos quartos e quer dormir dentro da história."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "vestibul-palace-1.webp",
+    "alt": "Restaurante do Hotel Vestibul Palace sob teto de vidro"
+   },
+   {
+    "file": "vestibul-palace-2.webp",
+    "alt": "Quarto do Hotel Vestibul Palace com parede de pedra"
+   }
+  ]
+ },
+ {
+  "slug": "bellevue-dubrovnik",
+  "name": "Hotel Bellevue Dubrovnik",
+  "region": "Europa",
+  "country": "Croácia",
+  "city": "Dubrovnik",
+  "types": [
+   "praia",
+   "cidade"
+  ],
+  "subtitle": "O Adriático em todas as janelas",
+  "intro": "O mar entra no quarto antes da luz. O Hotel Bellevue Dubrovnik faz da vista para o Adriático o centro da estada, com interiores contemporâneos de linhas limpas.",
+  "lugar": [
+   "O hotel pertence à costa de Dubrovnik, com a cidade murada como principal passeio.",
+   "A Create Travel combina as muralhas, passeios às ilhas e dias livres à beira-mar."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As opções vão do quarto Classic à Presidential Suite, passando por suítes júnior, executivas e deluxe."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Vapor, recomendado pelo Guia Michelin, serve cozinha contemporânea."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O hotel conta com spa e área de bem-estar."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que querem vista para o mar e boa mesa em Dubrovnik."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "excelsior-dubrovnik",
+  "name": "Hotel Excelsior Dubrovnik",
+  "region": "Europa",
+  "country": "Croácia",
+  "city": "Dubrovnik",
+  "types": [
+   "praia",
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "De frente para a cidade murada e Lokrum",
+  "intro": "As muralhas se acendem do outro lado da água. O Hotel Excelsior Dubrovnik olha para a cidade antiga e para a ilha de Lokrum, a partir da beira do Adriático.",
+  "lugar": [
+   "A proximidade com a cidade murada permite alternar passeios históricos e mar.",
+   "A Create Travel organiza visitas guiadas, Lokrum e roteiros de barco pelas ilhas."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os quartos Classic têm desenho discreto, e as categorias seguem até a Presidential Suite."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Prora fica junto à água, com vista para Lokrum e a cidade antiga."
+    ]
+   },
+   {
+    "h": "Memória da casa",
+    "t": [
+     "A Gallery of Fame recorda hóspedes célebres do hotel."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer a vista mais conhecida de Dubrovnik durante toda a estada."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "konsulat",
+  "name": "Reykjavik Konsulat Hotel, Curio Collection by Hilton",
+  "region": "Europa",
+  "country": "Islândia",
+  "city": "Reykjavík",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "A memória de um cônsul no centro de Reykjavík",
+  "intro": "Couro, madeira e fotografias antigas aquecem o inverno islandês. O Reykjavik Konsulat Hotel ocupa o edifício que abrigou a loja de departamentos do cônsul Ditlev Thomsen.",
+  "lugar": [
+   "O hotel fica na parte mais antiga de Reykjavík, perto do porto e da sala de concertos Harpa.",
+   "A Create Travel organiza auroras boreais, cachoeiras, geleiras e lagoas termais com saídas da capital."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A decoração cruza referências históricas e desenho islandês atual. Alguns quartos preservam a parede original da Thomsen Magasin."
+    ]
+   },
+   {
+    "h": "Casa de banho",
+    "t": [
+     "A área de relaxamento tem sauna e hidromassagem junto a uma parede original de pedra."
+    ]
+   },
+   {
+    "h": "Vinhos",
+    "t": [
+     "A Konsúlat Wine Room serve vinhos e pequenos pratos em ambiente tranquilo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer uma base central na capital, com história e aconchego."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "konsulat-1.webp",
+    "alt": "Lounge do Reykjavik Konsulat Hotel"
+   },
+   {
+    "file": "konsulat-2.webp",
+    "alt": "Quarto do Reykjavik Konsulat Hotel com fotografias antigas"
+   }
+  ]
+ },
+ {
+  "slug": "rocpool-reserve",
+  "name": "Rocpool Reserve",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Inverness, Escócia",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Uma mansão georgiana sobre o rio Ness",
+  "intro": "A casa observa o rio seguir para o lago mais misterioso da Escócia. O Rocpool Reserve ocupa uma mansão georgiana restaurada em Inverness, capital das Terras Altas.",
+  "lugar": [
+   "A vista alcança o rio Ness, e o centro da cidade fica próximo.",
+   "A Create Travel combina Inverness com o Lago Ness, castelos, destilarias e a ilha de Skye."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos",
+    "t": [
+     "As categorias têm nomes bem-humorados, como Hip, Chic, Decadent e Extra Decadent, e decoração de cores fortes."
+    ]
+   },
+   {
+    "h": "Fim de tarde",
+    "t": [
+     "A casa serve pequenas degustações e bebidas aos hóspedes no começo da noite."
+    ]
+   },
+   {
+    "h": "Atmosfera",
+    "t": [
+     "O tamanho reduzido favorece um atendimento próximo e silêncio depois dos passeios."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que exploram as Terras Altas e preferem hotéis de poucos quartos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "rocpool-reserve-1.webp",
+    "alt": "Fachada georgiana do Rocpool Reserve ao anoitecer"
+   },
+   {
+    "file": "rocpool-reserve-2.webp",
+    "alt": "Quarto do Rocpool Reserve em Inverness"
+   }
+  ]
+ },
+ {
+  "slug": "hotel-du-vin-edinburgh",
+  "name": "Hotel du Vin Edinburgh",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Edimburgo",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Vinho e história na cidade velha",
+  "intro": "Atrás do portão, um pátio; atrás do pátio, uma casa com muitas vidas. O Hotel du Vin Edinburgh ocupa um edifício da cidade velha que já foi asilo e laboratório de ciências.",
+  "lugar": [
+   "O endereço na cidade velha deixa perto a Royal Mile, museus e o castelo.",
+   "A Create Travel organiza Edimburgo com degustações de uísque e viagens pelas Terras Altas."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 47 acomodações de estilos variados, que preservam características do edifício original."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Bistro du Vin serve cozinha de inspiração francesa, e o pátio recebe mesas ao ar livre no verão."
+    ]
+   },
+   {
+    "h": "Vinho",
+    "t": [
+     "A carta de vinhos dá nome e personalidade à casa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de hotéis com caráter, boa mesa e passeios a pé."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-du-vin-edinburgh-1.webp",
+    "alt": "Bistro du Vin no Hotel du Vin Edinburgh"
+   },
+   {
+    "file": "hotel-du-vin-edinburgh-2.webp",
+    "alt": "Quarto com cabeceira vermelha do Hotel du Vin Edinburgh"
+   }
+  ]
+ },
+ {
+  "slug": "six-senses-london",
+  "name": "Six Senses London",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Bem-estar no antigo The Whiteley",
+  "intro": "A primeira grande loja de departamentos de luxo de Londres agora ensina a cidade a respirar. O Six Senses London fica no The Whiteley, edifício histórico restaurado em Bayswater.",
+  "lugar": [
+   "Hyde Park e Notting Hill estão ao redor, e a estação Paddington fica a dez minutos a pé.",
+   "A Create Travel combina museus, teatro e gastronomia com pausas de bem-estar."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 109 quartos e suítes desenhados pelo AvroKO, com referências ao art déco londrino. Alguns têm terraço privativo."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa, com piscina coberta, é o centro da experiência do hotel."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Whiteley’s Kitchen, Bar and Café reúne restaurante, bar e café."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem conhece Londres e quer descobri-la com mais calma."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "six-senses-london-1.webp",
+    "alt": "Entrada com colunas do Six Senses London"
+   },
+   {
+    "file": "six-senses-london-2.webp",
+    "alt": "Quarto do Six Senses London"
+   }
+  ]
+ },
+ {
+  "slug": "the-london-edition",
+  "name": "The London EDITION",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Londres",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Tetos georgianos e desenho contemporâneo em Fitzrovia",
+  "intro": "Sob o teto ornamentado, uma esfera espelhada devolve a cidade em movimento. O The London EDITION ocupa antigas casas georgianas na Berners Street, em Fitzrovia.",
+  "lugar": [
+   "Mayfair, Soho e os teatros do West End estão próximos.",
+   "A Create Travel organiza teatro, exposições, compras e mesas em Londres."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os quartos têm madeira, tons claros e mantas de textura marcante. Há suítes com terraço."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Berners Tavern apresenta a cozinha britânica contemporânea de Jason Atherton em um salão histórico."
+    ]
+   },
+   {
+    "h": "Lobby Bar",
+    "t": [
+     "O lobby funciona do café da manhã aos coquetéis da noite, entre colunas de mármore e janelas altas."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de design, vida noturna e uma localização central."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "the-london-edition-1.webp",
+    "alt": "Fachada do The London EDITION na Berners Street"
+   },
+   {
+    "file": "the-london-edition-2.webp",
+    "alt": "Quarto do The London EDITION com sala de estar"
+   }
+  ]
+ },
+ {
+  "slug": "four-seasons-hampshire",
+  "name": "Four Seasons Hotel Hampshire",
+  "region": "Europa",
+  "country": "Reino Unido",
+  "city": "Dogmersfield, Hampshire",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Uma mansão do século XVIII no campo inglês",
+  "intro": "A estrada se estreita, os cavalos aparecem e Londres fica para trás. O Four Seasons Hotel Hampshire ocupa uma mansão restaurada do século XVIII em 200 hectares de campo.",
+  "lugar": [
+   "A propriedade fica em Hampshire, a cerca de quarenta minutos de Londres segundo o hotel.",
+   "A Create Travel combina o campo inglês com Londres, Bath e jardins históricos."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os quartos olham para os jardins ou para o pátio central. Os da mansão e as suítes oferecem mais espaço para famílias."
+    ]
+   },
+   {
+    "h": "Natureza",
+    "t": [
+     "Passeios a cavalo e caminhadas ocupam os dias ao ar livre."
+    ]
+   },
+   {
+    "h": "Bem-estar e família",
+    "t": [
+     "O spa tem piscina, e as crianças contam com uma área aquática própria, a Sharkie’s Reef."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e casais que desejam o interior inglês sem se afastar muito da capital."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "hotel-angleterre-residence",
+  "name": "Hôtel Angleterre",
+  "region": "Europa",
+  "country": "Suíça",
+  "city": "Lausanne",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Seis pavilhões e um poema de Byron às margens do Léman",
+  "intro": "Lord Byron chegou em 1816 e escreveu aqui “O Prisioneiro de Chillon”. O Hôtel Angleterre, antes conhecido como Angleterre & Résidence, guarda essa memória entre jardins, em Ouchy.",
+  "lugar": [
+   "O hotel fica à beira do lago Léman, no bairro de Ouchy, com o centro de Lausanne perto.",
+   "A Create Travel combina Lausanne com Montreux, os vinhedos de Lavaux e viagens de trem."
+  ],
+  "propriedade": [
+   {
+    "h": "Pavilhões",
+    "t": [
+     "Seis pavilhões se distribuem no jardim. O Angleterre e o Lutetia ficam de frente para o lago, e o Florissant lembra uma casa de campo inglesa."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As suítes júnior olham para o jardim ou para o lago, e algumas têm terraço."
+    ]
+   },
+   {
+    "h": "Tradição hoteleira",
+    "t": [
+     "A casa tem ligação histórica com a escola de hotelaria de Lausanne, a EHL."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem procura uma estada tranquila à beira do lago, com boa logística na Suíça."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hotel-angleterre-residence-1.webp",
+    "alt": "Jardins do Hôtel Angleterre em Lausanne"
+   },
+   {
+    "file": "hotel-angleterre-residence-2.webp",
+    "alt": "Suíte júnior clara do Hôtel Angleterre"
+   }
+  ]
+ },
+ {
+  "slug": "six-senses-residences-courchevel",
+  "name": "Six Senses Residences Courchevel",
+  "region": "Europa",
+  "country": "França",
+  "city": "Courchevel",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Apartamentos alpinos no centro de Courchevel 1850",
+  "intro": "Depois da última descida, a porta que se abre é a da sua própria casa. O Six Senses Residences Courchevel reúne apartamentos de montanha com serviço de hotel.",
+  "lugar": [
+   "O endereço fica no centro de Courchevel 1850, nos Três Vales, perto da Croisette e dos teleféricos.",
+   "A Create Travel organiza instrutores, passes, traslados e refeições privativas para o grupo."
+  ],
+  "propriedade": [
+   {
+    "h": "Apartamentos",
+    "t": [
+     "São 27 apartamentos de até cinco quartos, com varandas ou terraços e vista para a montanha. Cada um é reservado por inteiro."
+    ]
+   },
+   {
+    "h": "Serviço",
+    "t": [
+     "O concierge cuida da estada, a arrumação é feita todos os dias, e há serviço de esqui junto aos teleféricos."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Os hóspedes têm acesso ao Six Senses Spa. À noite, o espaço é reservado aos adultos."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e amigos que querem espaço e independência em plena estação."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "six-senses-residences-courchevel-1.webp",
+    "alt": "Sala com vigas de madeira do Six Senses Residences Courchevel"
+   },
+   {
+    "file": "six-senses-residences-courchevel-2.webp",
+    "alt": "Quarto do Six Senses Residences Courchevel"
+   }
+  ]
+ },
+ {
+  "slug": "le-chabichou",
+  "name": "Le Chabichou",
+  "region": "Europa",
+  "country": "França",
+  "city": "Courchevel",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "O chalé branco de Courchevel 1850",
+  "intro": "Em uma estação de madeira escura, o chalé branco se destaca na neve. O Le Chabichou é um endereço lendário de Courchevel 1850, com espírito familiar e uma mesa estrelada.",
+  "lugar": [
+   "A propriedade fica no coração dos Três Vales, com 600 quilômetros de pistas.",
+   "A Create Travel organiza aulas, passes e atividades fora das pistas, como trenó com cães."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 41 acomodações, de 20 a 170 m², para até oito pessoas. Algumas são duplex ou pensadas para famílias."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante do chef Stéphane Buron tem estrela Michelin."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "A área de 1.000 m² inclui piscina aquecida, banho a vapor, piscinas de hidromassagem e o Shiseido Spa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e casais que unem esqui e gastronomia."
+    ]
+   }
+  ],
+  "notice": "O hotel recebe hóspedes na temporada de inverno. Confirme as datas com nossa equipe.",
+  "photos": []
+ },
+ {
+  "slug": "suites-potiniere",
+  "name": "Les Suites de la Potinière",
+  "region": "Europa",
+  "country": "França",
+  "city": "Courchevel",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Quinze suítes ao pé das pistas",
+  "intro": "O couro, a madeira dourada e a lareira lembram um loft que subiu a montanha. Les Suites de la Potinière reúne quinze suítes no centro de Courchevel 1850.",
+  "lugar": [
+   "O hotel fica ao pé das pistas, a cerca de duas horas e meia de Genebra ou Lyon.",
+   "A Create Travel organiza traslado, aulas de esqui e reservas em restaurantes da estação."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e coberturas",
+    "t": [
+     "As suítes medem de 40 a 90 m² e algumas se conectam para famílias. As coberturas contam com mordomo por parte do dia."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Café Courchevel abre à noite com clássicos de brasserie e toques provençais e saboianos."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Shiseido Spa, de 450 m², tem piscina coberta aquecida, sauna, banho a vapor e academia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que preferem suítes amplas em um hotel de poucos quartos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "suites-potiniere-1.webp",
+    "alt": "Sala com lareira em Les Suites de la Potinière"
+   },
+   {
+    "file": "suites-potiniere-2.webp",
+    "alt": "Suíte Paradis em Les Suites de la Potinière"
+   }
+  ]
+ },
+ {
+  "slug": "koh-i-nor",
+  "name": "Koh-I Nor",
+  "region": "Europa",
+  "country": "França",
+  "city": "Val Thorens",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Uma montanha de luz no alto dos Três Vales",
+  "intro": "O nome vem do persa e quer dizer “montanha de luz”. No alto de Val Thorens, o Koh-I Nor usa o vidro para deixar entrar a neve, o céu e os picos.",
+  "lugar": [
+   "Val Thorens é a estação de esqui mais alta da Europa e dá acesso aos Três Vales.",
+   "A Create Travel organiza instrutores, passes e traslados desde Genebra ou Lyon."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e apartamentos",
+    "t": [
+     "O hotel tem 63 quartos e suítes, com varandas, além de 35 apartamentos na residência."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "São três restaurantes, bar e um terraço panorâmico."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa de 800 m² tem duas piscinas, sauna, hammam, jacuzzi, parede de sal do Himalaia e fonte de gelo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer passar os dias na neve e terminar no spa."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "grand-hotel-des-alpes",
+  "name": "Grand Hôtel des Alpes",
+  "region": "Europa",
+  "country": "França",
+  "city": "Chamonix",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Hóspede do Mont Blanc desde 1840",
+  "intro": "Antes de haver estação de esqui, já havia este hotel. O Grand Hôtel des Alpes acompanha desde 1840 a história de Chamonix, dos primeiros alpinistas aos viajantes de hoje.",
+  "lugar": [
+   "O hotel fica no centro da cidade, diante do maciço do Mont Blanc.",
+   "A Create Travel organiza o teleférico da Aiguille du Midi, trilhas, geleiras e dias de esqui."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A decoração clássica foi renovada em 2004. As suítes têm nomes da montanha, como Mont Blanc, Brévent e Edelweiss."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Uma piscina coberta e o spa esperam depois do dia na montanha."
+    ]
+   },
+   {
+    "h": "História",
+    "t": [
+     "O edifício atravessou a era de ouro do alpinismo e os Jogos Olímpicos de Inverno em Chamonix."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de hotéis históricos e quer Chamonix à porta."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "grand-hotel-des-alpes-1.webp",
+    "alt": "Grand Hôtel des Alpes na neve diante do Mont Blanc"
+   },
+   {
+    "file": "grand-hotel-des-alpes-2.webp",
+    "alt": "Suíte com vigas de madeira do Grand Hôtel des Alpes"
+   }
+  ]
+ },
+ {
+  "slug": "fleur-de-loire",
+  "name": "Fleur de Loire",
+  "region": "Europa",
+  "country": "França",
+  "city": "Blois, Vale do Loire",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Um antigo hospício real e uma grande mesa sobre o Loire",
+  "intro": "O rio passa devagar e a cozinha aprende com ele. O Fleur de Loire ocupa um edifício do século XVII, encomendado por Gastão de Orléans, na margem esquerda de Blois.",
+  "lugar": [
+   "A cidade de Blois e seu castelo ficam do outro lado do rio, no caminho dos castelos do Loire.",
+   "A Create Travel combina a estada com Chambord, Chenonceau, vinhos e passeios de bicicleta."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 44 acomodações, sendo 12 suítes, com janelas amplas e cores inspiradas no rio."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O chef Christophe Hay, reconhecido pelo Guia Michelin, comanda dois restaurantes e uma confeitaria."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa tem 450 m²."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem viaja pela gastronomia e quer os castelos do Loire por perto."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "intercontinental-bordeaux",
+  "name": "InterContinental Bordeaux – Le Grand Hotel",
+  "region": "Europa",
+  "country": "França",
+  "city": "Bordeaux",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Diante do Grand Théâtre de Bordeaux",
+  "intro": "A janela se abre e o teatro entra em cena. O InterContinental Bordeaux – Le Grand Hotel fica na Place de la Comédie, com interiores assinados por Jacques Garcia.",
+  "lugar": [
+   "A praça está no centro histórico de Bordeaux, perto do rio e das ruas de comércio.",
+   "A Create Travel organiza visitas a vinhedos do Médoc e de Saint-Émilion."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 130 acomodações com inspiração no século XIX. Algumas suítes olham para o teatro, e a Royal Suite tem 100 m²."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Le Pressoir d’Argent leva a assinatura de Gordon Ramsay, e o Le Bordeaux valoriza produtores da região."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Spa Guerlain oferece tratamentos, com jacuzzi externa e solário no verão."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem vem a Bordeaux pelos vinhos e quer ficar no centro da cidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "intercontinental-bordeaux-1.webp",
+    "alt": "Quarto clássico do InterContinental Bordeaux"
+   },
+   {
+    "file": "intercontinental-bordeaux-2.webp",
+    "alt": "Terraço na cobertura do InterContinental Bordeaux"
+   }
+  ]
+ },
+ {
+  "slug": "sofitel-paris-le-faubourg",
+  "name": "Sofitel Paris Le Faubourg",
+  "region": "Europa",
+  "country": "França",
+  "city": "Paris",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Moda e discrição perto da Place Vendôme",
+  "intro": "As fotografias de moda nas paredes entregam o bairro. O Sofitel Paris Le Faubourg ocupa uma casa do século XVIII a poucos passos do Faubourg Saint-Honoré.",
+  "lugar": [
+   "As Tulherias, a Champs-Élysées e a Place Vendôme estão ao redor.",
+   "A Create Travel organiza museus, compras e mesas em Paris, com tempo para caminhar."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "O desenho é de Didier Gomez, e as opções vão do quarto superior às suítes e ao apartamento na cobertura."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Maison Blossom serve cozinha francesa tradicional e tem pátio. O Bar du Faubourg funciona durante todo o dia."
+    ]
+   },
+   {
+    "h": "Localização",
+    "t": [
+     "Boutiques, galerias e o rio Sena ficam a uma caminhada."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de moda e quer uma base elegante no oitavo distrito."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "sofitel-paris-le-faubourg-1.webp",
+    "alt": "Entrada do Sofitel Paris Le Faubourg"
+   },
+   {
+    "file": "sofitel-paris-le-faubourg-2.webp",
+    "alt": "Sala de suíte em amarelo no Sofitel Paris Le Faubourg"
+   }
+  ]
+ },
+ {
+  "slug": "la-plage-casadelmar",
+  "name": "La Plage Casadelmar",
+  "region": "Europa",
+  "country": "França",
+  "city": "Porto-Vecchio, Córsega",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Uma casa de praia na Córsega",
+  "intro": "O luxo aqui é um caminho curto até a areia. O La Plage Casadelmar tem espírito de casa de férias, com quatro villas e um edifício principal junto ao mar.",
+  "lugar": [
+   "A propriedade fica na região de Porto-Vecchio, no sul da Córsega.",
+   "A Create Travel combina praias, Bonifacio e passeios de barco pelas ilhas Lavezzi."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São vinte acomodações, todas com terraço para o mar ou o jardim. Pedra e madeira compõem interiores simples e luminosos."
+    ]
+   },
+   {
+    "h": "Praia e piscina",
+    "t": [
+     "A praia de areia e a piscina organizam os dias."
+    ]
+   },
+   {
+    "h": "Natureza",
+    "t": [
+     "O jardim mediterrâneo envolve as villas e preserva a sensação de refúgio."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que querem mar, silêncio e poucos quartos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "la-plage-casadelmar-1.webp",
+    "alt": "Piscina entre a vegetação no La Plage Casadelmar"
+   },
+   {
+    "file": "la-plage-casadelmar-2.webp",
+    "alt": "Quarto claro do La Plage Casadelmar"
+   }
+  ]
+ },
+ {
+  "slug": "intercontinental-barcelona",
+  "name": "InterContinental Barcelona",
+  "region": "Europa",
+  "country": "Espanha",
+  "city": "Barcelona",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Aos pés de Montjuïc, com a cidade na cobertura",
+  "intro": "Do terraço, Barcelona gira inteira: mar, montanha e as torres do museu nacional. O InterContinental Barcelona fica aos pés de Montjuïc.",
+  "lugar": [
+   "A vizinhança reúne o MNAC, o Poble Espanyol e os jardins de Montjuïc.",
+   "A Create Travel organiza Gaudí, museus e gastronomia, com ingressos e guias."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há quartos com duas camas ou cama king, suíte com varanda de 55 m² e Presidential Suite com dois quartos."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Quirat, do chef Víctor Torres, tem estrela Michelin. O Gebre serve coquetéis."
+    ]
+   },
+   {
+    "h": "Terraço e bem-estar",
+    "t": [
+     "O 173 Rooftop Terrace tem vista de 360 graus, e o spa completa a estada."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer visitar Barcelona com conforto e voltar para uma boa mesa."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "intercontinental-barcelona-1.webp",
+    "alt": "Terraço na cobertura do InterContinental Barcelona"
+   },
+   {
+    "file": "intercontinental-barcelona-2.webp",
+    "alt": "Quarto do InterContinental Barcelona"
+   }
+  ]
+ },
+ {
+  "slug": "el-palauet",
+  "name": "El Palauet",
+  "region": "Europa",
+  "country": "Espanha",
+  "city": "Barcelona",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Seis suítes modernistas no Passeig de Gràcia",
+  "intro": "Os tetos contam a riqueza das famílias da seda e do algodão. O El Palauet ocupa um edifício modernista de 1906, no alto do Passeig de Gràcia.",
+  "lugar": [
+   "A avenida reúne obras de Gaudí e de seus contemporâneos, como a Casa Batlló e La Pedrera.",
+   "A Create Travel organiza visitas às casas modernistas, gastronomia e compras."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "São seis suítes de 150 m², com dois quartos e sala, para até quatro pessoas cada."
+    ]
+   },
+   {
+    "h": "Arquitetura",
+    "t": [
+     "O edifício conserva 57 tetos catalogados pela cidade."
+    ]
+   },
+   {
+    "h": "Serviço",
+    "t": [
+     "O café da manhã é servido na suíte, e é possível solicitar chef e tratamentos de spa em privacidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e casais que preferem um apartamento histórico com atendimento dedicado."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "nomade-ibiza",
+  "name": "Nômade Temple Ibiza",
+  "region": "Europa",
+  "country": "Espanha",
+  "city": "Ibiza",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "O norte silencioso da ilha",
+  "intro": "Arcos cor de terra, pinheiros e o mar logo abaixo. O Nômade Temple Ibiza fica em Portinatx, no norte da ilha, longe da agitação que tornou Ibiza famosa.",
+  "lugar": [
+   "Cala Xarraca está a cinco minutos de carro, e a cidade antiga de Ibiza, a cerca de quarenta.",
+   "A Create Travel combina enseadas, vilarejos e passeios de barco, no ritmo do viajante."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "Parte das suítes fica de frente para o mar, com mais privacidade."
+    ]
+   },
+   {
+    "h": "Gastronomia e música",
+    "t": [
+     "O Tavla atende junto à piscina, e o Dante’s HiFi recebe sessões de vinil e apresentações."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa subterrâneo se inspira nas cavernas da ilha e trabalha com a água."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e amigos ligados a música, natureza e bem-estar."
+    ]
+   }
+  ],
+  "notice": "A programação do hotel é sazonal. Confirme o período de funcionamento com nossa equipe.",
+  "photos": [
+   {
+    "file": "nomade-ibiza-1.webp",
+    "alt": "Arcos e piscina do Nômade Temple Ibiza"
+   },
+   {
+    "file": "nomade-ibiza-2.webp",
+    "alt": "Piscina e pinheiros do Nômade Temple Ibiza"
+   }
+  ]
+ },
+ {
+  "slug": "quinta-da-pacheca",
+  "name": "Quinta da Pacheca – The Wine House Hotel",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Lamego, Vale do Douro",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Dormir entre as vinhas do Douro",
+  "intro": "Os barris foram parar no meio da vinha, e dentro deles há uma cama. A Quinta da Pacheca une séculos de vinho a uma hospedagem que convida a acordar entre as videiras.",
+  "lugar": [
+   "A propriedade fica no Vale do Douro, região vinícola de encostas e rio.",
+   "A Create Travel organiza provas, passeios de barco e visitas a outras quintas."
+  ],
+  "propriedade": [
+   {
+    "h": "Acomodações",
+    "t": [
+     "Além da casa e da ala moderna, a quinta oferece quartos em forma de barril no meio do vinhedo."
+    ]
+   },
+   {
+    "h": "Vinho e mesa",
+    "t": [
+     "Provas, almoços harmonizados, piqueniques e oficinas de cozinha aproximam o hóspede da produção."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa e a piscina coberta completam os dias no campo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem viaja pelo vinho e gosta de hospedagens fora do comum."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "quinta-da-pacheca-1.webp",
+    "alt": "Barris de hospedagem no vinhedo da Quinta da Pacheca"
+   },
+   {
+    "file": "quinta-da-pacheca-2.webp",
+    "alt": "Quarto dentro de um barril na Quinta da Pacheca"
+   }
+  ]
+ },
+ {
+  "slug": "as-janelas-verdes",
+  "name": "Heritage As Janelas Verdes Inn",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Lisboa",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Uma casa literária sobre o Tejo",
+  "intro": "Na biblioteca, o rio aparece entre os livros. O Heritage As Janelas Verdes Inn ocupa uma casa do século XVIII onde se acredita que Eça de Queiroz tenha vivido.",
+  "lugar": [
+   "O hotel é vizinho do Museu Nacional de Arte Antiga e olha para o Tejo.",
+   "A Create Travel combina Lisboa com Sintra, Cascais e passeios gastronômicos."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos",
+    "t": [
+     "A decoração de época varia entre os quartos, e um deles leva o nome do escritor."
+    ]
+   },
+   {
+    "h": "Biblioteca",
+    "t": [
+     "O salão com vista para o rio é o lugar de leitura e de uma bebida no fim do dia."
+    ]
+   },
+   {
+    "h": "Memória literária",
+    "t": [
+     "Conta-se que Eça escreveu aqui parte de “Os Maias”."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para leitores e casais que preferem hotéis pequenos e com história."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "as-janelas-verdes-1.webp",
+    "alt": "Biblioteca do Heritage As Janelas Verdes com vista para o Tejo"
+   },
+   {
+    "file": "as-janelas-verdes-2.webp",
+    "alt": "Quarto do Heritage As Janelas Verdes Inn"
+   }
+  ]
+ },
+ {
+  "slug": "seteais",
+  "name": "Valverde Sintra Palácio de Seteais",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Sintra",
+  "types": [
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Um palácio entre a serra e os jardins",
+  "intro": "A serra desce até o portão, e o palácio responde com afrescos e silêncio. O Valverde Sintra Palácio de Seteais, antes Tivoli Palácio de Seteais, preserva a vida aristocrática de Sintra.",
+  "lugar": [
+   "O palácio fica em Sintra, paisagem cultural reconhecida como Patrimônio Mundial.",
+   "A Create Travel combina os palácios da serra, a costa e Lisboa, com guia e carro privativo."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A decoração segue os séculos XVIII e XIX. Algumas suítes receberam Eça de Queiroz e Agatha Christie."
+    ]
+   },
+   {
+    "h": "Jardins e piscina",
+    "t": [
+     "A piscina fica no jardim, e os quartos clássicos olham para o verde."
+    ]
+   },
+   {
+    "h": "Mesa e bem-estar",
+    "t": [
+     "O palácio tem restaurante, bar e spa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e viajantes que apreciam palácios, literatura e jardins."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "seteais-1.webp",
+    "alt": "Entrada do Valverde Sintra Palácio de Seteais"
+   },
+   {
+    "file": "seteais-2.webp",
+    "alt": "Quarto do Valverde Sintra Palácio de Seteais"
+   }
+  ]
+ },
+ {
+  "slug": "intercontinental-porto",
+  "name": "InterContinental Porto – Palácio das Cardosas",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Porto",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um palácio na Avenida dos Aliados",
+  "intro": "A grande avenida do Porto termina em uma fachada do século XVIII. É o Palácio das Cardosas, hoje InterContinental Porto.",
+  "lugar": [
+   "A estação de São Bento, a Torre dos Clérigos, a Livraria Lello e a Ribeira estão a uma caminhada.",
+   "A Create Travel combina o Porto com caves de vinho, o Douro e Guimarães."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Alguns têm vista para o centro histórico. Os banheiros de mármore têm banheira e chuveiro separados."
+    ]
+   },
+   {
+    "h": "Categorias",
+    "t": [
+     "Há quartos clássicos e premium, suítes panorâmicas e uma suíte de dois andares."
+    ]
+   },
+   {
+    "h": "Localização",
+    "t": [
+     "A Avenida dos Aliados fica à porta, prática para conhecer a cidade a pé."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer o centro do Porto com o conforto de um grande hotel."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "intercontinental-porto-1.webp",
+    "alt": "Fachada do Palácio das Cardosas no Porto"
+   },
+   {
+    "file": "intercontinental-porto-2.webp",
+    "alt": "Quarto do InterContinental Porto"
+   }
+  ]
+ },
+ {
+  "slug": "palacio-estoril",
+  "name": "Palácio Estoril Hotel",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Estoril",
+  "types": [
+   "historico",
+   "cidade",
+   "praia"
+  ],
+  "subtitle": "Reis, escritores e o jardim diante do mar",
+  "intro": "O livro de hóspedes parece um romance de espionagem. O Palácio Estoril Hotel recebeu famílias reais, Ian Fleming, Saint-Exupéry e Grace Kelly.",
+  "lugar": [
+   "O hotel fica junto aos jardins do Estoril, perto das praias e de Cascais.",
+   "A Create Travel combina a costa com Lisboa, Sintra e dias de golfe."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "A decoração é clássica, e as suítes voltadas para o jardim têm varanda."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Banyan Tree Spa Estoril traz tradições asiáticas. Há piscina no jardim e piscina dinâmica coberta."
+    ]
+   },
+   {
+    "h": "Golfe e memória",
+    "t": [
+     "O campo do Estoril, desenhado por Mackenzie Ross, tem 18 buracos. A Royal Gallery recorda as famílias reais."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de história, golfe e do litoral perto de Lisboa."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "hyatt-ziva-madeira",
+  "name": "Hyatt Ziva Madeira",
+  "region": "Europa",
+  "country": "Portugal",
+  "city": "Caniçal, Madeira",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Um resort com marina no leste da ilha",
+  "intro": "A montanha desce, o Atlântico sobe e a marina fica no meio. O Hyatt Ziva Madeira, antigo Dreams Madeira, foi renovado em Caniçal, no extremo leste da ilha.",
+  "lugar": [
+   "O hotel fica a cerca de trinta minutos de Funchal.",
+   "A Create Travel organiza levadas, mirantes, passeios de barco e vinhos da Madeira."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 366 acomodações com decoração inspirada na ilha. Muitas têm varanda para o mar ou a marina."
+    ]
+   },
+   {
+    "h": "Tudo incluído",
+    "t": [
+     "A estada inclui refeições e bebidas em sete restaurantes e bares. As reservas nos restaurantes à la carte seguem disponibilidade."
+    ]
+   },
+   {
+    "h": "Lazer",
+    "t": [
+     "O resort tem quatro piscinas, spa, marina privativa e apresentações ao vivo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e grupos de amigos que preferem a praticidade do tudo incluído."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "hyatt-ziva-madeira-1.webp",
+    "alt": "Varanda do Hyatt Ziva Madeira com palmeiras"
+   },
+   {
+    "file": "hyatt-ziva-madeira-2.webp",
+    "alt": "Quarto do Hyatt Ziva Madeira"
+   }
+  ]
+ },
+ {
+  "slug": "canaves-ena",
+  "name": "Canaves Ena",
+  "region": "Europa",
+  "country": "Grécia",
+  "city": "Oia, Santorini",
+  "types": [
+   "ilha"
+  ],
+  "subtitle": "Antigas cavas de vinho diante da caldeira",
+  "intro": "A cal suaviza os ângulos e o azul faz o resto. O Canaves Ena, antigo Canaves Oia Boutique Hotel, transformou cavas de vinho do século XVII em um refúgio para casais.",
+  "lugar": [
+   "O hotel fica em Oia, com vista para a caldeira de Santorini.",
+   "A Create Travel combina a estada com passeios de barco, vinhos vulcânicos e outras ilhas."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "São 18 suítes de curvas brancas, pedra natural e varandas privativas."
+    ]
+   },
+   {
+    "h": "Idade mínima",
+    "t": [
+     "O hotel não hospeda crianças menores de 13 anos."
+    ]
+   },
+   {
+    "h": "Mesa e bem-estar",
+    "t": [
+     "O restaurante fica ao lado da piscina, e os hóspedes podem usar o spa do vizinho Canaves Oia Suites."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais em lua de mel ou em celebração."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "canaves-ena-1.webp",
+    "alt": "Canaves Ena sobre a caldeira de Santorini"
+   },
+   {
+    "file": "canaves-ena-2.webp",
+    "alt": "Suíte de paredes curvas do Canaves Ena"
+   }
+  ]
+ },
+ {
+  "slug": "myconian-villa-collection",
+  "name": "Myconian Villa Collection",
+  "region": "Europa",
+  "country": "Grécia",
+  "city": "Mykonos",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Suítes e villas sobre a praia de Elia",
+  "intro": "A colina desce em terraços até a areia dourada. A Myconian Villa Collection reúne suítes e villas acima de Elia, a praia mais longa de Mykonos.",
+  "lugar": [
+   "Elia fica na costa sul da ilha, a uma curta viagem de carro da cidade de Mykonos.",
+   "A Create Travel combina praia, Delos e jantares na cidade, com barco e motorista."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "As suítes têm terraço, e várias contam com hidromassagem ao ar livre."
+    ]
+   },
+   {
+    "h": "Villas de uso exclusivo",
+    "t": [
+     "Algumas villas têm piscina e vários quartos e são reservadas por inteiro. Parte delas fica em outras praias da ilha."
+    ]
+   },
+   {
+    "h": "Mesa e bem-estar",
+    "t": [
+     "O Cabbanes serve o jantar com vista. A piscina coberta e o spa completam a estada."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais, famílias e amigos que querem praia e espaço."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "myconian-villa-collection-1.webp",
+    "alt": "Terraço com piscina da Myconian Villa Collection"
+   },
+   {
+    "file": "myconian-villa-collection-2.webp",
+    "alt": "Quarto da Myconian Villa Collection"
+   }
+  ]
+ },
+ {
+  "slug": "myconian-ambassador",
+  "name": "Ambassador Mykonos",
+  "region": "Europa",
+  "country": "Grécia",
+  "city": "Mykonos",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "O Egeu acima de Platis Gialos",
+  "intro": "Guarda-sóis de palha se repetem no espelho da piscina. O Ambassador Mykonos, também conhecido como Myconian Ambassador, fica logo acima da praia de Platis Gialos.",
+  "lugar": [
+   "A cidade de Mykonos está a cinco quilômetros, e Psarou fica a uma caminhada.",
+   "A Create Travel organiza Delos, passeios de barco e reservas nos restaurantes da ilha."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os interiores brancos têm toques de madeira e azul. As opções incluem varanda, jacuzzi ou piscina privativa."
+    ]
+   },
+   {
+    "h": "Villa de uso exclusivo",
+    "t": [
+     "Uma villa de oito quartos, com piscina, recebe até 18 pessoas e é reservada por inteiro."
+    ]
+   },
+   {
+    "h": "Mesa e bem-estar",
+    "t": [
+     "O café da manhã é servido no Latitudes. O spa tem piscinas de talassoterapia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer alternar praia, descanso e a vida da ilha."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "myconian-ambassador-1.webp",
+    "alt": "Piscina do Ambassador Mykonos com guarda-sóis de palha"
+   },
+   {
+    "file": "myconian-ambassador-2.webp",
+    "alt": "Quarto do Ambassador Mykonos com vista para o mar"
+   }
+  ]
+ },
+ {
+  "slug": "new-hotel",
+  "name": "NEW Hotel",
+  "region": "Europa",
+  "country": "Grécia",
+  "city": "Atenas",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Os irmãos Campana reinventam Atenas",
+  "intro": "Olho grego, teatro de sombras e cartões-postais antigos viram parede, móvel e lembrança. O NEW Hotel leva a assinatura dos brasileiros Fernando e Humberto Campana.",
+  "lugar": [
+   "O hotel fica no centro de Atenas, com a Acrópole e o Licabeto no horizonte.",
+   "A Create Travel organiza museus e sítios arqueológicos com guia antes das ilhas."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os quartos trazem instalações de arte. As suítes têm 35 m², e a Acropolis Penthouse, 70 m²."
+    ]
+   },
+   {
+    "h": "Design brasileiro",
+    "t": [
+     "Móveis, tapetes e revestimentos foram criados ou escolhidos pelos Campana."
+    ]
+   },
+   {
+    "h": "Terraço",
+    "t": [
+     "A cobertura oferece vista aberta sobre a cidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem gosta de arte e design, com um toque brasileiro em plena Atenas."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "new-hotel-1.webp",
+    "alt": "Terraço do NEW Hotel com vista para o Licabeto"
+   },
+   {
+    "file": "new-hotel-2.webp",
+    "alt": "Quarto do NEW Hotel em Atenas"
+   }
+  ]
+ },
+ {
+  "slug": "grand-hotel-continental-siena",
+  "name": "Grand Hotel Continental Siena – Starhotels Collezione",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Siena",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Afrescos no centro de Siena",
+  "intro": "Uma rainha dormiu aqui, e os afrescos ainda parecem esperar por ela. O Grand Hotel Continental Siena ocupa um palácio nobre no centro histórico da cidade.",
+  "lugar": [
+   "A Piazza del Campo fica a uma caminhada.",
+   "A Create Travel combina Siena com Montalcino, Montepulciano e as estradas do Chianti."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 51 acomodações com pisos de terracota e antiguidades. Muitas têm teto com afrescos, e a Panoramic Suite olha para o Duomo."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Enoteca SaporDivino serve cozinha toscana atual. A adega remonta ao século XIII."
+    ]
+   },
+   {
+    "h": "História",
+    "t": [
+     "O palácio hospedou Margarida de Saboia, rainha da Itália, e viajantes do Grand Tour."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer dormir dentro da Siena medieval, com arte em cada sala."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "grand-hotel-continental-siena-1.webp",
+    "alt": "Salão com afrescos do Grand Hotel Continental Siena"
+   },
+   {
+    "file": "grand-hotel-continental-siena-2.webp",
+    "alt": "Quarto do Grand Hotel Continental Siena"
+   }
+  ]
+ },
+ {
+  "slug": "helvetia-bristol",
+  "name": "Helvetia & Bristol Firenze – Starhotels Collezione",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Florença",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "O Grand Tour continua ao lado do Palazzo Strozzi",
+  "intro": "Eleonora Duse fez do hotel sua casa em Florença. Desde 1885, o Helvetia & Bristol Firenze recebe artistas, escritores e viajantes no centro histórico.",
+  "lugar": [
+   "O Palazzo Strozzi, o Duomo e as lojas da Via de’ Tornabuoni estão próximos.",
+   "A Create Travel organiza museus sem pressa, ateliês e um dia no Chianti."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 89 acomodações. A ala Helvetia tem antiguidades e tecidos nobres, e a ala Bristol leva o desenho de Anouska Hempel."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "Dois restaurantes, bar e o jardim de inverno acompanham o dia."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa de 550 m² é apresentado pelo hotel como o maior do centro histórico."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem busca uma Florença clássica, com arte e conforto."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "helvetia-bristol-1.webp",
+    "alt": "Helvetia & Bristol Firenze ao entardecer"
+   },
+   {
+    "file": "helvetia-bristol-2.webp",
+    "alt": "Quarto com dossel do Helvetia & Bristol Firenze"
+   }
+  ]
+ },
+ {
+  "slug": "borgo-pignano",
+  "name": "Borgo Pignano Volterra",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Volterra, Toscana",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Uma propriedade viva nas colinas de Volterra",
+  "intro": "O pão, o mel e o azeite têm o mesmo endereço que a cama. O Borgo Pignano Volterra ocupa uma colina no coração da Toscana, com uma villa histórica e casas ao redor.",
+  "lugar": [
+   "A paisagem mistura campos, ciprestes e vilarejos de pedra, com Volterra por perto.",
+   "A Create Travel combina a estada com San Gimignano, Siena e experiências no campo."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos, casas e villas",
+    "t": [
+     "A villa principal abriga quartos e suítes, e a propriedade tem também casas para famílias e grupos."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A propriedade tem cozinha reconhecida com estrela Michelin e um restaurante ao ar livre."
+    ]
+   },
+   {
+    "h": "Vida no campo",
+    "t": [
+     "Oficinas, caminhadas, piscina junto à rocha e tratamentos de bem-estar seguem o ritmo da terra."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que querem campo, comida de origem e silêncio."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "borgo-pignano-1.webp",
+    "alt": "Vista aérea do Borgo Pignano nas colinas de Volterra"
+   },
+   {
+    "file": "borgo-pignano-2.webp",
+    "alt": "Quarto com dossel do Borgo Pignano Volterra"
+   }
+  ]
+ },
+ {
+  "slug": "borgo-pignano-florence",
+  "name": "Borgo Pignano Florence",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Florença",
+  "types": [
+   "cidade",
+   "historico",
+   "montanha-campo"
+  ],
+  "subtitle": "Onze edifícios e um jardim acima de Florença",
+  "intro": "Os ciprestes abrem caminho, e a cidade fica lá embaixo. O Borgo Pignano Florence reúne onze edifícios históricos em cinco hectares de jardins.",
+  "lugar": [
+   "A propriedade fica perto do centro de Florença, em ambiente de campo.",
+   "A Create Travel combina museus, ateliês de artesãos e tardes na piscina."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 32 acomodações, entre a villa principal, casas menores e a reservada Villa La Sosta."
+    ]
+   },
+   {
+    "h": "Jardins e piscina",
+    "t": [
+     "A piscina tem trinta metros, e o jardim convida a caminhadas à sombra."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "Há academia, sala de ioga e tratamentos."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer Florença durante o dia e o verde ao voltar."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "borgo-pignano-florence-1.webp",
+    "alt": "Caminho de ciprestes até a villa do Borgo Pignano Florence"
+   },
+   {
+    "file": "borgo-pignano-florence-2.webp",
+    "alt": "Quarto claro do Borgo Pignano Florence"
+   }
+  ]
+ },
+ {
+  "slug": "grand-hotel-portovenere",
+  "name": "Grand Hotel Portovenere",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Portovenere, Ligúria",
+  "types": [
+   "praia",
+   "historico"
+  ],
+  "subtitle": "Um antigo convento no Golfo dos Poetas",
+  "intro": "Byron e Shelley deram nome ao golfo; os frades escolheram a vista. O Grand Hotel Portovenere ocupa um convento do século XVII diante da marina.",
+  "lugar": [
+   "Os barcos para as Cinque Terre e a Baía de La Spezia partem a poucos passos.",
+   "A Create Travel organiza navegação, trilhas e vilarejos da Ligúria."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Algumas suítes júnior têm terraço sob os arcos do antigo claustro. Os quartos clássicos olham para o pátio."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Palmaria fica em uma varanda envidraçada sobre Portovenere e serve cozinha italiana."
+    ]
+   },
+   {
+    "h": "História",
+    "t": [
+     "O convento de São Francisco virou hospital da Marinha, prefeitura e, depois, hotel."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer conhecer as Cinque Terre com uma base tranquila à beira-mar."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "grand-hotel-portovenere-1.webp",
+    "alt": "Grand Hotel Portovenere sobre a marina"
+   },
+   {
+    "file": "grand-hotel-portovenere-2.webp",
+    "alt": "Quarto do Grand Hotel Portovenere"
+   }
+  ]
+ },
+ {
+  "slug": "lefay-lago-di-garda",
+  "name": "Lefay Lago di Garda",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Gargnano, Lago de Garda",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Um spa entre oliveiras acima do lago",
+  "intro": "O lago aparece inteiro, e a piscina parece continuar nele. O Lefay Lago di Garda fica em um parque de 11 hectares, nas colinas de Gargnano.",
+  "lugar": [
+   "A região é conhecida como Riviera dos Limões, na margem oeste do Lago de Garda.",
+   "A Create Travel combina o descanso com Verona, vinhos e passeios de barco."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes e villas",
+    "t": [
+     "As suítes têm ao menos 50 m² e usam mármore italiano e madeira de oliveira. Há também villas."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O spa é o centro da propriedade, com piscinas voltadas para o lago e programas próprios de bem-estar."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha segue a dieta mediterrânea, com produtos locais e azeite extravirgem."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que viajam para descansar e cuidar da saúde."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "lefay-lago-di-garda-1.webp",
+    "alt": "Piscina de borda infinita do Lefay Lago di Garda"
+   },
+   {
+    "file": "lefay-lago-di-garda-2.webp",
+    "alt": "Suíte clara do Lefay Lago di Garda"
+   }
+  ]
+ },
+ {
+  "slug": "due-torri",
+  "name": "Due Torri Hotel",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Verona",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Mozart passou por aqui",
+  "intro": "Mozart se hospedou nesta casa em 1777, e uma suíte ainda leva seu nome. O Due Torri Hotel fica no centro histórico de Verona, ao lado da basílica de Santa Anastásia.",
+  "lugar": [
+   "A Arena, a Piazza Bra e o balcão de Julieta estão a uma caminhada.",
+   "A Create Travel organiza ópera na Arena, vinhos da Valpolicella e o Lago de Garda."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "O estilo Império aparece em móveis, quadros e paredes coloridas. As suítes júnior têm lustres de Murano e banheiros de mármore."
+    ]
+   },
+   {
+    "h": "Suítes com história",
+    "t": [
+     "A Maria Callas Deluxe Suite homenageia a soprano, ligada à Arena de Verona."
+    ]
+   },
+   {
+    "h": "Terraço",
+    "t": [
+     "O restaurante na cobertura olha para os telhados e torres da cidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para amantes de ópera e de cidades italianas que se conhecem a pé."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "due-torri-1.webp",
+    "alt": "Quarto clássico do Due Torri Hotel em Verona"
+   },
+   {
+    "file": "due-torri-2.webp",
+    "alt": "Suíte júnior azul do Due Torri Hotel"
+   }
+  ]
+ },
+ {
+  "slug": "majestic-bologna",
+  "name": "Grand Hotel Majestic “già Baglioni”",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Bolonha",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Seda e antiguidades em um palácio do século XVIII",
+  "intro": "Brocados, lustres e uma escadaria de outro tempo recebem o viajante. O Grand Hotel Majestic “già Baglioni” ocupa um palácio do século XVIII em Bolonha.",
+  "lugar": [
+   "A cidade é conhecida pelos pórticos, pela universidade antiga e pela cozinha.",
+   "A Create Travel combina Bolonha com Parma, Modena e experiências gastronômicas."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "O estilo varia entre o veneziano e o francês do século XVIII. A Art Deco Terrace Suite tem desenho único na casa."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O I Carracci é o restaurante do hotel."
+    ]
+   },
+   {
+    "h": "Interiores",
+    "t": [
+     "Sedas, mármore de Carrara e antiguidades mantêm a atmosfera aristocrática."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem viaja pela gastronomia da Emília-Romanha e aprecia hotéis clássicos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "majestic-bologna-1.webp",
+    "alt": "Lobby do Grand Hotel Majestic “già Baglioni”"
+   },
+   {
+    "file": "majestic-bologna-2.webp",
+    "alt": "Suíte júnior do Grand Hotel Majestic “già Baglioni”"
+   }
+  ]
+ },
+ {
+  "slug": "palazzina-grassi",
+  "name": "Palazzina Grassi",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Veneza",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "A Veneza de Philippe Starck",
+  "intro": "Espelhos multiplicam o Grande Canal e confundem o que é teatro e o que é cidade. A Palazzina Grassi tem interiores de Philippe Starck em um edifício histórico.",
+  "lugar": [
+   "O hotel fica no centro de Veneza, junto ao Grande Canal.",
+   "A Create Travel organiza museus, ateliês de Murano e chegada em barco privativo."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Há suítes com vista para o Grande Canal, opções com terraço sobre os telhados e uma cobertura em dois andares."
+    ]
+   },
+   {
+    "h": "Design",
+    "t": [
+     "O branco, o vidro e o espelho atualizam referências venezianas."
+    ]
+   },
+   {
+    "h": "Vida noturna",
+    "t": [
+     "Bar e restaurante reforçam o espírito social da casa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem conhece Veneza e quer vê-la por um ângulo contemporâneo."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "palazzina-grassi-1.webp",
+    "alt": "Quarto da Palazzina Grassi com janelas para o Grande Canal"
+   },
+   {
+    "file": "palazzina-grassi-2.webp",
+    "alt": "Suíte espelhada da Palazzina Grassi"
+   }
+  ]
+ },
+ {
+  "slug": "baglioni-luna",
+  "name": "Baglioni Hotel Luna",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Veneza",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Gôndolas e afrescos perto de São Marcos",
+  "intro": "Da janela, o jardim real; embaixo, as gôndolas. O Baglioni Hotel Luna mantém o estilo veneziano a poucos passos da Praça de São Marcos.",
+  "lugar": [
+   "Alguns quartos olham para um canal lateral e para os Jardins Reais.",
+   "A Create Travel organiza São Marcos, a ópera no La Fenice e as ilhas da laguna."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Móveis de época e lustres de Murano compõem os ambientes, com banheiros de mármore."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Santo Mare serve frutos do mar italianos, e o Canova Bar acompanha o dia."
+    ]
+   },
+   {
+    "h": "Salão histórico",
+    "t": [
+     "O Marco Polo Ballroom conserva afrescos originais do século XVIII."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem deseja a Veneza clássica e quer andar pouco até São Marcos."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "baglioni-luna-1.webp",
+    "alt": "Fachada do Baglioni Hotel Luna junto ao canal"
+   },
+   {
+    "file": "baglioni-luna-2.webp",
+    "alt": "Quarto dourado do Baglioni Hotel Luna"
+   }
+  ]
+ },
+ {
+  "slug": "danieli",
+  "name": "Danieli, Venezia, A Four Seasons Hotel",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Veneza",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Três palácios diante da laguna",
+  "intro": "A escadaria dourada sobe quatro andares de mármore rosa. O Danieli, Venezia, A Four Seasons Hotel tem como centro o Palazzo Dandolo, do século XV.",
+  "lugar": [
+   "O hotel fica a poucos passos da Praça de São Marcos, de frente para a laguna.",
+   "A Create Travel organiza chegada de barco, jardins escondidos e visitas a artesãos."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "O desenho de Pierre-Yves Rochon atualiza a luz e as cores. Muitas suítes têm antiguidades e varanda para a laguna."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante e bar Terrazza Danieli recebe diante da paisagem veneziana."
+    ]
+   },
+   {
+    "h": "História",
+    "t": [
+     "Três palácios de épocas diferentes formam o hotel, que passou por restauração cuidadosa."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer viver um dos grandes hotéis históricos de Veneza."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "baglioni-regina",
+  "name": "Baglioni Hotel Regina",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Roma",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "A nova luz da Via Veneto",
+  "intro": "A fachada vermelha lembra a dolce vita; por dentro, a casa ganhou tons claros. O Baglioni Hotel Regina fica na Via Veneto, com quartos renovados.",
+  "lugar": [
+   "A Villa Borghese e a Piazza di Spagna estão próximas.",
+   "A Create Travel organiza Roma com guia, ateliês e boas mesas."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Os móveis sob medida são da Molteni&C, e as cortinas, da Rubelli. Há opções conectadas para famílias e uma cobertura com terraço."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Primiera interpreta a cozinha romana e italiana em ambiente renovado."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "A Aura Spa tem hidromassagem, sauna, banho turco e academia."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que querem o centro de Roma com interiores atuais."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "baglioni-regina-1.webp",
+    "alt": "Fachada do Baglioni Hotel Regina na Via Veneto"
+   },
+   {
+    "file": "baglioni-regina-2.webp",
+    "alt": "Quarto renovado do Baglioni Hotel Regina"
+   }
+  ]
+ },
+ {
+  "slug": "intercontinental-rome",
+  "name": "InterContinental Rome Ambasciatori Palace",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Roma",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um palácio neoclássico na avenida da dolce vita",
+  "intro": "A avenida do cinema ganhou um novo lobby. O InterContinental Rome Ambasciatori Palace, antigo Grand Hotel Palace, ocupa um palácio neoclássico na Via Veneto.",
+  "lugar": [
+   "A Villa Borghese, a Fontana di Trevi e a Piazza di Spagna ficam ao alcance de caminhadas.",
+   "A Create Travel organiza Vaticano, Coliseu e Roma gastronômica, com guias."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São 160 acomodações com madeira, mármore e tons quentes. Algumas têm terraço ou varanda."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O VICI funciona como bistrô de dia e restaurante à noite."
+    ]
+   },
+   {
+    "h": "Cobertura",
+    "t": [
+     "O Charlie’s Rooftop serve coquetéis com vista para a cidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer uma Roma elegante e central."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "intercontinental-rome-1.webp",
+    "alt": "Varanda do InterContinental Rome Ambasciatori Palace"
+   },
+   {
+    "file": "intercontinental-rome-2.webp",
+    "alt": "Quarto azul do InterContinental Rome Ambasciatori Palace"
+   }
+  ]
+ },
+ {
+  "slug": "palazzo-manfredi",
+  "name": "Palazzo Manfredi",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Roma",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "O Coliseu tão perto que parece ao alcance da mão",
+  "intro": "A janela emoldura o Coliseu, e a cidade fica em segundo plano. O Palazzo Manfredi ocupa um edifício do século XVII na Roma imperial.",
+  "lugar": [
+   "Aos pés do hotel estão as ruínas do Ludus Magnus, onde os gladiadores treinavam.",
+   "A Create Travel organiza o Coliseu e o Fórum com guia, e mesas com vista."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São doze quartos, três suítes e nove Grand View Suites."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante panorâmico Aroma olha para o Coliseu."
+    ]
+   },
+   {
+    "h": "Atmosfera",
+    "t": [
+     "O tamanho reduzido favorece um serviço próximo, em ambientes de desenho contemporâneo."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que querem a Roma antiga diante dos olhos."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "portrait-roma",
+  "name": "Portrait Roma",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Roma",
+  "types": [
+   "cidade"
+  ],
+  "subtitle": "Uma residência acima da Via Condotti",
+  "intro": "Quatorze suítes, uma porta discreta e a escadaria espanhola na esquina. O Portrait Roma se comporta como uma casa romana sobre as lojas da Via Condotti.",
+  "lugar": [
+   "A Piazza di Spagna e a igreja Trinità dei Monti estão a poucos passos.",
+   "A Create Travel organiza compras, ateliês e uma Roma de bairro em bairro."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "As quatorze suítes têm sala e uma pequena cozinha. Algumas contam com terraço privativo."
+    ]
+   },
+   {
+    "h": "Design",
+    "t": [
+     "Michele Bönan criou os interiores com referências ao universo de Salvatore Ferragamo."
+    ]
+   },
+   {
+    "h": "Terraço",
+    "t": [
+     "A cobertura abre a vista sobre os telhados da cidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para quem quer privacidade e moda no centro de Roma."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "punta-tragara",
+  "name": "Punta Tragara",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Capri",
+  "types": [
+   "ilha"
+  ],
+  "subtitle": "Os Faraglioni diante do terraço",
+  "intro": "Os rochedos saem do mar como personagens antigos. No fim da Via Tragara, o Punta Tragara tem os Faraglioni diante dos terraços.",
+  "lugar": [
+   "A caminhada até a Piazzetta passa por uma das ruas mais bonitas de Capri.",
+   "A Create Travel organiza barco, Anacapri, a Gruta Azul e a Costa Amalfitana."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "Grandes janelas e terraços trazem o mar para dentro. As vistas alcançam os Faraglioni e a baía."
+    ]
+   },
+   {
+    "h": "Paisagem",
+    "t": [
+     "O maior dos Faraglioni tem 109 metros, e a luz muda sobre eles ao longo do dia."
+    ]
+   },
+   {
+    "h": "Localização",
+    "t": [
+     "O hotel fica afastado do movimento, mas perto do centro de Capri."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais que querem Capri pelo mar e pelo silêncio."
+    ]
+   }
+  ],
+  "photos": []
+ },
+ {
+  "slug": "masseria-muzza",
+  "name": "Baglioni Masseria Muzza",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Otranto, Puglia",
+  "types": [
+   "montanha-campo",
+   "historico"
+  ],
+  "subtitle": "Uma masseria branca entre oliveiras",
+  "intro": "O branco da cal devolve a luz do Salento. A Baglioni Masseria Muzza é uma propriedade rural do século XVIII perto de Otranto, cercada de oliveiras.",
+  "lugar": [
+   "O mar, os lagos e as praias do Salento ficam próximos.",
+   "A Create Travel combina Otranto, Lecce e vilarejos da Puglia, com vinhos e cozinha local."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações têm pátio ou área externa. Algumas têm mezanino sob a abóbada em estrela típica do Salento."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "A Aura Spa tem piscina de hidromassagem, banho turco, sauna finlandesa e percurso Kneipp."
+    ]
+   },
+   {
+    "h": "Família",
+    "t": [
+     "O Kids Club oferece esportes, jogos e artes para as crianças."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e famílias que querem campo, mar e descanso."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "masseria-muzza-1.webp",
+    "alt": "Piscina da Baglioni Masseria Muzza ao entardecer"
+   },
+   {
+    "file": "masseria-muzza-2.webp",
+    "alt": "Quarto com abóbada da Baglioni Masseria Muzza"
+   }
+  ]
+ },
+ {
+  "slug": "palazzo-bozzi-corso",
+  "name": "La Fiermontina Palazzo Bozzi Corso",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Lecce, Puglia",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um palácio de 1775 no centro barroco de Lecce",
+  "intro": "Arte, cinema e amores antigos dividem as mesmas paredes. O La Fiermontina Palazzo Bozzi Corso ocupa um palácio de 1775 no centro histórico de Lecce.",
+  "lugar": [
+   "A basílica de Santa Croce fica a poucos passos.",
+   "A Create Travel organiza o barroco de Lecce, aulas de orecchiette e as praias do Salento."
+  ],
+  "propriedade": [
+   {
+    "h": "Suítes",
+    "t": [
+     "São dez suítes que unem arquitetura, arte e design, com memória da família Fiermonte."
+    ]
+   },
+   {
+    "h": "Uso exclusivo",
+    "t": [
+     "O palácio também pode ser reservado por inteiro, para até 26 hóspedes."
+    ]
+   },
+   {
+    "h": "Terraço e jardim",
+    "t": [
+     "O terraço na cobertura e o jardim privativo são pausas no meio da cidade."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para casais e grupos de família que gostam de arte."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "palazzo-bozzi-corso-1.webp",
+    "alt": "Terraço do La Fiermontina Palazzo Bozzi Corso em Lecce"
+   },
+   {
+    "file": "palazzo-bozzi-corso-2.webp",
+    "alt": "Suíte do La Fiermontina Palazzo Bozzi Corso"
+   }
+  ]
+ },
+ {
+  "slug": "baglioni-sardinia",
+  "name": "Baglioni Resort Sardinia",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "San Teodoro, Sardenha",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Diante da reserva marinha de Tavolara",
+  "intro": "A ilha de Tavolara surge do mar como uma muralha. O Baglioni Resort Sardinia fica junto à área marinha protegida, perto da praia Lu Impostu.",
+  "lugar": [
+   "O resort está na costa nordeste da Sardenha, na região de San Teodoro.",
+   "A Create Travel organiza mergulho, barco até La Maddalena e vinhos da Gallura."
+  ],
+  "propriedade": [
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações têm varanda ou terraço privativo, em geral com jardim."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O Mirto trabalha sabores da Sardenha, e o Sunset Terrace recebe para o aperitivo."
+    ]
+   },
+   {
+    "h": "Mar e bem-estar",
+    "t": [
+     "Mergulho, passeios de iate e spa ocupam os dias, com Kids Club para as crianças."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias e casais que querem o mar da Sardenha com tranquilidade."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "baglioni-sardinia-1.webp",
+    "alt": "Piscina e jardins do Baglioni Resort Sardinia"
+   },
+   {
+    "file": "baglioni-sardinia-2.webp",
+    "alt": "Quarto com varanda do Baglioni Resort Sardinia"
+   }
+  ]
+ },
+ {
+  "slug": "forte-village",
+  "name": "Forte Village Resort",
+  "region": "Europa",
+  "country": "Itália",
+  "city": "Santa Margherita di Pula, Sardenha",
+  "types": [
+   "praia",
+   "ilha"
+  ],
+  "subtitle": "Uma cidade de férias no sul da Sardenha",
+  "intro": "De manhã, uma aula de esporte; à tarde, água do mar aquecida. O Forte Village Resort reúne oito hotéis e villas em um jardim mediterrâneo à beira-mar.",
+  "lugar": [
+   "O resort fica a 40 quilômetros de Cagliari, no sul da Sardenha.",
+   "A Create Travel escolhe o hotel ou a villa certa para cada família e organiza os traslados."
+  ],
+  "propriedade": [
+   {
+    "h": "Hotéis e villas",
+    "t": [
+     "São 728 quartos em oito hotéis, além de villas que podem ser reservadas por inteiro, algumas com piscina aquecida."
+    ]
+   },
+   {
+    "h": "Bem-estar",
+    "t": [
+     "O Acquaforte usa água do mar em diferentes temperaturas em um circuito de talassoterapia criado há mais de quarenta anos."
+    ]
+   },
+   {
+    "h": "Família e esporte",
+    "t": [
+     "As academias esportivas e a programação infantil atendem várias idades."
+    ]
+   },
+   {
+    "h": "Perfil do viajante",
+    "t": [
+     "Para famílias de várias gerações que querem tudo no mesmo lugar."
+    ]
+   }
+  ],
+  "photos": []
  }
 ]
