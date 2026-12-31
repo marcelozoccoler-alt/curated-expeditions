@@ -1,10 +1,52 @@
 import { build, type Plugin, type ResolvedConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
+import postcss, { type AcceptedPlugin } from "postcss";
+import tailwindcss, { type Config as TailwindConfig } from "tailwindcss";
+import autoprefixer from "autoprefixer";
+import { transform } from "esbuild";
+import { createRequire } from "node:module";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const EMPTY_ROOT = '<div id="root"></div>';
+const APP_STYLESHEET = /<link\b(?=[^>]*\brel="stylesheet")(?=[^>]*\bhref="\/assets\/)[^>]*>/;
+
+/** Gera apenas o CSS usado pela home estática, com a mesma configuração do site. */
+export const buildHomeCriticalCss = async (home: string, root = process.cwd()) => {
+  const require = createRequire(resolve(root, "package.json"));
+  const loadConfig = require("tailwindcss/loadConfig") as (path: string) => TailwindConfig;
+  const tailwindConfig = loadConfig(resolve(root, "tailwind.config.ts"));
+  const sourcePath = resolve(root, "src/index.css");
+  // O Tailwind 3 declara sua cópia interna do PostCSS; em execução, os plugins
+  // usam a mesma API da versão principal do projeto.
+  const plugins = [
+    tailwindcss({ ...tailwindConfig, content: [{ raw: home, extension: "html" }] }),
+    autoprefixer(),
+  ] as unknown as AcceptedPlugin[];
+  const result = await postcss(plugins).process(readFileSync(sourcePath, "utf8"), { from: sourcePath });
+  const minified = await transform(result.css, { loader: "css", minify: true, target: "es2020" });
+  return minified.code;
+};
+
+/**
+ * Na home, o CSS essencial já acompanha o HTML e o restante deixa de bloquear a
+ * primeira pintura. Nas outras rotas, o script imediato devolve o comportamento
+ * normal ao mesmo arquivo, que também serve de fallback para elas.
+ */
+export const injectHomeCriticalCss = (html: string, criticalCss: string) => {
+  const stylesheet = html.match(APP_STYLESHEET)?.[0];
+  if (!stylesheet) throw new Error("[prerender-home] folha de estilo principal não encontrada");
+  const asyncStylesheet = stylesheet.replace(
+    "<link ",
+    '<link id="app-styles" media="print" onload="this.media=\'all\'" ',
+  );
+  return html.replace(stylesheet, () =>
+    `<style id="home-critical-style">${criticalCss}</style>${asyncStylesheet}` +
+    '<script>if(location.pathname!=="/"){document.getElementById("app-styles").media="all"}</script>' +
+    `<noscript>${stylesheet}</noscript>`,
+  );
+};
 
 /**
  * O index.html também atende os endereços sem página própria. Por isso a home fica
@@ -44,7 +86,10 @@ export function prerenderHome(): Plugin {
           });
           const { renderHome } = await import(pathToFileURL(join(ssrDir, "home.mjs")).href + `?t=${Date.now()}`);
           const indexPath = join(outDir, "index.html");
-          writeFileSync(indexPath, injectHome(readFileSync(indexPath, "utf8"), renderHome()));
+          const home = renderHome();
+          const criticalCss = await buildHomeCriticalCss(home, config.root);
+          const html = injectHomeCriticalCss(injectHome(readFileSync(indexPath, "utf8"), home), criticalCss);
+          writeFileSync(indexPath, html);
           console.log("[prerender-home] home estática pronta");
         } finally {
           rmSync(ssrDir, { recursive: true, force: true });
