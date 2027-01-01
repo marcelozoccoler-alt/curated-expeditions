@@ -8,12 +8,12 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 1076 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(1076);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(1076);
+  it("tem 1153 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(1153);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(1153);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
       "Brasil": 68, "Europa": 500, "América do Sul": 84, "Ásia": 132, "África e Ilhas": 150,
-      "América do Norte e Central": 110, "Caribe": 12, "Norte da África e Oriente Médio": 19, "Oceania": 1,
+      "América do Norte e Central": 110, "Caribe": 12, "Norte da África e Oriente Médio": 96, "Oceania": 1,
     });
   });
   it("nunca mostra preço, plano de pagamento, benefícios, operadora, diretório de origem nem links", () => {

@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 1076 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 1153 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Cristalino Lodge
@@ -7660,11 +7660,149 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Histórico, Natureza e safári · A dama eduardiana diante da ponte e da névoa das cataratas
 - Contexto: O chá chega no gramado, a névoa sobe do desfiladeiro e a ponte de ferro atravessa o quadro. Desde 1904, o hotel conhece a força das cataratas sem jamais elevar o tom.
 
+### Banyan Tree AlUla
+- URL: https://createtravel.tur.br/hoteis-de-luxo/banyan-tree-alula
+- Localização: AlUla, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Natureza e safári · Villas entre as formações rochosas do vale de Ashar
+- Contexto: O Banyan Tree AlUla interpreta a hospitalidade de deserto em villas integradas ao vale de Ashar. Piscinas, fogueiras e vistas para as rochas criam uma experiência de contemplação e contato com a paisagem.
+
+### Our Habitas AlUla
+- URL: https://createtravel.tur.br/hoteis-de-luxo/our-habitas-alula
+- Localização: AlUla, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Natureza e safári · Villas sustentáveis e experiências culturais no vale de Ashar
+- Contexto: O Our Habitas AlUla combina arquitetura de baixo impacto, hospitalidade comunitária e experiências ligadas à arte, à música e ao bem-estar. As villas se integram ao vale de Ashar sem competir com suas formações rochosas.
+
+### Park Hyatt Jeddah
+- URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-jeddah
+- Localização: Jeddah, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Jardins, Mar Vermelho e a Fonte do Rei Fahd
+- Contexto: O Park Hyatt Jeddah combina arquitetura contemporânea, jardins e uma posição privilegiada na corniche. As vistas para o Mar Vermelho e para a Fonte do Rei Fahd aparecem em quartos, restaurantes e áreas de lazer.
+
+### Shangri-La Jeddah
+- URL: https://createtravel.tur.br/hoteis-de-luxo/shangri-la-jeddah
+- Localização: Jeddah, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Hospitalidade asiática à beira do Mar Vermelho
+- Contexto: O Shangri-La Jeddah combina a tradição de serviço asiática com a energia da orla de Jeddah. Vistas para o Mar Vermelho, varandas e restaurantes de diferentes origens compõem uma estada urbana com forte presença do mar.
+
+### The Ritz-Carlton, Jeddah
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-ritz-carlton-jeddah
+- Localização: Jeddah, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Arquitetura clássica e tradição de hospitalidade na corniche
+- Contexto: O The Ritz-Carlton, Jeddah apresenta uma arquitetura de inspiração palaciana e interiores que celebram detalhes clássicos. A localização na corniche e as vistas para a Fonte do Rei Fahd conectam a estada ao Mar Vermelho.
+
+### Fairmont Riyadh
+- URL: https://createtravel.tur.br/hoteis-de-luxo/fairmont-riyadh
+- Localização: Riyadh, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Cidade · Um endereço de negócios com gastronomia e bem-estar
+- Contexto: O Fairmont Riyadh combina a escala de um grande hotel urbano com áreas de lazer e restaurantes variados. A arquitetura contemporânea e os interiores luminosos atendem tanto a compromissos profissionais quanto a estadas de descanso.
+
+### Four Seasons Hotel Riyadh at Kingdom Centre
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-riyadh
+- Localização: Riyadh, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Cidade · Uma estada dentro do Kingdom Centre, acima da cidade
+- Contexto: O Four Seasons Hotel Riyadh at Kingdom Centre ocupa parte de uma das torres mais reconhecíveis da capital saudita. Vistas panorâmicas, restaurantes e o serviço da marca criam uma experiência urbana em altura.
+
+### Mandarin Oriental Al Faisaliah, Riyadh
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-al-faisaliah-riyadh
+- Localização: Riyadh, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Cidade · O antigo Al Faisaliah com a hospitalidade contemporânea do Mandarin Oriental
+- Contexto: Desde janeiro de 2024, o antigo Al Faisaliah Hotel opera como Mandarin Oriental Al Faisaliah, Riyadh. A renovação preserva a ligação com a torre e com a vida urbana, acrescentando o serviço e a sensibilidade asiática da marca.
+
+### Mansard Riyadh, A Radisson Collection Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mansard-riyadh-a-radisson-collection-hotel
+- Localização: Riyadh, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Cidade · Arquitetura mansarda francesa em um enclave residencial
+- Contexto: O Mansard Riyadh, A Radisson Collection Hotel, se reconhece pelos telhados mansarda e pela inspiração na arquitetura francesa. O conjunto combina hotel, residências e espaços de lazer em uma atmosfera de bairro elegante.
+
+### The Ritz-Carlton, Riyadh
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-ritz-carlton-riyadh
+- Localização: Riyadh, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Cidade · Jardins, fontes e hospitalidade palaciana na capital
+- Contexto: O The Ritz-Carlton, Riyadh apresenta uma arquitetura de inspiração palaciana, com jardins, fontes e interiores de grandes proporções. A experiência combina tradição de serviço, espaços para encontros e áreas de lazer.
+
+### The St. Regis Riyadh
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-st-regis-riyadh
+- Localização: Riyadh, Arábia Saudita · Norte da África e Oriente Médio
+- Perfil: Cidade · Serviço de mordomo e interiores autorais no Diplomatic Quarter
+- Contexto: O The St. Regis Riyadh traz o serviço de mordomo da marca a um endereço discreto no Diplomatic Quarter. Os interiores de Kristina Zanic combinam proporções elegantes, arte e referências contemporâneas à cultura saudita.
+
+### Four Seasons Hotel Bahrain Bay
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-bahrain-bay
+- Localização: Manama, Bahrein · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Uma ilha privativa diante do horizonte de Manama
+- Contexto: O Four Seasons Hotel Bahrain Bay ocupa uma ilha privativa e combina vistas para o Golfo Arábico e para o horizonte de Manama. Praia, piscinas e espaços para famílias fazem do hotel um destino urbano completo.
+
+### Zulal Wellness Resort by Chiva-Som
+- URL: https://createtravel.tur.br/hoteis-de-luxo/zulal-wellness-resort
+- Localização: Al Khuwair, Catar · Norte da África e Oriente Médio
+- Perfil: Natureza e safári, Praia · Bem-estar inspirado na medicina tradicional árabe e islâmica
+- Contexto: O Zulal Wellness Resort by Chiva-Som traduz princípios da Medicina Tradicional Árabe e Islâmica em programas contemporâneos de bem-estar. A filosofia se inspira no Cânone de Medicina de Ibn Sina e considera equilíbrio, alimentação e estilo de vida.
+
+### Four Seasons Hotel Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-doha
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Praia privativa e hospitalidade clássica na Corniche
+- Contexto: O Four Seasons Hotel Doha combina uma torre urbana com praia privativa, piscinas e jardins. A experiência reúne o serviço da marca, gastronomia variada e vistas para o Golfo Arábico.
+
+### Mandarin Oriental, Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-doha
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Um refúgio contemporâneo no coração cultural de Msheireb
+- Contexto: O Mandarin Oriental, Doha é um retiro urbano em Msheireb Downtown, com design contemporâneo e referências sutis à herança catariana. Pátios, arte e espaços de luz criam uma atmosfera serena no centro da cidade.
+
+### Marsa Malaz Kempinski, The Pearl – Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/marsa-malaz-kempinski-the-pearl
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Um palácio à beira-mar na ilha Pearl-Qatar
+- Contexto: O Marsa Malaz Kempinski ocupa uma posição privativa na Pearl-Qatar e combina arquitetura palaciana, praia e uma ampla coleção de restaurantes. Jardins, terraços e vistas para o mar criam atmosfera de resort.
+
+### Park Hyatt Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-doha
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Design residencial entre Msheireb e o Souq Waqif
+- Contexto: O Park Hyatt Doha combina interiores contemporâneos, arte e uma atmosfera residencial no centro de Msheireb. A proximidade do Souq Waqif permite alternar o Doha histórico e o urbanismo de sua nova geração.
+
 ### Rosewood Doha
 - URL: https://createtravel.tur.br/hoteis-de-luxo/rosewood-doha
 - Localização: Doha, Catar · Norte da África e Oriente Médio
 - Perfil: Cidade · Corais de arquitetura, horizontes de um novo Catar
 - Contexto: No Rosewood Doha, o mar não se limita à paisagem: ele orienta as formas do edifício e atravessa a linguagem dos interiores. À beira da marina de Lusail, o hotel aproxima a ambição urbana do Catar de referências ao seu universo marítimo. Entre aromas de café, tâmaras e bakhoor, a contemporaneidade ganha uma textura local, sem se desligar das tradições.
+
+### Sharq Village & Spa, a Ritz-Carlton Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sharq-village-spa-a-ritz-carlton-hotel
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Praia, Histórico · Uma vila de inspiração catariana com praia privativa
+- Contexto: O Sharq Village & Spa reproduz a atmosfera de uma vila tradicional do Catar, com pátios, vielas e edifícios de baixa altura. A praia privativa e os jardins criam um refúgio junto ao Golfo Arábico.
+
+### Souq Waqif Boutique Hotels by Tivoli
+- URL: https://createtravel.tur.br/hoteis-de-luxo/souq-waqif-boutique-hotels
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Hotéis boutique em edifícios históricos do mercado tradicional
+- Contexto: O Souq Waqif Boutique Hotels by Tivoli reúne casas históricas restauradas dentro do mercado mais tradicional de Doha. Cada hotel tem identidade própria, com pátios, madeira, arte e detalhes da arquitetura catariana.
+
+### The Ritz-Carlton, Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-ritz-carlton-doha
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Resort urbano com praia, jardins e vistas para o Golfo
+- Contexto: O The Ritz-Carlton, Doha combina a escala de um resort com vistas para o Golfo Arábico e para o horizonte da cidade. Jardins, praia e espaços de convivência criam uma atmosfera acolhedora e residencial.
+
+### The St. Regis Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-st-regis-doha
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Serviço de mordomo e vistas para o Golfo e a Pearl
+- Contexto: O The St. Regis Doha combina o serviço de mordomo da marca, vistas para o Golfo Arábico e uma posição conveniente entre West Bay e a Pearl. A experiência é clássica, com espaços generosos e gastronomia variada.
+
+### W Doha
+- URL: https://createtravel.tur.br/hoteis-de-luxo/w-doha
+- Localização: Doha, Catar · Norte da África e Oriente Médio
+- Perfil: Cidade · Design ousado, música e restaurantes de chefs reconhecidos
+- Contexto: O W Doha é um hotel de energia cosmopolita, conhecido por interiores expressivos, música e uma coleção de restaurantes. A experiência combina design, vida noturna e serviço personalizado no coração de West Bay.
+
+### Four Seasons Hotel Alexandria at San Stefano
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-alexandria-at-san-stefano
+- Localização: Alexandria, Egito · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · O Mediterrâneo em três lados de uma península urbana
+- Contexto: O Four Seasons Hotel Alexandria at San Stefano combina vistas para o Mediterrâneo, varandas e uma atmosfera de resort urbano. A luz do mar e os terraços criam uma experiência serena na cidade de Alexandria.
 
 ### Four Seasons Hotel Cairo at Nile Plaza
 - URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-cairo-at-nile-plaza
@@ -7678,17 +7816,77 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · O Nilo emoldurado por altura, luz e memória egípcia
 - Contexto: No The St. Regis Cairo, o Nilo não é apenas uma vista: é também referência para os interiores, onde flores de lótus, aves e folhagens aparecem em detalhes decorativos. À beira do rio, a torre de 36 andares desenhada por Michael Graves reúne a escala de um grande hotel urbano e ambientes de intenção residencial, entre janelas amplas, mobiliário artesanal e serviço de mordomos.
 
+### Waldorf Astoria Cairo Heliopolis
+- URL: https://createtravel.tur.br/hoteis-de-luxo/waldorf-astoria-cairo-heliopolis
+- Localização: Cairo, Egito · Norte da África e Oriente Médio
+- Perfil: Cidade · Serviço personalizado e interiores luminosos em Heliopolis
+- Contexto: O Waldorf Astoria Cairo Heliopolis combina o serviço de concierge pessoal da marca, interiores contemporâneos e referências à cultura egípcia. Restaurantes, jazz bar e spa criam uma experiência urbana sofisticada.
+
+### Four Seasons Hotel Cairo at First Residence
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-cairo-at-the-first-residence
+- Localização: Gizé, Egito · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Nilo, jardins botânicos e vistas para as pirâmides
+- Contexto: O Four Seasons Hotel Cairo at First Residence oferece uma base clássica em Gizé, com vistas para o Nilo, os Jardins Botânicos e, em algumas categorias, as pirâmides. A experiência combina serviço atencioso e acesso ao patrimônio egípcio.
+
+### Four Seasons Resort Sharm El Sheikh
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-resort-sharm-el-sheikh
+- Localização: Sharm el-Sheikh, Egito · Norte da África e Oriente Médio
+- Perfil: Praia, Natureza e safári · Do deserto ao Mar Vermelho, entre palmeiras e recifes
+- Contexto: O Four Seasons Resort Sharm El Sheikh desce pela encosta entre o deserto e o Mar Vermelho, com mais de três mil palmeiras e vistas de 360 graus. A praia e os recifes fazem da vida ao ar livre o centro da experiência.
+
 ### Emirates Palace, Mandarin Oriental Abu Dhabi
 - URL: https://createtravel.tur.br/hoteis-de-luxo/emirates-palace-mandarin-oriental
 - Localização: Abu Dhabi, Emirados Árabes Unidos · Norte da África e Oriente Médio
 - Perfil: Praia, Cidade · Um palácio entre mosaicos, jardins e o azul do Golfo Pérsico
 - Contexto: À beira do Golfo Pérsico, o Emirates Palace Mandarin Oriental, Abu Dhabi aproxima a escala de um palácio da intimidade de uma estadia junto ao mar. Mosaicos de prata, ouro e vidro compõem seu vocabulário árabe, enquanto jardins e uma praia privativa oferecem outro ritmo à experiência. Entre a mesa cantonesa, o hammam e as vistas costeiras, a propriedade alterna grandiosidade e recolhimento.
 
+### Four Seasons Hotel Abu Dhabi at Al Maryah Island
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-abu-dhabi
+- Localização: Abu Dhabi, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Um endereço contemporâneo entre a ilha, o canal e a Corniche
+- Contexto: O Four Seasons Hotel Abu Dhabi at Al Maryah Island combina vistas para a água e a cidade com acesso direto ao The Galleria. A experiência é urbana e serena, com espaços voltados para o canal e para o horizonte da capital.
+
+### The Abu Dhabi EDITION
+- URL: https://createtravel.tur.br/hoteis-de-luxo/abu-dhabi-edition
+- Localização: Abu Dhabi, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Design de Ian Schrager à beira da marina de Al Bateen
+- Contexto: O The Abu Dhabi EDITION reinterpreta a hospitalidade de luxo com design de Ian Schrager e uma fachada inspirada nas velas latinas dos dhows. O ambiente é contemporâneo, sociável e voltado para a marina.
+
+### The St. Regis Abu Dhabi
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-st-regis-abu-dhabi
+- Localização: Abu Dhabi, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Corniche, praia privativa e serviço de mordomo nas Nation Towers
+- Contexto: O The St. Regis Abu Dhabi ocupa as Nation Towers, na Corniche, e combina o serviço de mordomo da marca com vistas para o Golfo Arábico. O acesso ao Nation Riviera Beach Club acrescenta uma dimensão de resort à experiência urbana.
+
+### Qasr Al Sarab Desert Resort by Anantara
+- URL: https://createtravel.tur.br/hoteis-de-luxo/qasr-al-sarab-desert-resort-by-anantara
+- Localização: Deserto de Liwa, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Natureza e safári · Um palácio entre as dunas do Empty Quarter
+- Contexto: Qasr Al Sarab surge entre as dunas do Rub' al Khali, o maior deserto contínuo de areia do mundo. A arquitetura de fortaleza, os terraços e as piscinas criam um diálogo marcante com a imensidão do Empty Quarter.
+
+### Address Beach Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/address-beach-resort
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Duas torres, uma piscina infinita no alto e a praia de JBR
+- Contexto: O Address Beach Resort reúne hotel, residências e lazer em duas torres de 77 andares ligadas no topo. A piscina infinita externa mais alta do mundo e as vistas para o Golfo Arábico fazem da arquitetura parte da experiência.
+
 ### Address Downtown
 - URL: https://createtravel.tur.br/hoteis-de-luxo/address-downtown
 - Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
 - Perfil: Cidade · Entre o desenho das águas e a verticalidade de Dubai
 - Contexto: No Address Downtown, a paisagem urbana participa da estadia: o Burj Khalifa e a Dubai Fountain compõem vistas de quartos, terraços e restaurantes. A arquitetura de presença marcante encontra interiores voltados ao conforto e serviço personalizado. Entre a conexão direta com o Dubai Mall e os espaços dedicados ao bem-estar, o hotel reúne movimento e pausa no coração de Dubai.
+
+### Address Sky View
+- URL: https://createtravel.tur.br/hoteis-de-luxo/address-sky-view
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Uma ponte suspensa entre duas torres diante do Burj Khalifa
+- Contexto: O Address Sky View é reconhecido pelas duas torres unidas pela Sky Bridge, onde uma piscina infinita emoldura o Burj Khalifa. O projeto combina hospitalidade contemporânea, residências e uma relação constante com o horizonte de Dubai.
+
+### Al Maha, a Luxury Collection Desert Resort & Spa, Dubai
+- URL: https://createtravel.tur.br/hoteis-de-luxo/al-maha-desert-resort-spa
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Natureza e safári · Suítes com piscina privativa dentro da reserva de conservação de Dubai
+- Contexto: Al Maha integra o Dubai Desert Conservation Reserve, área protegida de 225 km². Inspirado nas tendas beduínas, o resort aproxima o hóspede das dunas, dos órix e das gazelas, com serviço discreto e forte compromisso ambiental.
 
 ### Armani Hotel Dubai
 - URL: https://createtravel.tur.br/hoteis-de-luxo/armani-hotel-dubai
@@ -7703,11 +7901,35 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Cidade · Entre o desenho da Palm e o mar, a água ganha altura e espetáculo
 - Contexto: No Atlantis The Royal, a água conduz a narrativa: desenha o horizonte, ocupa piscinas privativas e encontra o fogo em uma fonte monumental. Inaugurado em 2023, o hotel de Dubai combina a escala de um resort de 43 andares com espaços voltados ao recolhimento. Entre terraços panorâmicos, praia e mesas de chefs reconhecidos, a experiência alterna contemplação e movimento.
 
+### Atlantis, The Palm
+- URL: https://createtravel.tur.br/hoteis-de-luxo/atlantis-the-palm
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Praia · Um resort completo entre o Golfo Arábico e a Palm Jumeirah
+- Contexto: O Atlantis, The Palm é um dos endereços mais reconhecíveis de Dubai, com praia, aquário, parque aquático e uma ampla coleção de restaurantes. A estada pode combinar dias de mar, experiências para a família e gastronomia.
+
 ### Bvlgari Resort Dubai
 - URL: https://createtravel.tur.br/hoteis-de-luxo/bulgari-dubai
 - Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
 - Perfil: Ilha, Praia, Cidade · Entre o desenho dos corais e a silhueta de Dubai
 - Contexto: No Bvlgari Resort Dubai, o vocabulário da joalheria encontra uma expressão marítima: luz, linhas delicadas e detalhes feitos para serem observados de perto. À beira de Jumeira Bay, a propriedade traduz referências da Riviera italiana em uma experiência insular, sem perder de vista a cidade. O mar conduz o olhar; o horizonte urbano estabelece o contraponto entre recolhimento e movimento.
+
+### Fountain Views
+- URL: https://createtravel.tur.br/hoteis-de-luxo/address-fountain-views
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Dubai Mall, Burj Khalifa e as fontes em um só enquadramento
+- Contexto: O Address Fountain Views ocupa um complexo de três torres no coração de Downtown Dubai. A ligação direta com o Dubai Mall e as vistas para o Burj Khalifa e a Dubai Fountain colocam o viajante no centro da vida urbana.
+
+### Four Seasons Resort Dubai at Jumeirah Beach
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-resort-dubai-at-jumeirah-beach
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Um resort de praia entre Jumeirah e Downtown Dubai
+- Contexto: O Four Seasons Resort Dubai at Jumeirah Beach combina a tranquilidade de uma praia privativa com a proximidade do centro. Jardins, terraços e restaurantes ao ar livre criam um ambiente de resort sem afastar o viajante da cidade.
+
+### Hotel Boulevard, Autograph Collection
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-boulevard-autograph-collection
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · O antigo Vida Downtown, agora com identidade Autograph Collection
+- Contexto: O antigo Vida Downtown passou a se chamar Hotel Boulevard, Autograph Collection. O hotel mantém a atmosfera contemporânea e sociável em Downtown Dubai, agora com uma identidade que valoriza design, arte e experiências locais.
 
 ### Jumeirah Al Naseem
 - URL: https://createtravel.tur.br/hoteis-de-luxo/jumeirah-al-naseem
@@ -7722,6 +7944,12 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Praia, Cidade · Entre canais e o Golfo, a cadência de um palácio árabe
 - Contexto: No Jumeirah Al Qasr, Dubai se revela pelo encontro entre a escala palaciana e o movimento suave da água. Canais, palmeiras e jardins compõem o cenário deste hotel do Madinat Jumeirah, onde a tradição ornamental árabe convive com confortos contemporâneos. Diante do Golfo Pérsico, a experiência alterna praia, travessias em barcos tradicionais e interiores de tecidos ricos e desenhos minuciosos.
 - Informação importante: O parque aquático Wild Wadi está temporariamente fechado como medida preventiva de segurança, em conformidade com orientações oficiais.
+
+### Jumeirah Beach Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/jumeirah-beach-hotel
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Praia · A silhueta de onda diante do Burj Al Arab
+- Contexto: O Jumeirah Beach Hotel é um marco da orla de Dubai, com arquitetura inspirada em uma onda e vistas diretas para o Burj Al Arab. Praia, piscinas e experiências para a família dão ritmo à estada.
 
 ### Jumeirah Burj Al Arab
 - URL: https://createtravel.tur.br/hoteis-de-luxo/jumeirah-burj-al-arab
@@ -7763,11 +7991,186 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Entre torres e horizontes, uma outra cadência para Dubai
 - Contexto: No One&Only One Za’abeel, Dubai se revela em altura: na arquitetura que conecta torres, nas mesas voltadas para o horizonte e na água de uma piscina suspensa. O hotel aproxima a energia dos negócios de uma proposta de descanso urbano, com suítes dedicadas a diferentes modos de habitar a cidade e um centro de bem-estar orientado pela ciência.
 
+### One&Only The Palm
+- URL: https://createtravel.tur.br/hoteis-de-luxo/one-and-only-the-palm
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Praia · Arquitetura andaluza, jardins e uma praia reservada na Palm
+- Contexto: O One&Only The Palm oferece uma atmosfera de refúgio à beira-mar, com arquitetura de inspiração andaluza, jardins e uma praia privativa. O conjunto é mais residencial e tranquilo do que os grandes resorts da cidade.
+
+### Palace Downtown
+- URL: https://createtravel.tur.br/hoteis-de-luxo/palace-downtown
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Um palácio de inspiração árabe às margens do Burj Lake
+- Contexto: O Palace Downtown combina arcos, lanternas e detalhes de inspiração árabe com vistas para o Burj Khalifa e a Dubai Fountain. A atmosfera é de palácio urbano, com jardins e terraços voltados para o lago.
+
+### Taj Dubai
+- URL: https://createtravel.tur.br/hoteis-de-luxo/taj-dubai
+- Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
+- Perfil: Cidade · Hospitalidade indiana e vistas para o Burj Khalifa
+- Contexto: O Taj Dubai leva a tradição de hospitalidade da marca indiana a Business Bay, com interiores elegantes e vistas para o Burj Khalifa. O hotel combina localização estratégica, gastronomia variada e serviço atencioso.
+
 ### The Lana Dubai
 - URL: https://createtravel.tur.br/hoteis-de-luxo/the-lana-dubai
 - Localização: Dubai, Emirados Árabes Unidos · Norte da África e Oriente Médio
 - Perfil: Cidade · Entre a luz da marina e o desenho vertical de Dubai
 - Contexto: À beira da Marasi Bay Marina, o The Lana aproxima duas escalas de Dubai: a superfície da água e a cidade que cresce em altura. Inaugurado em 2024, o hotel da Dorchester Collection reúne interiores de Gilles & Boissier, uma coleção de arte e mesas de diferentes sotaques. A paisagem participa da estadia, enquanto gastronomia e bem-estar lhe dão ritmo próprio.
+
+### The Ritz-Carlton, Herzliya
+- URL: https://createtravel.tur.br/hoteis-de-luxo/ritz-carlton-herzliya
+- Localização: Herzliya, Israel · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Marina, gastronomia kosher e vistas para o Mediterrâneo
+- Contexto: O The Ritz-Carlton, Herzliya ocupa uma posição privilegiada na marina, com vistas para o Mediterrâneo e uma atmosfera náutica. O hotel combina serviço clássico, gastronomia kosher e espaços voltados para o mar.
+
+### King David Jerusalem
+- URL: https://createtravel.tur.br/hoteis-de-luxo/king-david-hotel
+- Localização: Jerusalém, Israel · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Um clássico de 1929 diante das muralhas da Cidade Antiga
+- Contexto: O King David Jerusalem é um dos hotéis históricos mais conhecidos do país, inaugurado em 1929. Seus salões, jardins e varandas preservam a elegância de uma época e mantêm uma relação direta com a paisagem de Jerusalém.
+
+### Mamilla Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mamilla-hotel
+- Localização: Jerusalém, Israel · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Design contemporâneo entre Mamilla e a Porta de Jaffa
+- Contexto: O Mamilla Hotel propõe uma experiência de design no encontro entre a Jerusalém antiga e a moderna. Interiores contemporâneos, arte e um rooftop com vistas para a Cidade Antiga criam uma atmosfera cosmopolita.
+
+### The David Citadel Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/david-citadel-hotel
+- Localização: Jerusalém, Israel · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Vistas para a Cidade Antiga e hospitalidade contemporânea
+- Contexto: The David Citadel Hotel combina arquitetura contemporânea, vistas para a Cidade Antiga e uma atmosfera de hospitalidade familiar. Seus terraços e áreas comuns emolduram as muralhas e as colinas de Jerusalém.
+
+### Six Senses Shaharut
+- URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-shaharut
+- Localização: Shaharut, Israel · Norte da África e Oriente Médio
+- Perfil: Natureza e safári · Suítes e villas no deserto do Neguev
+- Contexto: O Six Senses Shaharut integra arquitetura, bem-estar e paisagem no deserto do Neguev. O resort foi o primeiro hotel de Israel com certificação LEED e propõe uma experiência de contemplação e contato com a natureza.
+
+### Dan Tel Aviv Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/dan-tel-aviv-hotel
+- Localização: Tel Aviv, Israel · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Um clássico da orla, entre Jaffa e o porto antigo
+- Contexto: O Dan Tel Aviv Hotel foi o primeiro hotel de luxo construído na cidade e integra The Leading Hotels of the World. Sua fachada colorida e sua posição no calçadão fazem dele um marco da hospitalidade à beira do Mediterrâneo.
+
+### Hilton Tel Aviv
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hilton-tel-aviv
+- Localização: Tel Aviv, Israel · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Acesso direto à praia e vistas do Mediterrâneo
+- Contexto: O Hilton Tel Aviv combina a estrutura de um grande hotel urbano com acesso direto à praia e ao Independence Park. Restaurantes kosher, piscina e espaços de clube fazem parte da experiência.
+
+### InterContinental David Tel Aviv
+- URL: https://createtravel.tur.br/hoteis-de-luxo/intercontinental-david-tel-aviv
+- Localização: Tel Aviv, Israel · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Mediterrâneo, Neve Tzedek e arte urbana
+- Contexto: O InterContinental David Tel Aviv une a localização à beira-mar à proximidade de Neve Tzedek, um dos bairros mais charmosos da cidade. Arte contemporânea, gastronomia e vistas para o Mediterrâneo marcam a experiência.
+
+### The Norman Tel Aviv
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-norman-tel-aviv
+- Localização: Tel Aviv, Israel · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Duas casas dos anos 1920 perto do Rothschild Boulevard
+- Contexto: The Norman Tel Aviv reúne dois edifícios históricos dos anos 1920 restaurados com sensibilidade contemporânea. Arte, design e gastronomia criam uma atmosfera residencial no centro cultural de Tel Aviv.
+
+### The Setai Tel Aviv
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-setai-tel-aviv
+- Localização: Tel Aviv, Israel · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Cinco edifícios históricos e uma piscina no alto de Jaffa
+- Contexto: The Setai Tel Aviv ocupa cinco edifícios de origens otomana e cruzada na Praça do Relógio, em Jaffa. A restauração preservou pedras, arcos e memórias do antigo posto policial, criando uma experiência de arquitetura e mar.
+
+### The Scots Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/scots-hotel
+- Localização: Tiberíades, Israel · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Antigo hospital escocês às margens do Mar da Galileia
+- Contexto: The Scots Hotel preserva a história de um hospital escocês fundado em 1894 pelo médico David Watt Torrance. Edifícios de basalto, jardins e o porão Saint Urban contam essa trajetória em uma estada voltada para o Mar da Galileia.
+
+### Four Seasons Hotel Amman
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-amman
+- Localização: Amã, Jordânia · Norte da África e Oriente Médio
+- Perfil: Cidade · No alto de uma das sete colinas de Amã
+- Contexto: O Four Seasons Hotel Amman ocupa uma posição elevada no bairro residencial de Abdoun, com vistas para a cidade antiga e moderna. A experiência combina serviço clássico, restaurantes e uma base tranquila para explorar a Jordânia.
+
+### Grand Hyatt Amman
+- URL: https://createtravel.tur.br/hoteis-de-luxo/grand-hyatt-amman
+- Localização: Amã, Jordânia · Norte da África e Oriente Médio
+- Perfil: Cidade · Vistas das colinas e gastronomia no bairro de Jabal Amman
+- Contexto: O Grand Hyatt Amman combina localização central, restaurantes de conceitos variados e vistas para as colinas históricas. O hotel atende tanto a viajantes de negócios quanto a quem deseja explorar a capital e seus arredores.
+
+### Kempinski Hotel Ishtar Dead Sea
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kempinski-ishtar-dead-sea-hotel
+- Localização: Swaimeh, Jordânia · Norte da África e Oriente Médio
+- Perfil: Natureza e safári · Jardins suspensos e nove piscinas às margens do Mar Morto
+- Contexto: O Kempinski Hotel Ishtar Dead Sea se inspira nos Jardins Suspensos da Babilônia e organiza seus terraços em direção ao Mar Morto. A arquitetura, os canais e as piscinas criam uma experiência de resort em um dos pontos mais baixos da Terra.
+
+### Mövenpick Resort Petra
+- URL: https://createtravel.tur.br/hoteis-de-luxo/movenpick-resort-petra
+- Localização: Wadi Musa, Jordânia · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Hospedagem diretamente na entrada de Petra
+- Contexto: O Mövenpick Resort Petra tem uma das localizações mais práticas para explorar a cidade nabateia, diretamente em frente à entrada do sítio arqueológico. Pedra natural, madeira trabalhada e tecidos do Oriente Médio criam uma atmosfera acolhedora.
+
+### Albergo Hotel
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-albergo-relais-chateaux
+- Localização: Beirute, Líbano · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Trinta e três suítes e o espírito de uma casa libanesa
+- Contexto: O Albergo Hotel, membro da Relais & Châteaux, é uma casa de atmosfera libanesa e oriental no bairro de Achrafieh. Suítes individuais, antiguidades e objetos reunidos ao longo do tempo criam uma experiência residencial e cheia de personalidade.
+
+### Four Seasons Hotel Beirut
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-beirut
+- Localização: Beirute, Líbano · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Vistas do Mediterrâneo e uma piscina no 26º andar
+- Contexto: O Four Seasons Hotel Beirut combina vistas para o Mediterrâneo, gastronomia e uma localização central. A piscina sazonal no 26º andar é um dos pontos altos, com o mar e a cidade como cenário.
+- Informação importante: O site oficial anuncia reabertura no verão de 2027 (hemisfério norte). Confirme a data de funcionamento com nossa equipe antes de planejar a estada.
+
+### InterContinental Phoenicia Beirut
+- URL: https://createtravel.tur.br/hoteis-de-luxo/phoenicia-hotel
+- Localização: Beirute, Líbano · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Um clássico da orla com spa e vistas para o Mediterrâneo
+- Contexto: O InterContinental Phoenicia Beirut é um dos hotéis clássicos da cidade, com vistas para o Mediterrâneo e uma posição conveniente entre a orla e o centro. A experiência combina tradição, restaurantes e uma ampla estrutura de bem-estar.
+
+### Le Gray
+- URL: https://createtravel.tur.br/hoteis-de-luxo/le-gray
+- Localização: Beirute, Líbano · Norte da África e Oriente Médio
+- Perfil: Cidade · Arte, design e cozinha de Alan Geaam no centro de Beirute
+- Contexto: O Le Gray, membro da The Leading Hotels of the World, combina elegância europeia, arte e espírito libanês. O projeto de Galal Mahmoud e a cozinha de Alan Geaam fazem do hotel um ponto de encontro cultural no centro da cidade.
+
+### Kasbah Tamadot
+- URL: https://createtravel.tur.br/hoteis-de-luxo/kasbah-tamadot
+- Localização: Asni, Marrocos · Norte da África e Oriente Médio
+- Perfil: Montanha e campo, Natureza e safári · Uma kasbah no Alto Atlas, diante do maciço do Toubkal
+- Contexto: Kasbah Tamadot, cujo nome significa “brisa suave” em berbere, ocupa uma posição elevada no vale de Asni. A casa combina hospitalidade local, jardins e vistas para as montanhas, com o Monte Toubkal como referência no horizonte.
+
+### Four Seasons Hotel Casablanca
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-hotel-casablanca
+- Localização: Casablanca, Marrocos · Norte da África e Oriente Médio
+- Perfil: Praia, Cidade · Varandas voltadas para o Atlântico, a poucos minutos do centro
+- Contexto: Em uma encosta que desce em direção à praia, o Four Seasons Hotel Casablanca faz do Atlântico o cenário principal. A arquitetura em camadas, os terraços e a luz natural criam uma experiência litorânea sem afastar o viajante da cidade.
+
+### Hyatt Regency Casablanca
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hyatt-regency-casablanca
+- Localização: Casablanca, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Um clássico urbano entre a medina e as fachadas art déco
+- Contexto: Situado no centro histórico, o Hyatt Regency Casablanca é uma base tradicional para viver a cidade. A energia da medina e a arquitetura art déco encontram-se em um hotel de atmosfera cosmopolita e serviço completo.
+
+### Sofitel Casablanca Tour Blanche
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sofitel-casablanca-tour-blanche
+- Localização: Casablanca, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Vistas da medina, da Mesquita Hassan II e do Atlântico
+- Contexto: O Sofitel Casablanca Tour Blanche combina elegância francesa e referências marroquinas em um endereço voltado para a cidade e o oceano. A atmosfera é urbana, com gastronomia, arte e bem-estar reunidos sob o mesmo teto.
+
+### Hotel Sahrai
+- URL: https://createtravel.tur.br/hoteis-de-luxo/hotel-sahrai
+- Localização: Fez, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Design contemporâneo e arte marroquina sobre os telhados de Fez
+- Contexto: Com projeto de Christophe Pillet, o Hotel Sahrai interpreta a tradição de Fez por meio de linhas contemporâneas, caligrafia, luz e arte. O rooftop e as áreas abertas mantêm a medina presente, sem reproduzir literalmente o passado.
+
+### Palais Faraj Suites & Spa
+- URL: https://createtravel.tur.br/hoteis-de-luxo/palais-faraj
+- Localização: Fez, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Um palácio do século XIX diante das colinas e dos telhados de Fez
+- Contexto: Instalado no antigo Palácio Bensouda, o Palais Faraj preserva a atmosfera de uma residência marroquina do século XIX. Arcos, zelliges, madeira entalhada e pátios serenos dialogam com uma das mais amplas vistas da medina de Fez.
+
+### Riad Fès
+- URL: https://createtravel.tur.br/hoteis-de-luxo/riad-fes-relais-chateaux
+- Localização: Fez, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Um palácio do século XIV restaurado entre pátios e terraços
+- Contexto: O Riad Fès nasceu da recuperação de uma antiga residência de uma família tradicional da cidade. A restauração preservou pátios, arcos, zelliges e madeira trabalhada, criando uma casa que aproxima o hóspede da história doméstica de Fez.
 
 ### Amanjena
 - URL: https://createtravel.tur.br/hoteis-de-luxo/amanjena
@@ -7775,11 +8178,71 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Cidade · Entre pátios rosados, o silêncio encontra o horizonte do Atlas
 - Contexto: Nos arredores de Marrakech, o Amanjena traduz a cor da medina em uma composição de arcos, cúpulas e jardins. Primeiro endereço da Aman no continente africano, o resort desenhado por Ed Tuttle aproxima a escala palaciana da intimidade dos pátios privados. Entre fontes, oliveiras e palmeiras, a água marca o ritmo de uma estadia que alterna recolhimento e descoberta.
 
+### Four Seasons Resort Marrakech
+- URL: https://createtravel.tur.br/hoteis-de-luxo/four-seasons-resort-marrakech
+- Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Natureza e safári · Terraços, jardins e piscinas em um resort próximo à medina
+- Contexto: O Four Seasons Resort Marrakech organiza a estada em torno de jardins, piscinas e terraços ensolarados. A arquitetura contemporânea incorpora motivos locais e abre vistas para o Alto Atlas, criando um contraponto tranquilo à cidade antiga.
+
 ### La Mamounia
 - URL: https://createtravel.tur.br/hoteis-de-luxo/la-mamounia
 - Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
 - Perfil: Cidade, Histórico · A Grande Dame de Marrakech, entre jardins centenários e a magia art déco do Oriente
 - Contexto: Porteiros de capa vermelha recebem os hóspedes diante de portas entalhadas, e lá dentro o ar tem perfume de tâmaras. Há um século La Mamounia encanta quem cruza seus pátios de zellige e mármore, seus salões em penumbra e seus jardins de rosas, laranjeiras, oliveiras e palmeiras. Churchill pintou aqui suas aquarelas, Hitchcock rodou cenas no hotel e Yves Saint Laurent buscou refúgio. A Grande…
+
+### La Sultana Marrakech
+- URL: https://createtravel.tur.br/hoteis-de-luxo/la-sultana-marrakech
+- Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Cinco riads unidos por pátios, jardins e terraços sobre a Kasbah
+- Contexto: Escondida no bairro histórico da Kasbah, La Sultana reúne casas tradicionais em torno de pátios esculpidos, fontes e jardins. A decoração celebra o repertório artesanal de Marrakech, enquanto os terraços abrem vistas para os telhados da medina e para o Alto Atlas.
+
+### La Villa des Orangers
+- URL: https://createtravel.tur.br/hoteis-de-luxo/la-villa-des-orangers
+- Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Uma antiga casa familiar entre a Koutoubia e o Palácio Real
+- Contexto: Atrás de uma porta discreta na Rue Sidi Mimoun, La Villa des Orangers preserva o espírito de uma casa dos anos 1930. Pátios com laranjeiras e oliveiras, arte e o trabalho de mestres artesãos criam uma atmosfera íntima e culta.
+
+### Mandarin Oriental, Marrakech
+- URL: https://createtravel.tur.br/hoteis-de-luxo/mandarin-oriental-marrakech
+- Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
+- Perfil: Natureza e safári, Montanha e campo · Villas com piscinas privativas entre oliveiras e o Alto Atlas
+- Contexto: Em vinte hectares de jardins e olivais, o Mandarin Oriental, Marrakech propõe uma experiência de privacidade e espaço. O desenho contemporâneo dialoga com a tradição dos riads e com referências berberes, sempre com as montanhas ao fundo.
+
+### Royal Mansour Marrakech
+- URL: https://createtravel.tur.br/hoteis-de-luxo/royal-mansour
+- Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Uma medina privativa de riads, jardins e artesanato excepcional
+- Contexto: No coração de Marrakech, o Royal Mansour substitui corredores por vielas e quartos por riads independentes. O conjunto foi concebido como uma medina dentro da medina, reunindo jardins, pátios e o trabalho minucioso de mestres artesãos marroquinos.
+
+### The Oberoi, Marrakech
+- URL: https://createtravel.tur.br/hoteis-de-luxo/the-oberoi-marrakech
+- Localização: Marrakech, Marrocos · Norte da África e Oriente Médio
+- Perfil: Natureza e safári, Histórico · Arquitetura palaciana entre pomares de cítricos e oliveiras
+- Contexto: O Oberoi, Marrakech reinterpreta os palácios marroquinos em meio a pomares e oliveiras centenárias. O pátio central evoca a Medersa Ben Youssef, enquanto canais, jardins e o Atlas compõem uma atmosfera de serenidade.
+
+### Sofitel Rabat Jardin des Roses
+- URL: https://createtravel.tur.br/hoteis-de-luxo/sofitel-rabat-jardin-des-roses
+- Localização: Rabat, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Natureza e safári · Um oásis de rosas e jardins no bairro de Souissi
+- Contexto: Entre jardins de oito hectares, o Sofitel Rabat Jardin des Roses combina hospitalidade marroquina e elegância francesa. As rosas, as palmeiras e os espaços ao ar livre dão à estada o ritmo de uma residência de lazer na capital.
+
+### STORY Rabat
+- URL: https://createtravel.tur.br/hoteis-de-luxo/story-rabat
+- Localização: Rabat, Marrocos · Norte da África e Oriente Médio
+- Perfil: Cidade, Histórico · Jardins, arcos e a herança de Ziryab em um bairro residencial
+- Contexto: O STORY Rabat, anteriormente Villa Diyafa, transforma a ideia de hospitalidade em uma experiência de design inspirada por Ziryab. A arquitetura combina referências marroquinas e andaluzas com jardins e interiores contemporâneos.
+
+### Dar Ahlam
+- URL: https://createtravel.tur.br/hoteis-de-luxo/dar-ahlam
+- Localização: Skoura, Marrocos · Norte da África e Oriente Médio
+- Perfil: Natureza e safári, Histórico · Uma kasbah centenária no palmeiral, com hospitalidade desenhada dia a dia
+- Contexto: Dar Ahlam ocupa uma kasbah centenária no palmeiral de Skoura e propõe uma forma de hospedagem fora dos padrões convencionais. Não há recepção tradicional nem programa fixo: a equipe constrói cada jornada conforme os interesses e o ritmo do viajante.
+
+### Six Senses Zighy Bay
+- URL: https://createtravel.tur.br/hoteis-de-luxo/six-senses-zighy-bay
+- Localização: Península de Musandam, Omã · Norte da África e Oriente Médio
+- Perfil: Praia, Natureza e safári · Villas com piscina entre montanhas e o Golfo de Omã
+- Contexto: O Six Senses Zighy Bay ocupa uma enseada isolada da península de Musandam, entre montanhas e o mar. Villas de pedra, piscinas privativas e experiências ao ar livre criam uma estada de forte contato com a natureza.
 
 ### COMO Uma Paro
 - URL: https://createtravel.tur.br/hoteis-de-luxo/como-uma-paro
