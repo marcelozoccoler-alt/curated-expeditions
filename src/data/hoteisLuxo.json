@@ -31445,7 +31445,6 @@
    }
   ]
  },
-
  {
   "slug": "principe-di-savoia",
   "name": "Hotel Principe di Savoia",
@@ -33036,7 +33035,6 @@
   ],
   "notice": "Confirme com nossa equipe as datas de abertura da temporada antes da reserva."
  },
-
  {
   "slug": "rosewood-london",
   "name": "Rosewood London",
@@ -33523,7 +33521,6 @@
    }
   ]
  },
-
  {
   "slug": "guarda-golf",
   "name": "Guarda Golf Hotel & Residences",
@@ -62341,6 +62338,328 @@
    {
     "file": "hotel-boulevard-autograph-collection-2.webp",
     "alt": "Vista de um ambiente do Hotel Boulevard, Autograph Collection, em Dubai, Emirados Árabes Unidos — fotografia 2"
+   }
+  ]
+ },
+ {
+  "slug": "blanket-bay",
+  "name": "Blanket Bay",
+  "region": "Oceania",
+  "country": "Nova Zelândia",
+  "city": "Glenorchy",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Um refúgio de pedra e madeira no fundo do lago Wakatipu, sob as montanhas de Otago",
+  "intro": "No extremo sul do lago Wakatipu, onde a água se estreita entre montanhas, o Blanket Bay ocupa um terreno privado que parece existir fora do mapa. A manhã começa com névoa subindo do lago e termina com lareiras acesas diante de uma paisagem que muda de cor a cada hora. É um lugar desenhado para quem viaja devagar: longos passeios pela propriedade, peixes recém-pescados à mesa e o silêncio da cordilheira ao redor.",
+  "lugar": [
+   "O hotel fica em Glenorchy, na Ilha Sul da Nova Zelândia, a cerca de 45 minutos de carro de Queenstown, no fim de uma estrada que acompanha o lago Wakatipu até o pé das montanhas. A propriedade se estende pela margem do lago, com as cordilheiras dos Remarkables e o maciço de Aoraki/Mount Aspiring fechando o horizonte.",
+   "O Aeroporto de Queenstown recebe voos diretos de Auckland, Wellington e Christchurch, e o trajeto até o hotel é feito por estrada ou helicóptero. A remotude faz parte do programa: quem chega encontra um território onde as atividades começam no próprio terreno."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "O Blanket Bay nasceu como estação de ovelhas e manteve dessa origem a escala baixa e o respeito pelo terreno. A reconstrução concluída em 2021 renovou os interiores com pedra local, madeira escura, lareiras e grandes janelas voltadas para o lago, sem alterar a relação do edifício com a água. O resultado é uma casa de campo de montanha, quente e discreta, mais parecida com uma residência particular do que com um hotel."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações se distribuem entre o corpo principal e pavilhões independentes, todos com vista para o lago e para as montanhas. Cortinas pesadas, lareiras, banheiros de pedra e varandas privativas compõem ambientes feitos para o frio da noite de Otago. As categorias mais amplas têm sala de estar separada e terraço voltado para a água."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha trabalha com o que a região oferece: trutas do lago e dos rios próximos, cordeiro de Otago, vinhos pinot noir dos vinhedos de Gibbston e Central Otago. As refeições acompanham o ritmo do dia — um chá reforçado no fim da tarde, jantares longos diante do fogo — e podem ser servidos em pontos discretos da propriedade."
+    ]
+   },
+   {
+    "h": "Bem-estar e spa",
+    "t": [
+     "O spa usa óleos e plantas da Nova Zelândia em massagens pensadas para depois de um dia ao ar livre. Sauna, sala de vapor e área de relaxamento se abrem para a paisagem, e a piscina aquecida permite nadar com as montanhas à frente mesmo no inverno."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Pesca com mosca em rios e lagos da região, voos de helicóptero com caminhada sobre geleiras, passeios de lancha rápida pelo canyon, mountain bike pelas trilhas de Glenorchy, observação de estrelas em uma das noites mais escuras do país e degustações nos vinhedos de Central Otago."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para viajantes que querem a Nova Zelândia de montanha e lago sem trocar conforto por rusticidade: casais, pescadores, quem gosta de caminhada aérea e quem procura um endereço para desacelerar por alguns dias."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "blanket-bay-1.webp",
+    "alt": "O lodge iluminado à noite sob o céu estrelado, refletido nas águas do lago Wakatipu"
+   },
+   {
+    "file": "blanket-bay-2.webp",
+    "alt": "Vista aérea da propriedade à beira do lago Wakatipu, com as montanhas de Otago ao fundo"
+   }
+  ]
+ },
+ {
+  "slug": "huka-lodge",
+  "name": "Huka Lodge",
+  "region": "Oceania",
+  "country": "Nova Zelândia",
+  "city": "Taupō",
+  "types": [
+   "montanha-campo"
+  ],
+  "subtitle": "Uma casa de campo na margem do rio Waikato, logo abaixo das corredeiras de Huka",
+  "intro": "Huka Lodge ocupa um jardim suspenso sobre o rio Waikato, no ponto onde a água das corredeiras de Huka se acalma e ganha um tom esmeralda. É o tipo de endereço que se atravessa a pé, entre roseiras, patos e um bar com lareira, e onde o dia se organiza em torno de uma coisa simples: estar fora, na beira da água. A fama de melhor casa de campo da Nova Zelândia vem menos do luxo do que dessa naturalidade.",
+  "lugar": [
+   "O hotel fica em Taupō, no centro da Ilha Norte da Nova Zelândia, na margem do rio Waikato, a poucos minutos do mirante das corredeiras de Huka e das margens do lago Taupō. O Parque Nacional Tongariro, com seus vulcões, fica a cerca de uma hora de carro.",
+   "O Aeroporto de Taupō recebe voos curtos de Auckland e Wellington, e o trajeto até o hotel é de cerca de 15 minutos. Para quem vem de Auckland, a estrada atravessa o planalto central e os vinhedos de Hawke's Bay podem entrar no roteiro."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "A casa original do século 19, erguida para o gerente de uma madeireira, virou hospedaria de pesca no início do século 20 e foi crescendo pavilhão por pavilhão. A renovação concluída em 2021 reorganizou os espaços sociais e acrescentou suítes com vista para o rio, mantendo a escala de casa de campo: salas de estar com tapetes, estantes de livros e janelas abertas para o jardim."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações se dividem entre a casa principal e os pavilhões recentes, com madeira clara, tecidos de lã e banheiros de pedra. Muitas têm varanda ou terraço voltado para o rio e para as corredeiras. As suítes maiores trazem sala de estar e lareira."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha é centrada em produtos neozelandeses: truta do Waikato, cordeiro, peixes de água doce e vinhos de Marlborough e Central Otago, guardados em uma adega famosa. O almoço leve à beira do rio e o chá da tarde são parte do ritmo da casa, e o jantar se faz em salas com lareira acesa."
+    ]
+   },
+   {
+    "h": "Bem-estar e spa",
+    "t": [
+     "Tratamentos curtos com produtos locais, sauna e área de relaxamento completam o dia ao ar livre. A piscina aquecida fica voltada para o jardim e o rio, e a academia atende quem quer correr antes do café."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Pesca com mosca à truta-arco-íris no trecho do rio abaixo das corredeiras, passeios de barco pelo Waikato, caminhadas nas margens do lago Taupō, voos de helicóptero sobre o Parque Nacional Tongariro e visitas aos vinhedos de Hawke's Bay."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para quem procura uma casa de campo clássica, com pesca, gastronomia e jardins, em vez de um grande resort: casais, pescadores e viajantes que gostam de hotéis pequenos com história."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "huka-lodge-1.webp",
+    "alt": "Vista aérea do hotel na margem do rio Waikato, com jardins e a água esmeralda"
+   },
+   {
+    "file": "huka-lodge-2.webp",
+    "alt": "Terraço de um pavilhão com mesas e vista para o rio"
+   }
+  ]
+ },
+ {
+  "slug": "capella-sydney",
+  "name": "Capella Sydney",
+  "region": "Oceania",
+  "country": "Austrália",
+  "city": "Sydney",
+  "types": [
+   "cidade",
+   "historico"
+  ],
+  "subtitle": "Um banco de arenito do início do século 20 transformado em hotel no centro de Sydney",
+  "intro": "Na Castlereagh Street, um edifício de arenito esculpido que abrigou o Government Savings Bank de Nova Gales do Sul voltou a abrir as portas — agora como hotel. Dentro, o antigo salão de operações, com suas colunas e claraboias, virou um salão de piscina e bar, e o mármore do balcão onde se assinavam empréstimos continua no lugar. É um hotel que se visita como se visita um museu, e se dorme como se dorme em uma casa privada.",
+  "lugar": [
+   "O Capella Sydney ocupa a esquina da Castlereagh Street com a Martin Place, no coração financeiro de Sydney, a poucos passos do Queen Victoria Building, da Town Hall e do Hyde Park. A estação de trem de Town Hall fica a menos de cinco minutos a pé, e a George Street, com suas lojas, logo adiante.",
+   "O Aeroporto Kingsford Smith está a cerca de 20 minutos de carro fora do horário de pico. O Circular Quay, de onde saem as balsas para a Opera House e Manly, fica a dez minutos a pé pela Market Street."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "O edifício foi projetado no início do século 20 para o Government Savings Bank of New South Wales, com fachada de arenito esculpido e um salão interno de colunas, mármore e claraboias. A conversão em hotel, concluída em 2019, preservou esses espaços e os devolveu ao uso público: o salão bancário abriga hoje a piscina interna sob a claraboia, e os salões de diretores viraram bares e restaurantes."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As suítes ocupam os andares superiores com janelas altas voltadas para a cidade, em tons de creme, madeira escura e latão, com banheiros de mármore e áreas de estar separadas nas categorias maiores. A escala é deliberadamente residencial: poucas chaves, serviço discreto e uma biblioteca comum no lugar de um lobby de passagem."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "O restaurante do hotel trabalha com produtos australianos e carta de vinhos locais, e o bar instalado no antigo salão bancário serve coquetéis e pequenos pratos sob as claraboias. O chá da tarde e o almoço são opções naturais para quem quer ficar no edifício."
+    ]
+   },
+   {
+    "h": "Bem-estar e spa",
+    "t": [
+     "A piscina interna, aberta sob a claraboia do salão original, é o centro do bem-estar da casa, acompanhada de sauna e sala de vapor. Tratamentos e massagens são agendados no quarto, e a academia funciona para horários antecipados."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Passeios a pé pelo centro histórico e pelas galerias de arte de Sydney, balsas pelo porto, jantares em restaurantes premiados a poucas quadras e, na temporada, os fogos da Opera House vistos dos terraços da cidade."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para viajantes urbanos que preferem hotéis pequenos com edifício histórico a grandes torres de rede: casais, apreciadores de arquitetura e quem quer Sydney a pé."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "capella-sydney-1.webp",
+    "alt": "Detalhe da fachada de arenito esculpido do edifício, iluminado em tons quentes"
+   },
+   {
+    "file": "capella-sydney-2.webp",
+    "alt": "Suíte com cama, poltrona e janela ampla sobre a cidade"
+   }
+  ]
+ },
+ {
+  "slug": "lizard-island-resort",
+  "name": "Lizard Island Resort",
+  "region": "Oceania",
+  "country": "Austrália",
+  "city": "Lizard Island",
+  "types": [
+   "ilha",
+   "praia"
+  ],
+  "subtitle": "Uma ilha particular no norte da Grande Barreira de Corais, com um posto de pesquisa científica no mesmo endereço",
+  "intro": "A quarenta quilômetros ao norte de Cooktown, Lizard Island é um bloco de granito e vegetação nativa cercado por um recife de mais de 250 espécies de corais. No mesmo terreno convivem um resort de vilas espalhadas pela costa e uma estação de pesquisa marinha do Australian Museum, o que dá à ilha um caráter incomum: de manhã se mergulha com cardumes, à tarde se ouve um biólogo falar sobre o que acabou de ver no recife.",
+  "lugar": [
+   "A ilha fica no extremo norte da Grande Barreira de Corais, em Queensland, a cerca de 40 km da costa australiana. O acesso é feito por avião leve saindo de Cairns, com traslado de bote até o cais da ilha, o que mantém o número de visitantes deliberadamente baixo.",
+   "O recife contorna a ilha por quase toda a sua extensão, e pontos famosos de mergulho, como o Cod Hole, ficam a poucos minutos de barco. O Parque Nacional Lizard Island cobre a maior parte do interior, com trilhas que sobem ao monte Hochstetter, de onde se vê a barreira inteira."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "A ilha foi avistada por Cook em 1770, serviu como estação de pérolas e foi comprada em 1976 pelo médico e naturalista David Fleay, que a transformou em refúgio de pesquisa. O resort cresceu dessa vocação: as vilas foram distribuídas pela costa para preservar a vegetação nativa, e a estação científica do Australian Museum, aberta em 1975, continua em atividade no mesmo terreno."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "As acomodações são vilas e pavilhões independentes, a maioria com terraço voltado para o mar e vista para o recife. Paredes claras, ventilação cruzada e telhados altos acompanham o clima tropical, e as categorias maiores têm sala de estar e piscina privativa."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "A cozinha trabalha com peixes e frutos do mar da região, produtos de Queensland e uma carta de vinhos australianos. As refeições podem ser servidas no restaurante principal, em decks à beira-mar ou na ilha vizinha de Masiréu, para onde se vai de bote."
+    ]
+   },
+   {
+    "h": "Bem-estar e spa",
+    "t": [
+     "O spa faz tratamentos com óleos e algas locais, com salas voltadas para o mar. A academia, a quadra e a piscina completam o dia, e o mergulho no recife funciona como o principal programa de bem-estar da ilha."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Mergulho com cilindro e com snorkel no recife, passeios de barco pelos corais, pesca esportiva, caminhadas até o topo do monte Hochstetter, visitas à estação de pesquisa marinha e observação de tartarugas e raias nas lagoas."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para quem quer a Grande Barreira de Corais sem multidões: mergulhadores, famílias em viagem longa e viajantes que aceitam um deslocamento aéreo em troca de uma ilha pequena e protegida."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "lizard-island-1.webp",
+    "alt": "Vista aérea da ilha com vilas espalhadas entre a vegetação e o recife de águas turquesa"
+   },
+   {
+    "file": "lizard-island-2.webp",
+    "alt": "Sala de estar de uma vila com portas abertas para o mar"
+   }
+  ]
+ },
+ {
+  "slug": "longitude-131",
+  "name": "Longitude 131°",
+  "region": "Oceania",
+  "country": "Austrália",
+  "city": "Yulara",
+  "types": [
+   "natureza-safari"
+  ],
+  "subtitle": "Dez pavilhões sobre uma duna, cada um com a sua vista para Uluru",
+  "intro": "No interior do Parque Nacional Uluru-Kata Tjuta, uma duna de areia vermelha foi escolhida como o único ponto onde se pode dormir dentro do parque com o monólito diante da janela. Os pavilhões ficam afastados uns dos outros, sem vizinhos à vista, e o dia inteiro — do sol nascendo atrás da rocha até o céu estrelado da noite — acontece diante de um só cenário. O nome vem do meridiano 131 graus leste, a linha exata onde o hotel foi construído.",
+  "lugar": [
+   "O Longitude 131° fica dentro do Parque Nacional Uluru-Kata Tjuta, no Território do Norte, a poucos quilômetros do monte Uluru e das cúpulas de Kata Tjuta. A cidade mais próxima é Yulara, com o aeroporto de Uluru, que recebe voos diretos de Sydney, Melbourne, Brisbane e Alice Springs.",
+   "O parque é terra tradicional do povo Anangu, gerida em conjunto com o serviço de parques australiano, e a visita é conduzida com essa orientação: os caminhos, as histórias e as regras sobre o que se pode fotografar ou subir vêm da comunidade."
+  ],
+  "propriedade": [
+   {
+    "h": "História e arquitetura",
+    "t": [
+     "O campo foi criado nos anos 1990 como uma experiência de luxo no deserto, e desde então manteve a mesma ideia: dez pavilhões montados sobre a duna, sem canos aparentes, com energia e água tratadas no próprio terreno. Cada pavilhão é uma estrutura de teto alto, com deck privativo e piscina de imersão voltada para Uluru."
+    ]
+   },
+   {
+    "h": "Quartos e suítes",
+    "t": [
+     "São dez pavilhões, todos com vista para o monólito, cama voltada para a janela, lareira a gás, banheira no terraço coberto e piscina privativa de imersão. O mobiliário é de madeira clara e tecidos naturais, e o serviço funciona sem bater à porta: bebidas e pequenos ajustes do ambiente são feitos durante a ausência do hóspede."
+    ]
+   },
+   {
+    "h": "Gastronomia",
+    "t": [
+     "As refeições estão incluídas no programa e mudam de cenário a cada momento: champagne no nascer do sol sobre a duna, churrasco com produtos do outback ao pôr do sol e jantares servidos em mesas montadas na areia, com vinhos australianos e coquetéis."
+    ]
+   },
+   {
+    "h": "Bem-estar e spa",
+    "t": [
+     "Massagens no pavilhão ou em um deck sobre a duna, com óleos de plantas do deserto. A piscina de imersão privativa e o silêncio da noite fazem o resto; não há academia nem spa fixo, e a proposta é justamente essa ausência."
+    ]
+   },
+   {
+    "h": "Experiências",
+    "t": [
+     "Nascer e pôr do sol diante de Uluru, caminhada pela base da rocha com guias Anangu, visita à caverna de Mutitjulu, passeio pelas cúpulas de Kata Tjuta na trilha do Valley of the Winds, a instalação Field of Light ao anoitecer e observação do céu australiano com um astrônomo."
+    ]
+   },
+   {
+    "h": "Para quem é",
+    "t": [
+     "Para quem quer o centro vermelho da Austrália com o mínimo de deslocamento e o máximo de privacidade: casais, fotógrafos e viajantes que já decidiram que Uluru é o ponto central da viagem."
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "longitude-131-1.webp",
+    "alt": "Pavilhão de teto alto na campina, iluminado ao entardecer"
+   },
+   {
+    "file": "longitude-131-2.webp",
+    "alt": "Pavilhão entre as gramíneas altas da planície desértica"
    }
   ]
  }

@@ -8,12 +8,12 @@ const json = JSON.stringify(hotels);
 const count = (r: string) => hotels.filter((h) => h.region === r).length;
 
 describe("Portfólio de hotéis de luxo", () => {
-  it("tem 1153 propriedades na distribuição editorial por região", () => {
-    expect(hotels).toHaveLength(1153);
-    expect(new Set(hotels.map((h) => h.slug)).size).toBe(1153);
+  it("tem 1158 propriedades na distribuição editorial por região", () => {
+    expect(hotels).toHaveLength(1158);
+    expect(new Set(hotels.map((h) => h.slug)).size).toBe(1158);
     expect(Object.fromEntries(HOTEL_REGIONS.map((r) => [r, count(r)]))).toEqual({
       "Brasil": 68, "Europa": 500, "América do Sul": 84, "Ásia": 132, "África e Ilhas": 150,
-      "América do Norte e Central": 110, "Caribe": 12, "Norte da África e Oriente Médio": 96, "Oceania": 1,
+      "América do Norte e Central": 110, "Caribe": 12, "Norte da África e Oriente Médio": 96, "Oceania": 6,
     });
   });
   it("nunca mostra preço, plano de pagamento, benefícios, operadora, diretório de origem nem links", () => {
@@ -34,7 +34,7 @@ describe("Portfólio de hotéis de luxo", () => {
   });
   it("filtra por região, país, cidade e tipo", () => {
     expect(filterHotels(hotels, { regiao: "Brasil" })).toHaveLength(68);
-    expect(filterHotels(hotels, { regiao: "Oceania", pais: "Austrália", cidade: "Sydney" })).toHaveLength(1);
+    expect(filterHotels(hotels, { regiao: "Oceania", pais: "Austrália", cidade: "Sydney" })).toHaveLength(2);
     for (const h of filterHotels(hotels, { tipo: "praia" })) expect(h.types).toContain("praia");
   });
   it("inclui Sabora como propriedade única em Grumeti com duas fotos oficiais", () => {

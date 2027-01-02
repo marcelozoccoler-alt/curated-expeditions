@@ -7046,6 +7046,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/blanket-bay</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/huka-lodge</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/capella-sydney</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/lizard-island-resort</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://createtravel.tur.br/hoteis-de-luxo/longitude-131</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://createtravel.tur.br/guias</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

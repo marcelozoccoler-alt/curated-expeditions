@@ -2012,7 +2012,7 @@ Página comparativa: https://createtravel.tur.br/japao-cerejeiras-2027
 
 ## Create Signature - Hotéis de Luxo
 
-Coleção: https://createtravel.tur.br/hoteis-de-luxo · 1153 propriedades.
+Coleção: https://createtravel.tur.br/hoteis-de-luxo · 1158 propriedades.
 Orçamento personalizado, reservas, forma de pagamento e outras informações: consulte nossa equipe.
 
 ### Cristalino Lodge
@@ -9042,11 +9042,41 @@ Orçamento personalizado, reservas, forma de pagamento e outras informações: c
 - Perfil: Histórico, Cidade · Jardins à margem do rio Thu Bon
 - Contexto: Lanternas, bicicletas e o rio passam diante do jardim. O Anantara Hoi An fica a menos de um quilômetro do bairro histórico.
 
+### Lizard Island Resort
+- URL: https://createtravel.tur.br/hoteis-de-luxo/lizard-island-resort
+- Localização: Lizard Island, Austrália · Oceania
+- Perfil: Ilha, Praia · Uma ilha particular no norte da Grande Barreira de Corais, com um posto de pesquisa científica no mesmo endereço
+- Contexto: A quarenta quilômetros ao norte de Cooktown, Lizard Island é um bloco de granito e vegetação nativa cercado por um recife de mais de 250 espécies de corais. No mesmo terreno convivem um resort de vilas espalhadas pela costa e uma estação de pesquisa marinha do Australian Museum, o que dá à ilha um caráter incomum: de manhã se mergulha com cardumes, à tarde se ouve um biólogo falar sobre o que…
+
+### Capella Sydney
+- URL: https://createtravel.tur.br/hoteis-de-luxo/capella-sydney
+- Localização: Sydney, Austrália · Oceania
+- Perfil: Cidade, Histórico · Um banco de arenito do início do século 20 transformado em hotel no centro de Sydney
+- Contexto: Na Castlereagh Street, um edifício de arenito esculpido que abrigou o Government Savings Bank de Nova Gales do Sul voltou a abrir as portas — agora como hotel. Dentro, o antigo salão de operações, com suas colunas e claraboias, virou um salão de piscina e bar, e o mármore do balcão onde se assinavam empréstimos continua no lugar. É um hotel que se visita como se visita um museu, e se dorme como…
+
 ### Park Hyatt Sydney
 - URL: https://createtravel.tur.br/hoteis-de-luxo/park-hyatt-sydney
 - Localização: Sydney, Austrália · Oceania
 - Perfil: Cidade · Na beira d'água de The Rocks, a Opera House como vizinha de varanda
 - Contexto: Poucos endereços urbanos têm uma vista tão célebre quanto a do Park Hyatt Sydney. Ancorado à beira da baía como um transatlântico elegante, no histórico bairro de The Rocks, o hotel coloca a Opera House e a Harbour Bridge diante das janelas como obras de arte vivas. Das varandas, as balsas verde e douradas cruzam a água de um lado a outro, e a cidade desperta devagar, sob a luz dourada do porto.
+
+### Longitude 131°
+- URL: https://createtravel.tur.br/hoteis-de-luxo/longitude-131
+- Localização: Yulara, Austrália · Oceania
+- Perfil: Natureza e safári · Dez pavilhões sobre uma duna, cada um com a sua vista para Uluru
+- Contexto: No interior do Parque Nacional Uluru-Kata Tjuta, uma duna de areia vermelha foi escolhida como o único ponto onde se pode dormir dentro do parque com o monólito diante da janela. Os pavilhões ficam afastados uns dos outros, sem vizinhos à vista, e o dia inteiro — do sol nascendo atrás da rocha até o céu estrelado da noite — acontece diante de um só cenário. O nome vem do meridiano 131 graus…
+
+### Blanket Bay
+- URL: https://createtravel.tur.br/hoteis-de-luxo/blanket-bay
+- Localização: Glenorchy, Nova Zelândia · Oceania
+- Perfil: Montanha e campo · Um refúgio de pedra e madeira no fundo do lago Wakatipu, sob as montanhas de Otago
+- Contexto: No extremo sul do lago Wakatipu, onde a água se estreita entre montanhas, o Blanket Bay ocupa um terreno privado que parece existir fora do mapa. A manhã começa com névoa subindo do lago e termina com lareiras acesas diante de uma paisagem que muda de cor a cada hora. É um lugar desenhado para quem viaja devagar: longos passeios pela propriedade, peixes recém-pescados à mesa e o silêncio da…
+
+### Huka Lodge
+- URL: https://createtravel.tur.br/hoteis-de-luxo/huka-lodge
+- Localização: Taupō, Nova Zelândia · Oceania
+- Perfil: Montanha e campo · Uma casa de campo na margem do rio Waikato, logo abaixo das corredeiras de Huka
+- Contexto: Huka Lodge ocupa um jardim suspenso sobre o rio Waikato, no ponto onde a água das corredeiras de Huka se acalma e ganha um tom esmeralda. É o tipo de endereço que se atravessa a pé, entre roseiras, patos e um bar com lareira, e onde o dia se organiza em torno de uma coisa simples: estar fora, na beira da água. A fama de melhor casa de campo da Nova Zelândia vem menos do luxo do que dessa…
 
 ## Hospedagens selecionadas
 
